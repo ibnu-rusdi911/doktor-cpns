@@ -259,3 +259,6 @@
 ## 2026-12-11 — Aktivasi Custom Domain `https://doktor-cpns.my.id` & Update `robots.txt`
 - **File diubah:** `app/static/robots.txt`
 - **Perubahan:** Mengubah baris `Sitemap:` menjadi URL absolut `https://doktor-cpns.my.id/sitemap.xml` sesuai standar Google Search Console setelah custom domain `doktor-cpns.my.id` aktif di Cloudflare Workers.
+
+## 2026-12-11 — Tambah File Verifikasi Google Search Console
+- **File baru:** `app/static/google1e9c70fd9ce1a7a9.html` untuk verifikasi kepemilikan `https://doktor-cpns.my.id` di Google Search Console.

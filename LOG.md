@@ -255,3 +255,7 @@
 - **File diubah:** `app/src/routes/paket/+page.svelte`
 - **Perubahan:** Tampilan nominal minimum Akun Bebas di halaman `/paket` diset ke `Rp 10.000` sesuai permintaan user; logika threshold backend (`SUPPORTER_MIN_AMOUNT = 1000`) dibiarkan tetap.
 - **Verifikasi:** `npm --prefix app run check` lolos (0 error, 0 warning).
+
+## 2026-12-11 — Aktivasi Custom Domain `https://doktor-cpns.my.id` & Update `robots.txt`
+- **File diubah:** `app/static/robots.txt`
+- **Perubahan:** Mengubah baris `Sitemap:` menjadi URL absolut `https://doktor-cpns.my.id/sitemap.xml` sesuai standar Google Search Console setelah custom domain `doktor-cpns.my.id` aktif di Cloudflare Workers.

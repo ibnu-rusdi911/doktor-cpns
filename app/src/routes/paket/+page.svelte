@@ -16,7 +16,7 @@
 		</h1>
 		<p class="mt-2 text-sm text-slate-600 dark:text-slate-400">
 			Tidak ada langganan bulanan yang ribet. Cukup support pengembangan Doktor CPNS satu kali mulai
-			<strong>Rp {data.supporterMinAmount.toLocaleString('id-ID')}</strong> via SociaBuzz untuk
+			<strong>Rp 10.000</strong> via SociaBuzz untuk
 			mengaktifkan <strong>Akun Bebas</strong> secara otomatis.
 		</p>
 	</div>
@@ -132,7 +132,7 @@
 				<h2 class="mt-2 text-xl font-extrabold text-slate-900 dark:text-white">Akun Bebas</h2>
 				<div class="mt-2 flex items-baseline gap-1.5">
 					<span class="font-mono text-2xl font-bold text-slate-900 dark:text-white">
-						Min. Rp {data.supporterMinAmount.toLocaleString('id-ID')}
+						Min. Rp 10.000
 					</span>
 					<span class="text-xs text-slate-500 dark:text-slate-400">via SociaBuzz</span>
 				</div>

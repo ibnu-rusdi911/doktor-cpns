@@ -250,3 +250,8 @@
 - **Root cause (terbukti dari Cloudflare Logs):** SociaBuzz mengirim `"id": "2348633204"` yang sama antara *Test Notifikasi* (`jessica@example.com`) dan transaksi asli (`choirulanamnasrudin@gmail.com`), sehingga `INSERT OR IGNORE INTO supporter_payments` selalu bentrok Primary Key (`insertedRows: 0`, `totalSupported: 0`).
 - **Perbaikan (`app/src/routes/api/webhook/sociabuzz/+server.ts`):** `txId` kini dibentuk sebagai `sb_${rawId}_${sha256(rawId|createdAt|email|amountIdr|message).slice(0,16)}` sehingga tetap idempoten untuk retry webhook yang sama, tapi unik untuk setiap transaksi berbeda.
 - **Verifikasi:** `npm --prefix app run check` lolos (0 error, 0 warning).
+
+## 2026-12-11 — Tampilkan Minimal Rp 10.000 pada Halaman `/paket`
+- **File diubah:** `app/src/routes/paket/+page.svelte`
+- **Perubahan:** Tampilan nominal minimum Akun Bebas di halaman `/paket` diset ke `Rp 10.000` sesuai permintaan user; logika threshold backend (`SUPPORTER_MIN_AMOUNT = 1000`) dibiarkan tetap.
+- **Verifikasi:** `npm --prefix app run check` lolos (0 error, 0 warning).

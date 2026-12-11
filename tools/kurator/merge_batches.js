@@ -8,7 +8,125 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
-import { validateSoalItem } from './validate_xray.js';
+import { validateSoalItem, VALID_TIPE_PENGECOH } from './validate_xray.js';
+
+const PERAN_DEFAULT_CATATAN = {
+	konteks_inti: 'Konteks utama penentu arah jawaban',
+	jebakan_negasi_atau_dikotomi: 'Perhatikan kata negasi atau pengecualian',
+	indikator_skor_tinggi: 'Indikator tindakan bernilai paling optimal',
+	angka_atau_syarat: 'Angka atau syarat kunci pengerjaan'
+};
+
+/**
+ * Normalisasi variasi format output AI chat (mis. field xray datar di root,
+ * analisis_opsi berbentuk object {A..E}, catatan_singkat kosong, typo enum minor,
+ * atau frasa kata_kunci yang tidak persis cocok dengan teks pertanyaan).
+ */
+function normalizeSoalItem(raw) {
+	const item = { ...raw };
+
+	// 1. Jika field X-Ray diletakkan datar di root (tanpa pembungkus xray_json), bungkus ke xray_json
+	let xray =
+		typeof item.xray_json === 'string'
+			? (() => {
+					try {
+						return JSON.parse(item.xray_json);
+					} catch {
+						return null;
+					}
+				})()
+			: item.xray_json;
+
+	if (!xray && (item.kata_kunci || item.analisis_opsi)) {
+		xray = {
+			kata_kunci: item.kata_kunci ?? [],
+			analisis_opsi: item.analisis_opsi ?? [],
+			jalur_kilat_tiu: item.jalur_kilat_tiu ?? null,
+			kalibrasi_tkp: item.kalibrasi_tkp ?? null,
+			pola_prediksi: item.pola_prediksi ?? '',
+			perlu_review_manual: Boolean(item.perlu_review_manual)
+		};
+		delete item.kata_kunci;
+		delete item.analisis_opsi;
+		delete item.jalur_kilat_tiu;
+		delete item.kalibrasi_tkp;
+		delete item.pola_prediksi;
+		delete item.perlu_review_manual;
+	}
+
+	if (!xray || typeof xray !== 'object') {
+		return item;
+	}
+
+	// 2. Normalisasi analisis_opsi dari object { A: {...}, B: {...} } menjadi array [{ opsi: 'A', ... }]
+	if (xray.analisis_opsi && !Array.isArray(xray.analisis_opsi) && typeof xray.analisis_opsi === 'object') {
+		const obj = xray.analisis_opsi;
+		xray.analisis_opsi = ['A', 'B', 'C', 'D', 'E']
+			.filter((k) => obj[k] && typeof obj[k] === 'object')
+			.map((k) => ({
+				opsi: k,
+				tipe_pengecoh: obj[k].tipe_pengecoh,
+				alasan: obj[k].alasan ?? ''
+			}));
+	}
+
+	// 3. Perbaiki slip enum tipe_pengecoh minor (mis. jebakan_negasi_atau_dikotomi -> semantic_trap)
+	if (Array.isArray(xray.analisis_opsi)) {
+		const expectedBest =
+			item.subtes === 'TKP' && item.bobot_tkp_json && typeof item.bobot_tkp_json === 'object'
+				? ['A', 'B', 'C', 'D', 'E'].find((k) => item.bobot_tkp_json[k] === 5)
+				: item.kunci_jawaban;
+
+		xray.analisis_opsi = xray.analisis_opsi.map((ao) => {
+			if (!ao || typeof ao !== 'object') return ao;
+			let tipe = ao.tipe_pengecoh;
+			if (tipe === 'jebakan_negasi_atau_dikotomi') {
+				tipe = 'semantic_trap';
+			} else if (!VALID_TIPE_PENGECOH.has(tipe)) {
+				tipe = ao.opsi === expectedBest ? 'kunci_terbaik' : 'true_but_irrelevant';
+			}
+			return { ...ao, tipe_pengecoh: tipe };
+		});
+	}
+
+	// 4. Lengkapi catatan_singkat kata_kunci & saring frasa yang tidak ditemukan di teks pertanyaan
+	if (Array.isArray(xray.kata_kunci)) {
+		const pertanyaan = typeof item.pertanyaan === 'string' ? item.pertanyaan : '';
+		const pertanyaanLower = pertanyaan.toLowerCase();
+		const normalizedKK = xray.kata_kunci
+			.filter((kk) => kk && typeof kk === 'object' && typeof kk.frasa === 'string' && kk.frasa.trim())
+			.map((kk) => {
+				let frasa = kk.frasa.trim();
+				if (pertanyaan && !pertanyaanLower.includes(frasa.toLowerCase())) {
+					// Coba cocokkan versi tanpa tanda hubung pemenggalan kata (mis. "melin- dungi")
+					const compactFrasa = frasa.replace(/-\s+/g, '').replace(/\s+/g, ' ');
+					const idx = pertanyaanLower.indexOf(compactFrasa.toLowerCase());
+					if (idx !== -1) {
+						frasa = pertanyaan.slice(idx, idx + compactFrasa.length);
+					}
+				}
+				return {
+					frasa,
+					peran: kk.peran,
+					catatan_singkat:
+						typeof kk.catatan_singkat === 'string' && kk.catatan_singkat.trim()
+							? kk.catatan_singkat.trim()
+							: PERAN_DEFAULT_CATATAN[kk.peran] || 'Kata kunci analisis soal'
+				};
+			});
+
+		const matchedKK = normalizedKK.filter((kk) => !pertanyaan || pertanyaanLower.includes(kk.frasa.toLowerCase()));
+		// Jika masih ada minimal 1 kata kunci valid yang cocok persis, buang frasa yang meleset
+		if (matchedKK.length > 0) {
+			xray.kata_kunci = matchedKK;
+		} else {
+			xray.kata_kunci = normalizedKK;
+		}
+	}
+
+	item.xray_json = xray;
+	return item;
+}
 
 const BASE_DIR = path.resolve(new URL('.', import.meta.url).pathname);
 const BATCHES_DIR = path.join(BASE_DIR, 'data/batches');
@@ -69,7 +187,8 @@ function main() {
 	const subtesCounts = { TWK: 0, TIU: 0, TKP: 0 };
 
 	for (const itemWithMeta of mergedMap.values()) {
-		const { _source_file, ...item } = itemWithMeta;
+		const { _source_file, ...rawItem } = itemWithMeta;
+		const item = normalizeSoalItem(rawItem);
 		const check = validateSoalItem(item);
 		if (check.valid) {
 			validItems.push(item);

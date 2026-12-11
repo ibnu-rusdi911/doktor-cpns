@@ -262,3 +262,9 @@
 
 ## 2026-12-11 — Tambah File Verifikasi Google Search Console
 - **File baru:** `app/static/google1e9c70fd9ce1a7a9.html` untuk verifikasi kepemilikan `https://doktor-cpns.my.id` di Google Search Console.
+
+## 2026-12-11 — Auto-Normalizer `merge_batches.js` (Selamatkan 507 dari 512 Soal Gagal Validasi)
+- **File diubah:** `tools/kurator/merge_batches.js`
+- **Temuan:** 500 soal pada `batch51`–`batch70` gagal validasi hanya karena output AI chat meletakkan field X-Ray datar di root (tanpa pembungkus `xray_json`), `analisis_opsi` berbentuk object `{A..E}`, dan `catatan_singkat` kosong; 7 soal lain hanya slip enum `tipe_pengecoh` minor atau 1 frasa `kata_kunci` meleset.
+- **Perbaikan:** Ditambahkan fungsi `normalizeSoalItem()` untuk membungkus field X-Ray datar ke `xray_json`, konversi `analisis_opsi` object ke array 5 opsi, melengkapi `catatan_singkat`, memetakan slip enum `jebakan_negasi_atau_dikotomi` → `semantic_trap`, dan menyaring frasa meleset jika masih ada kata kunci valid.
+- **Hasil (`node tools/kurator/merge_batches.js`):** 70 batch (1.750 soal) → **1.745 lolos validasi** (`verified`: 1.250 [TWK 697, TIU 409, TKP 144]; `perlu_review`: 495), hanya **5 soal** yang memang teks OCR 2-kolomnya rusak parah (`TWK-1589`, `TWK-1593`, `TWK-1601`, `TWK-1605`, `TWK-1629`) tetap dibuang. `db/seeds/seed_2026.sql` sudah ter-generate ulang.

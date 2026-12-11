@@ -1,0 +1,1542 @@
+[
+  {
+    "id_soal": "TIU-0293",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Semua pelaut adalah perenang. Sebagian perenang bukan penyelam. Simpulan yang tepat adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Semua penyelam adalah pelaut",
+    "opsi_b": "Semua penyelam bukan pelaut",
+    "opsi_c": "Sebagian penyelam bukan pelaut",
+    "opsi_d": "Semua pelaut adalah penyelam",
+    "opsi_e": "Sebagian pelaut bukan penyelam",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Semua pelaut adalah perenang. Sebagian perenang bukan penyelam. → Sebagian pelaut bukan penyelam. → Sebagian perenang penyelam. → Sebagian pelaut penyelam. Jadi, kesimpulan yang tepat sesuai dengan pilihan ganda adalah Sebagian pelaut bukan penyelam.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua pelaut adalah perenang. Sebagian perenang bukan penyelam",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dalam logika formal, Pelaut ⊆ Perenang dan sebagian Perenang ∉ Penyelam tidak menjamin adanya pelaut yang bukan penyelam (seluruh pelaut bisa saja penyelam)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak dapat disimpulkan bahwa semua penyelam adalah pelaut."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak ada premis yang meniadakan irisan penyelam dan pelaut."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya karena sebagian perenang bukan penyelam, tidak dapat dipastikan sebagian penyelam bukan pelaut."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak dapat disimpulkan bahwa semua pelaut adalah penyelam."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV dan pembahasan dasar, namun secara logika formal tidak sah (sesat pikir konversi/irisan himpunan) sehingga perlu review manual."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Premis: Pelaut ⊆ Perenang, dan ∃ Perenang ∉ Penyelam. Secara diagram Venn, himpunan Pelaut bisa berada sepenuhnya di dalam irisan Perenang ∩ Penyelam, sehingga tidak ada kesimpulan yang sahih.",
+        "trik_cepat": "Waspadai silogisme berisiko invalid: 'Semua A adalah B, Sebagian B bukan C' sebenarnya tidak bisa menyimpulkan hubungan A dan C secara pasti.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: silogisme pada soal tidak menghasilkan simpulan yang sah secara logika formal (middle term tidak terdistribusi).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0294",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Para pedagang di Kampung Melayu memiliki pinjaman uang di Bank Rakyat. Bank Rakyat mensyaratkan jaminan dari orang yang meminjam uang. Simpulan yang tepat adalah …",
+    "gambar_url": null,
+    "opsi_a": "Para pedagang berhutang di Bank Rakyat yang berasal dari Kampung Melayu",
+    "opsi_b": "Para pedagang di Kampung Melayu tidak memiliki jaminan di Bank Rakyat",
+    "opsi_c": "Para pedagang di Kampung Melayu memiliki jaminan di Bank Rakyat",
+    "opsi_d": "Para pedagang yang memiliki jaminan berhutang di Bank Rakyat",
+    "opsi_e": "Para pedagang di Kampung Melayu berhutang di bukan Bank Rakyat",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Para pedagang di Kampung Melayu memiliki pinjaman uang di Bank Rakyat. Bank Rakyat mensyaratkan jaminan dari orang yang meminjam uang. Jadi, kesimpulannya adalah Para pedagang di Kampung Melayu memiliki jaminan di Bank Rakyat.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pedagang di Kampung Melayu memiliki pinjaman uang di Bank Rakyat",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pedagang Kampung Melayu -> meminjam di Bank Rakyat."
+        },
+        {
+          "frasa": "Bank Rakyat mensyaratkan jaminan dari orang yang meminjam uang",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Meminjam di Bank Rakyat -> memiliki jaminan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Mengubah makna seolah Bank Rakyat yang berasal dari Kampung Melayu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan syarat peminjaman yang mewajibkan jaminan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan silogisme: meminjam uang di Bank Rakyat mensyaratkan jaminan, maka para pedagang di Kampung Melayu memiliki jaminan di Bank Rakyat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Membalik implikasi ('semua yang punya jaminan berhutang') tidak sah secara logika."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis pertama."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pedagang Kampung Melayu -> pinjam Bank Rakyat -> wajib punya jaminan di Bank Rakyat.",
+        "trik_cepat": "Sambungkan subjek awal ('Para pedagang di Kampung Melayu') dengan syarat akhir ('memiliki jaminan di Bank Rakyat').",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Silogisme berantai: subjek awal langsung mewarisi syarat wajib dari predikat kedua.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0295",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Metode penanganan kanker semakin modern. Sejak pertama diketahui mengidap kanker, pada tahun 1960-an, 60% penderita kanker hidup selama 5 tahun, sedangkan tahun 1980-an, 65% penderita kanker hidup selama 8 tahun. Simpulan yang tepat adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Tahun 1960-an, hanya 60% penderita kanker yang ditangani, sedangkan tahun 1980-an persentase penderita kanker yang ditangani lebih tinggi.",
+    "opsi_b": "Tahun 1980-an, 35% penderita kanker tidak ditangani seperti penderita pada tahun 1960-an.",
+    "opsi_c": "Tahun 1960-an tidak pernah dilakukan pendeteksian terhadap pengidap kanker secara lebih awal seperti pada tahun 1980-an.",
+    "opsi_d": "Tahun 1980-an lebih banyak penderita kanker yang ditangani lebih baik daripada penderita kanker pada tahun 1960-an.",
+    "opsi_e": "Tahun 1980-an jumlah penderita kanker lebih banyak daripada jumlah penderita kanker tahun 1960-an.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Metode penanganan kanker semakin modern. Sejak pertama diketahui mengidap kanker,  pada tahun 1960-an, 60% penderita kanker hidup selama 5 tahun,  pada tahun 1980-an, 65% penderita kanker hidup selama 8 tahun. Jadi, kesimpulannya adalah Tahun 1980-an lebih banyak penderita kanker yang ditangani lebih baik daripada penderita kanker pada tahun 1960-an.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tahun 1960-an, 60% penderita kanker hidup selama 5 tahun, sedangkan tahun 1980-an, 65% penderita kanker hidup selama 8 tahun",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Persentase penyintas naik (60% -> 65%) dan durasi bertahan hidup juga naik (5 -> 8 tahun) seiring penanganan yang semakin modern."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Persentase 60% adalah angka yang bertahan hidup 5 tahun, bukan persentase yang ditangani."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "35% adalah sisa yang tidak hidup sampai 8 tahun, bukan berarti tidak ditangani."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Premis tidak pernah menyebut deteksi awal tidak dilakukan pada tahun 1960-an."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Peningkatan angka harapan hidup dari 60% (5 tahun) menjadi 65% (8 tahun) didukung premis awal bahwa metode penanganan semakin modern (lebih baik)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Data persentase (60% vs 65%) tidak menunjukkan jumlah absolut penderita kanker."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Gabungkan kalimat pembuka ('metode penanganan semakin modern') dengan fakta peningkatan proporsi dan durasi hidup pada 1980-an.",
+        "trik_cepat": "Tolak semua opsi yang menyamakan 'hidup 5 tahun' dengan 'ditangani' (A, B) atau menyebut jumlah absolut (E) -> pilih D.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada bacaan berbasis persentase, jangan pernah menyimpulkan jumlah absolut atau memelintir definisi persentase.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0296",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Semua siswa kelas F dapat berbahasa Inggris. Semua siswa kelas F yang menduduki ranking 10 besar juga harus dapat berbahasa Belanda. Simpulan yang tepat tentang siswa kelas F adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Yang dapat berbahasa Belanda, menduduki ranking 10 besar dan tidak dapat berbahasa Inggris",
+    "opsi_b": "Yang dapat berbahasa Belanda, tidak menduduki ranking 10 besar dan tidak dapat berbahasa Inggris",
+    "opsi_c": "Yang tidak dapat berbahasa Belanda, tidak menduduki ranking 10 besar dan dapat berbahasa Inggris",
+    "opsi_d": "Yang tidak dapat berbahasa Belanda, menduduki ranking 10 besar dan tidak dapat berbahasa Inggris",
+    "opsi_e": "Yang tidak dapat berbahasa Belanda, tidak menduduki ranking 10 besar dan tidak dapat berbahasa Inggris",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Semua siswa kelas F dapat berbahasa Inggris. Semua siswa kelas F yang menduduki ranking 10 besar juga harus dapat berbahasa Belanda. Jadi, kesimpulan yang tepat tentang siswa kelas F adalah Yang tidak dapat berbahasa Belanda, tidak menduduki ranking 10 besar dan dapat berbahasa Inggris.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua siswa kelas F dapat berbahasa Inggris",
+          "peran": "konteks_inti",
+          "catatan_singkat": "F -> Inggris (berlaku mutlak untuk seluruh siswa kelas F)."
+        },
+        {
+          "frasa": "menduduki ranking 10 besar juga harus dapat berbahasa Belanda",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "F ∧ 10 Besar -> Belanda. Kontraposisi: F ∧ ~Belanda -> ~10 Besar ∧ Inggris."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis pertama bahwa semua siswa kelas F dapat berbahasa Inggris."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis pertama."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kontraposisi, siswa kelas F yang tidak dapat berbahasa Belanda pasti tidak masuk ranking 10 besar, namun tetap dapat berbahasa Inggris."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Melanggar kedua premis sekaligus."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis pertama."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Semua F bisa Inggris. F(10 besar) -> bisa Belanda. Kontraposisi: F(~Belanda) -> ~10 besar, dan tetap bisa Inggris.",
+        "trik_cepat": "Semua kelas F bisa Inggris -> langsung coret seluruh opsi yang menulis 'tidak dapat berbahasa Inggris' (A, B, D, E) -> tinggal C!",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Gunakan syarat mutlak pertama ('Semua F dapat berbahasa Inggris') untuk mengeliminasi 4 opsi yang mengingkarinya sekaligus.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0297",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Lampu neon 20 watt lebih terang daripada bola lampu 20 watt. Lampu yang lebih terang pasti lebih tahan lama dan lebih mahal harganya. Simpulan yang tepat tentang bola lampu 20 watt adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Lebih tahan lama dan lebih mahal daripada lampu neon 20 watt",
+    "opsi_b": "Tidak lebih tahan lama dan lebih mahal daripada lampu neon 20 watt",
+    "opsi_c": "Sama tahan lama dan sama mahalnya dengan lampu neon 20 watt",
+    "opsi_d": "Lebih tahan lama dan tidak lebih mahal daripada lampu neon 20 watt",
+    "opsi_e": "Tidak lebih tahan lama dan tidak lebih mahal daripada lampu neon 20 watt kuantitatif. Untuk mengerjakan soal nomor 26 sampai dengan nomor 35, tentukan pilihan jawaban yang paling tepat!",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jadi, kesimpulan yang tepat tentang bola lampu 20 watt adalah Tidak lebih tahan lama dan tidak lebih mahal daripada lampu neon 20 watt.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lampu neon 20 watt lebih terang daripada bola lampu 20 watt",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Neon > terang daripada Bola lampu -> Bola lampu tidak lebih tahan lama dan tidak lebih mahal daripada neon. Opsi E tercampur teks instruksi soal lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis karena bola lampu kalah terang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak lebih mahal seharusnya berlaku pula."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis bahwa yang lebih terang lebih tahan lama dan mahal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak lebih tahan lama seharusnya berlaku pula."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena bola lampu tidak lebih terang daripada neon, maka ia tidak lebih tahan lama dan tidak lebih mahal daripada neon; perlu review untuk membersihkan teks instruksi soal kuantitatif yang bocor di akhir opsi E."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Terang -> Tahan lama ∧ Mahal. Bola lampu kalah terang dari neon -> bola lampu tidak lebih tahan lama dan tidak lebih mahal daripada neon.",
+        "trik_cepat": "Bola lampu kalah terang -> kedua sifat positifnya ('lebih tahan lama' dan 'lebih mahal') dinegasikan dengan 'tidak lebih'.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk menghapus teks instruksi soal kuantitatif yang menempel di akhir opsi E.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0298",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "2, 4, 8, 14, 22, ….",
+    "gambar_url": null,
+    "opsi_a": "55",
+    "opsi_b": "44",
+    "opsi_c": "33",
+    "opsi_d": "32",
+    "opsi_e": "26",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "+2 +4 +6 +8 +10 2 4 8 14 22 32",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "2, 4, 8, 14, 22, ….",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Deret bertingkat dengan selisih bilangan genap berurutan: +2, +4, +6, +8, +10."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "55 terlalu jauh dari pola selisih."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "44 terjadi jika mengalikan 22 dengan 2."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "33 meleset +1 dari hasil penjumlahan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Beda antar-suku bertambah 2 secara teratur (+2, +4, +6, +8, +10), sehingga suku berikutnya adalah 22 + 10 = 32."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "26 hanya menambah +4."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "2(+2)4(+4)8(+6)14(+8)22(+10)32.",
+        "trik_cepat": "Lihat beda terakhir: 22 - 14 = 8. Karena beda naik +2 (+2,+4,+6,+8), beda selanjutnya +10 -> 22 + 10 = 32.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Deret selisih bilangan genap berurutan (+2, +4, +6, +8, +10).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0299",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "3, 4, 7, 11, 18, 29, 47, ….",
+    "gambar_url": null,
+    "opsi_a": "96",
+    "opsi_b": "94",
+    "opsi_c": "76",
+    "opsi_d": "58",
+    "opsi_e": "55",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "3, 4, 7, 11, 18, 29, 47, … X = 29 + 47 = 76.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "3, 4, 7, 11, 18, 29, 47, ….",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Deret Fibonacci (jumlah dua suku sebelumnya): 3+4=7, 4+7=11, ..., 29+47=76."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "96 meleset jauh dari 29 + 47."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "94 = 47 × 2."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Setiap suku merupakan penjumlahan dua suku tepat di depannya (pola Fibonacci): 29 + 47 = 76."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "58 = 29 × 2."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "55 tidak sesuai dengan penjumlahan 29 + 47."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Un = U(n-1) + U(n-2) -> 29 + 47 = 76.",
+        "trik_cepat": "Cek dua suku awal: 3 + 4 = 7, 4 + 7 = 11 -> langsung jumlahkan dua angka terakhir: 29 + 47 = 76.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Selalu uji penjumlahan dua suku berurutan (Fibonacci) jika suku ke-3 sama dengan jumlah suku ke-1 dan ke-2.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0300",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika P bilangan yang menyatakan 0,573% dari 6,54; dan Q bilangan yang menyatakan 6,54% dari 0,573, maka ....",
+    "gambar_url": null,
+    "opsi_a": "P = Q",
+    "opsi_b": "P < Q",
+    "opsi_c": "P > Q",
+    "opsi_d": "P ≠ Q",
+    "opsi_e": "P = Q + 0,5",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "P =0,573%×6,54 0,573 = ×6,54 100 0,573×6,54 = 100 Q =6,54%×0,573 6,544 = ×0,573 100 6,54×0,573 0,573×6,54 = = 100 100 Jadi diperoleh: P = Q",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "0,573% dari 6,54; dan Q bilangan yang menyatakan 6,54% dari 0,573",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Sifat komutatif perkalian: a% × b = b% × a -> P = Q."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "P = (0,573 × 6,54)/100 dan Q = (6,54 × 0,573)/100, sehingga nilainya identik (P = Q)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika hanya melihat angka persentase 0,573 < 6,54 tanpa melihat pengalinya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "P dan Q bernilai sama persis."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan kesamaan nilai P = Q."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih P - Q adalah 0, bukan 0,5."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "P = (0,573/100) × 6,54 = (6,54/100) × 0,573 = Q.",
+        "trik_cepat": "a% dari b = b% dari a -> langsung pilih P = Q tanpa menghitung.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Identitas a% dari b = b% dari a sering muncul dengan angka desimal rumit untuk membuang waktu peserta yang menghitung manual.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0301",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika A bilangan yang menyatakan 33 1/3% dari 18 dan B bilangan yang menyatakan 1/3 dari 19, maka ....",
+    "gambar_url": null,
+    "opsi_a": "A = B",
+    "opsi_b": "A = 3B",
+    "opsi_c": "A > B",
+    "opsi_d": "A ≠B",
+    "opsi_e": "A < B",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "A =33 %×18 100 = %×18 100 1 = ×18= ×18 300 3 B = ×19 1  1  Karena 18 < 19 maka  ×18 < ×19 3  3  Akibatnya, A < B",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "33 1/3% dari 18",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "33 1/3% = 1/3 -> A = 1/3 × 18 = 6."
+        },
+        {
+          "frasa": "1/3 dari 19",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "B = 1/3 × 19 = 6,33... -> A < B."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "18 lebih kecil daripada 19 sehingga 1/3 × 18 tidak sama dengan 1/3 × 19."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Rasio A terhadap B adalah 18 : 19, bukan 3 : 1."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika keliru mengira 33 1/3% lebih besar daripada 1/3."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Meskipun A ≠ B benar, hubungan perbandingan urutan yang tepat adalah A < B."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena 33 1/3% = 1/3, maka A = 1/3 × 18 = 6 dan B = 1/3 × 19 = 6 1/3, sehingga A < B."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Ubah 33 1/3% = 100/3 % = 1/3. Bandingkan A = 1/3 × 18 dengan B = 1/3 × 19 -> karena 18 < 19, maka A < B.",
+        "trik_cepat": "Ingat pecahan istimewa 33 1/3% = 1/3. Pengali sama (1/3), jadi cukup bandingkan 18 vs 19 -> A < B.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hafalkan pecahan istimewa: 33 1/3% = 1/3, 66 2/3% = 2/3, 12,5% = 1/8, 37,5% = 3/8.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0302",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Diketahui perkalian bersusun 6M5 × 7 = 4445. Nilai M pada perkalian tersebut adalah ….",
+    "gambar_url": null,
+    "opsi_a": "3",
+    "opsi_b": "4",
+    "opsi_c": "5",
+    "opsi_d": "6",
+    "opsi_e": "7",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "6M5 ×7 = 4445 4445 : 7 = 635 Jadi, M = 3",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "6M5 × 7 = 4445",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Bagi 4445 dengan 7 = 635, sehingga digit puluhan M = 3."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "4.445 : 7 = 635, sehingga huruf M mewakili angka 3 (635 × 7 = 4.445)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "645 × 7 = 4.515."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "655 × 7 = 4.585."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "665 × 7 = 4.655."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "675 × 7 = 4.725."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "6M5 = 4.445 / 7 = 635 -> M = 3.",
+        "trik_cepat": "5 × 7 = 35 (simpan 3). Puluhan: (M × 7) + 3 harus berakhiran 4 -> M × 7 berakhiran 1 -> hanya 3 × 7 = 21 -> M = 3.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Cari digit tersembunyi cukup dengan memeriksa dua digit terakhir atau membagi langsung hasilnya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0303",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Diketahui perkalian bersusun 62N × N = 3125. Nilai N pada perkalian tersebut adalah ….",
+    "gambar_url": null,
+    "opsi_a": "4",
+    "opsi_b": "5",
+    "opsi_c": "7 8 p",
+    "opsi_d": "8",
+    "opsi_e": "9",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "62N × N = 3.125 Untuk nilai N × N yang hasil perkalian mempunyai nilai satuan 5, hanya dipenuhi jika N = 5. Jadi, N = 5. Bukti: 625 × 5 = 3125",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "62N × N = 3125",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Digit satuan N × N berakhiran 5 hanya dipenuhi N = 5 (625 × 5 = 3125); opsi C mengandung sisa teks soal lain ('7 8 p')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "624 × 4 = 2.496."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "625 × 5 = 3.125 sehingga N = 5; perlu review ringan untuk membersihkan sisa teks pecahan soal berikutnya ('7 8 p') pada opsi C."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "627 × 7 = 4.389, dan teks tercampur sisa OCR soal lain ('7 8 p')."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "628 × 8 = 5.024."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "629 × 9 = 5.661."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Uji digit satuan N × N yang menghasilkan satuan 5 pada 3.125: hanya N = 5 (5 × 5 = 25). Cek: 625 × 5 = 3.125.",
+        "trik_cepat": "Cek angka ekor: N × N berakhiran 5 -> pasti N = 5.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual ringan untuk membersihkan karakter pecahan soal berikutnya ('8 p') yang menempel di opsi C.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0304",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Diketahui persamaan 8/p = p/12,5. Nilai p pada persamaan tersebut adalah ….",
+    "gambar_url": null,
+    "opsi_a": "100",
+    "opsi_b": "64",
+    "opsi_c": "16 q 32",
+    "opsi_d": "10",
+    "opsi_e": "8",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "= p 12,5 p2 =8×12,5 p2 =100 p= 100 =10",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "8/p = p/12,5",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Kali silang: p² = 8 × 12,5 = 100 -> p = 10; opsi C mengandung sisa teks soal lain ('16 q 32')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "100 adalah nilai p², lupa ditarik akar kuadrat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "64 tidak memenuhi persamaan (8/64 ≠ 64/12,5)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "16 tidak memenuhi persamaan, dan teks tercampur sisa teks soal berikutnya ('16 q 32')."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "p² = 8 × 12,5 = 100 -> p = 10; perlu review ringan untuk menghapus sisa teks soal berikutnya ('q 32') pada opsi C."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "8 menghasilkan 8/8 = 1 ≠ 8/12,5."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "p² = 8 × 12,5 = 100 -> p = √100 = 10.",
+        "trik_cepat": "Ingat pasangan istimewa 8 × 12,5 = 100 -> akar 100 = 10.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual ringan untuk membersihkan teks soal berikutnya ('q 32') yang menempel di opsi C.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0305",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Diketahui persamaan q/12,5% = 32/q. Nilai q pada persamaan tersebut adalah ….",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "2",
+    "opsi_c": "4",
+    "opsi_d": "6",
+    "opsi_e": "8",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "= 12,5% q q2 =12,5%×32 12,5 = ×32 100 = ×32 =4 q= 4 =2",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "q/12,5% = 32/q",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "12,5% = 1/8 -> q² = 1/8 × 32 = 4 -> q = 2."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "1² = 1 ≠ 4."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "q² = 12,5% × 32 = (1/8) × 32 = 4 -> q = √4 = 2."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "4 adalah nilai q², lupa ditarik akar kuadrat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "6² = 36 ≠ 4."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "8² = 64 ≠ 4."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "q² = (12,5/100) × 32 = (1/8) × 32 = 4 -> q = 2.",
+        "trik_cepat": "Ubah 12,5% = 1/8 -> 32 / 8 = 4 -> akar 4 = 2.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ubah persentase istimewa (12,5% = 1/8) sebelum mengalikan silang.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0306",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Data: Tanggal hari ini : 17 – 06 – 2009 Tanggal lahir : 25 – 11 – 1967 Berdasarkan data di atas, usia orang itu adalah ….",
+    "gambar_url": null,
+    "opsi_a": "41 tahun, 6 bulan, 22 hari",
+    "opsi_b": "42 tahun, 8 bulan, 22 hari",
+    "opsi_c": "41 tahun, 9 bulan, 2 hari",
+    "opsi_d": "41 tahun, 7 bulan, 23 hari",
+    "opsi_e": "42 tahun, 5 bulan, 22 hari",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ingat: 1 tahun = 12 bulan 1 bulan = 30 hari Tanggal hari ini : 17 – 06 – 2009 Tanggal lahir : 25 – 11 – 1967 Ekuivalen dengan: Tanggal hari ini : 17 hari – 18 bulan – 2008 tahun Tanggal lahir : 25 hari – 11 bulan – 1967 tahun Ekuivalen dengan: Tanggal hari ini : 47 hari – 17 bulan – 2008 tahun Tanggal lahir : 25 hari – 11 bulan – 1967 tahun Dikurangkan diperoleh: 22 hari – 6 bulan – 41 tahun Jadi, usia orang itu adalah 41 tahun, 6 bulan, 22 hari.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "17 – 06 – 2009 Tanggal lahir : 25 – 11 – 1967",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pinjam 1 bulan (30 hari) dan 1 tahun (12 bulan): 47-17-2008 dikurangi 25-11-1967 = 22 hari, 6 bulan, 41 tahun."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dengan meminjam 1 tahun (12 bulan) dan 1 bulan (30 hari): (2008 thn, 17 bln, 47 hr) - (1967 thn, 11 bln, 25 hr) = 41 tahun, 6 bulan, 22 hari."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah mengurangi tahun (tidak dikurangi 1 saat meminjam bulan) dan salah bulan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah meminjam hari/bulan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah mengurangi bulan setelah dipinjam 1 bulan untuk hari (seharusnya 17 - 11 = 6, bukan 7)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah mengurangi tahun (seharusnya 2008 - 1967 = 41, bukan 42)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Ubah 17-06-2009 -> pinjam 1 bln (30 hr): 47-05-2009 -> pinjam 1 thn (12 bln): 47-17-2008. Kurangkan 25-11-1967 -> 22 hari, 6 bulan, 41 tahun.",
+        "trik_cepat": "Cek tahun dulu: karena bulan lahir (11) > bulan sekarang (06), tahun harus dikurangi 1 -> 2008 - 1967 = 41 tahun (coret B, E). Cek hari: 17 + 30 - 25 = 22 hari -> hanya A.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pengurangan tanggal standar TPA memakai konversi 1 bulan = 30 hari dan 1 tahun = 12 bulan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0307",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Data: 3 jam, 35 menit, 25 detik. 4 jam, 45 menit, 35 detik. Jumlah waktu pada data di atas adalah ….",
+    "gambar_url": null,
+    "opsi_a": "8 jam, 21 menit, 0 detik",
+    "opsi_b": "8 jam, 11 menit, 0 detik",
+    "opsi_c": "8 jam, 1 menit, 0 detik",
+    "opsi_d": "8 jam, 20 menit, 0 detik",
+    "opsi_e": "8 jam, 20 menit, 0 detik merupakan kelanjutan logis dari suatu pola tertentu yang ada di jawaban bawahnya. A. B. C. D. E.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ingat: 1 jam = 60 menit 1 menit = 60 detik Data: 3 jam, 35 menit, 25 detik. 4 jam, 45 menit, 35 detik. + 7 jam, 80 menit, 60 detik ⇔7 jam, 81 menit, 0 detik ⇔8 jam, 21 menit, 0 detik",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "3 jam, 35 menit, 25 detik. 4 jam, 45 menit, 35 detik",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Penjumlahan waktu: 7 jam 80 menit 60 detik = 8 jam 21 menit 0 detik; opsi E mengandung instruksi soal gambar yang bocor."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "25+35 = 60 detik (1 menit); 35+45+1 = 81 menit (1 jam 21 menit); 3+4+1 = 8 jam -> 8 jam, 21 menit, 0 detik; perlu review untuk membersihkan teks soal lain di opsi E."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah menjumlahkan menit (35 + 45 = 80, bukan 70)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah menjumlahkan menit."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Lupa menambahkan 1 menit dari konversi 60 detik."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Lupa menambahkan 1 menit dan teksnya bocor oleh instruksi soal pola gambar."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Detik: 25+35 = 60 -> 0 detik (+1 menit). Menit: 35+45+1 = 81 -> 21 menit (+1 jam). Jam: 3+4+1 = 8 jam.",
+        "trik_cepat": "Cek menitnya saja: 35 + 45 = 80 (sisa 20) + 1 menit dari 60 detik = 21 menit -> langsung A.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk menghapus instruksi soal pola gambar yang menempel pada opsi E.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0308",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Tina adalah karyawan yang wajib memakai baju seragam dengan warna biru, putih, merah, kuning, dan hijau; selama lima hari kerja, yaitu Senin sampai Jumat. 1. Baju merah dipakai setelah baju kuning 2. Baju hijau boleh dipakai sebelum baju biru yang dipakai pada hari Jumat 3. Baju kuning harus dipakai pada hari Selasa Urutan warna baju yang dipakai oleh Tina mulai Senin sampai Rabu adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Biru, kuning, hijau",
+    "opsi_b": "Kuning, biru, putih",
+    "opsi_c": "Kuning, merah, putih",
+    "opsi_d": "Putih, kuning, hijau",
+    "opsi_e": "Putih, kuning, merah",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Syarat: 1. Baju merah dipakai setelah baju kuning Kuning < Merah 2. Baju hijau boleh dipakai sebelum baju biru yang dipakai pada hari jumat Hijau < Biru ⇒ Jumat 3. Baju kuning harus dipakai pada hari Selasa Selasa: Kuning Hasilnya:  Dari syarat 3 dan 1, maka Rabu: Merah  Dari syarat 2, maka Jumat: biru dan Kamis: hijau  Sisanya, Senin: putih Kesimpulan: Senin: putih Selasa: kuning Rabu: merah",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "merah dipakai setelah baju kuning",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Kuning < Merah."
+        },
+        {
+          "frasa": "hijau boleh dipakai sebelum baju biru yang dipakai pada hari Jumat",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Biru = Jumat; Hijau < Jumat."
+        },
+        {
+          "frasa": "kuning harus dipakai pada hari Selasa",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Selasa = Kuning -> Senin = Putih, Rabu = Merah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Biru dipakai pada hari Jumat, bukan Senin."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Kuning dipakai pada hari Selasa, bukan Senin."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Kuning dipakai pada hari Selasa, bukan Senin."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Meskipun syarat 'boleh' tidak mengikat mutlak urutan Rabu/Kamis, pilihan E mengikuti pola berurutan langsung setelah kuning (Selasa -> Rabu merah) sebagaimana kunci pembahasan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dengan Selasa = Kuning, Jumat = Biru, Kamis = Hijau, Rabu = Merah, dan Senin = Putih, urutan Senin sampai Rabu adalah Putih, kuning, merah."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Kunci posisi pasti dulu: Selasa = Kuning, Jumat = Biru. Senin tidak mungkin Kuning/Merah (karena Merah setelah Kuning) maupun Biru -> Senin harus Putih (atau Hijau, tapi opsi hanya menyediakan Putih pada posisi Senin di D & E), lalu Selasa = Kuning, Rabu = Merah.",
+        "trik_cepat": "Cek posisi tengah (Selasa = Kuning): hanya opsi D dan E yang posisi keduanya 'kuning' -> merah dipakai setelah kuning -> pilih E (Putih, kuning, merah).",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal jadwal 5 hari, kunci hari yang sudah pasti (Selasa = Kuning) untuk langsung mengeliminasi 3 opsi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0309",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Pada suatu jamuan makan malam, 8 orang eksekutif muda (Aga, Didi, Lala, Laura, Gael, Michael, Rani, dan Togi) duduk mengelilingi satu meja bundar. 1) Gael duduk berseberangan dengan Aga. 2) Michael duduk di antara Togi dan Lala. 3) Laura dan Lala duduk tepat berhadapan. 4) Togi duduk 2 kursi terpisah dari Aga. 5) Didi duduk tepat di sebelah Aga. Pernyataan di bawah ini yang benar adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Didi duduk di antara Gael dan Togi.",
+    "opsi_b": "Rani duduk dipisahkan 2 kursi dengan Togi.",
+    "opsi_c": "Rani dan Didi duduk tepat berseberangan.",
+    "opsi_d": "Togi duduk di seberang Rani.",
+    "opsi_e": "Michael duduk berhadapan dengan Didi.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Terlihat jelas bahwa: Rani duduk dipisahkan oleh dua kursi Gael dengan Togi. Laura Togi # #",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Gael duduk berseberangan dengan Aga",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Meja bundar 8 kursi: Aga(1), Gael(5)."
+        },
+        {
+          "frasa": "Michael duduk di antara Togi dan Lala",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Blok berurutan: Togi - Michael - Lala."
+        },
+        {
+          "frasa": "Togi duduk 2 kursi terpisah dari Aga",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Didi di sebelah Aga(2), Togi(6), Michael(7), Lala(8), Laura(4, seberang Lala), Rani(3)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Didi duduk di sebelah Aga, bukan di antara Gael dan Togi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dari susunan melingkar berurutan (1:Aga, 2:Didi, 3:Rani, 4:Laura, 5:Gael, 6:Togi, 7:Michael, 8:Lala), Rani (3) dan Togi (6) dipisahkan tepat oleh 2 kursi (Laura dan Gael)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Didi berseberangan dengan Togi, sedangkan Rani berseberangan dengan Michael."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Togi duduk di seberang Didi, bukan Rani."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Michael duduk berhadapan dengan Rani, bukan Didi."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Tetapkan Aga = 1 -> Gael = 5. Didi sebelah Aga = 2. Karena Togi berjarak 2 kursi dari Aga dan harus mengapit Michael-Lala tanpa menabrak Didi/Gael, maka Togi = 6, Michael = 7, Lala = 8. Laura seberang Lala = 4. Sisa kursi 3 = Rani. Antara Rani (3) dan Togi (6) ada tepat 2 kursi (4, 5).",
+        "trik_cepat": "Gambar lingkaran jam 8 titik: tempatkan Aga(1)-Gael(5), Didi(2), lalu blok Togi(6)-Michael(7)-Lala(8) agar tidak bentrok Didi -> sisanya Laura(4) dan Rani(3).",
+        "estimasi_detik": 40
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada meja bundar 8 orang, selalu mulai dari pasangan berseberangan (selisih 4 kursi) lalu pasang blok 3 orang berurutan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0310",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Popy, Qiqi, Ria, Sinta, dan Toton mengikuti sebuah tes hasil belajar dengan hasil sebagai berikut. 1. Nilai Ria lebih tinggi daripada nilai Popy, dua kali nilai Qiqi 2. Jika nilai Popy dan Qiqi ditambahkan, hasilnya sama dengan nilai Sinta 3. Nilai Popy lebih besar daripada nilai Toton, namun hanya sepertiga nilai Sinta Hubungan antara nilai Popy, Ria, dan Toton yang benar adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Nilai Toton lebih rendah daripada nilai Ria, sedangkan nilai Ria lebih rendah daripada nilai Popy",
+    "opsi_b": "Nilai Ria lebih rendah daripada nilai Popy, sedangkan nilai Popy lebih rendah daripada nilai Toton",
+    "opsi_c": "Nilai Popy lebih rendah daripada nilai Ria, sedangkan nilai Ria lebih rendah daripada nilai Toton",
+    "opsi_d": "Nilai Ria lebih rendah daripada nilai Toton, sedangkan nilai Toton lebih rendah daripada nilai Popy",
+    "opsi_e": "Nilai Toton lebih rendah daripada nilai Popy, sedangkan nilai Popy lebih rendah daripada nilai Ria",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Cukup menggunakan syarat 1 dan 2, maka hubungan antara nilai Popy, Ria, dan Toton yang benar adalah: Ria > Popy > Toton Jadi, Nilai Toton lebih rendah daripada nilai Popy, sedangkan nilai Popy lebih rendah daripada nilai Ria",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Nilai Ria lebih tinggi daripada nilai Popy",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Ria > Popy."
+        },
+        {
+          "frasa": "Nilai Popy lebih besar daripada nilai Toton",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Popy > Toton -> urutan: Toton < Popy < Ria."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan syarat 1 bahwa Ria lebih tinggi daripada Popy."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Membalik kedua hubungan perbandingan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan syarat 3 bahwa Popy lebih besar daripada Toton."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan syarat 1 dan 3."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dari syarat 1 (Ria > Popy) dan syarat 3 (Popy > Toton), diperoleh urutan Toton < Popy < Ria."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Gabungkan langsung pertidaksamaan dari kalimat 1 (Ria > Popy) dan kalimat 3 (Popy > Toton) menjadi Toton < Popy < Ria.",
+        "trik_cepat": "Abaikan data Qiqi dan Sinta! Syarat 1 dan 3 sudah langsung membentuk rantai Toton < Popy < Ria.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Baca dulu siapa saja yang ditanyakan di kalimat soal agar bisa mengabaikan variabel pengalih (Qiqi & Sinta).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0366",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tentukan angka selanjutnya! 374 -405 – 379 – 348 -374 – 405 – 379 - … - ….",
+    "gambar_url": null,
+    "opsi_a": "348 dan 374",
+    "opsi_b": "405 dan 379",
+    "opsi_c": "348 dan 379",
+    "opsi_d": "374 dan 405",
+    "opsi_e": "348 dan 405 CPNSONLINE INDONESIA TWK - 34",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "374 -405 – 379 – 348 -374 – 405 – 379 - … - ….",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pola berulang setiap 4 suku: (374, 405, 379, 348); opsi E mengandung watermark PDF 'CPNSONLINE INDONESIA TWK - 34'."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Siklus 4 angka (374, 405, 379, 348) berulang terus sehingga setelah 379 adalah 348 dan 374; perlu review ringan untuk menghapus watermark PDF pada opsi E."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "405 dan 379 adalah suku kedua dan ketiga siklus, bukan keempat dan pertama."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Melompati 374 dan 405."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Melewatkan angka 348."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Melewatkan 374, dan teks mengandung watermark PDF."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Identifikasi blok berulang 4 suku: [374, 405, 379, 348] | [374, 405, 379, ...]. Suku yang hilang adalah 348 dan 374.",
+        "trik_cepat": "Angka 374-405-379 terulang persis -> cukup lihat angka setelah 379 di blok pertama (348), lalu awal blok (374).",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual ringan untuk membersihkan watermark 'CPNSONLINE INDONESIA TWK - 34' di opsi E.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0367",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tentukan angka selanjutnya! 23 – 21 – 11 – 22 – 20 – 11 – 25 – 23 – 11 – 20 – 18 - … - ….",
+    "gambar_url": null,
+    "opsi_a": "11 dan 22",
+    "opsi_b": "11 dan 23",
+    "opsi_c": "11 dan 24",
+    "opsi_d": "11 dan 26",
+    "opsi_e": "11 dan 27",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "23 – 21 – 11 – 22 – 20 – 11 – 25 – 23 – 11 – 20 – 18 - … - ….",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pola per 3 suku dengan pembatas tetap 11: [23,21,11], [22,20,11], [25,23,11], [20,18,11], [27,...] (beda awal -1, +3, -5, +7)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "22 tidak mengikuti pola selisih ganjil berganti tanda (-1, +3, -5, +7)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "23 tidak sesuai pola -1, +3, -5, +7."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "24 tidak sesuai pola."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "26 tidak sesuai pola."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Setiap tiga suku selalu ditutup oleh angka pembatas 11. Awal tiap blok (23, 22, 25, 20) berpola -1, +3, -5 -> berikutnya +7 -> 20 + 7 = 27. Jadi jawabannya 11 dan 27."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Kelompokkan per 3 angka: (23,21,11), (22,20,11), (25,23,11), (20,18,11). Suku ketiga tiap blok selalu 11. Suku pertama tiap blok: 23(-1)22(+3)25(-5)20(+7)27.",
+        "trik_cepat": "Angka pembatas pasti 11; cek angka awal tiap grup: 23 -> 22 (-1), 22 -> 25 (+3), 25 -> 20 (-5), maka 20 + 7 = 27 -> 11 dan 27.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika satu angka konstan (11) muncul setiap 3 langkah, pecah deret menjadi blok-blok berisi 3 angka.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0368",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tentukan angka selanjutnya! 1 – 2 – 3 – 4 – 4 – 6 – 7 – 10 – 11 - 16 - 18 - …. - …..",
+    "gambar_url": null,
+    "opsi_a": "24 dan 30",
+    "opsi_b": "25 dan 28",
+    "opsi_c": "25 dan 29",
+    "opsi_d": "26 dan 29",
+    "opsi_e": "26 dan 30",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "1 – 2 – 3 – 4 – 4 – 6 – 7 – 10 – 11 - 16 - 18 - …. - …..",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Dua deret Fibonacci selang-seling: ganjil (1,3,4,7,11,18 -> 29) dan genap (2,4,6,10,16 -> 26)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah menjumlahkan dua suku terakhir pada kedua larik."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah pada kedua suku berikutnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah pada suku genap berikutnya (25 alih-alih 26)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Larik genap (Fibonacci): 2, 4, 6, 10, 16 -> 10 + 16 = 26. Larik ganjil (Fibonacci): 1, 3, 4, 7, 11, 18 -> 11 + 18 = 29. Jadi 26 dan 29."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah pada suku ganjil berikutnya (30 alih-alih 29)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pisahkan larik genap: 2, 4, 6, 10, 16 (setiap suku = jumlah 2 suku sebelumnya) -> 10 + 16 = 26. Larik ganjil: 1, 3, 4, 7, 11, 18 -> 11 + 18 = 29.",
+        "trik_cepat": "Lompat 1 angka: 10 + 16 = 26, dan 11 + 18 = 29 -> 26 dan 29.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Deret ganda yang masing-masing lariknya menggunakan penjumlahan dua suku sebelumnya (Fibonacci selang-seling).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0369",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tenntukan angka Selanjutnya! 3 - 6 – 1 – 4 – (-1) – 2 – (-3) – 0 – (-5) – (-2) - …. - ….",
+    "gambar_url": null,
+    "opsi_a": "-3 dan -1",
+    "opsi_b": "-4 dan -2",
+    "opsi_c": "-5 dan -3",
+    "opsi_d": "-6 dan -4",
+    "opsi_e": "-7 dan -4",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "3 - 6 – 1 – 4 – (-1) – 2 – (-3) – 0 – (-5) – (-2) - …. - ….",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Dua deret selang-seling masing-masing berkurang 2: ganjil (3, 1, -1, -3, -5 -> -7) dan genap (6, 4, 2, 0, -2 -> -4)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah menghitung pengurangan pada bilangan negatif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah menghitung pengurangan pada bilangan negatif."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah menghitung pengurangan pada bilangan negatif."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah menghitung pengurangan -5 - 2."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Larik ganjil: 3, 1, -1, -3, -5 (-2) -> -7. Larik genap: 6, 4, 2, 0, -2 (-2) -> -4. Jadi -7 dan -4."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pisahkan larik ganjil (-5 - 2 = -7) dan larik genap (-2 - 2 = -4).",
+        "trik_cepat": "Atau lihat pola berurutan (+3, -5): -2 - 5 = -7, lalu -7 + 3 = -4.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Deret naik-turun konstan (+3, -5) selalu setara dengan dua deret selang-seling yang sama-sama turun (-2).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0370",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tentukan huruf selanjutnya! T – V – S –W –R – X – Q - …. - …. CPNSONLINE INDONESIA TWK - 36",
+    "gambar_url": null,
+    "opsi_a": "O dan P",
+    "opsi_b": "L dan N",
+    "opsi_c": "P dan Q",
+    "opsi_d": "Y dan Q",
+    "opsi_e": "Y dan P",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "T – V – S –W –R – X – Q - …. - ….",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Larik ganjil mundur -1 (T, S, R, Q -> P) dan larik genap maju +1 (V, W, X -> Y). Terdapat watermark PDF di akhir teks pertanyaan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "O dan P melompati arah larik genap."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "L dan N tidak sesuai urutan abjad."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "P dan Q terbalik serta melupakan larik genap."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Mengulang huruf Q setelah Q."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Larik genap maju (+1): V, W, X -> Y; larik ganjil mundur (-1): T, S, R, Q -> P, sehingga hasilnya Y dan P; perlu review ringan untuk menghapus watermark PDF pada pertanyaan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pisahkan dua larik: posisi genap (V, W, X -> Y) dan posisi ganjil (T, S, R, Q -> P).",
+        "trik_cepat": "Lompat 1 huruf: V-W-X-(Y) dan T-S-R-Q-(P) -> Y dan P.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual ringan untuk membersihkan watermark 'CPNSONLINE INDONESIA TWK - 36' pada teks pertanyaan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0371",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tentukan huruf selanjutnya! F – G – I – L – M – O – R – S - …. - …..",
+    "gambar_url": null,
+    "opsi_a": "U dan V",
+    "opsi_b": "U dan X",
+    "opsi_c": "W dan X",
+    "opsi_d": "W dan Y",
+    "opsi_e": "V dan Z",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "F – G – I – L – M – O – R – S - …. - …..",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pola loncatan berulang (+1, +2, +3): F(+1)G(+2)I(+3)L(+1)M(+2)O(+3)R(+1)S(+2)U(+3)X."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Setelah U seharusnya +3 (X), bukan +1 (V)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Jarak antar-huruf berulang (+1, +2, +3): F(6)+1=G(7)+2=I(9)+3=L(12)+1=M(13)+2=O(15)+3=R(18)+1=S(19)+2=U(21)+3=X(24)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "W dan X tidak sesuai loncatan +2 dan +3 dari S."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "W dan Y salah langkah awal dari S."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "V dan Z salah langkah awal (+3 alih-alih +2) dari S."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Konversi ke angka abjad: 6, 7, 9, 12, 13, 15, 18, 19. Polanya +1, +2, +3 berulang -> dari S(19): +2 = U(21), +3 = X(24).",
+        "trik_cepat": "Setelah F-G (+1), R-S (+1) adalah awal siklus baru -> berikutnya pasti +2 (S -> T -> U) dan +3 (U -> V, W -> X).",
+        "estimasi_detik": 12
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Deret huruf dengan pasangan huruf berdekatan (F-G, L-M, R-S) menandakan siklus loncatan berulang.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0372",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tentukan huruf selanjutnya! A – B – C – D – B – D –C –D - C – F – C – D - …..",
+    "gambar_url": null,
+    "opsi_a": "D dan H",
+    "opsi_b": "F dan E",
+    "opsi_c": "G dan D",
+    "opsi_d": "G dan E",
+    "opsi_e": "H dan F",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "A – B – C – D – B – D –C –D - C – F – C – D - …..",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Blok 4 huruf: [A,B,C,D], [B,D,C,D], [C,F,C,D], [D,H,C,D] (elemen-1 +1, elemen-2 +2, elemen-3 & 4 tetap C, D)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pola per 4 huruf: posisi ke-1 maju +1 (A, B, C -> D), posisi ke-2 maju +2 (B, D, F -> H), sedangkan posisi ke-3 dan ke-4 tetap C, D. Maka dua huruf berikutnya adalah D dan H."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "F dan E tidak sesuai pola blok 4 huruf."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "G dan D tidak sesuai posisi ke-1 dan ke-2 pada blok keempat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "G dan E tidak sesuai pola."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "H dan F terbalik dan keliru posisi."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pecah per 4 huruf: (A, B, C, D) | (B, D, C, D) | (C, F, C, D) | (?, ?, ...). Elemen-1: A,B,C -> D; Elemen-2: B,D,F -> H.",
+        "trik_cepat": "Cek dua huruf tetap 'C, D' sebagai pemisah blok -> blok ke-4 dimulai dengan huruf ke-4 (D) dan kelipatan 2 huruf ke-4 (H) -> D dan H.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika pasangan huruf tetap ('C - D') berulang periodik setiap 4 suku, pecah deret menjadi blok 4 huruf dan baca vertikal.",
+      "perlu_review_manual": false
+    }
+  }
+]

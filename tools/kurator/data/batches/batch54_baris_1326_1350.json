@@ -1,0 +1,1406 @@
+[
+  {
+    "id_soal": "TIU-1225",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sebuah limas segi empat memiliki volume 500 m3. Jika tingginya adalah 15 m. Berapakah panjang sisi segiempat yang menjadi alas limas?",
+    "gambar_url": null,
+    "opsi_a": "9 m",
+    "opsi_b": "12 m",
+    "opsi_c": "10 m",
+    "opsi_d": "14 m",
+    "opsi_e": "15 m",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "10 Volume limas = 1/3 x Luas Alas x Tinggi 500 m3 = Luas Alas x 15 3 Luas Alas = 100 m2 Sisi x sisi = 100 m2 Sisi = 10 m",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Geometri volume limas segi empat beraturan: V = (1/3) × s² × t untuk mencari panjang sisi alas persegi.",
+    "kata_kunci": [
+      {
+        "frasa": "volume 500 m3",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "tingginya adalah 15 m",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "panjang sisi segiempat",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Luas alas akan menjadi 81 m², bukan 100 m²."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Luas alas akan menjadi 144 m², bukan 100 m²."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "500 = (1/3) × s² × 15 -> 5 s² = 500 -> s² = 100 -> s = 10 m."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Luas alas akan menjadi 196 m², bukan 100 m²."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Luas alas akan menjadi 225 m², bukan 100 m²."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Luas alas = (3 × V) / t = (3 × 500) / 15 = 100 m². Sisi = √100 = 10 m.",
+      "trik_cepat": "500 / (15/3) = 500 / 5 = 100 -> √100 = 10 m.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1226",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Berapa kali putaran yang dibutuhkan sebuah roda yang berdiameter 14 dm untuk menyamai jarak tempuh sejauh 300 km yang ditempuh oleh roda yang berdiameter 42 dm ?",
+    "gambar_url": null,
+    "opsi_a": "17.200 kali",
+    "opsi_b": "17.214 kali",
+    "opsi_c": "17.374 kali",
+    "opsi_d": "17.316 kali",
+    "opsi_e": "17.400 kali",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "17.136 300 km = 3.000.000 dm Keliling roda besar = 22/7 x 21 dm x 21 dm = 1.386 dm Putaran Roda Besar = 2.164,5 ~ 2.164 kali Putaran Roda Kecil= 19.480,5 ~ 19.480 kali Sehingga,roda kecil harus berputar lagi sebanyak = 19.480 – 2.164 = 17.316 kali",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan putaran dua roda pada jarak sama; soal perlu review karena pembahasan menggunakan rumus luas lingkaran (πr²) untuk keliling roda serta menghitung selisih putaran yang tidak selaras dengan redaksi soal.",
+    "kata_kunci": [
+      {
+        "frasa": "berdiameter 14 dm",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "jarak tempuh sejauh 300 km",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "berdiameter 42 dm",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan pembahasan maupun rumus keliling πd."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan pembahasan maupun rumus keliling πd."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan pembahasan maupun rumus keliling πd."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('D') dan angka pembahasan (17.316), namun wajib direview karena rumus keliling πd seharusnya menghasilkan ~68.182 putaran."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan pembahasan maupun rumus keliling πd."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Secara geometri keliling roda d=14 dm adalah (22/7)×14 = 44 dm, sehingga untuk 3.000.000 dm dibutuhkan 3.000.000/44 ≈ 68.182 putaran; perbaiki soal dan opsi saat review.",
+      "trik_cepat": "Gunakan K = π × d (bukan π × r²) saat merevisi soal.",
+      "estimasi_detik": 45
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1227",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "M, A, N, F, O, K, P, ....",
+    "gambar_url": null,
+    "opsi_a": "O",
+    "opsi_b": "P",
+    "opsi_c": "Q",
+    "opsi_d": "R",
+    "opsi_e": "S",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "P M, A, N, F, O, K, P, .... BCDE GHIJ LMNO",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf larik ganda: posisi ganjil urut abjad (+1: M, N, O, P) dan posisi genap melompat +5 huruf (A, F, K, P).",
+    "kata_kunci": [
+      {
+        "frasa": "M, A, N, F, O, K, P",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Indeks huruf ke-15 (O), melompat +4 dari K(11), bukan +5."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jalur genap bergerak A(1) -> F(6) -> K(11) -> P(16) dengan lompatan +5 (melewati 4 huruf)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Indeks huruf ke-17 (Q), melompat +6 dari K(11)."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Indeks huruf ke-18 (R), meleset +2 dari target P."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Indeks huruf ke-19 (S), meleset +3 dari target P."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Jalur ganjil: M, N, O, P. Jalur genap: A(1), F(6), K(11), P(16) (+5).",
+      "trik_cepat": "K + 5 huruf (lewati L, M, N, O) = P.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1228",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "B, B, D, D, H, F, P, …",
+    "gambar_url": null,
+    "opsi_a": "A",
+    "opsi_b": "H",
+    "opsi_c": "I",
+    "opsi_d": "P",
+    "opsi_e": "W",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "H B, B, D, D, H, F, P, … C E G",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf larik ganda: posisi ganjil berpola indeks ×2 (B=2, D=4, H=8, P=16) dan posisi genap berpola indeks +2 (B=2, D=4, F=6, H=8).",
+    "kata_kunci": [
+      {
+        "frasa": "B, B, D, D, H, F, P",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mundur ke huruf pertama, tidak mengikuti kenaikan +2 pada jalur genap."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jalur genap: B(2), D(4), F(6), sehingga suku ke-8 adalah H(8)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menambah +3 dari F(6), bukan +2."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mengulang suku ke-7 (P) dari jalur ganjil."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu jauh dari pola +2 jalur genap."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Posisi genap: B, D, F, H (melewati C, E, G).",
+      "trik_cepat": "F + 2 huruf (lewati G) = H.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1229",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "111, 222, 333, 444, 555, …",
+    "gambar_url": null,
+    "opsi_a": "666",
+    "opsi_b": "555",
+    "opsi_c": "444",
+    "opsi_d": "333",
+    "opsi_e": "222",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "666 Cukup Jelas",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret aritmetika kelipatan 111 (+111 konstan).",
+    "kata_kunci": [
+      {
+        "frasa": "111, 222, 333, 444, 555",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Setiap suku bertambah 111, sehingga setelah 555 adalah 666."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mengulang suku sebelumnya."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menurun alih-alih naik."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menurun alih-alih naik."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menurun alih-alih naik."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "111 × 1, 111 × 2, ..., 111 × 6 = 666.",
+      "trik_cepat": "555 + 111 = 666.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1230",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dalam suatu lomba lari, Aryo lebih cepat daripada Yogi dan Ridwan. Farhan lebih lambat daripada Hargi, Galang,dan Bima. Bima agak lebih cepat daripada Galang. Tidak satu peserta pun yang kecepatan larinya sama: Jika Farhan lebih cepat daripada Aryo, maka?",
+    "gambar_url": null,
+    "opsi_a": "Ridwan lebih lambat daripada Hargi",
+    "opsi_b": "Yogi lebih cepat daripada Galang",
+    "opsi_c": "Hargi lebih cepat daripada Bima",
+    "opsi_d": "Aryo paling lambat",
+    "opsi_e": "Semua jawaban benar",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ridwan lebih lambat daripada Hargi Aryo > Yogi, Ridwan Farhan < Hargi, Galang, Bima Bima > Galang ; tidak ada yang sama Jika Farhan > Aryo, maka Hargi, Bima, Galang > Farhan > Aryo > Yogi, Ridwan Maka Ridwan lebih lambat daripada Hargi",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Penalaran analitis peringkat kecepatan: susun rantai pertidaksamaan dari kondisi tambahan ('Farhan > Aryo') untuk menghubungkan dua kelompok peserta.",
+    "kata_kunci": [
+      {
+        "frasa": "Aryo lebih cepat daripada Yogi dan Ridwan",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Farhan lebih lambat daripada Hargi, Galang,dan Bima",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Jika Farhan lebih cepat daripada Aryo",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dengan rantai Hargi/Bima/Galang > Farhan > Aryo > Yogi/Ridwan, Ridwan pasti lebih lambat daripada Hargi."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bertentangan dengan rantai Galang > Farhan > Aryo > Yogi."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hubungan kecepatan antara Hargi dan Bima tidak ditentukan dalam premis."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Aryo masih lebih cepat daripada Yogi dan Ridwan."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pernyataan Yogi lebih cepat daripada Galang dan Aryo paling lambat jelas salah."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Gabungkan: {Hargi, Bima > Galang} > Farhan > Aryo > {Yogi, Ridwan}. Maka Ridwan pasti di belakang Hargi.",
+      "trik_cepat": "Farhan > Aryo menyambungkan dua rantai sehingga seluruh kelompok {Hargi, Bima, Galang} di depan {Yogi, Ridwan}.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1231",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dalam suatu lomba lari, Aryo lebih cepat daripada Yogi dan Ridwan. Farhan lebih lambat daripada Hargi, Galang,dan Bima. Bima agak lebih cepat daripada Galang. Tidak satu peserta pun yang kecepatan larinya sama: Jika Yogi lebih cepat daripada Bima dan Hargi,siapakah yang menjadi juara pertama?",
+    "gambar_url": null,
+    "opsi_a": "Aryo",
+    "opsi_b": "Yogi",
+    "opsi_c": "Ridwan",
+    "opsi_d": "Galang",
+    "opsi_e": "Tidak ada jawaban yang benar",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Aryo Aryo > Ridwan, Yogi > Bima, Hargi, Galang > Farhan. Jika Yogi lebih cepat dari Bima dan Hargi, maka Galang dan Farhan akan di belakang mereka. Karena ada pernyataan kalau Aryo lebih cepat dari Yogi, Maka posisi Aryo akan menjadi paling depan.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Penalaran analitis mencari peringkat tertinggi dari syarat penghubung baru ('Yogi > Bima dan Hargi').",
+    "kata_kunci": [
+      {
+        "frasa": "Aryo lebih cepat daripada Yogi dan Ridwan",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Yogi lebih cepat daripada Bima dan Hargi",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "juara pertama",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Karena Aryo > Yogi, dan Yogi > Bima, Hargi (> Galang > Farhan), maka Aryo berada di posisi terdepan (kecuali Ridwan yang juga di belakang Aryo)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Yogi masih kalah cepat dari Aryo."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Ridwan lebih lambat daripada Aryo."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Galang lebih lambat daripada Bima yang kalah dari Yogi."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Juara pertama dapat ditentukan secara pasti yaitu Aryo."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Aryo > Yogi > Bima > Galang > Farhan dan Yogi > Hargi, serta Aryo > Ridwan -> Aryo pasti juara 1.",
+      "trik_cepat": "Yogi mengalahkan puncak kelompok kedua (Bima, Hargi), dan Aryo mengalahkan Yogi serta Ridwan -> Aryo juara 1.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1232",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dalam suatu lomba lari, Aryo lebih cepat daripada Yogi dan Ridwan. Farhan lebih lambat daripada Hargi, Galang,dan Bima. Bima agak lebih cepat daripada Galang. Tidak satu peserta pun yang kecepatan larinya sama: Jika Ridwan lebih cepat daripada Yogi, Aryo lebih lambat daripada Farhan, dan Galang lebih cepat daripada Hargi, siapakah yang menjadi juara keempat?",
+    "gambar_url": null,
+    "opsi_a": "Farhan",
+    "opsi_b": "Ridwan",
+    "opsi_c": "Hargi",
+    "opsi_d": "Galang",
+    "opsi_e": "Aryo",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Farhan Susunannya Bima > Galang > Hargi > Farhan > Aryo > Ridwan > Yogi",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Penalaran analitis urutan lengkap 7 peserta: gabungkan seluruh syarat agar terbentuk satu rantai tunggal dari peringkat 1 hingga 7.",
+    "kata_kunci": [
+      {
+        "frasa": "Ridwan lebih cepat daripada Yogi",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Aryo lebih lambat daripada Farhan",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Galang lebih cepat daripada Hargi",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "juara keempat",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Urutan penuh: Bima (1) > Galang (2) > Hargi (3) > Farhan (4) > Aryo (5) > Ridwan (6) > Yogi (7)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Ridwan berada di peringkat keenam."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hargi berada di peringkat ketiga."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Galang berada di peringkat kedua."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Aryo berada di peringkat kelima."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Susun kelompok atas: Bima > Galang > Hargi > Farhan. Kelompok bawah: Aryo > Ridwan > Yogi. Karena Farhan > Aryo, posisi ke-4 adalah Farhan.",
+      "trik_cepat": "3 peserta pasti di depan Farhan (Bima, Galang, Hargi) dan 3 peserta pasti di belakangnya (Aryo, Ridwan, Yogi) -> Farhan tepat di posisi 4.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1234",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dalam suatu lomba lari, Aryo lebih cepat daripada Yogi dan Ridwan. Farhan lebih lambat daripada Hargi, Galang,dan Bima. Bima agak lebih cepat daripada Galang. Tidak satu peserta pun yang kecepatan larinya sama: Pernyataan “Jika semua hewan dikebun binatang pergi, maka semua kandang di jual belikan ” memiliki bentuk negatif, yaitu . . .",
+    "gambar_url": null,
+    "opsi_a": "Jika ada hewan yang tidak pergi maka ada kandang yang dipakai.",
+    "opsi_b": "Jika ada kandang yang di jual belikan maka ada hewan yang tinggal.",
+    "opsi_c": "Jika semua kandang dijual maka semua hewan tidak betah.",
+    "opsi_d": "Semua hewan kebun binatang pergi dan ada kandang yang tidak dijual.",
+    "opsi_e": "Jika Semua kandang tidak dipakai dan ada hewan yang tinggal.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jika ada hewan yang tidak pergi maka ada kandang yang dipakai. Negasi kalimat ~(semua p) → ada/beberapa ~p ~(ada/beberapa p) → semua ~p ~p = ada hewan dikebun binatang yg tdk pergi. ~q = ada kandang yaang tidak dipakai.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Negasi implikasi berkuantor; soal perlu review karena ditempeli paragraf asing lomba lari Aryo di awal pertanyaan, dan kunci CSV ('A': ~P -> ~Q) merupakan invers bukan negasi implikasi (P ∧ ~Q).",
+    "kata_kunci": [
+      {
+        "frasa": "semua hewan dikebun binatang pergi, maka semua kandang di jual belikan",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "bentuk negatif",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('A'), namun wajib direview karena bentuk ini adalah invers (~P -> ~Q) bukan negasi implikasi dan teks soal ditempeli premis lomba lari."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mengubah arah implikasi dan tidak sesuai aturan negasi."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan negasi yang sah."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Secara logika formal, negasi dari 'Jika semua P maka semua Q' adalah 'Semua P dan ada yang tidak Q' (P ∧ ~Q)."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Struktur kalimat tidak valid sebagai negasi implikasi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Hapus paragraf asing lomba lari di awal soal dan tinjau kembali konsep ~(P -> Q) ≡ P ∧ ~Q saat review.",
+      "trik_cepat": "Ingat ~(P -> Q) ≡ P dan ~Q (opsi D secara logika formal), bukan 'Jika ~P maka ~Q'.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1235",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Dalam suatu lomba lari, Aryo lebih cepat daripada Yogi dan Ridwan. Farhan lebih lambat daripada Hargi, Galang,dan Bima. Bima agak lebih cepat daripada Galang. Tidak satu peserta pun yang kecepatan larinya sama: Manakah, menurut pendapat anda, di bawah ini yang bukan merupakan statement yang sahih, . . .",
+    "gambar_url": null,
+    "opsi_a": "Angka 5 adalah bilangan prima ganjil.",
+    "opsi_b": "Jumlah besar sudut segiempat adalah 180°.",
+    "opsi_c": "Benarkah Bali lebih terkenal dari Indonesia?",
+    "opsi_d": "4 + 5 ‒ 4=3",
+    "opsi_e": "Setiap bilangan ganjil habis dibagi 2",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Benarkah Bali lebih terkenal dari Indonesia? Pernyataan : Karena bisa ditentukan benar atau salahnya. A. Pernyataan : Karena bisa ditentukan benar atau salahnya. B. Bukan pernyataan. Karena merupakan kalimat tanya (tidak bisa ditentukan benar atau salahnya). C. Pernyataan : Karena bisa ditentukan benar atau salahnya. Pernyataan : Karena bisa ditentukan benar atau salahnya.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Logika kalimat pernyataan (proposisi); soal perlu review karena ditempeli paragraf asing lomba lari Aryo di awal teks pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "bukan merupakan statement yang sahih",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan pernyataan (proposisi) karena dapat dinilai benar."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan pernyataan (proposisi) karena dapat dinilai salah (jumlah sudut segiempat 360°)."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Merupakan kalimat tanya sehingga tidak dapat ditentukan nilai benar atau salahnya (bukan pernyataan/proposisi); hapus premis asing lomba lari saat review."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan pernyataan matematis (bernilai salah)."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan pernyataan berkuantor (bernilai salah)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pernyataan (proposisi) adalah kalimat deklaratif yang bernilai benar atau salah; kalimat tanya bukan pernyataan.",
+      "trik_cepat": "Cari kalimat tanya/perintah/seruan untuk menemukan yang bukan pernyataan.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1236",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dalam suatu lomba lari, Aryo lebih cepat daripada Yogi dan Ridwan. Farhan lebih lambat daripada Hargi, Galang,dan Bima. Bima agak lebih cepat daripada Galang. Tidak satu peserta pun yang kecepatan larinya sama: “ Jika binatang itu pegasus, maka binantang itu berkaki empat. “ “ Ternyata binatang itu tidak berkaki empat. “ Kesimpulannya . . . .",
+    "gambar_url": null,
+    "opsi_a": "binatang itu kuda tapi tidak ada jenis pegasus.",
+    "opsi_b": "binatang itu berkaki dua.",
+    "opsi_c": "binatang itu pasti bukan berkaki dua.",
+    "opsi_d": "binatang itu bukan pegasus.",
+    "opsi_e": "pasti itu kudanil",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "binatang itu bukan pegasus. | Kesimpulan | : ~P (modus Tollens). | | | | ------------ | ------------------------------------ | --- | --- | | P 1 | : Jika P maka Q. | | | | P 2 | : ~Q | | | | Kesimpulan | : ~P (modus Tollens). | | | | Kesimpulan | : Tepi Pantai ditanami pohon bakau. | | | | NO | A B | C D | E | | --- | ----- | ----- | --- | | NO | A B | C D | E | | --- | ----- | ----- | --- | | NO ",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Silogisme modus tollens (P -> Q, ~Q ⊢ ~P); soal perlu review karena ditempeli paragraf asing lomba lari Aryo di awal pertanyaan dan tabel sampah di pembahasan.",
+    "kata_kunci": [
+      {
+        "frasa": "Jika binatang itu pegasus, maka binantang itu berkaki empat",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "tidak berkaki empat",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menambahkan informasi 'kuda' yang tidak ada pada premis."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak berkaki empat tidak otomatis berarti berkaki dua."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menyimpulkan pasti bukan berkaki dua tidak berdasar."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berdasarkan modus tollens (pegasus -> kaki empat, tidak berkaki empat ⊢ bukan pegasus); hapus paragraf lomba lari yang menempel saat review."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menebak jenis binatang lain tanpa dasar premis."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "P -> Q dan ~Q menghasilkan ~P ('binatang itu bukan pegasus').",
+      "trik_cepat": "Modus tollens: akibat diingkari (~Q) -> sebab diingkari (~P).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1241",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika suatu bilangan dapat dibagi oleh 30 dan 35, maka bilangan tersebut dapat dibagi oleh …",
+    "gambar_url": null,
+    "opsi_a": "11",
+    "opsi_b": "13",
+    "opsi_c": "21",
+    "opsi_d": "65",
+    "opsi_e": "90",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "21 Cukup Jelas",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Keterbagian KPK: bilangan yang habis dibagi oleh a dan b pasti habis dibagi oleh KPK(a, b) beserta seluruh faktor dari KPK tersebut.",
+    "kata_kunci": [
+      {
+        "frasa": "dibagi oleh 30 dan 35",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "11 bukan faktor dari KPK(30, 35) = 210."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "13 bukan faktor dari 210."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "KPK(30, 35) = 2 × 3 × 5 × 7 = 210, dan 21 (= 3 × 7) membagi habis 210."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "65 = 5 × 13 mengandung faktor prima 13 yang tidak ada pada 210."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "90 = 2 × 3² × 5 membutuhkan faktor 9, sedangkan 210 hanya punya satu faktor 3."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "30 = 2×3×5; 35 = 5×7 -> KPK = 2×3×5×7 = 210. Faktor di opsi adalah 21 (3×7).",
+      "trik_cepat": "Ambil faktor prima 3 (dari 30) × 7 (dari 35) = 21.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1242",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Manakah di bawah ini yang bukan merupakan hasil kali dua bilangan ganjil yang berurutan?",
+    "gambar_url": null,
+    "opsi_a": "35",
+    "opsi_b": "99",
+    "opsi_c": "183",
+    "opsi_d": "195",
+    "opsi_e": "323",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "183 Cukup Jelas",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sifat hasil kali dua bilangan ganjil berurutan: n(n+2) = (n+1)² - 1, artinya jika ditambah 1 selalu menjadi bilangan kuadrat genap.",
+    "kata_kunci": [
+      {
+        "frasa": "bukan merupakan hasil kali dua bilangan ganjil yang berurutan",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "35 = 5 × 7 (atau 35 + 1 = 36 = 6²)."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "99 = 9 × 11 (atau 99 + 1 = 100 = 10²)."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "183 = 3 × 61 bukan hasil kali dua ganjil berurutan (183 + 1 = 184 bukan bilangan kuadrat)."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "195 = 13 × 15 (atau 195 + 1 = 196 = 14²)."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "323 = 17 × 19 (atau 323 + 1 = 324 = 18²)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Tambahkan 1 ke setiap opsi: 36=6², 100=10², 184 (bukan kuadrat), 196=14², 324=18².",
+      "trik_cepat": "Cukup tambah 1 ke setiap opsi dan cek mana yang bukan kuadrat sempurna: 183 + 1 = 184.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1244",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Perbandingan jari-jari 2 buah tabung yang tingginya sama adalah 3:4. Berapakah perbandingan volumenya?",
+    "gambar_url": null,
+    "opsi_a": "3:04",
+    "opsi_b": "2:03",
+    "opsi_c": "9:16",
+    "opsi_d": "27:64",
+    "opsi_e": "4:03",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "9/16 Volume Tabung= 𝜋×𝑟×𝑟×𝑡 Karena ada 2 tabung dan ditanya perbandingan, maka 𝑉1 𝜋×𝑟×𝑟×𝑡 𝜋×𝑟×𝑟×𝑡 𝑟×𝑟 = = = 𝑉2 𝜋×𝑟×𝑟×𝑡 𝜋×𝑟×𝑟×𝑡 𝑟×𝑟 𝑉1 3×3 9 = = 𝑉2 4×4 16",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan volume dua tabung dengan tinggi sama (V₁ : V₂ = r₁² : r₂²); perlu review format teks opsi pengecoh A, B, E yang terformat menjadi jam Excel ('3:04', '2:03', '4:03').",
+    "kata_kunci": [
+      {
+        "frasa": "tingginya sama adalah 3:4",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "perbandingan volumenya",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan rasio jari-jari 3:4 tanpa dikuadratkan (terformat '3:04' oleh Excel)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan rasio kuadrat dari 3:4 (terformat '2:03' oleh Excel)."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Karena t sama, V₁ : V₂ = r₁² : r₂² = 3² : 4² = 9:16."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Memangkatkan tiga (3³ : 4³), bukan pangkat dua."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Rasio terbalik tanpa dikuadratkan (terformat '4:03' oleh Excel)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "V = π r² t. Karena t sama, V1/V2 = (r1/r2)² = (3/4)² = 9/16.",
+      "trik_cepat": "Kuadratkan rasio jari-jari: 3² : 4² = 9 : 16.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1245",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Sebuah truk harus mengangkut 6 ¼ ton pasir dari sebuah sungai ke lokasi proyek. Apabila truk tersebut hanya mampu mengangkut 500 kg pasir pada setiap kali angkut, berapa kali perjalanan yang harus dilakukan supir truk tersebut untuk mengangkut seluruh pasir?",
+    "gambar_url": null,
+    "opsi_a": "10",
+    "opsi_b": "11",
+    "opsi_c": "12",
+    "opsi_d": "13",
+    "opsi_e": "14",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "13 kali perjalanan 6 ¼ ton pasir = 25/4 x 1.000 kg = 6.250 kg 6.250 𝑏𝑎𝑛𝑦𝑎𝑘 𝑝𝑒𝑟𝑗𝑎𝑙𝑎𝑛𝑎𝑛 = = 12,5 500 Dari hasil pembagiannya dapat diketahui bahwa lama perjalanan 12 kali, tapi karena masih menyisakan 0,5 kg maka harus diangkut juga agar tak tersisa dan menjadi 13 kali perjalanan Jawaban D",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pembagian beban dengan pembulatan ke atas (ceiling): sisa muatan yang kurang dari kapasitas penuh tetap membutuhkan 1 perjalanan tambahan.",
+    "kata_kunci": [
+      {
+        "frasa": "6 ¼ ton pasir",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "500 kg pasir pada setiap kali angkut",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "mengangkut seluruh pasir",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya mengangkut 5.000 kg (5 ton)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya mengangkut 5.500 kg."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Membulatkan ke bawah dari 12,5 menjadi 12, sehingga masih tersisa 250 kg pasir."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "6,25 ton = 6.250 kg; 6.250 / 500 = 12,5 kali, sehingga perlu dibulatkan ke atas menjadi 13 kali perjalanan."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 1 perjalanan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "6,25 × 1.000 = 6.250 kg. Perjalanan = ceil(6.250 / 500) = ceil(12,5) = 13 kali.",
+      "trik_cepat": "1 ton = 2 kali angkut -> 6 ton = 12 kali, sisa 1/4 ton = 1 kali lagi -> 13.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1246",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Rumah Desi jaraknya 7 km dari kampusnya. Bila kecepatan rata-rata motornya 35 km/jam, berapa jamkah yang dibutuhkan untuk mengemudi motornya pulang pergi selama 1 minggu waktu efektif kuliah (Senin s.d. Jumat)?",
+    "gambar_url": null,
+    "opsi_a": "1 jam",
+    "opsi_b": "1,5 jam",
+    "opsi_c": "2 jam",
+    "opsi_d": "2,5 jam",
+    "opsi_e": "3 jam",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "2 Jam Waktu tempuh (t) = S/V = 7/35 = 1/5 Cara yang Dipakai Waktu tempuh X pulang-pergi X 5 har 1 ×2×5 = 2 𝑗𝑎𝑚 5 Jawaban C",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perhitungan waktu tempuh total berkala: waktu sekali jalan × 2 (pulang-pergi) × jumlah hari efektif.",
+    "kata_kunci": [
+      {
+        "frasa": "jaraknya 7 km",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "35 km/jam",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "pulang pergi selama 1 minggu waktu efektif kuliah (Senin s.d. Jumat)",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya menghitung perjalanan berangkat 5 hari tanpa pulang-pergi (1/5 × 5 = 1 jam)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengalikan jumlah hari efektif."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sekali jalan = 7/35 = 1/5 jam; pulang-pergi 5 hari = (1/5) × 2 × 5 = 2 jam."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan menghitung waktu tempuh."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan menghitung jumlah hari atau jarak."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Total jarak = 7 × 2 (PP) × 5 hari = 70 km. Waktu = 70 / 35 = 2 jam.",
+      "trik_cepat": "7 km × 10 kali perjalanan = 70 km; 70 / 35 = 2 jam.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1247",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Berapa jumlah sisi dan rusuk prisma segi delapan ?",
+    "gambar_url": null,
+    "opsi_a": "10 sisi dan 24 rusuk",
+    "opsi_b": "10 sisi dan 26 rusuk",
+    "opsi_c": "12 sisi dan 8 rusuk",
+    "opsi_d": "8 sisi dan 8 rusuk",
+    "opsi_e": "16 sisi dan 24 rusuk",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "10 sisi dan 24 rusuk Sisi tegak prisma = jumlah segi n = 8 sisi Alas dan tutup prisma = 2 sisi Total Sisi = 10 sisi Rusuk tegak prisma = jumlah n = 8 rusuk Rusuk alas prisma = 8 rusuk Rusuk tutup prisma = 8 rusuk Total Rusuk = 24 rusuk",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Unsur bangun ruang prisma segi-n: jumlah sisi = n + 2, jumlah rusuk = 3n.",
+    "kata_kunci": [
+      {
+        "frasa": "prisma segi delapan",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "jumlah sisi dan rusuk",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untuk prisma segi-8 (n=8): sisi = 8 + 2 = 10 sisi dan rusuk = 3 × 8 = 24 rusuk."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jumlah rusuk salah dihitung 26, bukan 24."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Sisi dan rusuk tidak sesuai rumus n+2 dan 3n."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya mengambil nilai n = 8."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menghitung jumlah sisi sebagai 2n = 16."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Prisma segi-n: Sisi = n + 2 = 10; Rusuk = 3n = 24.",
+      "trik_cepat": "n = 8 -> Sisi = 8+2 = 10, Rusuk = 3×8 = 24.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1248",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Indra memiliki 2.300 m2 triplek. Ia ingin membuat kotak berukuran panjang 20 m, lebar 21 m, tinggi 16",
+    "gambar_url": null,
+    "opsi_a": "Rp 3.248.000,-",
+    "opsi_b": "Rp 3.500.000,-",
+    "opsi_c": "Rp 3.848.000,-",
+    "opsi_d": "Rp 3.760.000,-",
+    "opsi_e": "Rp 3.888.000,-",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Rp 3.848.000,- Luas permukaan balok = 2 (pl + pt + lt) = {(2 x (20 x 21)) + (2 x (20 x 16)) + (2 x (21 x 16))} = 840 + 640 + 672 = 2.152 m2 Sisa triplek yang tidak terpakai = 2.300 – 2.152 = 148 m2 Uang yang akan diterima oleh Indra = 148 m2 x Rp 26.000,- = Rp 3.848.000,-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Luas permukaan balok dan hasil penjualan sisa bahan; soal perlu review karena kalimat pertanyaan terpotong ('tinggi 16'), dan kunci CSV ('D': Rp 3.760.000,-) bertentangan dengan pembahasan ('Rp 3.848.000,-', opsi C).",
+    "kata_kunci": [
+      {
+        "frasa": "2.300 m2 triplek",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "panjang 20 m, lebar 21 m, tinggi 16",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil perkalian sisa luas 148 m² × Rp26.000."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil perkalian sisa luas 148 m² × Rp26.000."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Sesuai pembahasan (148 × 26.000 = Rp3.848.000,-), namun tidak dipilih oleh kunci CSV."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('D'), namun wajib direview karena teks pertanyaan terpotong dan pembahasan menunjuk Rp3.848.000,- (opsi C)."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil perkalian sisa luas 148 m² × Rp26.000."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Luas balok = 2(20×21 + 20×16 + 21×16) = 2.152 m². Sisa = 2.300 - 2.152 = 148 m². Hasil jual = 148 × 26.000 = 3.848.000 (koreksi teks dan kunci ke C saat review).",
+      "trik_cepat": "Cek digit ribuan akhir: 148 × 26 = ...48 -> Rp3.848.000.",
+      "estimasi_detik": 35
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1249",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "3, 5, 9, 17, 33, 65, …",
+    "gambar_url": null,
+    "opsi_a": "69",
+    "opsi_b": "77",
+    "opsi_c": "93",
+    "opsi_d": "105",
+    "opsi_e": "129",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "129 3, 5, 9, 17, 33, 65, … Pola deretnya adalah, +2, +4, +8, +16, +32 dimana angka dalam polanya adalah 2n, dengan n mulai dari 1",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret angka dengan selisih barisan geometri rasio 2 (+2, +4, +8, +16, +32, +64).",
+    "kata_kunci": [
+      {
+        "frasa": "3, 5, 9, 17, 33, 65",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menambahkan +4."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menambahkan +12."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menambahkan +28."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menambahkan +40."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Selisih berlipat dua setiap langkah (+2, +4, +8, +16, +32, +64), sehingga 65 + 64 = 129."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Selisih berikutnya = 32 × 2 = 64 -> 65 + 64 = 129.",
+      "trik_cepat": "Atau pola 2n - 1: 2(65) - 1 = 129.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1250",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "25, 225, 625, 1225, 2025, …",
+    "gambar_url": null,
+    "opsi_a": "2525",
+    "opsi_b": "2725",
+    "opsi_c": "3075",
+    "opsi_d": "3225",
+    "opsi_e": "4225",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "3075 Pola deretnya adalah dikali 5 dari suku sebelumnya",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Deret kuadrat kelipatan ganjil (5², 15², 25², 35², 45²); soal perlu review karena suku berikutnya seharusnya 55² = 3.025 (tidak ada di opsi) dan pembahasan mengklaim pola keliru ('dikali 5') untuk menghasilkan 3075.",
+    "kata_kunci": [
+      {
+        "frasa": "25, 225, 625, 1225, 2025",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan nilai 55² = 3025."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan nilai 55² = 3025."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('C': 3075), namun wajib direview karena pola +200, +400, +600, +800, +1000 (atau 55²) menghasilkan 3025 bukan 3075."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 200 dari nilai 3025."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan nilai 65², melompati 55²."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Selisih deret adalah +200, +400, +600, +800 -> berikutnya +1.000 -> 2.025 + 1.000 = 3.025 (perbaiki opsi C menjadi 3025 saat review).",
+      "trik_cepat": "5², 15², 25², 35², 45², 55² = 3025.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1251",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Diketahui ada sebuah deret sebagai berikut 25, 39, 53, 67, … maka jumlah dari 10 suku pertama dari deret tersebut adalah …",
+    "gambar_url": null,
+    "opsi_a": "176",
+    "opsi_b": "1760",
+    "opsi_c": "88",
+    "opsi_d": "880",
+    "opsi_e": "810",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "880 25, 39, 53, 67, … maka jumlah dari 10 suku pertama dari deret tersebut a = 25 b = 14 | S | | | | --- | --- | --- | 1 n= n [2a+(n-1)b] 2 S 1 10= .10 [(2.25)+(10-1)14] 2 =5[50+(9.14)] =5 (50+126) =5.176 =880",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret aritmetika mencari jumlah n suku pertama: Sn = (n/2) × [2a + (n-1)b].",
+    "kata_kunci": [
+      {
+        "frasa": "25, 39, 53, 67",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "jumlah dari 10 suku pertama",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan nilai 2a + 9b = 176 sebelum dikalikan n/2 = 5."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Lupa membagi 2 pada rumus Sn (10 × 176 = 1760)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Membagi 176 dengan 2, bukan mengalikannya dengan 5."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dengan a = 25 dan b = 14, S10 = 5 × [50 + 9(14)] = 5 × 176 = 880."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menghitung 5 × 176."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "a = 25, b = 14. S10 = (10/2) × (2×25 + 9×14) = 5 × (50 + 126) = 5 × 176 = 880.",
+      "trik_cepat": "U1 + U10 = 25 + (25 + 126) = 176 -> 5 × 176 = 880.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1252",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Setiap hari Indah(I), Joni(J), Kiki(K), Lala(L), Maman(M), dan Nina (N) berangkat sekolah bersama. Mereka berangkat dengan busway dan selalu mengantri tiket dengan ketentuan:  Joni ada di depan Nina  Indah selalu di urutan dua atau lima  Lala antri sesudah Kiki tapi sebelum Nina  Maman dan Indah dipisahkan oleh tiga anak Jika Maman ada di urutan terakhir maka urutan yang mungkin dari baris pertama antrian adalah?",
+    "gambar_url": null,
+    "opsi_a": "J, I, N, L, K, M",
+    "opsi_b": "L, I, J, K, N, M",
+    "opsi_c": "N, K, L, I, J, M",
+    "opsi_d": "L, I, J, N, K, M",
+    "opsi_e": "J, I, K, N, L, M",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "J, I, K, L, N, M | J I | N L | K M | | ------- | ----- | ----- | Lala tidak mungkin paling depan, karena harus sebelum Nina.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis urutan antrean 6 anak; soal perlu review karena kunci CSV ('A': J, I, N, L, K, M) melanggar aturan 'Lala antri sesudah Kiki tapi sebelum Nina', sedangkan pembahasan menulis urutan berbeda ('J, I, K, L, N, M') yang tidak tersedia di opsi.",
+    "kata_kunci": [
+      {
+        "frasa": "Lala antri sesudah Kiki tapi sebelum Nina",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Maman dan Indah dipisahkan oleh tiga anak",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Jika Maman ada di urutan terakhir",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('A'), namun wajib direview karena urutan 'J, I, N, L, K, M' menempatkan Nina sebelum Lala dan Kiki (melanggar K -> L -> N)."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menempatkan Lala paling depan (sebelum Kiki), melanggar aturan K -> L."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menempatkan Nina paling depan dan Indah di posisi 4, melanggar I di 2/5 dan J -> N."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menempatkan Lala dan Nina sebelum Kiki."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menempatkan Nina sebelum Lala, melanggar L -> N."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Jika M=6, maka I=2. Syarat J->N dan K->L->N menghasilkan urutan sah seperti J, I, K, L, N, M; perbaiki opsi A menjadi J, I, K, L, N, M saat review.",
+      "trik_cepat": "Eliminasi opsi yang melanggar urutan wajib K -> L -> N.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1253",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Setiap hari Indah(I), Joni(J), Kiki(K), Lala(L), Maman(M), dan Nina (N) berangkat sekolah bersama. Mereka berangkat dengan busway dan selalu mengantri tiket dengan ketentuan:  Joni ada di depan Nina  Indah selalu di urutan dua atau lima  Lala antri sesudah Kiki tapi sebelum Nina  Maman dan Indah dipisahkan oleh tiga anak Jika Nina ingin di urutan lima, maka kemungkinan Maman ada di urutan?",
+    "gambar_url": null,
+    "opsi_a": "Kedua",
+    "opsi_b": "Ketiga",
+    "opsi_c": "Keempat",
+    "opsi_d": "Keenam",
+    "opsi_e": "Pertama",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Keenam | | | N M | | --- | --- | ----- | I Indah pasti di urutan kedua. Jarak Maman dan Indah adalah 3 anak, sehingga Maman di urutan Keenam.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Penalaran analitis penempatan bersyarat: jika posisi 5 sudah terisi Nina, maka Indah wajib di posisi 2, sehingga Maman (berjarak 3 anak dari Indah) harus di posisi 6.",
+    "kata_kunci": [
+      {
+        "frasa": "Indah selalu di urutan dua atau lima",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Maman dan Indah dipisahkan oleh tiga anak",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Jika Nina ingin di urutan lima",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Urutan kedua diisi oleh Indah karena urutan kelima diisi Nina."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Urutan ketiga tidak memisahkan Maman dan Indah sejauh 3 anak."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Urutan keempat hanya memisahkan mereka oleh 1 anak."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Karena Nina di urutan 5, Indah wajib di urutan 2; terpisah 3 anak (posisi 3, 4, 5) menempatkan Maman di urutan keenam."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Urutan pertama bersebelahan langsung dengan Indah di urutan kedua."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "N=5 -> I≠5 -> I=2. Jarak 3 anak dari posisi 2 ke kanan: melewati posisi 3, 4, 5 -> M=6.",
+      "trik_cepat": "Indah di 2 + 3 pemisah + 1 = posisi 6 (Keenam).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1256",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Setiap hari Indah(I), Joni(J), Kiki(K), Lala(L), Maman(M), dan Nina (N) berangkat sekolah bersama. Mereka berangkat dengan busway dan selalu mengantri tiket dengan ketentuan:  Joni ada di depan Nina  Indah selalu di urutan dua atau lima  Lala antri sesudah Kiki tapi sebelum Nina  Maman dan Indah dipisahkan oleh tiga anak Manakah, menurut opini anda, di bawah ini yang bukan merupakan statement yang jelas kebenarannya, . . .",
+    "gambar_url": null,
+    "opsi_a": "Coklat adalah makanan yang enak.",
+    "opsi_b": "Jakarta merupakan ibu kota Indonesia.",
+    "opsi_c": "Kuadrat bilangan ganjil adalah bilangan genap.",
+    "opsi_d": "7 bukan bilangan ganjil.",
+    "opsi_e": "Tidak terdapat 12 hari dalam satu tahun.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bukan pernyataan. Karena merupakan kalimat subjektif (tidak bisa ditentukan benar atau salahnya/berneda setiap orang). | Pernyataan | : Karena bisa ditentukan benar atau salahnya. | | | ----------- | ---------------------------------------------- | --- | | Pernyataan | : Karena bisa ditentukan benar atau salahnya. | | | Pernyataan | : Karena bisa ditentukan benar atau salahnya. | | | Pernyataan | ",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Logika identifikasi proposisi objektif vs kalimat subjektif; soal perlu review karena teks pertanyaan ditempeli paragraf asing antrean busway Indah–Nina.",
+    "kata_kunci": [
+      {
+        "frasa": "bukan merupakan statement yang jelas kebenarannya",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "'Coklat adalah makanan yang enak' bersifat subjektif/opini sehingga tidak memiliki nilai kebenaran objektif; hapus paragraf antrean busway yang menempel saat review."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pernyataan faktual yang jelas nilai kebenarannya."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pernyataan matematis yang jelas nilai kebenarannya (bernilai salah)."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pernyataan matematis yang jelas nilai kebenarannya (bernilai salah)."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pernyataan faktual yang jelas nilai kebenarannya (bernilai benar)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan kalimat opini/subjektif ('enak') dari kalimat fakta/matematika yang bernilai benar atau salah secara objektif.",
+      "trik_cepat": "Cari kata sifat relatif/selera ('enak', 'indah', 'mahal') -> bukan proposisi logika.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1257",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Setiap hari Indah(I), Joni(J), Kiki(K), Lala(L), Maman(M), dan Nina (N) berangkat sekolah bersama. Mereka berangkat dengan busway dan selalu mengantri tiket dengan ketentuan:  Joni ada di depan Nina  Indah selalu di urutan dua atau lima  Lala antri sesudah Kiki tapi sebelum Nina  Maman dan Indah dipisahkan oleh tiga anak Variasi yang tidak tepat dari pernyataan “Jika melati berwarna putih maka mawar berwarna merah .“ yaitu . . .",
+    "gambar_url": null,
+    "opsi_a": "Jika mawar berwarna merah maka melati berwarna putih.",
+    "opsi_b": "Jika melati tidak berwarna putih maka mawar tidak berwarna merah.",
+    "opsi_c": "Jika mawar berwarna merah dan melati berwarna putih.",
+    "opsi_d": "Jika mawar tidak berwarna merah maka melati tidak berwarna putih.",
+    "opsi_e": "Mawar tidak berwarna merah, sehingga melati tidak berwarna putih.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "| p = | melati berwarna putih. | | | ------- | ----------------------- | --- | | q = | mawar berwarna merah. | | | Jikapernyataan | asal: pq | | | | -------------- | --------- | --- | --- | | Konvers:q | p | | | | Invers: p | q | | | | Kontraposisi: | q p | | | A. Konvers. B. Invers. C. Tidak ada p Ʌ q. D. Kontraposisi. Modus Tollens.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Variasi implikasi (konvers, invers, kontraposisi, dan modus tollens); soal perlu review karena teks pertanyaan ditempeli paragraf asing antrean busway Indah–Nina.",
+    "kata_kunci": [
+      {
+        "frasa": "Variasi yang tidak tepat",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      },
+      {
+        "frasa": "Jika melati berwarna putih maka mawar berwarna merah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan variasi konvers (q -> p)."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan variasi invers (~p -> ~q)."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Bentuk 'Jika q dan p' bukan variasi implikasi yang tepat (konjungsi tanpa 'maka'); hapus paragraf asing antrean busway saat review."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan variasi kontraposisi (~q -> ~p)."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menggambarkan penarikan simpulan modus tollens (~q ⊢ ~p)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Periksa struktur implikasi (Jika... maka...); opsi dengan kata hubung 'dan' tanpa konsekuen bukanlah variasi implikasi.",
+      "trik_cepat": "Cari opsi yang mengubah implikasi ('Jika... maka...') menjadi konjungsi ('... dan ...').",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  }
+]

@@ -1,0 +1,1302 @@
+[
+  {
+    "id_soal": "TIU-1460",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Aporisma",
+    "gambar_url": null,
+    "opsi_a": "Apriori",
+    "opsi_b": "Maksimal",
+    "opsi_c": "Bentuk",
+    "opsi_d": "Pendekatan",
+    "opsi_e": "Prima",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "aporisma = maksimal 61. kampiun = juara",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata serapan/baku: padanan makna 'aporisma' dalam KBBI adalah 'maksimal' (puncak/terbaik).",
+    "kata_kunci": [
+      {
+        "frasa": "Aporisma",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kemiripan bunyi awal 'apri-', padahal 'apriori' berarti beranggapan sebelum mengetahui."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sinonim tepat dari aporisma adalah maksimal."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak berkaitan makna dengan aporisma."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pendekatan bukan padanan kata aporisma."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Prima berarti utama/pertama, bukan maksimal."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Identifikasi makna leksikal kata 'aporisma' di KBBI = maksimal.",
+      "trik_cepat": "Aporisma = maksimal.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1461",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Paradoksial",
+    "gambar_url": null,
+    "opsi_a": "Sejalan",
+    "opsi_b": "Seiring",
+    "opsi_c": "Ideal",
+    "opsi_d": "Kontras",
+    "opsi_e": "Konsisten",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Paradoksial = kontras 62. bonus = diskon",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata serapan: 'paradoksial' bermakna seolah-olah bertentangan atau berlawanan (kontras).",
+    "kata_kunci": [
+      {
+        "frasa": "Paradoksial",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Antonim (searah/tidak bertentangan), bukan sinonim."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Antonim yang bermakna selaras/sejalan."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Ideal tidak sama dengan bertentangan."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kontras berarti memperlihatkan perbedaan nyata atau bertentangan, sepadan dengan paradoksial."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Konsisten bermakna tetap/taat asas, berlawanan dengan paradoks."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Paradoks = pertentangan; paradoksial = bersifat kontras.",
+      "trik_cepat": "Paradoksial = kontras.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1463",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Mobilitas",
+    "gambar_url": null,
+    "opsi_a": "Motivasi",
+    "opsi_b": "Lalu lintas",
+    "opsi_c": "Dinamika",
+    "opsi_d": "Gerak",
+    "opsi_e": "Dorongan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "mobilitas = gerak 65. DESKRIPSI = C. Pelukisan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata umum: 'mobilitas' merujuk pada kesiapsiagaan untuk bergerak atau gerakan berpindah tempat.",
+    "kata_kunci": [
+      {
+        "frasa": "Mobilitas",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Motivasi adalah dorongan batin, bukan gerak fisik/sosial."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Lalu lintas hanya salah satu konteks terjadinya mobilitas, bukan sinonim langsung."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Dinamika lebih bermakna tenaga/perubahan kekuatan, bukan semata gerak."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mobilitas bersinonim langsung dengan gerak."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Dorongan adalah stimulus, bukan gerak itu sendiri."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Makna dasar mobil/mobilitas adalah gerak atau perpindahan.",
+      "trik_cepat": "Mobilitas = gerak.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1464",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Kleptofobia",
+    "gambar_url": null,
+    "opsi_a": "Takut kecurian",
+    "opsi_b": "Penyakit suka mencuri",
+    "opsi_c": "Tergila-gila",
+    "opsi_d": "Terbayang",
+    "opsi_e": "Berlebih-lebihan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "kleptofobia = takut kecurian 68. ABRASI = C. Pengikisan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim istilah psikologi/serapan: gabungkan akar kata 'klepto-' (mencuri) + '-fobia' (ketakutan berlebih).",
+    "kata_kunci": [
+      {
+        "frasa": "Kleptofobia",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kleptofobia berarti ketakutan yang tidak wajar terhadap pencurian (takut kecurian)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Penyakit suka mencuri adalah kleptomania, bukan kleptofobia."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Akhiran '-mania' berarti tergila-gila, berbeda dengan '-fobia'."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak sesuai dengan arti akar kata fobia."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak mencerminkan makna takut kecurian."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Klepto = curi, fobia = takut -> takut kecurian.",
+      "trik_cepat": "Fobia = takut -> takut kecurian.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1465",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Elaborasi",
+    "gambar_url": null,
+    "opsi_a": "Penyusunan dalil",
+    "opsi_b": "Pendadaran",
+    "opsi_c": "Penjelasan terperinci",
+    "opsi_d": "Kontrak kerja",
+    "opsi_e": "Penugasan untuk kerja",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "elaborasi = penjelasan terperinci 69. TROBADUR = B. Penyanyi Lagu Cinta",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata akademik: 'elaborasi' berarti penggarapan secara tekun dan terperinci (penjelasan terperinci).",
+    "kata_kunci": [
+      {
+        "frasa": "Elaborasi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Penyusunan dalil lebih dekat ke deduksi/argumentasi."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pendadaran adalah ujian lisan/pengujian."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Elaborasi berarti penjelasan atau penggarapan secara terperinci."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jebakan kemiripan bunyi dengan 'kolaborasi' atau kerja sama."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Penugasan kerja bukan makna elaborasi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Elaborasi (KBBI) = penggarapan secara tekun dan cermat / penjelasan terperinci.",
+      "trik_cepat": "Elaborasi = penjelasan terperinci.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1466",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Ekamatra",
+    "gambar_url": null,
+    "opsi_a": "Estimasi ukuran",
+    "opsi_b": "Suku tunggal",
+    "opsi_c": "Fisika",
+    "opsi_d": "Metafisika",
+    "opsi_e": "Gradien",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ekamarta = fisika 70. BONAFIDE = A. Dapat dipercaya",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim istilah baku: dalam bank soal TPA/CPNS klasik, 'ekamatra' dipadankan dengan 'fisika' (besaran satu dimensi).",
+    "kata_kunci": [
+      {
+        "frasa": "Ekamatra",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Matra berarti dimensi/ukuran, tetapi ekamatra tidak berarti estimasi ukuran."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menjebak dari awalan 'eka-' (satu), padahal matra berarti dimensi, bukan suku."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai kunci bank soal TPA/CPNS klasik, ekamatra dipadankan dengan fisika."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Metafisika adalah cabang filsafat di luar fisika."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Gradien adalah kemiringan garis/fungsi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Padanan istilah baku dalam soal sinonim klasik: ekamatra = fisika.",
+      "trik_cepat": "Ekamatra = fisika.",
+      "estimasi_detik": 6
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1467",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Provokasi",
+    "gambar_url": null,
+    "opsi_a": "Menakut-nakuti",
+    "opsi_b": "Adu domba",
+    "opsi_c": "Pancingan",
+    "opsi_d": "Mengundang musuh",
+    "opsi_e": "Promoter",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "provokasi = pancingan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata baku: 'provokasi' adalah perbuatan untuk membangkitkan kemarahan atau tindakan memancing.",
+    "kata_kunci": [
+      {
+        "frasa": "Provokasi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menakut-nakuti lebih dekat ke intimidasi."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Adu domba adalah bentuk spesifik hasutan antarpihak, bukan makna umum pancingan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Provokasi (KBBI) bersinonim langsung dengan pancingan."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Terlalu sempit dan tidak tepat sebagai padanan leksikal."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Promoter adalah pelaku promosi/penyelenggara."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Provokasi (KBBI) = perbuatan membangkitkan kemarahan; pancingan.",
+      "trik_cepat": "Provokasi = pancingan.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1468",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Bulat",
+    "gambar_url": null,
+    "opsi_a": "Bola",
+    "opsi_b": "Lingkaran",
+    "opsi_c": "Bundar",
+    "opsi_d": "Lonjong",
+    "opsi_e": "Oval",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "bulat = bundar",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata sifat bentuk: 'bulat' bersinonim langsung dengan 'bundar', bukan nama bangun ruang/datar.",
+    "kata_kunci": [
+      {
+        "frasa": "Bulat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Bola adalah benda/bangun ruang (kata benda), bukan kata sifat."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Lingkaran adalah bangun datar (kata benda)."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Bundar adalah kata sifat yang sepadan dengan bulat."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Lonjong berarti bulat memanjang."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Oval berarti berbentuk bulat telur."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pilih kelas kata yang sama (adjektiva): bulat = bundar.",
+      "trik_cepat": "Bulat = bundar.",
+      "estimasi_detik": 4
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1469",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Alternatif",
+    "gambar_url": null,
+    "opsi_a": "Cara lain",
+    "opsi_b": "Prosedur pemecahan",
+    "opsi_c": "Prinsip dasar",
+    "opsi_d": "Alur utama",
+    "opsi_e": "Pedoman",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "alternatif = cara lain",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata serapan: 'alternatif' bermakna pilihan di antara dua atau beberapa kemungkinan (cara lain).",
+    "kata_kunci": [
+      {
+        "frasa": "Alternatif",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Alternatif bermakna cara lain yang dapat dipilih."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Prosedur pemecahan adalah makna dari algoritma."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Prinsip dasar adalah aksioma/asas."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Alur utama adalah jalur pokok, bukan pilihan lain."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pedoman adalah acuan/panduan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Alternatif = pilihan lain atau cara lain.",
+      "trik_cepat": "Alternatif = cara lain.",
+      "estimasi_detik": 4
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1470",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Bonanza",
+    "gambar_url": null,
+    "opsi_a": "Peternakan",
+    "opsi_b": "Perayaan",
+    "opsi_c": "Judul sinetron",
+    "opsi_d": "Daerah subur",
+    "opsi_e": "Sumber kesenangan",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "bonanza = sumber kesenangan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata baku/serapan: 'bonanza' dalam KBBI bermakna sumber keuntungan, keberuntungan, atau sumber kesenangan.",
+    "kata_kunci": [
+      {
+        "frasa": "Bonanza",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Asosiasi keliru dengan istilah populer peternakan/koboi."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Perayaan bukan makna bonanza."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bukan definisi leksikal kata bonanza."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Dekat dengan makna kemakmuran, namun padanan bakunya adalah sumber kesenangan/keuntungan."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Bonanza (KBBI) = sumber kesenangan atau keuntungan besar."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Bonanza (KBBI) = sumber keuntungan/kebahagiaan/sumber kesenangan.",
+      "trik_cepat": "Bonanza = sumber kesenangan.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1471",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Zenit",
+    "gambar_url": null,
+    "opsi_a": "Bintang",
+    "opsi_b": "Langit",
+    "opsi_c": "Puncak",
+    "opsi_d": "Batu",
+    "opsi_e": "Jenis batu",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "zenit = puncak",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim istilah astronomi/sastra: 'zenit' adalah titik tertinggi di langit tepat di atas kepala, atau titik puncak.",
+    "kata_kunci": [
+      {
+        "frasa": "Zenit",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bintang adalah benda langit, bukan titik puncak."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Zenit berada di langit, tetapi maknanya adalah titik puncak."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Zenit bermakna titik puncak (kulminasi)."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tertukar dengan kata lain yang berakhiran '-it' (mis. granit)."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Zenit bukan jenis batuan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Zenit = titik puncak (lawan dari nadir).",
+      "trik_cepat": "Zenit = puncak.",
+      "estimasi_detik": 4
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1472",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Koordinator",
+    "gambar_url": null,
+    "opsi_a": "Bos",
+    "opsi_b": "Ayah",
+    "opsi_c": "Ketua",
+    "opsi_d": "Kepala",
+    "opsi_e": "Manajer",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "kordinator = ketua",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata peran/jabatan: 'koordinator' dalam padanan soal sinonim merujuk pada pemimpin/ketua.",
+    "kata_kunci": [
+      {
+        "frasa": "Koordinator",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Bos bersifat informal dan bermakna majikan/atasan."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Ayah adalah hubungan keluarga."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Koordinator dipadankan dengan ketua (orang yang memimpin/mengatur kegiatan)."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kepala lebih umum untuk pemimpin instansi/unit struktural."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Manajer adalah pengelola perusahaan secara formal."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Koordinator = pihak yang mengoordinasikan/memimpin kegiatan = ketua.",
+      "trik_cepat": "Koordinator = ketua.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1473",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Kontras",
+    "gambar_url": null,
+    "opsi_a": "Perpecahan",
+    "opsi_b": "Tidak suram",
+    "opsi_c": "Jelas",
+    "opsi_d": "Cerah",
+    "opsi_e": "Perbedaan nyata",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "kontras = perbedaan nyata",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata serapan: 'kontras' berarti memperlihatkan perbedaan yang nyata apabila diperbandingkan.",
+    "kata_kunci": [
+      {
+        "frasa": "Kontras",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Perpecahan adalah konflik/terbelah, bukan sekadar perbedaan."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak suram berkaitan dengan pencahayaan, bukan definisi umum kontras."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jelas hanya sifat visual, kurang tepat sebagai padanan kata kontras."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Cerah berkaitan dengan cahaya/cuaca."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kontras (KBBI) = memperlihatkan perbedaan yang nyata."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Kontras (KBBI) = perbedaan nyata.",
+      "trik_cepat": "Kontras = perbedaan nyata.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1474",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Iterasi",
+    "gambar_url": null,
+    "opsi_a": "Interaksi",
+    "opsi_b": "Identifkasi",
+    "opsi_c": "Hubungan",
+    "opsi_d": "Perulangan",
+    "opsi_e": "Sublimasi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "iterasai = perulangan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim istilah teknis/matematika: 'iterasi' berarti pengulangan atau perulangan proses.",
+    "kata_kunci": [
+      {
+        "frasa": "Iterasi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jebakan kemiripan bunyi antara 'iterasi' dan 'interaksi'."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Identifikasi berarti penentuan identitas, bukan perulangan."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Hubungan berarti relasi/interaksi."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Iterasi (KBBI) = perulangan."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Sublimasi adalah perubahan wujud padat ke gas."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Iterasi (KBBI) = perulangan.",
+      "trik_cepat": "Iterasi = perulangan.",
+      "estimasi_detik": 4
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1476",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Negosiasi",
+    "gambar_url": null,
+    "opsi_a": "Musyawarah",
+    "opsi_b": "Perundingan",
+    "opsi_c": "Kongres",
+    "opsi_d": "Konferensi",
+    "opsi_e": "Damai",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "negosiasi = perundingan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata baku: 'negosiasi' adalah proses tawar-menawar dengan jalan berunding (perundingan).",
+    "kata_kunci": [
+      {
+        "frasa": "Negosiasi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Musyawarah adalah pembahasan bersama untuk mufakat, lebih umum daripada tawar-menawar."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Negosiasi (KBBI) bersinonim tepat dengan perundingan."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kongres adalah pertemuan besar wakil organisasi."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Konferensi adalah rapat besar untuk bertukar pendapat."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Damai adalah hasil yang mungkin dicapai, bukan prosesnya."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Negosiasi = proses tawar-menawar melalui perundingan.",
+      "trik_cepat": "Negosiasi = perundingan.",
+      "estimasi_detik": 4
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1478",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Bubut",
+    "gambar_url": null,
+    "opsi_a": "Urut",
+    "opsi_b": "Potong",
+    "opsi_c": "Cabut",
+    "opsi_d": "Asah",
+    "opsi_e": "Poles",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "bubut = cabut",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata kerja baku KBBI: 'bubut' (membubut) bermakna mencabut (bulu, rumput, dsb.).",
+    "kata_kunci": [
+      {
+        "frasa": "Bubut",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Urut berarti pijat atau susunan berurutan."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mengacu pada mesin bubut yang memotong/membentuk logam, bukan arti leksikal kata kerja 'bubut'."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dalam KBBI, membubut berarti mencabut (cabut)."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Asah berarti menajamkan."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Poles berarti melicinkan/mengilapkan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Bubut (KBBI) = cabut.",
+      "trik_cepat": "Bubut = cabut.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1479",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Algoritma",
+    "gambar_url": null,
+    "opsi_a": "Alternatif",
+    "opsi_b": "Prosedur pemecahan",
+    "opsi_c": "Aritmatika",
+    "opsi_d": "Irama nada",
+    "opsi_e": "Software",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "algoritma = prosedur pemecahan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim istilah komputasi/logika: 'algoritma' adalah urutan logis langkah-langkah atau prosedur pemecahan masalah.",
+    "kata_kunci": [
+      {
+        "frasa": "Algoritma",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Alternatif adalah pilihan cara lain."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Algoritma (KBBI) = prosedur sistematis untuk memecahkan masalah matematis/logis."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jebakan bunyi 'arit-' dengan 'algo-', padahal aritmatika adalah ilmu hitung."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jebakan bunyi '-ritma' dengan 'irama'."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Software mengimplementasikan algoritma, bukan sinonimnya."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Algoritma = urutan langkah logis / prosedur pemecahan.",
+      "trik_cepat": "Algoritma = prosedur pemecahan.",
+      "estimasi_detik": 4
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1480",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Insomnia",
+    "gambar_url": null,
+    "opsi_a": "Istirahat",
+    "opsi_b": "Tak bisa duduk",
+    "opsi_c": "Tak bisa tidur",
+    "opsi_d": "Tak bisa istirah",
+    "opsi_e": "Tidur",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "insomnia = tak bisa tidur",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim istilah medis: 'insomnia' adalah gangguan berupa ketidakmampuan untuk tidur (tak bisa tidur).",
+    "kata_kunci": [
+      {
+        "frasa": "Insomnia",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Istirahat bukan makna gangguan tidur."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tak bisa duduk bukan makna insomnia."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Insomnia berarti tidak dapat tidur (tak bisa tidur)."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Makna tidak tepat (dan kata tidak baku)."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Antonim dari kondisi insomnia."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "In- (tidak) + somnia (tidur) = tak bisa tidur.",
+      "trik_cepat": "Insomnia = tak bisa tidur.",
+      "estimasi_detik": 4
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1481",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Promovendus",
+    "gambar_url": null,
+    "opsi_a": "Pengajuan proposal",
+    "opsi_b": "Calon magister",
+    "opsi_c": "Calon doktor",
+    "opsi_d": "Promotor",
+    "opsi_e": "Teknologi tepat guna",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "proovendus = calon doktor",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim istilah akademik: 'promovendus' adalah sarjana/peserta program doktoral yang sedang menempuh ujian promosi (calon doktor).",
+    "kata_kunci": [
+      {
+        "frasa": "Promovendus",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pengajuan proposal adalah tahap awal riset, bukan sebutan orangnya."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jenjang S2 adalah magister, sedangkan promovendus untuk jenjang S3."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Promovendus (KBBI) = calon doktor yang menyusun disertasi."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Promotor adalah pembimbing utama calon doktor, bukan orang yang diuji."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak berkaitan dengan istilah akademik promovendus."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Promovendus = calon doktor (dibimbing promotor).",
+      "trik_cepat": "Promovendus = calon doktor.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1482",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Delik",
+    "gambar_url": null,
+    "opsi_a": "Sembunyi",
+    "opsi_b": "Duplik",
+    "opsi_c": "Pelanggaran hukum",
+    "opsi_d": "Kasus kriminal",
+    "opsi_e": "Tindakan susila",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "delik = pelanggaran hukum",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim istilah hukum: 'delik' berarti perbuatan yang dapat dikenakan hukuman karena merupakan pelanggaran undang-undang (pelanggaran hukum).",
+    "kata_kunci": [
+      {
+        "frasa": "Delik",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak berkaitan dengan makna hukum delik."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jebakan bunyi akhir '-lik', padahal duplik adalah jawaban tergugat atas replik."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Delik (KBBI) = tindak pidana atau pelanggaran hukum."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kasus kriminal merujuk pada perkaranya, sedangkan delik adalah perbuatan pelanggarannya."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tindakan susila bukan makna umum delik."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Delik = tindak pidana / pelanggaran hukum.",
+      "trik_cepat": "Delik = pelanggaran hukum.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1483",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Distorsi",
+    "gambar_url": null,
+    "opsi_a": "Non deskriptis",
+    "opsi_b": "Penyalahgunaan",
+    "opsi_c": "Kesalahpahaman",
+    "opsi_d": "Pengurangan",
+    "opsi_e": "Penyimpangan",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "distorsi = penyimpangan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata serapan: 'distorsi' berarti pemutarbalikan suatu fakta, aturan, atau penyimpangan.",
+    "kata_kunci": [
+      {
+        "frasa": "Distorsi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bukan padanan makna distorsi."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Penyalahgunaan lebih dekat ke abusi/malapraktik."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kesalahpahaman bisa menjadi akibat distorsi informasi, bukan sinonim langsung."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pengurangan adalah reduksi."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Distorsi (KBBI) = penyimpangan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Distorsi = pemutarbalikan/penyimpangan.",
+      "trik_cepat": "Distorsi = penyimpangan.",
+      "estimasi_detik": 4
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1484",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Promosi",
+    "gambar_url": null,
+    "opsi_a": "Perkenalan",
+    "opsi_b": "Pemasaran",
+    "opsi_c": "Kenaikan pangkat",
+    "opsi_d": "Iklan",
+    "opsi_e": "Propaganda",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "promosi = kenaikan pangkat",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim kata polisemi: dalam konteks kepegawaian, 'promosi' berarti kenaikan pangkat.",
+    "kata_kunci": [
+      {
+        "frasa": "Promosi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merujuk pada makna pemasaran/pengenalan produk, bukan konteks kepegawaian."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pemasaran adalah makna promosi di bidang niaga."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Promosi (KBBI) dalam kepegawaian berarti kenaikan pangkat."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Iklan adalah media promosi dagang."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Propaganda adalah penyebaran paham/opini."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Promosi (KBBI) = kenaikan pangkat (lawan dari demosi).",
+      "trik_cepat": "Promosi = kenaikan pangkat.",
+      "estimasi_detik": 4
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1523",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Sungai",
+    "gambar_url": null,
+    "opsi_a": "Marka",
+    "opsi_b": "Rintangan : godaan",
+    "opsi_c": "Janji : tepati",
+    "opsi_d": "Kayu",
+    "opsi_e": "Masalah : jalan keluar",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "sungai : jembatan masalah : jalan keluar",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: kata pasangan pada pokok soal ('jembatan') hilang sehingga hanya tertulis 'Sungai', dan format opsi tidak seragam.",
+    "kata_kunci": [
+      {
+        "frasa": "Sungai",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi berupa kata tunggal tanpa pasangan analogi."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Rintangan dan godaan tidak membentuk hubungan sarana penyelesaian seperti sungai : jembatan."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hubungan kewajiban (janji harus ditepati), bukan sarana mengatasi halangan."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi berupa kata tunggal tanpa pasangan analogi."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV dan pembahasan ('sungai : jembatan = masalah : jalan keluar'), meski pokok soal terpotong."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu perbaikan redaksi pokok soal menjadi 'Sungai : jembatan = ...' agar sesuai opsi pasangan.",
+      "trik_cepat": "Sungai butuh jembatan = masalah butuh jalan keluar (soal terpotong, perlu review).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1527",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Petunjuk",
+    "gambar_url": null,
+    "opsi_a": "Menolak",
+    "opsi_b": "Didenda",
+    "opsi_c": "Setuju",
+    "opsi_d": "Relasi",
+    "opsi_e": "Rejeksi",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "petunjuk : afirmasi didenda : ditahan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: kata pasangan pada pokok soal ('afirmasi') dan pada opsi kunci ('ditahan') hilang.",
+    "kata_kunci": [
+      {
+        "frasa": "Petunjuk",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi tidak lengkap tanpa pasangan analogi."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV B, namun pasangan ': ditahan' terpotong dari opsi dan soal rusak."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi tidak lengkap tanpa pasangan analogi."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi tidak lengkap tanpa pasangan analogi."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi tidak lengkap tanpa pasangan analogi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Soal dan seluruh opsi terpotong dari format analogi asli ('petunjuk : afirmasi = didenda : ditahan'), wajib direview.",
+      "trik_cepat": "Soal rusak/terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1529",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Busur",
+    "gambar_url": null,
+    "opsi_a": "Terbenam : terbit",
+    "opsi_b": "Tangkap",
+    "opsi_c": "Tombak",
+    "opsi_d": "Busur",
+    "opsi_e": "Relatif",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "busur : garis",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: pokok soal hanya 'Busur', opsi kunci D juga berulang 'Busur', tidak sesuai pembahasan 'busur : garis'.",
+    "kata_kunci": [
+      {
+        "frasa": "Busur",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi berpasangan (antonim), sedangkan pokok soal terpotong."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa konteks analogi yang utuh."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa konteks analogi yang utuh."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D, meskipun isi teks sama persis dengan pertanyaan ('Busur') dan perlu diperbaiki."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa konteks analogi yang utuh."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Soal rusak/terpotong (pertanyaan dan kunci sama-sama 'Busur', pembahasan hanya 'busur : garis'), wajib direview.",
+      "trik_cepat": "Soal rusak/terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  }
+]

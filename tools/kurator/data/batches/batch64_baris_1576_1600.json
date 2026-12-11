@@ -1,0 +1,1350 @@
+[
+  {
+    "id_soal": "TIU-1688",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "C, D, H, G, K, …, P, … 35. Q, T, R, U, …, V",
+    "gambar_url": null,
+    "opsi_a": "X",
+    "opsi_b": "Y",
+    "opsi_c": "W",
+    "opsi_d": "V",
+    "opsi_e": "S",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "oleh huruf Z. Posisi huruf pertama dan Urutan huruf dalam abjad: kedua dalam setiap bagian ditukar. C D E F G H I J K L M NO P Jadi, jawaban yang tepat adalah Z dan Urutan deret huruf: R. C D H G K … P … Jawaban: E Polanya: Urutan huruf dalam abjad: L M N O P Q R S T Urutan deret huruf: L … … O Q P RT S Polanya: Deret huruf ini dimulai dari huruf C sampai P. Dua huruf pertama dimunculkan kemudian dua huruf selanjutnya ditiadakan, begitu seterusnya. HurufKumpulan huruf dari L sampai T dibagi huruf hasil peniadaan tersebut dibagi menjadi tiga kelompok yang masingmenjadi empat kelompok yang mamasing kelompok terdiri dari tiga huruf. sing-masing kelompok terdiri dari dua Posisi huruf kedua dan ketiga ditukar. huruf. Posisi huruf pada kelompok dua Jadi, jawaban yang tepat adalah N dan dan kelompok empat ditukar. M. Jadi, jawaban yang tepat adalah L dan O. Jawaban: B Jawaban: B Urutan huruf dalam abjad:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('C, D, H, G, K...' dan '35. Q, T, R, U, …, V') dengan opsi merujuk ke no. 35.",
+    "kata_kunci": [
+      {
+        "frasa": "C, D, H, G, K, …, P, …",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "35. Q, T, R, U, …, V",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola larik no. 35 (Q, R, S, ...)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola larik no. 35."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola larik no. 35."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola larik no. 35."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untuk no. 35 (Q, T, R, U, S, V -> pola +1 pada posisi ganjil Q-R-S dan genap T-U-V), huruf hilang adalah S, namun baris soal tergabung dengan soal lain."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret no. 35 (Q, T, R, U, S, V -> S) dari deret sebelumnya serta bersihkan pembahasan.",
+      "trik_cepat": "Larik ganjil Q-R-S dan genap T-U-V -> S (soal tergabung, perlu review).",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1691",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "S, S, .., …, U, V, W, W, X, Y, Y 38. C, E, F, H, J, …, …,",
+    "gambar_url": null,
+    "opsi_a": "K, L",
+    "opsi_b": "L, K",
+    "opsi_c": "M, N",
+    "opsi_d": "K, M",
+    "opsi_e": "N, O",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Satu huruf pertama ditulis dobel kemudian satu huruf ditulis satu kali, begitu seterusnya. Jadi, jawaban yang tepat adalah T dan U. Jawaban: A Kumpulan huruf dari G sampai O dibagi menjadi tiga kelompok yang masing-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('S, S, .., …, U, V, W, W, X, Y, Y' dan '38. C, E, F, H, J, …, …,').",
+    "kata_kunci": [
+      {
+        "frasa": "S, S, .., …, U, V, W, W, X, Y, Y",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "38. C, E, F, H, J, …, …,",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untuk no. 38 (C, E, F, H, J, K, L atau pola lompat +2/+1), namun dua soal tergabung dan pembahasan merujuk ke soal pertama ('T dan U')."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Urutan terbalik."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melewati huruf K dan L."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola blok huruf no. 38."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola blok huruf no. 38."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal no. 38 dari deret S, S, T, U, U, V, W, W... dan sinkronkan pembahasan.",
+      "trik_cepat": "Dua soal tergabung dalam satu baris, wajib review manual.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1692",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "F, G, H, I, G, H, I, J, H, I, …, K, I, J, …, L 45. M, N, …, …, S, T, V, W",
+    "gambar_url": null,
+    "opsi_a": "O, P",
+    "opsi_b": "Q, R",
+    "opsi_c": "P, Q",
+    "opsi_d": "R, U",
+    "opsi_e": "Q, U",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "lompok terdiri dari empat huruf. Perha- Huruf-huruf tersebut dibagi menjadi tikan gambar ilustrasi. empat kelompok dengan pembagian Jadi, jawaban yang tepat adalah G dna seperti ilustrasi di atas. H. Jadi, jawaban yang tepat adalah U dan V. Jawaban: E",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('F, G, H, I...' dan '45. M, N, …, …, S, T, V, W') dengan kunci CSV 'E' ('Q, U') tidak konsisten dengan pembahasan ('U dan V' / tidak sinkron).",
+    "kata_kunci": [
+      {
+        "frasa": "F, G, H, I, G, H, I, J, H, I, …, K, I, J, …, L",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "45. M, N, …, …, S, T, V, W",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jika diisi O, P maka Q, R hilang tanpa pola 2 muncul 1 hilang."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola 2 huruf muncul 1 huruf hilang (M,N - [O] - P,Q - [R] - S,T - [U] - V,W)."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "P, Q melengkapi pola (M,N), [O], (P,Q), [R], (S,T), [U], (V,W)."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 45."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV E ('Q, U'), padahal dua soal tergabung dan pola no. 45 menghasilkan P, Q (opsi C)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal no. 45 (M, N, P, Q, S, T, V, W -> P, Q) dan koreksi kunci serta pembahasan.",
+      "trik_cepat": "Dua soal tergabung dan kunci CSV E tidak cocok, wajib review manual.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1693",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "E, G, I, L, N, …, … 46. C, G, K, O, …, W",
+    "gambar_url": null,
+    "opsi_a": "P",
+    "opsi_b": "S",
+    "opsi_c": "R",
+    "opsi_d": "X",
+    "opsi_e": "T",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Urutan huruf dalam abjad: 42. Pembahasan: E F G H I J K L M N O P Q R S Urutan huruf dalam abjad: Urutan deret huruf: J K L M N O P Q R S T U V E G I L N ... ... Urutan deret huruf: Polanya: V T R … …I J Polanya: Pola penyusunan deret huruf ini adalah proses peniadaan satu huruf, satu huruf Pola penyusunan deret huruf ini dimulai lalu dua huruf. Dalam setiap antarhuruf dari huruf J sampai V. Satu huruf pertayang ditiadakan tersebut, terdapat satu ma dimunculkan, satu huruf setelahnya huruf yang dimunculkan. ditiadakan kemudian satu huruf selanJadi, jawaban yang tepat adalah P dan jutnya dimunculkan kembali, begitu seS. terusnya. Huruf hasil proses peniadaan Jawaban: B tersebut disusun dengan cara dibalik dimulai dari huruf Y terlebih dahulu.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('E, G, I, L, N, …, …' dan '46. C, G, K, O, …, W').",
+    "kata_kunci": [
+      {
+        "frasa": "E, G, I, L, N, …, …",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "46. C, G, K, O, …, W",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "C(3), G(7), K(11), O(15) berselisih +4 -> 19 (S), bukan P(16)."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untuk no. 46: pola +4 (C, G, K, O, S, W) menghasilkan S, namun baris soal tergabung dengan deret sebelumnya dan pembahasan tercampur."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf ke-18 (R), kurang 1 langkah."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melampaui W."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf ke-20 (T), kelebihan 1 langkah."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret no. 46 (C, G, K, O, S, W -> S) dari deret pertama dan bersihkan pembahasan.",
+      "trik_cepat": "C-G-K-O-S-W (+4) -> S (dua soal tergabung, perlu review).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1694",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "R, S, T, S, T, U, T, …, V, U, …, W 47. J, M, P, S, …",
+    "gambar_url": null,
+    "opsi_a": "U",
+    "opsi_b": "V",
+    "opsi_c": "X",
+    "opsi_d": "R",
+    "opsi_e": "O",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jadi, jawaban yang tepat adalah P dan Urutan huruf dalam abjad: N. R S T U V W Jawaban: A Urutan deret huruf: R S T S T U T … V U… W 43. Pembahasan: Polanya: Urutan huruf dalam abjad: B C D E F G H I J K L M N O Urutan deret huruf: C B G F K … … N Polanya: huruf yang memiliki urutan genap yaitu huruf kedua, keempat, dan keenam (I, M, Q) ditulis dobel atau dua kali. Jadi, jawaban yang tepat adalah O dan Q. Jawaban: A Pola penyusunan deret huruf ini dimu- 45. Pembahasan: lai dengan huruf B. Dua huruf pertama Urutan huruf dalam abjad: dimunculkan kemudian dua huruf se- M N O P Q R S T U V W telahnya ditiadakan, dua huruf selan- Urutan deret huruf: jutnya dimunculkan kembali, begitu M N … … S T V W seterusnya. Huruf hasil proses penia- Polanya: daan tersebut di bagi menjadi empat kelompok yang masing-masing kelompok terdiri dari dua huruf. Posisi huruf dalam tiap kelompok tersebut ditukar. Jadi, jawaban yang tepat adalah J dan O. Pola penyusunan deret huruf ini adalah Jawaban: D dua huruf pertama dimunculkan, satu huruf berikutnya ditiadakan, dan begi-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('R, S, T, S, T, U...' dan '47. J, M, P, S, …') dengan kunci CSV 'A' ('U') tidak cocok untuk no. 47 (seharusnya V di opsi B).",
+    "kata_kunci": [
+      {
+        "frasa": "R, S, T, S, T, U, T, …, V, U, …, W",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "47. J, M, P, S, …",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('U'), yang merupakan bagian jawaban deret pertama (U, V), sedangkan untuk no. 47 (J+3=M+3=P+3=S+3=V) jawabannya adalah V (opsi B)."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jawaban matematis yang benar untuk no. 47 (pola +3: J, M, P, S, V)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf ke-24 (X), kelebihan 2 langkah."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf ke-18 (R), mundur dari S."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf ke-15 (O), mundur dari S."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret pertama (U, V) dari soal no. 47 (J, M, P, S, V) serta sesuaikan opsi dan kunci.",
+      "trik_cepat": "Dua soal tergabung dan kunci tidak sinkron, wajib review manual.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1697",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "G, I, I, K, M, M, …, …, Q 50. B, D, E, G, I, …, …",
+    "gambar_url": null,
+    "opsi_a": "H, K",
+    "opsi_b": "J, L",
+    "opsi_c": "I, K",
+    "opsi_d": "L, N",
+    "opsi_e": "H, N",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "tu seterusnya. Urutan huruf dalam abjad: Jadi, jawaban yang tepat adalah P dan G H I J K L M N O P Q Q. Urutan deret huruf: Jawaban: C G I I K M M … … Q Polanya: Urutan huruf dalam abjad: C D F G H I J K L M N O P Q R S T U V W X Y Z Urutan deret huruf: C G K O ... W Polanya: Pola penyusunan deret huruf ini adalah satu huruf dimunculkan, satu huruf ditiadakan, lalu satu huruf ditiadakan kembali, begitu seterusnya. Setelah didapat huruf-huruf hasil peniadaan tersebut,",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('G, I, I, K, M, M, …, …, Q' dan '50. B, D, E, G, I, …, …').",
+    "kata_kunci": [
+      {
+        "frasa": "G, I, I, K, M, M, …, …, Q",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "50. B, D, E, G, I, …, …",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 50 maupun deret pertama."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 50."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('I, K') dari fragmen pembahasan campuran, sementara untuk deret pertama (G,I,I,K,M,M,O,Q,Q) hasilnya O,Q dan no. 50 tidak cocok dengan I,K."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret pertama."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan kedua deret huruf dan perbaiki opsi serta kunci jawaban yang benar.",
+      "trik_cepat": "Dua soal tergabung dan opsi/kunci tidak konsisten, wajib review manual.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1698",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Suhu di dalam kulkas sebelum dihidup-",
+    "gambar_url": null,
+    "opsi_a": "Untung sebesar Rp 50.000,00 kan 250C. Setelah dihidupkan selma 4",
+    "opsi_b": "Untung sebesar Rp45.000,00 jam suhunya menjadi -90C. Perbedaan",
+    "opsi_c": "Untung sebesar Rp41.000,00 suhu dalam dalam kulkas sebelum dan",
+    "opsi_d": "Rugi sebesar Rp45.000,00 sesudah dihidupkan adalah ….",
+    "opsi_e": "Rugi sebesar Rp41.000,00 Jika koperasi tersebut menghendaki",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Harga 12 celana = Rp336.000,00 Diketahui: Ditanya: Suhu rendah: T = -90 C Harga 18 celana = …? Suhu tinggi: T = 250 C Jawab: Ditanya: Untuk menentukan harga 18 celana Perbedaan suhu kulkas sebelum dan dapat ditentukan dengan menghitung sesudah dihidupkan = ...? harga sebuah celana sebagai berikut: Jawab: 336.000 Besarnya perbedaan suhu kulkas dapat n= =28.000 dihitung sebagai berikut: Selanjutnya menghitung harga 18 cela- ∆T=T −T =25−(−9)=340C 1 0 na sebagai berikut: Jadi, dari perhitungan diperoleh perbeH=18×28.000=504.000 daan suhu kulkas sebelum dan sesudah Jadi, dari perhitungan besar uang yang dihidupkan adalah 340C. harus dibayarkan oleh Riski adalah seJawaban: D besar Rp504.000,00.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "OCR 2 kolom acak: naskah pertanyaan terpotong ('Suhu di dalam kulkas sebelum dihidup-') dan lanjutannya bocor masuk ke dalam opsi A–E yang juga berisi teks soal untung-rugi lain.",
+    "kata_kunci": [
+      {
+        "frasa": "Suhu di dalam kulkas",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Berisi opsi soal untung-rugi lain dan potongan kalimat soal kulkas."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Berisi opsi soal untung-rugi lain dan potongan kalimat soal kulkas."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Berisi opsi soal untung-rugi lain dan potongan kalimat soal kulkas."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D, namun isi opsi D adalah 'Rugi sebesar Rp45.000,00 sesudah dihidupkan adalah ….' sementara jawaban asli soal suhu adalah 34°C."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Berisi opsi soal untung-rugi lain dan potongan soal berikutnya."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Rekonstruksi penuh soal suhu kulkas (25°C ke -9°C -> selisih 34°C) dan ganti seluruh opsi A–E.",
+      "trik_cepat": "Naskah OCR rusak parah (kolom tertukar), wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1701",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seorang pedagang buah membeli 1 kg",
+    "gambar_url": null,
+    "opsi_a": "Rp624.000,00",
+    "opsi_b": "Rp530.000,00",
+    "opsi_c": "Rp504.000,00",
+    "opsi_d": "Rp486.000,00",
+    "opsi_e": "Rp478.000,00",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "dapat disimpulkan Besar persentase keuntungan: %U = Jawab: gang untung sebesar Rp41.000,00. Jawaban: C Maka harga jual apel tersebut dapat di-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Naskah pertanyaan terpotong total hanya menyisakan 'Seorang pedagang buah membeli 1 kg', sedangkan opsi dan pembahasan berasal dari soal lain (harga 18 celana = Rp504.000).",
+    "kata_kunci": [
+      {
+        "frasa": "Seorang pedagang buah membeli 1 kg",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi nominal berasal dari soal lain (pembelian 18 celana)."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi nominal berasal dari soal lain."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('Rp504.000,00'), namun naskah soal terpotong dan tidak sesuai dengan opsi."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi nominal berasal dari soal lain."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi nominal berasal dari soal lain."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lengkapi naskah soal yang hilang atau sinkronkan dengan soal 18 celana.",
+      "trik_cepat": "Pertanyaan terpotong total, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1702",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Pak Roni menjual 50 buah mobil-mobi- Rp1.600.000,00. Persentase suku bunga lan dengan harga tiap mobil-mobilan adalah Rp3000,00. Jika setelah menjual semua Pak Roni mengalami kerugian sebesar Rp25.000,00, seluruh mobil-mobilan itu adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Rp100.000,00 12. Ahmad",
+    "opsi_b": "Rp125.000,00 ngan",
+    "opsi_c": "Rp150.000,00 kemudian Ahmad menjual sepeda ter-",
+    "opsi_d": "Rp175.000,00 sebut dan mengalami kerugian 20%.",
+    "opsi_e": "Rp200.000,00",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "1 Diketahui: Jadi, dari perhitungan diperoleh perbeJumlah mobil-mobilan yang dibeli: n = 50 dihidupkan adalah 350C. Harga jual per buah = Rp3000,00 Jawaban: A Besar kerugian = Rp25.000,00 Ditanya:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Naskah soal dan opsi tercampur teks OCR dari soal lain (Ahmad/bunga bank) serta kalimat tanya terpotong ('mengalami kerugian sebesar Rp25.000,00, seluruh mobil-mobilan itu adalah ….'); kunci CSV 'A' tidak sesuai perhitungan (seharusnya D: 150.000 + 25.000 = Rp175.000).",
+    "kata_kunci": [
+      {
+        "frasa": "50 buah mobil-mobi-",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Rp3000,00",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "kerugian sebesar Rp25.000,00",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('Rp100.000,00 12. Ahmad'), padahal harga beli = harga jual + rugi = 150.000 + 25.000 = Rp175.000 (opsi D) dan ada teks bocoran."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mengandung teks bocoran soal lain ('ngan')."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nilai harga jual (150.000), bukan harga beli, plus teks bocoran soal lain."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Harga beli yang benar secara matematis: (50 × 3.000) + 25.000 = Rp175.000,00."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan harga beli."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Harga beli = (50 × 3.000) + 25.000 = Rp175.000 (opsi D). Perbaiki naskah OCR dan kunci CSV.",
+      "trik_cepat": "150.000 + 25.000 = 175.000 (naskah rusak & kunci salah, perlu review).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1703",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Suhu dupkan 270C. Setelah dihidupkan suhu dalam kulkas menjadi -80C. Selisih suhu antara sebelum dan sesudah kulkas dihidupkan adalah ….",
+    "gambar_url": null,
+    "opsi_a": "350C",
+    "opsi_b": "300C 13. Dengan",
+    "opsi_c": "– 190C ditempuh",
+    "opsi_d": "190C sedangkan dengan jalan kaki jarak 100",
+    "opsi_e": "– 350C meter dapat ditempuh dalam waktu 2",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diketahui: Suhu rendah: T = -80 C U=2.100.000−1.800.000 Suhu tinggi: T = 270 C U=300.000 Perbedaan suhu kulkas sebelum dan Jadi, dari perhitungan diperoleh besar sesudah dihidupkan = ...? keuntungan yang diperoleh Jawab: mad adalah sebesar Rp300.000,00. Besarnya perbedaan suhu kulkas dapat",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kesalahan OCR simbol derajat ('270C' dan '-80C' seharusnya '27°C' dan '-8°C'), bocoran teks soal lain pada opsi B–E, serta kunci CSV 'C' ('– 190C') salah (selisih suhu = 27 - (-8) = 35°C pada opsi A).",
+    "kata_kunci": [
+      {
+        "frasa": "270C",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "-80C",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jawaban matematis yang benar: 27 - (-8) = 35°C (tertulis '350C' karena OCR)."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks bocoran soal no. 13."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('– 190C ditempuh'), padahal selisih 27 dan -8 adalah 35°C (bukan -19°C) dan opsi tercampur soal lain."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Salah hitung (27 - 8 = 19) dan tercampur teks bocoran."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Selisih suhu bernilai positif dan tercampur teks bocoran."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Selisih suhu = 27 - (-8) = 35°C (opsi A). Perbaiki simbol °C, hapus bocoran teks, dan koreksi kunci ke A.",
+      "trik_cepat": "27 - (-8) = 35°C (OCR rusak & kunci CSV salah, perlu review).",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1704",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Ibu akan membuat minuman terdiri dari sirup 2 liter, air mineral 3 22 liter, dan cairan pewarna",
+    "gambar_url": null,
+    "opsi_a": "108 Fajri dan Fikri 96 butir, jumlah kelereng B. 105 ketiganya adalah …",
+    "opsi_b": "40 : 1 4 Minuman tersebut dimasukkan ke dalam botol kemasan botol yang diperlukan adalah ….(SOAL 14. Perbandingan kelereng Fajri, Fadil, dan HOTS) Fikri adalah 3 : 7 : 9. Jika jumlah kelereng",
+    "opsi_c": "104 A. 210 butir",
+    "opsi_d": "102 B. 190 butir",
+    "opsi_e": "100 C. 152 butir",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Harga pembelian seluruh mobil-mobilan: HB = …? Jawab: Pertama menghitung besar harga jual seluruh mobil-mobilan sebagai berikut: HJ=n×3000 4 4 liter HJ=50×3000=150.000 Ditanya: pak Ahdihitung sebagai berikut: ∆T=T −T =27−(−8)=350C 0 daan suhu kulkas sebelum dan sesudah Diketahui: Jumlah minuman total = 1 3 1 5 91 1 M=2 +22 + = + + 2 4 4 2 4 4 10+91+1 102 M= = Kapasitas botol minuman = liter Ditanya: Banyak botol minuman yang dibutuh- %B=10% kan = ...? Jadi, dari perhitungan diperoleh Jawab: sar persen bunga yang diberikan bank Untuk menghitung banyak botol miadalah sebesar 10%. numan yang dibutuhkan Jawaban: B tung sebagai berikut: bedapat dihi-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "OCR 2 kolom acak: pertanyaan terpotong dan angka pecahan hilang ('3 22 liter' untuk 22¾ liter), sementara opsi A–E tercampur soal kelereng Fajri-Fadil-Fikri.",
+    "kata_kunci": [
+      {
+        "frasa": "Ibu akan membuat minuman",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks soal perbandingan kelereng."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV B ('40 : 1 4 Minuman tersebut...'), yang merupakan teks rusak dari jawaban 102 botol atau soal lain."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks soal kelereng ('A. 210 butir')."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks soal kelereng ('B. 190 butir')."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks soal kelereng ('C. 152 butir')."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Rekonstruksi naskah soal minuman dan bersihkan seluruh opsi dari bocoran soal no. 14.",
+      "trik_cepat": "Naskah OCR rusak parah tercampur soal lain, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1706",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Dalam kegiatan bakti sosial, Pak Riski 18. Seorang pedagang membeli 40 kg terigu seharga Rp340.000,00. Terigu ter- menerima 112 108 88 80 72 sumbangan gula dari tiga warga sebanyak 24 kg, 28 kg dan",
+    "gambar_url": null,
+    "opsi_a": "Rp380.000,00 3 kg. Gula tersebut",
+    "opsi_b": "Rp360.000,00 dibagikan 4 kepada sejumlah warga yang masing-",
+    "opsi_c": "Rp240.000,00 masing warga memperoleh kg. 2",
+    "opsi_d": "Rp180.000,00",
+    "opsi_e": "Rp160.000,00 Banyaknya warga yang mendapatkan gula tersebut adalah … A. 100 orang tunggal 9% setahun. Tabungan kakak B. 80 orang C. 60 orang Lama kakak menabung adalah …. D. 50 orang A. 24 bulan E. 40 orang B. 22 bulan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "s n 1 = 1 Diketahui: s n 2 2 Jumlah sumbangan terigu 1 3 = 24+28 +47 4 4 113 191 84×8 =24+ + =24+ =100kg 4 4 4 total = 56 8 84 n 2 304 n = 56 Bagian tiap warga = 2 kg n =12 Ditanya: Jadi, dari perhitungan diperoleh jumlah Banyak warga yang bensin yang dihabiskan untuk menembangan = ...? puh jarak 84 km adalah 12 liter. Jawab: Jawaban: B Untuk menghitung banyak warga yang menerima sumbangan dapat dihitung",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "OCR 2 kolom acak: pertanyaan menggabungkan soal bakti sosial gula dan soal no. 18 terigu, sementara opsi A–E berisi nominal rupiah tercampur potongan soal gula dan bunga tunggal.",
+    "kata_kunci": [
+      {
+        "frasa": "kegiatan bakti sosial",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan kalimat soal pembagian gula."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV B ('Rp360.000,00 dibagikan 4'), namun naskah soal dan opsi tercampur 3 soal berbeda."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan kalimat soal pembagian gula."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nominal tidak cocok dengan soal yang utuh."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur opsi dan teks soal bunga tunggal 9%."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal terigu, soal gula (100 kg / 2,5 kg = 40 warga), dan soal bunga tunggal.",
+      "trik_cepat": "Naskah OCR tercampur 3 soal, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1707",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sebuah sepeda motor menghabiskan 8 liter bensin untuk menempuh jarak 56 km. Apabila sepeda motor tersebut menempuh jarak 84 km, maka jumlah 27. Ada 40 peserta yang mengikuti lomba. bensin yang dihabiskan adalah sebaLomba baca puisi diikuti oleh 23 orang, nyak …. lomba baca puisi dan menulis cerpen",
+    "gambar_url": null,
+    "opsi_a": "14 liter diikuti 12 orang. Banyak peserta yang",
+    "opsi_b": "12 liter",
+    "opsi_c": "10,5 liter adalah ….",
+    "opsi_d": "7 liter A. 16 orang",
+    "opsi_e": "5,5 liter B. 35 orang C. 29 orang",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diketahui: Jarak tempuh pertama: s Bahan bakar yang dibutuhkan: n liter Jarak tempuh kedua: s 9 8 2 Ditanya: Jumlah bahan bakar yang dibutuhkan: menerima sumBesar saldo tabungan: S = Rp2.120.000,00 diperoleh baJawab: Besar tabungan awal dapat dihitung S=M+B = 56 km 1 n %B = 8 S=M+ × ×M 1 12 100 = 84 km 2.120.000=M+ × ×M 12 100 n = ….? 2 Jawab: Untuk menyatakan hubungan ra jarak tempuh dengan bahan bakar 2.120.000 yang dikonsumsi adalah perbandingan 1,06 senilai, sehingga jumlah bahan bakar yang dibutuhkan dapat ditentukan sebagai berikut: 2.120.000=M+ ×M 100 anta- 2.120.000=1,06M M= M = 2.000.000 Jadi, dari perhitungan diperoleh besar tabungan awal bu Tanti adalah sebesar Rp2.000.000,00. yang diterima Ali: Jawaban: B B = S – M B = 920.000.000 – 800.000",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan senilai bensin dan jarak (8/56 = x/84 -> x = 12 liter), namun pertanyaan dan opsi C–E tercampur teks soal no. 27 (lomba puisi & cerpen).",
+    "kata_kunci": [
+      {
+        "frasa": "8 liter bensin untuk menempuh jarak 56 km",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "menempuh jarak 84 km",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 2 liter dari perhitungan (8/56) × 84 = 12 liter."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Perbandingan senilai: (84 / 56) × 8 = 1,5 × 8 = 12 liter."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks bocoran soal no. 27 ('adalah ….')."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur opsi soal no. 27 ('A. 16 orang')."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur opsi soal no. 27 ('B. 35 orang C. 29 orang')."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "84/56 × 8 = 12 liter. Hapus teks bocoran soal no. 27 dari pertanyaan, opsi, dan pembahasan.",
+      "trik_cepat": "56 km = 8 L (7 km/L) -> 84 km / 7 = 12 L (bersihkan bocoran soal).",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1708",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Ibu Aminah membeli 100 kg ikan debesar uang yang ditabung ngan harga Rp18.000 per kg dengan pada awalnya adalah …. biaya transportasi Rp45.000,00. Selan-",
+    "gambar_url": null,
+    "opsi_a": "Rp2.120.000,00 jutnya, ikan-ikan itu Ibu Aminah jual",
+    "opsi_b": "Rp2.000.000,00 dengan harga Rp19.500,00 per kg. Se-",
+    "opsi_c": "Rp1.992.800,00 mentara sisa ikan yang tidak laku dijual",
+    "opsi_d": "Rp1.950.400,00 sebanyak 2 kg. Dalam keadaan ini, hasil",
+    "opsi_e": "Rp1.875.000,00 yang diperoleh ibu Aminah adalah … (SOAL HOTS)",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pertama menghitung besar modal toDiketahui: tal yang dikeluarkan pak Joko sebagai Harga beli: B = Rp18.000 x 100 = berikut: Rp1.800.000,00 M = HB + BP Biaya transportasi: T = Rp45.000,00 M = 5.500.000 + 500.000 Harga jual per kg: J = Rp19.500,00 M = 6.000.000 Sisa ikan yang tidak laku dijual = 2 kg Selanjutnya menghitung besar keunDitanya: tungan yang diperoleh pak Joko: Besar keuntungan atau kerugian yang U = HJ – M diderita Ibu Aminah = …? U = 7.000.000 – 6.000.000 Jawab: U = 1.000.000 Pertama, menghitung modal usaha sePersen keuntungan dapat ditentukan bagai berikut: sebagai berikut: M = B + T U M = 1.800.000 + 45.000 %U= ×100% M = 1.845.000 M Selanjutnya menentukan harga jual to- 1.000.000 %U= ×100% tal sebagai berikut: 6.000.000 HJ = J x (100 – 2) %U=16,67% HJ = 19.500 x 98 HJ = 1.911.000 Jadi, dari perhitungan diperoleh persentase keuntungan pak Joko adalah sebesar 16,67%. atau kerugian yang dialami oleh pak Dani, maka langkah pertama menghiJawaban: A tung besar harga penjualan total sebagai berikut:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "OCR 2 kolom acak: naskah soal Ibu Aminah (modal Rp1.845.000, jual 98×19.500 = Rp1.911.000 -> untung Rp66.000) bocor ke opsi A–E, sedangkan teks di opsi A–E adalah nominal soal tabungan Bu Tanti (Rp2.000.000).",
+    "kata_kunci": [
+      {
+        "frasa": "Ibu Aminah membeli 100 kg ikan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('Rp2.120.000,00'), yang tidak sesuai dengan soal Ibu Aminah (untung Rp66.000) maupun jawaban pembahasan Pak Joko (16,67%)."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi milik soal tabungan Bu Tanti dan tercampur teks soal ikan."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi milik soal tabungan Bu Tanti dan tercampur teks soal ikan."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi milik soal tabungan Bu Tanti."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi milik soal tabungan Bu Tanti dan tercampur teks soal ikan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal Ibu Aminah dari opsi soal tabungan Bu Tanti dan perbaiki seluruh opsi serta kunci.",
+      "trik_cepat": "Soal dan opsi berasal dari dua soal berbeda, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1710",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Pak Dani membeli 40 kg sawo dengan harga Rp360.000,00. Kemudian 30 kg sawo dijual dengan harga Rp10.000,00 tiap kg, dan sisanya dijual dengan harga Rp9.500,00 tiap kg. Besar keuntungan 35. Seorang yang diperoleh pak Dani adalah …. beli 200",
+    "gambar_url": null,
+    "opsi_a": "Rp60.000,00 Rp4.200,00 tiap kg. Apabila semua gan-",
+    "opsi_b": "Rp50.000,00 dum terjual semua, pedagang tersebut",
+    "opsi_c": "Rp45.000,00 mengalami kerugian 10%. Maka total",
+    "opsi_d": "Rp35.000,00 harga penjualan gandum tersebut ada-",
+    "opsi_e": "Rp25.000,00 lah ….(SOAL HOTS)",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Selanjutnya Diketahui: tiap buku sebagai berikut: Harga beli: HB = Rp36.000,00 U = 72.000 : (6x12) Harga jual: J = Rp10.000,00 untuk 30 kg U = 72.000 : 72 dan 9.500,00 untuk 10 kg sisanya U = 1000 Ditanya: Setelah Besar keuntungan: U= …? buku diperoleh selanjutnya menentuJawab: Untuk menentukan besar keuntungan yang diabesar keuntungyang didapat pak Dani",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Aritmetika sosial untung Pak Dani: beli Rp360.000, jual (30×10.000 + 10×9.500 = Rp395.000) -> untung Rp35.000, namun pertanyaan dan opsi A–E tercampur teks bocoran soal no. 35 (gandum).",
+    "kata_kunci": [
+      {
+        "frasa": "40 kg sawo dengan harga Rp360.000,00",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "30 kg sawo dijual dengan harga Rp10.000,00",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "sisanya dijual dengan harga Rp9.500,00",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nominal salah dan tercampur teks soal gandum."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nominal salah dan tercampur teks soal gandum."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nominal salah dan tercampur teks soal gandum."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untung = (300.000 + 95.000) - 360.000 = Rp35.000,00 (opsi D tercampur teks bocoran 'tersebut')."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nominal salah dan tercampur teks soal gandum."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "HJ = 300.000 + 95.000 = 395.000 -> Untung = 395.000 - 360.000 = Rp35.000. Bersihkan bocoran soal no. 35.",
+      "trik_cepat": "395.000 - 360.000 = 35.000 (bersihkan bocoran teks soal gandum).",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1711",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Yahya mempunya penghasilan sebesar lukan adalah .... Rp2.500.000,00. Apabila",
+    "gambar_url": null,
+    "opsi_a": "180 kantong menyedekahkan kepada",
+    "opsi_b": "160 kantong ia ingin yatim piatu",
+    "opsi_c": "120 kantong 46. Sebuah taman berbentuk persegi pan-",
+    "opsi_d": "80 kantong jang berukuran panjang 32 m dan lebar",
+    "opsi_e": "10 kantong 24 m. Di sekeliling taman akan dipasang lampu dengan jarak antarlampu",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "HB = 250.000 Diketahui: Jadi, dari perhitungan diperoleh harga Besar penghasilan = Rp2.500.000,00 beli sepeda Besar sedekah = 5% adalah Rp250.000,00. Ditanya: Besar gaji yang diterima Yahya = ….? Jawab: Pertama menghitung besar gaji yang disedekahkan oleh Yahya sebagai berikut: Selanjutnya menghitung besar gaji yang masih diterima Yahya sebagai berikut: Gaji = 2.500.000 – 125.000 Gaji = 2.375.000 Jadi, dari perhitungan diperoleh besar dapat dihitung bunga harga beli dapat 20 U= ×300.000 120 motor tersebut tersebut",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "OCR 2 kolom acak: naskah soal Yahya terpotong di pertanyaan dan tercampur ke opsi A–E bersama soal no. 46 (lampu taman), sementara opsi berlabel 'kantong' milik soal lain.",
+    "kata_kunci": [
+      {
+        "frasa": "Yahya mempunya penghasilan sebesar",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi satuan 'kantong' milik soal lain dan tercampur teks soal Yahya."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi satuan 'kantong' milik soal lain dan tercampur teks soal Yahya."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('120 kantong 46. Sebuah taman...'), padahal pertanyaan membahas penghasilan Yahya Rp2.500.000."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi satuan 'kantong' milik soal lain dan tercampur teks soal taman."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi satuan 'kantong' milik soal lain dan tercampur teks soal taman."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Rekonstruksi soal gaji Yahya (2.500.000 - 5% = 2.375.000) dan pisahkan dari soal kantong serta lampu taman.",
+      "trik_cepat": "Naskah OCR tercampur 3 soal berbeda, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1712",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seorang pedagang membeli buku dengan harga Rp64.800,00. sebanyak .... Dua lusin buku terjual dengan harga",
+    "gambar_url": null,
+    "opsi_a": "120 lampu Rp2.500,00 per buah dan 1 lusin buku",
+    "opsi_b": "112 lampu dengan harga Rp1.750,00",
+    "opsi_c": "52 lampu Persentase keuntungan yang diperoleh",
+    "opsi_d": "28 lampu pedagang itu adalah ...",
+    "opsi_e": "14 lampu A. 32,5% B. 30% 47. Seorang C. 25% sin buku D. 22,5% Dua lusin buku terjual dengan harga E. 20% Rp2.500,00 per buah dan 1 lusin buku dengan harga Rp1.750,00 per buah. Be-",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "akhir dapat dihitung dengan perbanDiketahui: dingan perbalik nilai berikut: Harga beli buku = Rp64.800.00 24 hari (cid:28) 15 orang Harga jual buku = Rp2.500,00/pcs un- 20 hari (cid:28) x orang tuk 2 lusin buku dan Rp1.750,00/pcs untuk 1 lusin lainnya. 24 x = Ditanya: 20 15 Besar persentase 20x=24×15 …? 360 Jawab: x= =18 orang Untuk menentukan besar keuntungan, kan sebanyak 180 kantong. = ...? Jawaban: A jumlah pekerja keuntungan: %U = maka langkah pertemuan menghitung Banyak pekerja tambahan yang dibu- besar harga jual total sebagai berikut: tuhkan: HJ = 2x12x2.500 + 1x12+1.750 HJ = 60.000 + 21.000 ∆n = 18 – 15 = 3 orang Jadi, dari perhitungan nyak pekerja tambahan yang diperlu- Selanjutnya kan adalah 3 orang. U = 81.000 – 64.800 Jawaban: D U = 16.200 Selanjutnya",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "OCR 2 kolom acak: naskah soal pedagang buku terpotong dan bocor ke opsi A–E bersama soal no. 47, sedangkan opsi '120 lampu..14 lampu' berasal dari soal lampu taman.",
+    "kata_kunci": [
+      {
+        "frasa": "membeli buku dengan harga Rp64.800,00",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('120 lampu Rp2.500,00 per buah...'), padahal opsi lampu adalah milik soal taman dan pertanyaan buku seharusnya menanyakan persen untung (25%)."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi lampu milik soal taman dan tercampur teks soal buku."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi lampu milik soal taman dan tercampur teks soal buku."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi lampu milik soal taman dan tercampur teks soal buku."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi lampu milik soal taman dan tercampur teks soal buku."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal buku (HJ=81.000, HB=64.800 -> untung 25%) dari opsi soal lampu taman.",
+      "trik_cepat": "Naskah soal dan opsi tertukar antar-soal, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1713",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Dalam kompetisi matematika, setiap jasar keuntungan yang diperoleh pedawaban benar diberi nilai 4, salah -2 dan gang itu adalah ...(SOAL HOTS) tidak dijawab -1. Dari 40 soal yang dibe-",
+    "gambar_url": null,
+    "opsi_a": "Rp16.200,00 rikan, Laskar berhasil menjawab benar",
+    "opsi_b": "Rp15.800,00 30 dan salah 6. Skor yang diperoleh Las-",
+    "opsi_c": "Rp15.600,00 kar adalah ....(SOAL HOTS)",
+    "opsi_d": "Rp15.400,00 A. 114",
+    "opsi_e": "Rp15.000,00 B. 110 C. 108 48. Seorang pedagang membeli 2 karung D. 106 beras seharga Rp300.000,00. Tiap kaE. 104 rung tertulis bruto 40 kg dan tara 1,25%.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "4 Diketahui: diperoleh ba- HJ = 81.000 menghitung besar keuntungan sebagai berikut: menghitung persentase %U= ×100% 1 HB kg 4 16.200 %U= ×100% 64.800 kantung plastik Nilai jawaban benar = 4 456.000= Nilai jawaban salah = - 2 M Nilai soal yang tidak dijawab = - 1 Jumlah soal di jawab = 36 M= ×456.000 Tidak dijawab = 40 – 36 = 4 Jumlah soal dijawab benar = 30 Jumlah soal dijawab salah = 6 Jadi, dari perhitungan diperoleh besar Ditanya: tabungan awal pak Ahmad adalah seSkor yang diperoleh Laskar = ….? besar Rp400.000,00. Jawab: Jawaban: E Skor yang diperoleh Laskar dapat ditentukan sebagai berikut:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "OCR 2 kolom acak: pertanyaan tentang skor kompetisi matematika (30×4 - 6×2 - 4×1 = 104) bocor ke opsi A–E bersama soal no. 48 (beras), sementara opsi rupiah berasal dari soal lain.",
+    "kata_kunci": [
+      {
+        "frasa": "Dalam kompetisi matematika",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi rupiah milik soal lain dan tercampur teks soal skor Laskar."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi rupiah milik soal lain dan tercampur teks soal skor Laskar."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi rupiah milik soal lain dan tercampur teks soal skor Laskar."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi rupiah milik soal lain dan tercampur teks soal beras no. 48."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV E ('Rp15.000,00 B. 110 C. 108 48. Seorang pedagang...'), padahal opsi skor Laskar (104) bocor di bagian akhir opsi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Rekonstruksi soal skor Laskar (30×4 - 6×2 - 4×1 = 104) dan pisahkan dari opsi rupiah serta soal no. 48.",
+      "trik_cepat": "Naskah OCR rusak tertukar opsi antar-soal, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1714",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Fakta dalam teks tersebut adalah … hanya di peringkat 17 dengan 4 medali emas.",
+    "gambar_url": null,
+    "opsi_a": "Sesmenpora Gatot S Dewa Broto “Tapi alhamdulillah, berkat ma syarakat Indonesia kita bisa mendapatkan peringkat ke 4 dengan 31 tuan rumah Olimpiade 2032. medali emas. Padahal pemerintah menarg etkan 16 emas. Dalam hal ini yang ingin saya sampaikan kepada adik-adik bahwa, kalau punya target harus diukur Selanjutnya, Gatot menegaskan itu sembarangan untuk memasukan cacabang olahraga berbasis Olimpiade itu yang boleh dimasukkan. “Jadi rumusnya adalah cabang olahraga Event tema berbasis Olimpiade ada 32. Total cabang Event perwilayah seperti Asia Selatan dan JSC tuan rumah tapi tetap kita harus kerja mendapatkan Rp 1,5 miliar tanpa dipotong pajak. Baru era sekarang ini, bonus diberikan sebelum penutupan dan Asian Games. Bonus itu langsung mencapai luar biasa setelah masuk ke rekening atletnya masing-masing. Ini dilakukan agar orang tua punya keinginan anaknya jadi atlet,” (Diambil dari: https://www.merdeka.com/) Indonesia doa berharap komplek Jakabaring Sport City (JSC) dapat menjadi",
+    "opsi_b": "Sejak tahun ini, semua atlet olim piade akan mendapatkan bonus atas prestasinya sebelum penutupan Asian Games dilakukan.",
+    "opsi_c": "Setelah gagal mendapatkan peringkat lima besar olimpiade Asian Games selama bertahuntahun, akhirnya pada tahun 2018 lalu Indonesia berhasil menduduki peringkat ke-4 dengan perolehan medali emas 31 buah.",
+    "opsi_d": "Meskipun event Asia Games memiliki 40 cabang olahraga pilihan, hanya 32 cabang olahraga yang diperbolehkan untuk dipertandingkan dalam olimpiade tahun 2018. dalam",
+    "opsi_e": "Indonesia memperoleh medali emas terbanyak saat tampil dalam olimpiade Asian Games pada tahun 1992 dan 2018. olahraga selanjutnya.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "tema, keduanya sama-sama dapat dijaDalam suatu teks berita terdapat fak- dikan sebagai judul karangan. Sedangta dan opini yang diungkapkan. Fakta kan, perbedaannya adalah topik masih merupakan hal yang berupa kenya- mengandung hal yang lebih umum, setaan atau sesuatu yang benar-benar dangkan tema lebih spesifik dan lebih ada, terjadi, dan ada buktinya. Opini terarah dalam membahas suatu permerupakan pendapat, pikiran, atau masalahan. Jadi, topik yang mencakup pendirian seseorang tentang sesuatu. keseluruhan ide wacana di atas adalah Dalam wacana tersebut, kalimat fakta Olimpiade Asian Games 2018. ditunjukkan oleh kalimat: Setelah gagal mendapatkan peringkat lima besar Tanggapan logis adalah kritik, komenolimpiade Asian Games selama bertatar, dan sebagainya yang sesuai logika hun-tahun, akhirnya pada tahun 2018 atau masuk akal. lalu Indonesia berhasil menduduki peCara memberikan tanggapan logis terringkat ke-4 dengan perolehan medali hadap isi teks, antara lain: emas 31 buah. Mencermati isi teks",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal pemahaman bacaan (fakta dalam teks) tanpa menyertakan wacana utuh di pokok soal; teks berita Asian Games 2018 justru bocor masuk ke opsi A, D, dan E.",
+    "kata_kunci": [
+      {
+        "frasa": "Fakta dalam teks tersebut adalah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan besar teks wacana berita yang seharusnya di pokok soal."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pernyataan tidak akurat ('semua atlet olimpiade')."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kalimat fakta yang utuh dan sesuai dengan pembahasan dasar (Indonesia peringkat ke-4 dengan 31 medali emas pada Asian Games 2018), namun teks wacana harus dipulihkan."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mengandung sisa kata bocoran 'dalam' di akhir kalimat."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mengandung sisa teks bocoran 'olahraga selanjutnya.'."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pindahkan teks wacana Asian Games 2018 dari opsi A ke pokok soal dan bersihkan sisa teks pada opsi D–E.",
+      "trik_cepat": "Teks wacana hilang dari pertanyaan dan bocor di opsi, perlu review.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1715",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Teks di atas menyoroti tentang … kualitas atlet Indonesia bukanlah",
+    "gambar_url": null,
+    "opsi_a": "bonus prestasi atlet hal yang tidak mungkin dilakukan. Asian Games",
+    "opsi_b": "harapan Sesmenpora Wacana berikut ini untuk menjawab Dewa Broto terhadap JSC",
+    "opsi_c": "harapan Sesmenpora Gatot S Dewa Merdeka.com Broto terhadap atlet Indonesia antara Amerika Serikat (AS) dan China",
+    "opsi_d": "hasil perolehan emas dinilai memberikan dampak positif bagi Asian Games tahun 2018 Indonesia.",
+    "opsi_e": "Olimpiade Asian Games 2018 itu, mengekspor barang ke kedua negara itu. (2) Pasar ekspor kayu dari Indonesia",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "mikian, tanggapan logis yang sesuai Topik adalah keseluruhan ide yang adalah Semakin baik kinerja pemerinmelatarbelakangi karangan dan masih tah dalam memberikan fasilitas dan bersifat umum. Topik suatu teks umum- bonus bagi para atlet akan menarik nya terdiri dari satu satu dua kata yang minat lebih banyak anak bangsa untuk singkat, dan memiliki persamaan serta berjuang lebih keras di even olahraga perbedaan dengan tema karangan. Per- selanjutnya. samaannya adalah baik topik maupun",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal pemahaman bacaan menanyakan topik teks, namun teks wacana Asian Games tidak ada dan opsi A–E tercampur teks wacana ekspor kayu AS-China.",
+    "kata_kunci": [
+      {
+        "frasa": "Teks di atas menyoroti tentang",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks bocoran penutup soal sebelumnya."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur judul wacana soal berikutnya."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks wacana perang dagang AS-China."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks wacana perang dagang AS-China."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV E ('Olimpiade Asian Games 2018...'), namun tercampur kalimat (1)-(2) wacana ekspor kayu."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Sertakan wacana Asian Games 2018 yang dirujuk dan bersihkan seluruh opsi A–E dari bocoran wacana ekspor kayu.",
+      "trik_cepat": "Wacana rujukan hilang dan opsi tercampur teks lain, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1716",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Kalimat sumbang pada teks di atas dalaman Samaa TV, Jumat (8/3). pat ditemukan pada kalimat nomor … “Situasinya sangat mudah tersulut",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "2",
+    "opsi_c": "3",
+    "opsi_d": "4",
+    "opsi_e": "5 alami tiga kali perang selama 70 tahun.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "has. Komentar yang baik adalah yang sesuai dengan isi permasalahan, jelas, Kalimat sumbang adalah kalimat yang tidak bersifat menjatuhkan satu pihak, tidak sesuai dengan topik pembicaraan memiliki atau gagasan utama dalam suatu parakekurangan pokok pembicaraan Jika dibaca secara runtut, kalimat ini tidemikian, kalimat sumbang tersebut dapat ditemukan nomor 1, yaitu: Akibat dagang itu, Indonesia punya Ameperang dagang wabannya tidak ditemukan dalam teks tersebut. Sebagaimana telah dijelaskan dalam referensi. Hubungan sebab-aki-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal kalimat sumbang tanpa teks wacana bernomor (wacana ekspor kayu hilang), sedangkan pertanyaan dan opsi E tercampur teks berita konflik India-Pakistan.",
+    "kata_kunci": [
+      {
+        "frasa": "Kalimat sumbang pada teks di atas",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('1') sesuai pembahasan, namun teks wacana bernomor 1–5 yang dirujuk tidak ada di soal."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak dapat diverifikasi tanpa teks wacana yang utuh."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak dapat diverifikasi tanpa teks wacana yang utuh."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak dapat diverifikasi tanpa teks wacana yang utuh."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks berita konflik India-Pakistan ('alami tiga kali perang selama 70 tahun.')."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lampirkan wacana ekspor kayu bernomor kalimat 1–5 dan bersihkan teks berita India-Pakistan.",
+      "trik_cepat": "Wacana rujukan tidak ada di soal, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1717",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Manakah pertanyaan berikut yang ja- jarang sekali menggelar dialog.” wabannya tidak dapat ditemukan dalam bacaan?",
+    "gambar_url": null,
+    "opsi_a": "Mengapa perang dagang yang terjadi antara Amerika dan China ma- antara lah menguntungkan Indonesia? Kashmir. Pemerintahan Amerika Serikat",
+    "opsi_b": "Apa saja keuntungan dari pening- saat katan ekspor kayu bagi Indonesia? memastikan bentrokan pada 1999, 2002,",
+    "opsi_c": "Siapa saingan utama ekspor kayu dan 2008 tidak terjadi di luar kendali. Indonesia?",
+    "opsi_d": "Mengapa ekspor kayu di Indonesia difokuskan pada interior dan pembisnis. Pada 14 Februari lebih dari 40 buatan decking?",
+    "opsi_e": "Mengapa Tio I Huat yakin bahwa pasar ekspor kayu Indonesia masih yang terkuat di Asia Tenggara? itu kemudian dilaporkan diklaim oleh Wacana berikut ini untuk menjawab soal nomor 9-12! Pakistan berada dalam situasi nyaris peMerdeka.com - Koran berpengaruh di Amerika Serikat, the New York Times kian meningkat setelah jet tempur India (The Times) dalam kolom tajuk rencamelanggar wilayah udara Pakistan dan nanya kemarin memperingatkan, kan Korea Utara yang menjadi ancaman nuklir paling nyata saat ini, tapi konflik India-Pakistan. Ketegangan antara Inprod u sen kayu mengatakan India dan Pakistan akan konsekuensi tak terduga meningkatnya di Amerika dan “Kedua negara sudah saling mePakistan dan terlibat dalam pertempuran udara. Bentrokan selanjutnya bisa rencana The Times, seperti dilansir mengingat kedua negara sudah mengMiliter kedua negara senantiasa bersiaga di perbatasan dan kedua pemerintah Menurut The Times, solusi dari konflik yang berdampak kepada banyak umat beragama dan nasionalis ini harus diselesaikan dengan dialog India, Pakistan, dan rakyat Presiden Bill Clinton, Bush, dan Obama sudah berupaya keras untuk Pada pemerintahan Trump saat ini, AS mengambil sikap tegas kepada Pakistan dan India karena punya kepentingan tentara India tewas dalam serangan bom bunuh diri di Pulwama, Kashmir yang masuk wilayah India. Serangan kelompok militan Jaish-e-Muhammad (JeM). Peristiwa itu membuat India dan rang total. Ketegangan kedua negara bumelancarkan serangan udara ke wilayah Pakistan pada 26 Februari. Sebagai ba las an, Pakistan menembak jatuh jet tem pur India di Kashmir keesokan hariE. Berdasarkan nya dan menangkap seorang pilot India lapangan, sepertinya perdamaian bernama Abhinandan Varthaman. kemudian dipulangkan ke India sebagai bentuk isyarat perdamaian dari Pakis- yang mustahil terjadi. tan.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "rika-China. Jadi, tema yang sesuai keseBerdasarkan informasi dalam teks, haluruhan isi wacana di atas adalah: Efek nya pertanyaan pada pilihan B. positif meningkatnya Apa saja keuntungan dari peningkatan Amerika-China bagi Indonesia. ekspor kayu bagi Indonesia? yang ja-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal pemahaman bacaan (wacana ekspor kayu tidak ada di pertanyaan), sedangkan seluruh opsi A–E disusupi teks panjang berita konflik India-Pakistan.",
+    "kata_kunci": [
+      {
+        "frasa": "tidak dapat ditemukan dalam bacaan",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan teks berita India-Pakistan."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV B, namun teks wacana ekspor kayu hilang dan opsi B tercampur kata 'saat' dari berita lain."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan teks berita India-Pakistan."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan teks berita India-Pakistan."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur wacana lengkap berita New York Times tentang India-Pakistan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lampirkan wacana ekspor kayu dan hapus seluruh teks berita India-Pakistan dari opsi A–E.",
+      "trik_cepat": "Wacana hilang dan opsi tercampur berita lain, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1718",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tajuk berita di atas tentang …",
+    "gambar_url": null,
+    "opsi_a": "Jembatan ‘Brug Over Den Brantas te Kediri’ meresmikan jembatan ini sebagai",
+    "opsi_b": "Sejarah jembatan ‘Brug Over Den Brantas te Kediri’",
+    "opsi_c": "Peresmian cagar budaya baru di Kediri, Over Brantas te Kediri’",
+    "opsi_d": "Perbandingan usia jembatan- Lama pasti sudah tidak asing lagi. jembatan di dunia",
+    "opsi_e": "Alasan dijadikannya jembatan ‘Brug Over Den Brantas te Kediri’ sebagai cagar budaya kota Kediri pada 18 Maret 2019. Jembatan Lama Kediri merupakan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "warkan oleh Koran The New York Times Sebagaimana telah dijelaskan pada terkait konflik India-Pakistan. Dengan soal sebelumnya, yang dimaksud dedemikian, tanggapan logis yang sesungan topik adalah ide karangan yang ai adalah Semakin tingginya ancaman bersifat umum, terdiri dari satu satu perang nuklir yang dapat terjadi maka dua kata yang singkat. Jadi, topik yang pertikaian diantara kedua negara harus mencakup keseluruhan ide wacana di diselesaikan segera. atas adalah Jembatan ‘Brug Over Den",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal tajuk berita tanpa menyertakan wacana 'Jembatan Brug Over Den Brantas te Kediri'; potongan wacana jembatan justru bocor ke dalam opsi A, C, D, dan E.",
+    "kata_kunci": [
+      {
+        "frasa": "Tajuk berita di atas tentang",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A sesuai pembahasan topik jembatan, namun opsi A dan C–E tercampur potongan wacana cagar budaya Kediri."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak dapat diverifikasi penuh tanpa wacana utuh."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan kalimat wacana."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan kalimat wacana."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan kalimat wacana."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lampirkan wacana lengkap jembatan Kediri di pokok soal dan bersihkan opsi A, C, D, E.",
+      "trik_cepat": "Wacana hilang dari pokok soal dan bocor di opsi, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1719",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tema teks di atas yang tepat berikut ini pemerintah mengambil langkah daruadalah …",
+    "gambar_url": null,
+    "opsi_a": "Pengenalan printer Pixma G-Series",
+    "opsi_b": "Printer Pixma G1010, G2010, G3010, dan G4010",
+    "opsi_c": "Varian printer terbaru dari Pixma dari asap di ibu kota China tersebut. Media",
+    "opsi_d": "Peluncuran printer Pixma G-Series setempat memberitakan taman kanakke pasaran kanak dan sekolah diminta libur pada",
+    "opsi_e": "Kelebihan printer Pixma G-Series dibandingkan printer Pixma sebe- Bahan internet, sehingga peserta didik tetap lumnya bisa mengakses pelajaran saat kegiatan sekolah berhenti. Pada hari Sabtu lalu",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "yang sesuai keseluruhan isi wacana di sekitar Beijing setiap hari, untuk memas­ atas adalah: Varian printer terbaru dari tikan pabrik­pabrik ini mematuhi seruan Pixma. pemerintah. Selama status bahaya ter­ tinggi ini berlaku, pihak berwenang di",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal tema teks tanpa menyertakan wacana printer Pixma G-Series; teks pertanyaan dan opsi C–E justru tercampur wacana berita kabut asap Beijing.",
+    "kata_kunci": [
+      {
+        "frasa": "Tema teks di atas yang tepat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak dapat diverifikasi penuh tanpa teks wacana printer Pixma."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya menyebutkan seri tipe printer."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C sesuai pembahasan, namun opsi C–E tercampur berita kabut asap Beijing dan wacana printer hilang."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan teks berita kabut asap Beijing."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur potongan teks berita kabut asap Beijing."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lampirkan wacana printer Pixma G-Series dan bersihkan teks kabut asap Beijing dari pertanyaan serta opsi C–E.",
+      "trik_cepat": "Wacana rujukan hilang dan tercampur teks Beijing, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1720",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Titik pandang kedua paragraf pada teks pemerintah di Beijing mengumumkan di atas menyoroti tentang …",
+    "gambar_url": null,
+    "opsi_a": "Paragraf berlaku selama empat hari, terkait kabut spesifikasi asap ini. G-series Efficient G-series, Paragraf kedua cetak berisi tentang keunggulan printer",
+    "opsi_b": "Paragraf pertama berisi tentang profil umum printer Pixma G-Series, Paragraf kedua berisi tentang",
+    "opsi_c": "Paragraf pertama berisi tentang dan 6.000 yang letak tangka tinta pada printer",
+    "opsi_d": "Paragraf pertama berisi tentang Paragraf kedua berisi tentang keuntungan membeli printer",
+    "opsi_e": "Pararaf pertama berisi tentang Paragraf kedua berisi tentang tampilan fisik printer Pixma Teks berikut untuk menjawab soal Kabut asap menyelimuti Beijing pada Senin (21/12) yang membuat rat. Pemerintah di Beijing memerint ahkan lebih dari 2.000 pabrik untuk menghentikan operasi atau mengurangi kegiatan sebagai bagian upaya darurat mengatasi kabut hari Senin (21/12) dan Selasa (22/12). pelajaran akan diunggah ke peringatan bahaya tertinggi, yang pertama berisi tentang printer Pixma Ink Media di China mengatakan kota di provinsi-provinsi lain, termasuk Hebei yang mengelilingi Henan di China tengah, dan Shandong di bagian timur juga menerapkan untuk mengurangi dampak terjadinya peringatan serupa. Seorang bencana kabut asap dalam wacana di di Beijing kepada kantor atas? mengatakan pemerintah ngirim petugas untuk memeriksa pabrik-pabrik di dan sekitar setiap hari, untuk memastikan pabrikmelarang pemakaian setengah dari pabrik ini mematuhi seruan pemerintah. total kendaraan di kota ini, dengan Selama status bahaya tertinggi berlaku, pihak berwenang di melarang pemakaian setengah total kendaraan di kota ini, dengan pengecualian bus, taksi, mobil dan kendaraan-kendaraan darurat perti ambulans. berlangsung. (Sumber: http://news.detik.com/)",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Beijing melarang pemakaian setengah Titik pandang (intisari) kedua paragraf dari total kendaraan di kota ini, dengan pada teks di atas menyoroti tentang Papengecualian bus, taksi, mobil listrik, dan raraf pertama berisi tentang kelebihan kendaraan­kendaraan darurat seperti printer Pixma G-Series, Paragraf kedua ambulans. (paragraf 2 kalimat ke­2 dan berisi tentang tampilan fisik printer ke­3) Pixma G-Series.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal titik pandang paragraf printer Pixma tanpa menyertakan wacana printer; seluruh opsi A–E terpotong dan tercampur wacana berita kabut asap Beijing.",
+    "kata_kunci": [
+      {
+        "frasa": "Titik pandang kedua paragraf",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kalimat rusak tercampur teks kabut asap Beijing."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kalimat terpotong tidak selesai."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kalimat rusak terpotong ('dan 6.000 yang')."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kalimat terpotong pada bagian paragraf pertama."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV E sesuai pembahasan, namun opsi E terpotong dan memuat seluruh teks berita kabut asap Beijing."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lampirkan wacana dua paragraf printer Pixma G-Series dan bersihkan teks kabut asap Beijing dari opsi A–E.",
+      "trik_cepat": "Wacana printer hilang dan opsi tercampur teks Beijing, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  }
+]

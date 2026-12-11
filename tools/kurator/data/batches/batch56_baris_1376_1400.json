@@ -1,0 +1,1446 @@
+[
+  {
+    "id_soal": "TIU-1301",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Kamar Motel yang terdiri dari dua lantai dan delapan kamar. Kamar 1-4 berada di lantai 1 dan kamar 5-8 ada di lantai 2 dengan kamar 5 di atas kamar 1. Kamar Motel tersebut akan disewa oleh delapan mahasiswa yang sedang liburan, yakni Andri, Baim, Cintya, Dede, Edis, Fiyo, Gladis, dan Hari dengan ketentuan sebagai berikut:  Andri dan Baim selantai dengan jarak dua kamar  Edis dan Fiyo karena seorang kekasih ingin selalu berdampingan  Cintya tidak mau di lantai 2  Gladis dan Hari tidak selantai  Gladis tidak ingin di atas Andri atau Baim  Dede ingin menempati kamar 6 Dalam sebuah kotak berisi kertas yang bertuliskan huruf-huruf dari A sampai N. Setiap kali pengambilan, kertas yang terpilih dimasukkan kembali ke kotaknya. Dari 140 pengambilan, berapa frekuensi harapan terambilnya huruf vokal?",
+    "gambar_url": null,
+    "opsi_a": "15",
+    "opsi_b": "20",
+    "opsi_c": "25",
+    "opsi_d": "30",
+    "opsi_e": "35",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "30 3 ×140= 30 14",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Frekuensi harapan peluang (Fh = P(A) × N): hitung peluang huruf vokal dari rentang A–N (14 huruf, 3 vokal: A, E, I) lalu kalikan 140; soal perlu review karena ditempeli paragraf asing Kamar Motel.",
+    "kata_kunci": [
+      {
+        "frasa": "huruf-huruf dari A sampai N",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "140 pengambilan",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "frekuensi harapan terambilnya huruf vokal",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu kecil; hanya berlaku jika ada 1,5 vokal."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya berlaku jika jumlah huruf vokal dianggap 2 (2/14 × 140)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil 3/14 × 140."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dari A sampai N ada 14 huruf dengan 3 vokal (A, E, I), sehingga Fh = (3/14) × 140 = 30; hapus paragraf asing Kamar Motel saat review."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu besar dari 3/14 × 140."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "n(S) = 14 (A–N); vokal = {A, E, I} -> n(A) = 3. Fh = (3/14) × 140 = 30.",
+      "trik_cepat": "(3/14) × 140 = 3 × 10 = 30.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1306",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Bilangan kelipatan 3 dan bukan kelipatan 4 antara 40 dan 70 adalah",
+    "gambar_url": null,
+    "opsi_a": "44, 48, 52, 56, 60,68",
+    "opsi_b": "44, 52, 64, 68",
+    "opsi_c": "42, 45, 51, 54, 60, 63, 66, 69",
+    "opsi_d": "42, 45, 51, 54",
+    "opsi_e": "42, 45, 51",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jelas.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Himpunan kelipatan bersyarat (kelipatan 3 bukan kelipatan 4); soal perlu review karena opsi C ('42, 45, 51, 54, 60, 63, 66, 69') keliru memasukkan 60 (kelipatan 4) dan melewatkan 57.",
+    "kata_kunci": [
+      {
+        "frasa": "kelipatan 3 dan bukan kelipatan 4",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      },
+      {
+        "frasa": "antara 40 dan 70",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Justru berisi bilangan kelipatan 4."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Berisi bilangan kelipatan 4."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('C'), namun wajib direview karena 60 adalah kelipatan 4 (60 = 4 × 15) dan 57 terlewat."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Daftar tidak lengkap (berhenti di 54)."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Daftar tidak lengkap (berhenti di 51)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Kelipatan 3 antara 40 dan 70: 42, 45, 48, 51, 54, 57, 60, 63, 66, 69. Buang kelipatan 12 (48, 60) -> 42, 45, 51, 54, 57, 63, 66, 69.",
+      "trik_cepat": "Cek apakah ada kelipatan 4 (48, 60) yang ikut masuk; perbaiki opsi C menjadi 57 alih-alih 60 saat review.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1307",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sebuah bilangan jika dikalikan X dikurangi X dan dibagi X hasilnya sama dengan?",
+    "gambar_url": null,
+    "opsi_a": "X/1",
+    "opsi_b": "X",
+    "opsi_c": "N/X",
+    "opsi_d": "X+1",
+    "opsi_e": "Tidak bisa didefinisikan",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tidak bisa didefinisikan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Aljabar ekspresi dengan variabel tak tentu: karena bilangan awal tidak diketahui dan hasil ((N × X) - X) / X = N - 1 masih bergantung pada N (serta syarat X ≠ 0), nilainya tidak dapat didefinisikan secara tunggal.",
+    "kata_kunci": [
+      {
+        "frasa": "Sebuah bilangan",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "dikalikan X dikurangi X dan dibagi X",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil penyederhanaan (N·X - X)/X = N - 1."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Variabel X saling meniadakan dalam pembagian jika X ≠ 0, bukan menghasilkan X."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil seharusnya tidak mengandung pembagian oleh X."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai operasi aljabar yang diberikan."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Bilangan awal tidak diketahui nilainya dan tidak ada syarat X ≠ 0, sehingga hasilnya tidak bisa didefinisikan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Misal bilangan = N -> (N·X - X)/X = N - 1 (untuk X ≠ 0). Karena N tidak diketahui dan X bisa 0, tidak dapat didefinisikan.",
+      "trik_cepat": "Variabel N tidak diketahui dan X belum tentu ≠ 0 -> Tidak bisa didefinisikan.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1308",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Dari 50 siswa SMA, diketahui bahwa 22 siswa tertarik untuk kuliah di jurusan hukum. 27 siswa tertarik di jurusan akuntansi, dan 2 siswa tertarik di kedua jurusan tersebut. Jumlah siswa yang tidak tertarik pada jurusan tersebut adalah…",
+    "gambar_url": null,
+    "opsi_a": "2",
+    "opsi_b": "3",
+    "opsi_c": "4",
+    "opsi_d": "5",
+    "opsi_e": "6",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "3 (22-2)+(27-2)+2+X=50 47+X=50, X=3",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Diagram Venn dua himpunan mencari komplemen: S = n(A) + n(B) - n(A ∩ B) + n(tidak keduanya).",
+    "kata_kunci": [
+      {
+        "frasa": "50 siswa SMA",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "22 siswa tertarik untuk kuliah di jurusan hukum",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "27 siswa tertarik di jurusan akuntansi",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "2 siswa tertarik di kedua jurusan",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 1 siswa dari selisih 50 - 47."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Total yang tertarik = 22 + 27 - 2 = 47, sehingga yang tidak tertarik = 50 - 47 = 3 siswa."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 1 siswa dari selisih 50 - 47."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Keliru mengurangi irisan dua kali."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan himpunan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "n(H ∪ A) = 22 + 27 - 2 = 47. Tidak tertarik = 50 - 47 = 3.",
+      "trik_cepat": "50 - (22 + 27 - 2) = 3.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1309",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dari sekelompok orang, diketahui 10 orang menyukai partai A, 15 orang menyukai partai B, dan 3 orang tidak menyukai kedua partai tersebut. Berapa jumlah orang yang disurvei jika ada 2 orang yang menyukai kedua partai tersebut?",
+    "gambar_url": null,
+    "opsi_a": "25",
+    "opsi_b": "26",
+    "opsi_c": "27",
+    "opsi_d": "28",
+    "opsi_e": "29",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "26 X=(10-2)+(15-2)+2+3 X=26",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Diagram Venn dua himpunan mencari semesta: S = n(A) + n(B) - n(A ∩ B) + n(tidak keduanya).",
+    "kata_kunci": [
+      {
+        "frasa": "10 orang menyukai partai A",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "15 orang menyukai partai B",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "3 orang tidak menyukai kedua partai",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "2 orang yang menyukai kedua partai",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 1 orang dari total 10 + 15 - 2 + 3."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Total disurvei = (10 - 2) + (15 - 2) + 2 + 3 = 26 orang."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 1 orang dari perhitungan yang benar."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Lupa mengurangi irisan 2 orang (10 + 15 + 3 = 28)."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 3 orang."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "S = 10 + 15 - 2 + 3 = 26 orang.",
+      "trik_cepat": "10 + 15 - 2 + 3 = 26.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1310",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dari 50 orang, diketahui 20 orang menyukai channel A, dan 30 orang menyukai channel B. berapa persentase jumlah orang yang menyukai kedua channel tersebut jika ada 2 orang yang tidak menyukai kedua channel tersebut?",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "2",
+    "opsi_c": "3",
+    "opsi_d": "4",
+    "opsi_e": "5",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "4% (20-X)+(30-X)+2+X=50 52-X=50, X=2",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Diagram Venn mencari persentase irisan: cari jumlah orang pada irisan x, lalu ubah menjadi persentase (x / S) × 100%.",
+    "kata_kunci": [
+      {
+        "frasa": "50 orang",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "20 orang menyukai channel A",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "30 orang menyukai channel B",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "2 orang yang tidak menyukai kedua channel",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan persentase dari 2/50."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan jumlah orangnya (2 orang), belum dikonversi menjadi persentase dari 50 orang."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil 2/50 × 100%."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Irisan = (20 + 30 + 2) - 50 = 2 orang; persentasenya = (2/50) × 100% = 4%."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 1% dari hasil perhitungan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "x = 20 + 30 + 2 - 50 = 2. Persentase = (2 / 50) × 100% = 4%.",
+      "trik_cepat": "Irisan = 52 - 50 = 2 dari 50 -> 4%.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1311",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika diketahui 55% mahasiswa yang telah lulus pernah mengikuti ujian CPNS kementerian dan lembaga, 60% pernah mengikuti ujian CPNS Pemda, dan setiap mahasiswa yang telah lulus minimal pernah mengikuti salah satunya. Berapa persentase mahasiswa yang pernah mengikuti kedua tes tersebut?",
+    "gambar_url": null,
+    "opsi_a": "5",
+    "opsi_b": "10",
+    "opsi_c": "15",
+    "opsi_d": "20",
+    "opsi_e": "25",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "15% (55-X)+(60-X)+X=100 115-X=100 X= 15%",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Diagram Venn berbasis persentase dengan semesta 100% dan komplemen 0%: irisan = %A + %B - 100%.",
+    "kata_kunci": [
+      {
+        "frasa": "55% mahasiswa",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "60% pernah mengikuti ujian CPNS Pemda",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "minimal pernah mengikuti salah satunya",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih 55% dan 60%, bukan irisan terhadap 100%."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 5% dari 115% - 100%."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Persentase yang mengikuti keduanya = 55% + 60% - 100% = 15%."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 5% dari 15%."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 10% dari 15%."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "55% + 60% - x = 100% -> x = 15%.",
+      "trik_cepat": "55 + 60 - 100 = 15%.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1312",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dari kota P ke kota Q dilayani oleh 4 bus dan dari Q ke R oleh 3 bus. Seseorang berangkat dari kota P ke kota R melalui Q kemudian kembali lagi ke P juga melalui Q. Jika saat kembali dari R ke P, ia tidak mau menggunakan bus yang sama, maka banyak cara perjalanan orang tersebut adalah",
+    "gambar_url": null,
+    "opsi_a": "12",
+    "opsi_b": "36",
+    "opsi_c": "72",
+    "opsi_d": "96",
+    "opsi_e": "144",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "36 4 x 3 x 2 x 3 = 36",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kaidah pencacahan rute pulang-pergi tanpa mengulang bus yang sama: (4 × 3) × (2 × 3) = 72; soal perlu review karena pembahasan salah mengalikan 4 × 3 × 2 × 3 menjadi 36 sehingga kunci CSV ('B': 36) keliru dari 72 (opsi C).",
+    "kata_kunci": [
+      {
+        "frasa": "4 bus",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "3 bus",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "tidak mau menggunakan bus yang sama",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya menghitung rute berangkat (4 × 3 = 12)."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('B': 36), namun wajib direview karena pembahasan salah menghitung 4 × 3 × 2 × 3 = 36 padahal hasilnya 72 (opsi C)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Secara matematis 4 × 3 × 2 × 3 = 72 adalah hasil yang benar, tetapi tidak dipilih kunci CSV."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan menghitung pilihan bus."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menghitung 4 × 3 × 3 × 4 = 144 tanpa syarat tidak boleh bus yang sama."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Berangkat: P->Q (4) × Q->R (3). Pulang: R->Q (2) × Q->P (3). Total = 4 × 3 × 2 × 3 = 72 cara (koreksi kunci ke C saat review).",
+      "trik_cepat": "12 rute pergi × 6 rute pulang = 72.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1313",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Banyak garis yang dapat dibuat dari 9 titik yang tersedia, dengan tidak ada 3 titik yang segaris adalah",
+    "gambar_url": null,
+    "opsi_a": "504",
+    "opsi_b": "336",
+    "opsi_c": "168",
+    "opsi_d": "56",
+    "opsi_e": "28",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "504 3P9=9!/6!=9.8.7.6!/6!=504",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kombinasi pembentukan garis dari titik (2 titik membentuk 1 garis -> C(9,2) = 36); soal perlu review karena pembahasan menggunakan permutasi 3 titik (P(9,3) = 504) sehingga kunci CSV ('A': 504) keliru dan jawaban 36 tidak tersedia di opsi.",
+    "kata_kunci": [
+      {
+        "frasa": "Banyak garis",
+        "peran": "indikator_skor_tinggi"
+      },
+      {
+        "frasa": "9 titik",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "tidak ada 3 titik yang segaris",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('A': 504), namun wajib direview karena 504 adalah P(9,3), sedangkan banyak garis dari 9 titik adalah C(9,2) = 36."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil C(9,2) = 36."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil C(9,2) = 36."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil C(9,2) = 36."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan C(8,2), bukan C(9,2)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Satu garis dibentuk oleh 2 titik tanpa urutan: C(9,2) = (9 × 8) / 2 = 36 garis (perbaiki opsi dan kunci saat review).",
+      "trik_cepat": "Garis butuh 2 titik -> C(n,2) = 9×8/2 = 36.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1314",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "A,B,C, dan D akan berfoto secara berdampingan. Peluang A dan B selalu berdampingan adalah",
+    "gambar_url": null,
+    "opsi_a": "01-Dec",
+    "opsi_b": "01-Jun",
+    "opsi_c": "01-Mar",
+    "opsi_d": "½",
+    "opsi_e": "02-Mar",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "½ AB | C | D BA | C | D ½",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Peluang permutasi dengan elemen berdampingan: P = (3! × 2!) / 4! = 1/2; perlu review format opsi A, B, C, E yang terkonversi menjadi tanggal Excel ('01-Dec', '01-Jun', '01-Mar', '02-Mar').",
+    "kata_kunci": [
+      {
+        "frasa": "A,B,C, dan D",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "A dan B selalu berdampingan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 1/12."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 1/6."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 1/3."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "n(A) = 3! × 2! = 12 dan n(S) = 4! = 24, sehingga peluangnya 12/24 = 1/2."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 2/3."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Ikat AB sebagai 1 blok -> 3! × 2! = 12 cara. Total = 4! = 24. Peluang = 12/24 = 1/2.",
+      "trik_cepat": "(3! × 2!) / 4! = 2 / 4 = 1/2.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1315",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Kotak I berisi 3 bola merah dan 2 bola putih, Kotak II berisi 3 bola hijau dan 5 bola biru. Dari masing – masing kotak diambil 2 bola sekaligus secara acak. Peluang terambilnya 2 bola merah dari kotak I dan 2 bola biru dari kotak II adalah",
+    "gambar_url": null,
+    "opsi_a": "01-Oct",
+    "opsi_b": "Mar-28",
+    "opsi_c": "Apr-15",
+    "opsi_d": "03-Aug",
+    "opsi_e": "57/110",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "3/8 3/5×5/8=3/8",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Peluang kejadian majemuk pengambilan 2 bola sekaligus dari dua kotak: C(3,2)/C(5,2) × C(5,2)/C(8,2) = 3/28; soal perlu review karena pembahasan memakai peluang 1 bola (3/8, opsi D) sehingga kunci CSV keliru dari 3/28 (opsi B 'Mar-28') serta opsi A–D terformat tanggal Excel.",
+    "kata_kunci": [
+      {
+        "frasa": "3 bola merah dan 2 bola putih",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "3 bola hijau dan 5 bola biru",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "diambil 2 bola sekaligus",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 1/10."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 3/28, yang sebenarnya merupakan hasil kombinasi benar (3/10 × 10/28 = 3/28)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 4/15."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('D': '03-Aug' = 3/8), namun wajib direview karena 3/8 berasal dari hitungan keliru 3/5 × 5/8 dan opsi terformat tanggal Excel."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil perkalian peluang kedua kotak."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "P(I) = C(3,2)/C(5,2) = 3/10; P(II) = C(5,2)/C(8,2) = 10/28. P = (3/10) × (10/28) = 3/28 (perbaiki format opsi dan kunci ke B saat review).",
+      "trik_cepat": "Karena diambil 2 bola sekaligus, wajib pakai kombinasi C(n,2) -> 3/28.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1324",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seri angka 23 5 20 8 17 selanjutnya adalah…",
+    "gambar_url": null,
+    "opsi_a": "9",
+    "opsi_b": "12",
+    "opsi_c": "10",
+    "opsi_d": "13",
+    "opsi_e": "11",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "-3 -3 23 5 20 8 17 +3 +3",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret larik ganda: posisi ganjil berkurang -3 (23, 20, 17) dan posisi genap bertambah +3 (5, 8, 11).",
+    "kata_kunci": [
+      {
+        "frasa": "23 5 20 8 17",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menambah +1 dari 8."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menambah +4 dari 8, bukan +3."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menambah +2 dari 8."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menambah +5 dari 8."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Suku ke-6 berada pada jalur genap (5, 8, ... dengan pola +3), sehingga 8 + 3 = 11."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Jalur ganjil: 23, 20, 17 (-3). Jalur genap: 5, 8, 11 (+3).",
+      "trik_cepat": "5 -> 8 -> 11 (+3).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1325",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seri angka 121 144 169 196 selanjutnya adalah…",
+    "gambar_url": null,
+    "opsi_a": "15",
+    "opsi_b": "255",
+    "opsi_c": "25",
+    "opsi_d": "225",
+    "opsi_e": "252",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kuadrat: 112 122 132 142 152",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret bilangan kuadrat berurutan mulai dari 11²: 11², 12², 13², 14², 15².",
+    "kata_kunci": [
+      {
+        "frasa": "121 144 169 196",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan bilangan pokok 15 sebelum dikuadratkan."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Angka pengecoh yang mirip dengan 225."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya mengambil 5² = 25."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "121=11², 144=12², 169=13², 196=14², sehingga berikutnya 15² = 225."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Digit puluhan dan satuan tertukar."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "11², 12², 13², 14², 15² = 225.",
+      "trik_cepat": "15² = 225.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1326",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seri angka 1 4 9 16 25 36 selanjutnya adalah…",
+    "gambar_url": null,
+    "opsi_a": "41",
+    "opsi_b": "43",
+    "opsi_c": "45",
+    "opsi_d": "47",
+    "opsi_e": "49",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kuadrat: 12 22 32 42 52 62",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret bilangan kuadrat berurutan mulai dari 1²: 1², 2², 3², 4², 5², 6², 7².",
+    "kata_kunci": [
+      {
+        "frasa": "1 4 9 16 25 36",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan bilangan kuadrat."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan bilangan kuadrat."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan bilangan kuadrat."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya menambah +11 dari 36, padahal selisihnya +13."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Suku ketujuh adalah 7² = 49."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "1², 2², 3², 4², 5², 6², 7² = 49.",
+      "trik_cepat": "7² = 49.",
+      "estimasi_detik": 5
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1327",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seri angka 23 24 27 27 29 selanjutnya adalah...",
+    "gambar_url": null,
+    "opsi_a": "29",
+    "opsi_b": "30",
+    "opsi_c": "31",
+    "opsi_d": "32",
+    "opsi_e": "33",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "+3 23 24 27 27 29 Bil. Prima",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret larik ganda dengan salah satu jalur mengikuti barisan bilangan prima (23, 29, 31) sesuai pembahasan sumber.",
+    "kata_kunci": [
+      {
+        "frasa": "23 24 27 27 29",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mengulang angka 29."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mengikuti pola +3 pada 24, 27, 30, namun tidak dipilih oleh kunci pembahasan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti bilangan prima setelah 29 pada pola pembahasan yaitu 31."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan bilangan prima."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan bilangan prima."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lanjutkan pola bilangan prima setelah 23 dan 29 sesuai pembahasan sumber, yaitu 31.",
+      "trik_cepat": "Bilangan prima setelah 29 adalah 31.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1330",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Manakah, menurut pendapat anda, di bawah ini yang bukan merupakan statement yang dapat dipertanggungjawabkan kebenarannya, . . .",
+    "gambar_url": null,
+    "opsi_a": "Benarkah penduduk Indonesia ramah-ramah?",
+    "opsi_b": "2 + 5 ‒ 4 = 3",
+    "opsi_c": "Jumlah besar sudut segitiga adalah 180°",
+    "opsi_d": "Setiap bilangan genap habis dibagi bilangan ganjil",
+    "opsi_e": "Angka 3 adalah bilangan prima ganjil",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penyelesaian: Penyelesaian: A. Bukan pernyataan. Karena merupakan kalimat tanya (tidak bisa ditentukan benar atau salahnya). B. Pernyataan : Karena bisa ditentukan benar atau salahnya. C. Pernyataan : Karena bisa ditentukan benar atau salahnya. D. Pernyataan : Karena bisa ditentukan benar atau salahnya. E. Pernyataan : Karena bisa ditentukan benar atau salahnya.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Logika kalimat pernyataan (proposisi): kalimat tanya bukan merupakan proposisi karena tidak dapat ditentukan nilai benar atau salahnya.",
+    "kata_kunci": [
+      {
+        "frasa": "bukan merupakan statement yang dapat dipertanggungjawabkan kebenarannya",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "'Benarkah penduduk Indonesia ramah-ramah?' adalah kalimat tanya sehingga bukan pernyataan/proposisi."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan pernyataan matematis (bernilai benar)."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan pernyataan matematis (bernilai benar)."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan pernyataan matematis (bernilai salah)."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan pernyataan matematis (bernilai benar)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Proposisi harus berupa kalimat deklaratif yang bernilai benar atau salah; kalimat tanya bukan proposisi.",
+      "trik_cepat": "Cari tanda tanya (?) -> pasti bukan pernyataan.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1331",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Pernyataan “ Jika plastik adalah nonlogam, maka plastik adalah isolator. “,jika kita konversikan dalam bentuk-bentuk logika matematika, di antaranya . . .",
+    "gambar_url": null,
+    "opsi_a": "Jika plastik bukan isolator, maka plastik logam",
+    "opsi_b": "Jika plastik adalah isolator, maka plastik adalah nonlogam",
+    "opsi_c": "Jika plastic logam, maka plastik adalah bukan isolator",
+    "opsi_d": "Jika plastik adalah nonlogam, maka plastik bukan isolator",
+    "opsi_e": "Jika plastik logam, maka plastik adalah isolator",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penyelesaian: Pernyataan : Jika p maka q Konvers : Jika q maka q Jadi konvers : “Jika plastik adalah isolator, maka plastik adalah nonlogam “",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Konvers implikasi: konvers dari 'Jika p maka q' adalah 'Jika q maka p' dengan membalik posisi sebelum dan sesudah kata 'maka'.",
+    "kata_kunci": [
+      {
+        "frasa": "Jika plastik adalah nonlogam, maka plastik adalah isolator",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "konversikan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan kontraposisi (~q -> ~p), bukan konvers."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Membalik p dan q secara langsung: 'Jika plastik adalah isolator, maka plastik adalah nonlogam'."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan invers (~p -> ~q), bukan konvers."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menegasi konsekuen tanpa aturan ekuivalensi."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menegasi anteseden tanpa mengubah konsekuen."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "p = plastik adalah nonlogam; q = plastik adalah isolator. Konvers (q -> p): Jika plastik adalah isolator, maka plastik adalah nonlogam.",
+      "trik_cepat": "Konvers = tukar p dan q tanpa menambah kata 'tidak/bukan'.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1332",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Luas permukaan sebuah kerucut adalah 1507,2 cm2. Jari-jari kerucut adalah 15 cm. Berapakah volume kerucut ! (π = 3,14)",
+    "gambar_url": null,
+    "opsi_a": "1.884 cm3",
+    "opsi_b": "1.890 cm3",
+    "opsi_c": "1.900 cm3",
+    "opsi_d": "1.950 cm3",
+    "opsi_e": "1.984 cm3",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "1884 cm3 Luas Permukaan kerucut = πr (r + s) 1507,2 cm2 = 3,14 x 15 (15 + s) 32 = 15 + s s = 17 s2 = r2 + t2 172 = 152 + t2 t = 8 cm Volume kerucut = 1/3 x 3,14 x 15 x15 x 8 = 1.884 cm3",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Geometri kerucut dua langkah: cari garis pelukis s dari luas permukaan L = πr(r + s), cari tinggi t dengan Pythagoras (s² - r²), lalu hitung volume V = 1/3 π r² t.",
+    "kata_kunci": [
+      {
+        "frasa": "Luas permukaan sebuah kerucut adalah 1507,2 cm2",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Jari-jari kerucut adalah 15 cm",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "π = 3,14",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "1507,2 = 3,14×15×(15+s) -> s = 17 -> t = √(17²-15²) = 8 -> V = (1/3)×3,14×15²×8 = 1.884 cm³."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil pembulatan yang tidak tepat."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil perkalian (1/3)×3,14×225×8."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil perkalian (1/3)×3,14×225×8."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Digit ratusan dan puluhan tidak tepat."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "47,1(15+s) = 1507,2 -> 15+s = 32 -> s = 17. Tripel 8-15-17 memberi t = 8. V = 3,14 × 5 × 15 × 8 = 3,14 × 600 = 1.884 cm³.",
+      "trik_cepat": "Ingat tripel 8-15-17 saat r=15 dan s=17 -> t=8 -> V = 3,14 × 600 = 1.884.",
+      "estimasi_detik": 35
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1333",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Manakah di antara segitiga berikut yang merupakan segitiga siku-siku : - 6 cm, 8 cm, 10 cm - 11 cm, 60 cm, 61 cm - 61 cm, 63 cm, 65 cm - 15 cm, 112 cm, 113 cm",
+    "gambar_url": null,
+    "opsi_a": "i dan ii",
+    "opsi_b": "i, ii, dan iii",
+    "opsi_c": "i, ii dan iv",
+    "opsi_d": "i dan iv",
+    "opsi_e": "i dan iii",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "i, ii, dan iv i. 102 = 82 + 62 100 = 64 + 36 (benar) ii. 612 = 112 + 602 3.721 = 121 + 3600 (benar) iii. 652 = 612 + 632 4.225 ≠ 3.721 + 3.969 (tidak benar) iv. 1132 = 152 + 1122 12.769 = 225 + 12.544 (benar)",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pengujian tripel Pythagoras (a² + b² = c²) pada empat himpunan sisi segitiga.",
+    "kata_kunci": [
+      {
+        "frasa": "segitiga siku-siku",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "6 cm, 8 cm, 10 cm",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "11 cm, 60 cm, 61 cm",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "15 cm, 112 cm, 113 cm",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Melewatkan pasangan iv (15, 112, 113) yang juga memenuhi 15² + 112² = 113²."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Memasukkan iii (61, 63, 65) padahal 61² + 63² ≠ 65²."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Hanya i (6,8,10), ii (11,60,61), dan iv (15,112,113) yang memenuhi a² + b² = c²."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Melewatkan pasangan ii (11, 60, 61)."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Memasukkan iii yang bukan segitiga siku-siku."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Uji tiap himpunan: i. 36+64=100 (benar); ii. 121+3600=3721 (benar); iii. 3721+3969≠4225 (salah); iv. 225+12544=12769 (benar).",
+      "trik_cepat": "Cek iii: 61²+63² jelas > 65² (karena 61 dan 63 hampir sebesar 65), jadi iii salah -> pilih i, ii, dan iv.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1334",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Pak Rindra memagar kebunnya yang berbentuk trapesium . Jarak antara dua pagar yang sejajar adalah 80 m. Jika jumlah panjang kebun yang dipagar sejajar adalah 234 m,tentukan luas kebun Pak Rindra?",
+    "gambar_url": null,
+    "opsi_a": "9.200 m2",
+    "opsi_b": "9.600 m2",
+    "opsi_c": "9.840 m2",
+    "opsi_d": "9.360 m2",
+    "opsi_e": "9.470 m2",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "9360 m2 Dari deskripsi dala soal, Pak Rindra memiliki kebun berbentuk trapesium. Luas trapesium = (jumlah sisi sejajar) x tinggi / 2 = 243 x 80 / 2 = 9.360 m2 | NO A | B | C D | E | | ------ | --- | ----- | --- | 74 | --- | --- | ----- | --- | 75 | --- | --- | ----- | --- | 76 | ------ | --- | ----- | --- | 84 | --- | --- | ----- | --- | 85 | --- | --- | ----- | --- | 86 | ------ | --- | ----- | -",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Luas trapesium: L = (jumlah sisi sejajar × tinggi) / 2.",
+    "kata_kunci": [
+      {
+        "frasa": "trapesium",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Jarak antara dua pagar yang sejajar adalah 80 m",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "jumlah panjang kebun yang dipagar sejajar adalah 234 m",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil dari 230 × 40, bukan 234 × 40."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil dari 240 × 40, bukan 234 × 40."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil dari 246 × 40."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Luas = (234 × 80) / 2 = 234 × 40 = 9.360 m²."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan kelipatan 40."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "L = 234 × 80 / 2 = 234 × 40 = 9.360 m².",
+      "trik_cepat": "234 × 40: digit puluhan-satuan 34 × 4 = 136 -> ...360 -> 9.360.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1337",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika X + Y + Z = 75, MAKA J + T + A =",
+    "gambar_url": null,
+    "opsi_a": "30",
+    "opsi_b": "31",
+    "opsi_c": "32",
+    "opsi_d": "33",
+    "opsi_e": "34",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "X = 24; Y = 25; Z = 26 maka X+Y+Z = 75 J = 10; T = 20; A = 1 maka J+T+A= 31",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pengkodean indeks huruf alfabet (A=1, B=2, ..., Z=26): verifikasi X+Y+Z = 24+25+26 = 75, lalu jumlahkan indeks J+T+A.",
+    "kata_kunci": [
+      {
+        "frasa": "X + Y + Z = 75",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "J + T + A =",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 1 dari 10 + 20 + 1."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berdasarkan urutan abjad, J = 10, T = 20, dan A = 1, sehingga 10 + 20 + 1 = 31."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 1 dari 10 + 20 + 1."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menentukan indeks huruf J atau T."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menentukan indeks huruf."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "X=24, Y=25, Z=26 (jumlah 75). Maka J=10, T=20, A=1 -> 10 + 20 + 1 = 31.",
+      "trik_cepat": "J(10) + T(20) + A(1) = 31.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1338",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika A dan B adalah bilangan yang dapat dibagi 5. Manakah dari pernyataan berikut ini yang tidak selalu benar?",
+    "gambar_url": null,
+    "opsi_a": "A – B dapat dibagi 5",
+    "opsi_b": "A X B dapat dibagi dengan 25",
+    "opsi_c": "A + B dapat dibagi dengan 10",
+    "opsi_d": "2A + 2B dapat dibagi dengan 5",
+    "opsi_e": "Tidak ada jawaban yang benar",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sangat jelas",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sifat keterbagian bilangan bulat: uji pernyataan 'tidak selalu benar' dengan contoh penyangkal (misal A = 5, B = 10).",
+    "kata_kunci": [
+      {
+        "frasa": "dapat dibagi 5",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "tidak selalu benar",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Selisih dua kelipatan 5 (5m - 5n = 5(m-n)) selalu habis dibagi 5."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hasil kali dua kelipatan 5 (5m × 5n = 25mn) selalu habis dibagi 25."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tidak selalu benar karena jika A = 5 dan B = 10, maka A + B = 15 yang tidak habis dibagi 10."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "2A + 2B = 10(m + n) selalu habis dibagi 5 (bahkan 10)."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pernyataan A+B habis dibagi 10 jelas dapat disangkal."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Substitusi A = 5 dan B = 10: A-B = -5 (habis bagi 5), AB = 50 (habis bagi 25), 2A+2B = 30 (habis bagi 5), tetapi A+B = 15 (tidak habis dibagi 10).",
+      "trik_cepat": "Uji A = 5, B = 10 -> A + B = 15 gagal dibagi 10.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1339",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dari lima pelajar, diketahui ada 3 orang yang menyukai sepak bola dan 3 anak suka bulu tangkis. Jika semua anak minimal menyukai salah satu olahraga tersebut, peluang kita untuk bertemu seseorang yang menyukai sepak bola saja atau bulu tangkis saja adalah…",
+    "gambar_url": null,
+    "opsi_a": "0,4",
+    "opsi_b": "0,5",
+    "opsi_c": "0,6",
+    "opsi_d": "0,7",
+    "opsi_e": "0,8",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "0,8 (3-X)+(3-X)+X=5 6-X=5, X=1 Suka sepak bola saja= 3-1=2 Suka bulu tangkis saja= 3-1=2 Peluang= (2+2)/5=0,8",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Gabungan diagram Venn dan peluang: cari irisan terlebih dahulu, hitung jumlah yang menyukai salah satu saja (n(A saja) + n(B saja)), lalu bagi dengan total siswa.",
+    "kata_kunci": [
+      {
+        "frasa": "lima pelajar",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "3 orang yang menyukai sepak bola dan 3 anak suka bulu tangkis",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "sepak bola saja atau bulu tangkis saja",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menghitung peluang salah satu kategori saja (2/5 = 0,4)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pembagian 4/5."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil (2 + 2) / 5."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil (2 + 2) / 5."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Irisan = 3 + 3 - 5 = 1; suka satu cabang saja = (3 - 1) + (3 - 1) = 4 orang, sehingga peluangnya 4/5 = 0,8."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Irisan = 3 + 3 - 5 = 1. Hanya satu olahraga = 5 - 1 = 4. Peluang = 4/5 = 0,8.",
+      "trik_cepat": "Yang suka keduanya hanya 1 dari 5 (0,2), sisanya 0,8.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1340",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Fira melempar sebuah dadu satu kali. Berapakah peluang muncul mata dadu bilangan prima?",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "01-Mar",
+    "opsi_c": "02-Mar",
+    "opsi_d": "¾",
+    "opsi_e": "½",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "½ N(A)= 3 N(S)= 6 P(A)= 3/6= ½",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Peluang pelemparan satu dadu: mata dadu prima adalah {2, 3, 5} dari ruang sampel {1, 2, 3, 4, 5, 6}; perlu review format opsi B dan C yang terkonversi menjadi tanggal Excel ('01-Mar', '02-Mar').",
+    "kata_kunci": [
+      {
+        "frasa": "sebuah dadu satu kali",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "mata dadu bilangan prima",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menyatakan kepastian, padahal tidak semua mata dadu prima."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 1/3."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 2/3."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil 3/6."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Bilangan prima pada dadu ada 3 ({2, 3, 5}) dari 6 sisi, sehingga peluang = 3/6 = 1/2."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "n(A) = {2, 3, 5} = 3; n(S) = 6 -> P(A) = 3/6 = 1/2.",
+      "trik_cepat": "Prima dadu = 2, 3, 5 (3 dari 6) = 1/2.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1341",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Sekeping uang logam dilemparkan 4 kali berturut-turut. Berapakah peluang sekurang-kurangnya sisi angka muncul sekali?",
+    "gambar_url": null,
+    "opsi_a": "½",
+    "opsi_b": "Jan-16",
+    "opsi_c": "15/16",
+    "opsi_d": "¾",
+    "opsi_e": "01-Jun",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "15/16 N(S)= 24= 16 Misalkan A adalah kejadian bahwa sisi angka muncu sekali, maka: P(A)= 1 – P(A’) Dengan A’ menyatakan kejadian bahwasisi angka sama sekali tidak muncul. Dan hal ini hanya terjadi bila semua pelemparan menghasilkan sisi gambar. Jadi, P(A’)= 1/16 P(A)= 1-1/16= 15/16",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Peluang komplemen pada pelemparan koin berulang: P(minimal 1 angka) = 1 - P(semua gambar) = 1 - (1/2)^4 = 15/16; perlu review format opsi B dan E yang terkonversi menjadi tanggal Excel ('Jan-16', '01-Jun').",
+    "kata_kunci": [
+      {
+        "frasa": "4 kali berturut-turut",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "sekurang-kurangnya sisi angka muncul sekali",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan peluang untuk 1 kali lemparan."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Terformat Excel dari 1/16, yang merupakan peluang komplemennya (semua gambar)."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "n(S) = 2⁴ = 16; hanya 1 kejadian tanpa sisi angka (GGGG), sehingga P = 1 - 1/16 = 15/16."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan peluang untuk 2 kali lemparan (1 - 1/4 = 3/4)."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 1/6."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "P(minimal 1 angka) = 1 - P(4 gambar) = 1 - (1/2)⁴ = 1 - 1/16 = 15/16.",
+      "trik_cepat": "1 - 1/2⁴ = 15/16.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  }
+]

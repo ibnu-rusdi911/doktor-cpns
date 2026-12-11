@@ -1,0 +1,1552 @@
+[
+  {
+    "id_soal": "TIU-1065",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Ayu menjual parsel berisi 2 kg mangga, 2 kg jeruk, dan 1 kg anggur dengan harga Rp157.000,00, sedangkan parsel yang berisi 1 kg mangga, 2 kg jeruk, dan 2 kg anggur dihargai Rp178.000,00. Jika parsel yang berisi 2 kg mangga, 2 kg jeruk, dan 3 kg anggur dijual dengan harga Rp247.000,00. Berapa harga parsel yang berisi 2 kg mangga dan 2 kg anggur?",
+    "gambar_url": null,
+    "opsi_a": "Rp138.000,00",
+    "opsi_b": "Rp93.000,00",
+    "opsi_c": "Rp114.000,00",
+    "opsi_d": "Rp117.000,00",
+    "opsi_e": "Rp159.000,00",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Misal Mangga (M), Jeruk (J), dan Anggur (A), berlaku: 2M+2J+A=157 ..... (i) M+2J+2A=178 ..... (ii) 2M+2J+3A=247 .... (iii) Dengan mengeliminasi J, dari persamaan (iii) dan (ii) diperoleh: 2M+2J+3A=247 M+2J+2A=178 _ M+A=69 Maka, 2M + 2A = 2 (M+A) = 2 (69) = 138 (dalam ribuan).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "1 kg mangga, 2 kg jeruk, dan 2 kg anggur dihargai Rp178.000,00",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Persamaan (ii): M + 2J + 2A = 178."
+        },
+        {
+          "frasa": "2 kg mangga, 2 kg jeruk, dan 3 kg anggur dijual dengan harga Rp247.000,00",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Persamaan (iii): 2M + 2J + 3A = 247; selisih (iii) - (ii) langsung mengeliminasi J dan menghasilkan M + A = 69."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "(2M + 2J + 3A) - (M + 2J + 2A) = 247.000 - 178.000 => M + A = 69.000, sehingga 2M + 2A = 2 x 69.000 = Rp138.000,00."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil dari 2(M + A)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan koefisien anggur atau mangga."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil eliminasi variabel jeruk."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan persamaan (iii) dan (ii)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Kurangi pers. (iii) dengan (ii): (2M+2J+3A) - (M+2J+2A) = 247 - 178 => M + A = 69 ribu. Maka 2M + 2A = 138 ribu.",
+        "trik_cepat": "Koefisien jeruk di pers. 2 & 3 sama-sama 2J! Langsung kurangi keduanya -> M + A = 69 ribu -> kali 2 = Rp138.000,00.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada SPLTV soal cerita, cari dua persamaan yang koefisien variabel tak ditanyakannya ('jeruk') sudah sama persis agar bisa langsung dicoret.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1067",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika P memiliki darah Jawa, maka ....",
+    "gambar_url": null,
+    "opsi_a": "Q memiliki darah Madura",
+    "opsi_b": "T memiliki darah Minang",
+    "opsi_c": "R memiliki darah Jawa",
+    "opsi_d": "P memiliki darah Aceh",
+    "opsi_e": "Q memiliki darah Aceh",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jika P memiliki darah Jawa, dapat ditentukan bahwa Q memiliki darah Aceh. Hal ini karena ada tiga anak yang memiliki darah Aceh (ketentuan 3).",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Jika P memiliki darah Jawa",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Soal penalaran analitis ini kehilangan teks pengantar dan daftar ketentuannya (hanya tersisa kalimat pertanyaan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tidak dapat diverifikasi karena teks syarat/ketentuan hilang dari pertanyaan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tidak dapat diverifikasi tanpa teks ketentuan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tidak dapat diverifikasi tanpa teks ketentuan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tidak dapat diverifikasi tanpa teks ketentuan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('E': Q memiliki darah Aceh) dan pembahasan ('ketentuan 3'), namun teks wacana ketentuan soal hilang dari pertanyaan; wajib review manual."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Berdasarkan pembahasan, syarat terdapat 3 anak berdarah Aceh mengunci posisi Q berdarah Aceh ketika P berdarah Jawa.",
+        "trik_cepat": "Pada soal paket analitis, catat kuota tetap tiap kategori (misal '3 anak Aceh') untuk mengunci variabel sisa.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: sertakan teks pengantar dan ketentuan 1-3 tentang P, Q, R, S, T yang hilang dari pertanyaan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-1068",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika T memiliki darah Madura, pernyataan berikut yang salah adalah ....",
+    "gambar_url": null,
+    "opsi_a": "P memiliki darah Aceh",
+    "opsi_b": "R memiliki darah Jawa",
+    "opsi_c": "R memiliki darah Batak",
+    "opsi_d": "S memiliki darah Batak",
+    "opsi_e": "Q memiliki darah Madura",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jika T memiliki darah Madura, maka yang salah adalah R memiliki darah Jawa. Hal ini karena R berdarah Aceh, jadi tidak mungkin berdarah Jawa (ketentuan 1).",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Jika T memiliki darah Madura, pernyataan berikut yang salah",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Soal penalaran analitis kehilangan teks ketentuan 1-3 yang dirujuk oleh pembahasan dasar."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tidak dapat diverifikasi tanpa teks ketentuan soal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('B': R memiliki darah Jawa) dan pembahasan ('R berdarah Aceh menurut ketentuan 1'), namun teks ketentuan hilang dari pertanyaan; wajib review manual."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tidak dapat diverifikasi tanpa teks ketentuan soal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tidak dapat diverifikasi tanpa teks ketentuan soal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tidak dapat diverifikasi tanpa teks ketentuan soal."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Berdasarkan pembahasan, R sudah ditetapkan berdarah Aceh pada ketentuan 1 sehingga pernyataan 'R memiliki darah Jawa' pasti salah.",
+        "trik_cepat": "Untuk mencari pernyataan yang pasti salah, cari opsi yang berlawanan langsung dengan ketentuan tetap yang tidak bergantung kondisi tambahan.",
+        "estimasi_detik": 12
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: lengkapi teks wacana ketentuan P, Q, R, S, T yang hilang dari pertanyaan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-1077",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Semua Pengendara kendaraan bermotor harus memiliki SIM. Badu adalah seorang petugas yang menyeleksi ujian praktek untuk mendapatkan SIM. Simon mempunyai SIM. Jadi, ….",
+    "gambar_url": null,
+    "opsi_a": "Pemilik SIM mengikuti ujian praktek.",
+    "opsi_b": "Semua Pengendara kendaraan bermotor pernah mengikuti ujian praktek.",
+    "opsi_c": "Simon mengikuti ujian praktik.",
+    "opsi_d": "Simon pernah bertemu dengan Badu.",
+    "opsi_e": "Semua jawaban di atas salah.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Opsi A, B, C, D salah.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua Pengendara kendaraan bermotor harus memiliki SIM",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tidak ada premis bahwa pemilik SIM mengikuti ujian praktik (hanya disebut Badu petugas ujian praktik); kunci CSV ('A') bertentangan dengan pembahasan ('Opsi A, B, C, D salah')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('A'), padahal pembahasan dasar menyatakan 'Opsi A, B, C, D salah' sehingga yang tepat secara logika adalah E ('Semua jawaban di atas salah'); wajib review manual."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Premis tidak menyebut semua pengendara pernah ikut ujian praktik."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak ada premis bahwa memiliki SIM pasti melalui ujian praktik."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak ada informasi Simon pernah bertemu Badu."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Secara penalaran logis dan pembahasan dasar, 'Semua jawaban di atas salah' adalah simpulan yang benar, tetapi bertentangan dengan kunci CSV ('A')."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Premis hanya menyebut pengendara wajib punya SIM, Badu petugas ujian praktik, dan Simon punya SIM. Tidak ada hubungan logis wajib antara punya SIM dan ikut ujian praktik.",
+        "trik_cepat": "Cek apakah syarat dari premis ke opsi benar-benar tertulis; jika tidak ada rantai penghubung sah, pilih 'Semua jawaban di atas salah'.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: koreksi kunci jawaban CSV dari A menjadi E agar sesuai dengan logika formal dan pembahasan dasar.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-1078",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Hasil dari 1000 ∶ 500+98−90 = ⋯",
+    "gambar_url": null,
+    "opsi_a": "50",
+    "opsi_b": "40",
+    "opsi_c": "30",
+    "opsi_d": "20",
+    "opsi_e": "10",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "1000 ∶ 500+98−90 = 2+98−90 = 10. − 1 7 7",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "1000 ∶ 500+98−90",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Dahulukan pembagian: (1000 : 500) + 98 - 90 = 2 + 8 = 10."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil operasi hitung yang tepat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil operasi hitung yang tepat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil operasi hitung yang tepat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil operasi hitung yang tepat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "1.000 : 500 = 2, lalu 2 + 98 - 90 = 100 - 90 = 10."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "(1.000 : 500) + (98 - 90) = 2 + 8 = 10.",
+        "trik_cepat": "1000/500 = 2, 98 - 90 = 8 -> 2 + 8 = 10.",
+        "estimasi_detik": 4
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kelompokkan pembagian terlebih dahulu lalu selisih penjumlahan/pengurangan yang berdekatan (98 - 90 = 8).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1080",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "C, D, E, D, F, H, E, H, K, …., …., ....",
+    "gambar_url": null,
+    "opsi_a": "E, B, J",
+    "opsi_b": "F, C, K",
+    "opsi_c": "G, D, L",
+    "opsi_d": "H, E, M",
+    "opsi_e": "F, J, N",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "C, D, E, D, F, H, E, H, K, F, J, N. 1, 4, 5, 4, 6, 8, 5, 8, 11, 6, 10, 14.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "C, D, E, D, F, H, E, H, K, …., …., ....",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pola blok 3 huruf: [C,D,E], [D,F,H], [E,H,K], [F,J,N] (posisi-1 +1, posisi-2 +2, posisi-3 +3)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Huruf awal E dan huruf kedua B tidak mengikuti pola blok 3 huruf."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Huruf kedua dan ketiga (C, K) tidak sesuai kenaikan +2 dan +3."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Huruf awal G keliru (seharusnya F)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Huruf awal H keliru."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pecah per 3 huruf: (C,D,E) -> (D,F,H) -> (E,H,K). Posisi ke-1 (+1): C,D,E -> F; ke-2 (+2): D,F,H -> J; ke-3 (+3): E,H,K -> N. Jadi F, J, N."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Blok 3 huruf: [3,4,5], [4,6,8], [5,8,11], [6,10,14] -> huruf ke-6 (F), ke-10 (J), ke-14 (N).",
+        "trik_cepat": "Cek huruf pertama tiap blok 3 suku: C, D, E -> berikutnya F. Cek huruf kedua: D, F, H (+2) -> J -> tinggal F, J, N.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika deret huruf sepanjang 9 suku meminta 3 huruf lanjutan, pecah menjadi tiga blok berisi masing-masing 3 huruf dan baca secara vertikal.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1081",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Mobil diperbaiki ayah kemarin ketika sedang tidak bekerja. Kalimat yang berpolakan sama dengan pola tersebut adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Diana meminum obat karena ia sedang flu",
+    "opsi_b": "Ibu menimbang berat badan adik di posyandu",
+    "opsi_c": "Kakak merawat kucing yang dia temui di jalanan",
+    "opsi_d": "Nasi dimasak ibu pagi tadi",
+    "opsi_e": "Semua pertanyaan dijawab dengan benar",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "“Mobil diperbaiki ayah kemarin ketika sedang tidak bekerja” adalah bentuk kalimat pasif. Sama halnya dengan kalimat “Nasi dimasak ibu pagi tadi”.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Mobil diperbaiki ayah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Struktur kalimat pasif (Subjek + Predikat pasif 'di-' + Pelaku + Keterangan waktu)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Merupakan kalimat aktif transitif ('meminum')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Merupakan kalimat aktif transitif ('menimbang')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Merupakan kalimat aktif transitif ('merawat')."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berpola identik dengan kalimat soal: S (Nasi) + P pasif (dimasak) + Pelaku (ibu) + Keterangan waktu (pagi tadi)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Kalimat pasif tanpa pelaku eksplisit, hanya diikuti keterangan cara ('dengan benar')."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Mobil (S) + diperbaiki (P pasif) + ayah (O/Pel) + kemarin... (K) sejajar dengan Nasi (S) + dimasak (P pasif) + ibu (O/Pel) + pagi tadi (K).",
+        "trik_cepat": "Cek jenis kalimat pasif ('di-') yang menyertakan pelakunya ('ayah' / 'ibu') -> hanya 'Nasi dimasak ibu pagi tadi'.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Periksa bentuk predikat (aktif me- vs pasif di-) dan kehadiran pelaku di belakang verba pasif untuk membedakan dua kalimat pasif.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1082",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Pardi membeli 4 gross masker dan 9 kodi pelindung wajah untuk keperluan kantornya. Harga 1 lusin masker Rp100.000,00 sedangkan harga 1 lusin pelindung wajah 20% lebih murah dari pada harga 1 lusin masker. Pardi harus membayar sebesar ....",
+    "gambar_url": null,
+    "opsi_a": "Rp6.000.000,00",
+    "opsi_b": "Rp8.000.000,00",
+    "opsi_c": "Rp9.000.000,00",
+    "opsi_d": "Rp10.000.000,00",
+    "opsi_e": "Rp15.000.000,00",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "12 = 48 lusin 1 gross = 144 buah ; I kodi = 20 buah ; I lusin = 12 buah Masker =4 𝑥 144 Harga masker = 48 lusin x 100.000 = 4.800.000 Faceshield =9 𝑥 120 = 15 lusin Harga Faceshield = 15 lusin x 80.000 = 1.200.000 Total yang harus dibayar = 4.800.000 + 1.200.000 = 6.000.000 12",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "4 gross masker dan 9 kodi pelindung wajah",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "4 gross = 4 x 12 = 48 lusin; 9 kodi = 9 x 20 = 180 buah = 15 lusin."
+        },
+        {
+          "frasa": "1 lusin masker Rp100.000,00 sedangkan harga 1 lusin pelindung wajah 20% lebih murah",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Harga 1 lusin pelindung wajah = 80% x 100.000 = Rp80.000."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Masker = 48 lusin x 100.000 = 4.800.000; Pelindung wajah = 15 lusin x 80.000 = 1.200.000. Total = Rp6.000.000,00."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan konversi gross atau kodi ke lusin."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai perhitungan konversi lusin."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil penjumlahan biaya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terlalu besar dari nilai belanja."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "4 gross = 48 lusin (x 100rb = 4,8 jt). 9 kodi = 180 buah = 15 lusin (x 80rb = 1,2 jt). Total = 6,0 jt.",
+        "trik_cepat": "1 gross = 12 lusin (4x12=48 -> 4,8 jt). 9 kodi = 180/12 = 15 lusin (15x80rb=1,2 jt) -> 4,8 + 1,2 = Rp6.000.000.",
+        "estimasi_detik": 12
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ingat konversi cepat: 1 gross = 12 lusin, 1 kodi = 20 buah (3 kodi = 5 lusin -> 9 kodi = 15 lusin).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1083",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika P = jarak tempuh dalam waktu 45 menit dengan kecepatan 30 km/jam dan Q = 2,25 maka ....",
+    "gambar_url": null,
+    "opsi_a": "P > Q",
+    "opsi_b": "P = Q",
+    "opsi_c": "P < Q",
+    "opsi_d": "P = 2Q",
+    "opsi_e": "5P = 2Q",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "𝑘𝑚 𝑗𝑎𝑚 𝑃 = 30 × 45 𝑚𝑒𝑛𝑖𝑡 = 30 × 45 60 = 45 2 = 22,5. 𝑄 = 2,25. Maka 𝑃 > 𝑄.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "P = jarak tempuh dalam waktu 45 menit dengan kecepatan 30 km/jam dan Q = 2,25",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "P = 30 x (45/60) = 30 x 0,75 = 22,5 km; dibandingkan dengan Q = 2,25 -> P > Q."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "P = 30 x (3/4) = 22,5 dan Q = 2,25, sehingga P > Q."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika keliru menggeser koma desimal menjadi 2,25."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Nilai P sepuluh kali lebih besar daripada Q."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hubungan sebenarnya P = 10Q, bukan 2Q."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai perbandingan 22,5 dan 2,25."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "P = v x t = 30 x (45/60) = 22,5. Karena Q = 2,25, maka P > Q.",
+        "trik_cepat": "45 menit = 3/4 jam -> 3/4 x 30 = 22,5 jelas jauh lebih besar dari 2,25 -> P > Q.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Waspadai jebakan angka mirip beda posisi koma (22,5 vs 2,25) agar tidak terburu-buru memilih P = Q.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1084",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Budi berencana membeli sepatu di Mall. Harga sepasang sepatu mula-mula Rp500.000,00 kemudian diberi diskon 50% lalu diberi tambahan diskon lagi sebesar 20%. Karena pembayaran dilakukan via kartu kredit, maka Budi dikenakan biaya admin 1% dari yang dibayarkan. Berapa rupiah jumlah yang dibayarkan Budi?",
+    "gambar_url": null,
+    "opsi_a": "Rp148.500,00",
+    "opsi_b": "Rp198.000,00",
+    "opsi_c": "Rp151.000,00",
+    "opsi_d": "Rp350.000,00",
+    "opsi_e": "Rp202.000,00",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Harga setelah diskon 50% → 50 100 × 500.000 = 250.000. Harga setelah tambahan diskon 20% → 80 100 × 250.000 = 200.000 Tambahan biaya admin 1% → 1 100 × 200.000 = 2.000 Total harga = 200.000 + 2.000 = 202.000.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Rp500.000,00 kemudian diberi diskon 50% lalu diberi tambahan diskon lagi sebesar 20%",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Harga setelah diskon bertingkat = 500.000 x 0,5 x 0,8 = Rp200.000."
+        },
+        {
+          "frasa": "biaya admin 1% dari yang dibayarkan",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Total bayar = 200.000 + (1% x 200.000) = Rp202.000."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika menjumlahkan diskon 50%+20%=70% menjadi bayar 30% (150.000) lalu dikurangi 1%."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika biaya admin 1% justru mengurangi harga (200.000 - 2.000 = 198.000)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai perhitungan diskon bertingkat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Keliru menghitung persentase diskon."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Diskon 50% -> 250.000; tambahan diskon 20% -> 80% x 250.000 = 200.000; ditambah biaya admin 1% (2.000) = Rp202.000,00."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "500.000 x 0,5 x 0,8 x 1,01 = 200.000 x 1,01 = Rp202.000,00.",
+        "trik_cepat": "500rb x 50% = 250rb -> diskon 20% (kurangi 50rb) = 200rb -> tambah admin 1% (+2rb) = 202rb.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Diskon beruntun 50% + 20% berarti bayar 50% x 80% = 40% (bukan 30%), dan biaya admin selalu menambah harga akhir.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1085",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Seorang pembuat sepatu dapat membuat 80 pasang sepatu dalam waktu 23 hari. Jika pembuat sepatu tersebut menambahkan waktu tujuh hari lagi, maka jumlah sepatu yang dapat dibuat adalah sekitar .... pasang.",
+    "gambar_url": null,
+    "opsi_a": "120",
+    "opsi_b": "115",
+    "opsi_c": "110",
+    "opsi_d": "104",
+    "opsi_e": "94",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "80 pasang sepatu dalam 23 hari x sepatu dalam 23 + 7 hari atau 30 hari maka; x/30 = 80/23 x = (30 x 80)/23 x = 104,3 x = 104 (dibulatkan) Jadi sebanyak 104 pasang sepatu dapat dibuat oleh pembuat sepatu dalam waktu 30 hari",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "80 pasang sepatu dalam waktu 23 hari. Jika pembuat sepatu tersebut menambahkan waktu tujuh hari lagi",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Total waktu = 23 + 7 = 30 hari; perbandingan senilai: (30 / 23) x 80 = 104,35 ≈ 104 pasang."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terlalu besar dari hasil (30 x 80) / 23."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terlalu besar dari 104,35."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil pembagian 2.400 / 23."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Waktu total = 23 + 7 = 30 hari. Jumlah sepatu = (30 / 23) x 80 = 2.400 / 23 = 104,35, dibulatkan ke sekitar 104 pasang."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terlalu kecil dari 104,35."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "x / 30 = 80 / 23 => x = 2.400 / 23 = 104,34... ≈ 104 pasang.",
+        "trik_cepat": "Tambahan 7 hari ≈ 7/23 x 80 = 560/23 ≈ 24,3 pasang -> 80 + 24 = 104 pasang.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hitung langsung tambahan produksinya (7/23 x 80 ≈ 24) lalu tambahkan ke 80 agar pembagian jauh lebih kecil.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1086",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Satu tahun yang lalu umur Budi 2 kali umur Andri, sementara 2 tahun yang akan datang umur Andri adalah 2/3 umur Budi. Umur Andri sekarang adalah ….",
+    "gambar_url": null,
+    "opsi_a": "4",
+    "opsi_b": "5",
+    "opsi_c": "6",
+    "opsi_d": "7",
+    "opsi_e": "8",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Misal a = umur budi yang sekarang dan A = umur Andri, maka berlaku: 𝑏 − 1 = 2(𝑎 − 1) 𝑏 − 1 = 2𝑎 − 2 𝑏 = 2𝑎 − 2 + 1 𝑏 = 2𝑎 − 1 𝑎 + 2 = 2 3 (𝑏 + 2) 3𝑎 + 6 = 2𝑏 + 4 3𝑎 − 2𝑏 = −2 3𝑎 − 2(2𝑎 − 1) = −2 3𝑎 − 4𝑎 + 2 = −2 −𝑎 = −4 𝑎 = 4",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Satu tahun yang lalu umur Budi 2 kali umur Andri",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "B - 1 = 2(A - 1) -> B = 2A - 1."
+        },
+        {
+          "frasa": "2 tahun yang akan datang umur Andri adalah 2/3 umur Budi",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "A + 2 = 2/3 (B + 2) -> substitusi B = 2A - 1 menghasilkan A = 4."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "B = 2A - 1 dan 3(A + 2) = 2(B + 2) => 3A + 6 = 2(2A - 1) + 4 => 3A + 6 = 4A + 2 => A = 4 tahun."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Jika A=5 maka B=9; 2 tahun lagi 7 bukan 2/3 dari 11."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Jika A=6 maka B=11; 2 tahun lagi 8 bukan 2/3 dari 13."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "7 tahun adalah umur Budi sekarang (2x4 - 1 = 7), bukan umur Andri."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Jika A=8 maka B=15; 2 tahun lagi 10 bukan 2/3 dari 17."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "B = 2A - 1; 3A + 6 = 2(2A - 1 + 2) = 4A + 2 => A = 4.",
+        "trik_cepat": "Uji opsi A=4 -> 1 thn lalu A=3, B=6 (B=7 skrg). 2 thn lagi: A=6, B=9 -> 6 = 2/3 x 9 (Cocok!).",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal umur dengan opsi bilangan bulat kecil (4, 5, 6, 7, 8), uji opsi langsung sering lebih cepat dan minim salah tanda.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1087",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Seorang pekerja dibayar Rp5.000,00 per jam. Dia bekerja mulai pukul 08.00 s.d. 16.00. Untuk kerja lembur, upah per jam lemburnya adalah 30% dari upah pokok tadi. Jika dia hari itu memperoleh total upah 44.500, pukul berapa dia pulang?",
+    "gambar_url": null,
+    "opsi_a": "16.3",
+    "opsi_b": "17.45",
+    "opsi_c": "18",
+    "opsi_d": "18.15",
+    "opsi_e": "19",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Upah bukan lembur = 5.000 × (16 − 8) = 5.000 × 8 = 40.000. Upah lembur = 44.500 − 40.000 = 4.500. Upah lembur per jam = × 5.000 = 1.500 Lama lembur = 4.500 1.500 30 100 = 3 jam. Dia pulang pukul 16.00 + 3 jam = 19.00.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Rp5.000,00 per jam. Dia bekerja mulai pukul 08.00 s.d. 16.00",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "8 jam normal x 5.000 = Rp40.000."
+        },
+        {
+          "frasa": "upah per jam lemburnya adalah 30% dari upah pokok tadi. Jika dia hari itu memperoleh total upah 44.500",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Lembur = 4.500 / (30% x 5.000) = 4.500 / 1.500 = 3 jam -> pulang pukul 19.00; format jam pada opsi terpotong Excel."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Format jam terpotong Excel ('16.3' untuk 16.30) dan hanya lembur 0,5 jam."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan menghitung tarif upah lembur."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Format jam terpotong Excel ('18' untuk 18.00) dan hanya lembur 2 jam."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pembagian sisa upah lembur."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Upah normal (8 jam) = 40.000; sisa upah lembur = 4.500; tarif lembur = 30% x 5.000 = 1.500/jam -> lama lembur = 3 jam -> pulang 16.00 + 3 = 19.00; perlu review ringan karena format jam terpotong menjadi '19'."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Upah 8 jam = 40.000. Lembur = 4.500 / (0,3 x 5.000) = 4.500 / 1.500 = 3 jam. Pulang = 16.00 + 3 = 19.00.",
+        "trik_cepat": "Sisa upah = 4.500; tarif lembur = 1.500/jam -> 3 jam setelah 16.00 = 19.00.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual ringan untuk melengkapi format penulisan waktu pada opsi ('19' -> '19.00', '18' -> '18.00', '16.3' -> '16.30').",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-1088",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Nisa merupakan warga Kemayoran. Jika tinggal di Kemayoran, maka sudah pasti tinggal di DKI Jakarta. Jika tinggal di DKI Jakarta, maka sudah pasti tinggal di Indonesia. Jika tinggal di Indonesia, maka sudah pasti tinggal di Asia. Agnes tinggal di DKI Jakarta. Kesimpulan yang pasti salah adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Agnes tinggal di DKI Jakarta",
+    "opsi_b": "Agnes anak badminton putri",
+    "opsi_c": "Agnes tinggal di Indonesia",
+    "opsi_d": "Agnes tinggal di Kemayoran",
+    "opsi_e": "Tidak ada opsi yang pasti salah",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Opsi B tetap tidak pasti salah karena tidak adanya informasi di premis (soal).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Jika tinggal di Kemayoran, maka sudah pasti tinggal di DKI Jakarta. Jika tinggal di DKI Jakarta, maka sudah pasti tinggal di Indonesia. Jika tinggal di Indonesia, maka sudah pasti tinggal di Asia",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Rantai inklusi wilayah: Kemayoran ⊆ DKI Jakarta ⊆ Indonesia ⊆ Asia."
+        },
+        {
+          "frasa": "Agnes tinggal di DKI Jakarta. Kesimpulan yang pasti salah",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Agnes di DKI Jakarta -> pasti di Indonesia & Asia; mungkin di Kemayoran atau atlet badminton -> tidak ada opsi yang pasti salah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pernyataan ini pasti benar sesuai fakta pada premis."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tidak disebut dalam premis, sehingga nilainya tidak pasti (bisa benar, bisa salah—bukan 'pasti salah')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pernyataan ini pasti benar karena DKI Jakarta ⊆ Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Agnes yang tinggal di DKI Jakarta masih mungkin tinggal di Kemayoran (bukan pasti salah)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "A dan C pasti benar, sedangkan B dan D berstatus mungkin benar/salah (tidak pasti salah), sehingga tidak ada opsi yang pasti salah."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Uji kepastian salah: A (pasti benar), C (pasti benar), D (mungkin benar karena Kemayoran ⊆ Jakarta), B (mungkin benar karena di luar premis). Jadi tidak ada yang pasti salah.",
+        "trik_cepat": "Bedakan 'tidak pasti benar' dengan 'pasti salah' -> pernyataan di luar premis (badminton) dan himpunan bagian (Kemayoran) tidak pernah 'pasti salah'.",
+        "estimasi_detik": 12
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Waspadai jebakan pertanyaan 'pasti salah': informasi yang tidak dibahas di premis statusnya 'belum tentu', bukan 'pasti salah'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1089",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Sebuah pulpen bermerek Aiphon dibanderol dengan harga Rp800.000,00 saat pertama kali dipublikasi. Sekarang, harganya sedikit lebih terjangkau setelah pihak toko memberi diskon ganda 20% + 10%. Harga pulpen setelah diskon adalah ....",
+    "gambar_url": null,
+    "opsi_a": "576",
+    "opsi_b": "577",
+    "opsi_c": "578",
+    "opsi_d": "579",
+    "opsi_e": "580",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "20 Harga barang setelah diskon pertama (20%)= 800.000−800.000 𝑥 100 = 800.000−160.000 = 640.000 10 Harga barang setelah diskon kedua (10%) = 640.000−640.000 𝑥 100 = 640.000−64.000 = 576.000",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Rp800.000,00 saat pertama kali dipublikasi. Sekarang, harganya sedikit lebih terjangkau setelah pihak toko memberi diskon ganda 20% + 10%",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "800.000 x 0,8 x 0,9 = Rp576.000; angka pada seluruh opsi A-E kehilangan tiga nol ribuan ('576')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "800.000 x (1 - 0,20) x (1 - 0,10) = 640.000 x 0,9 = Rp576.000; perlu review ringan karena tiga nol ribuan terpotong pada seluruh opsi ('576')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih 1 ribu dari 576 ribu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih 2 ribu dari 576 ribu."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih 3 ribu dari 576 ribu."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih 4 ribu dari 576 ribu."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Diskon 20% -> 80% x 800.000 = 640.000. Diskon lagi 10% -> 90% x 640.000 = 576.000.",
+        "trik_cepat": "Diskon 20% + 10% berarti bayar 0,8 x 0,9 = 0,72 -> 72% x 800.000 = 576.000.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual ringan untuk melengkapi satuan ribu rupiah pada opsi A-E ('576' -> 'Rp576.000,00').",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-1090",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "1,−3,−2,−5,−7,....",
+    "gambar_url": null,
+    "opsi_a": "−10",
+    "opsi_b": "−11",
+    "opsi_c": "−12",
+    "opsi_d": "−15",
+    "opsi_e": "−17",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tips! Pola Fibonacci, dimana suku ketiga diperoleh dari hasil penjumlahan 2 suku sebelumnya. (1)+(−3) = −2 (−3)+(−2) = −5 (−2)+(−5) = −7 (−5)+(−7) = −12 54,752 −45,252 dan 𝑦",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "1,−3,−2,−5,−7,....",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Deret Fibonacci: setiap suku merupakan jumlah dua suku sebelumnya."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan menjumlahkan dua bilangan negatif terakhir."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan menjumlahkan -5 + (-7)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "1 + (-3) = -2; (-3) + (-2) = -5; (-2) + (-5) = -7; maka suku berikutnya = (-5) + (-7) = -12."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terlalu negatif dari -12."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai pola penjumlahan dua suku sebelumnya."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "U_n = U_(n-1) + U_(n-2). Suku ke-6 = (-5) + (-7) = -12.",
+        "trik_cepat": "Cek 1 + (-3) = -2 -> Fibonacci! Langsung jumlahkan dua suku terakhir: -5 + (-7) = -12.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika suku ke-3 merupakan hasil jumlah suku ke-1 dan ke-2, uji suku ke-4 untuk memastikan pola Fibonacci.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1091",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Tepat tahun ini, umur ayah adalah 4 kali umur Fikri, putra tunggalnya. Jika jumlah umur mereka sekarang adalah 95 tahun. Umur Fikri 3 tahun yang akan datang adalah ....",
+    "gambar_url": null,
+    "opsi_a": "21",
+    "opsi_b": "22",
+    "opsi_c": "23",
+    "opsi_d": "24",
+    "opsi_e": "25",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ayah = 4 x anak Ayah + Anak = 95 4 x anak + anak = 95 5 anak = 95 Anak = 95 / 5 = 19 tahun → 3 tahun yang akan datang usia anak adalah 22 tahun.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "umur ayah adalah 4 kali umur Fikri, putra tunggalnya. Jika jumlah umur mereka sekarang adalah 95 tahun",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "4F + F = 5F = 95 -> F = 19 tahun."
+        },
+        {
+          "frasa": "Umur Fikri 3 tahun yang akan datang",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "19 + 3 = 22 tahun."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kurang 1 tahun dari umur 3 tahun lagi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "5 x umur Fikri = 95 -> umur Fikri sekarang = 19 tahun. Tiga tahun lagi = 19 + 3 = 22 tahun."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan 1 tahun dari umur yang tepat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan 2 tahun dari umur yang tepat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan 3 tahun dari umur yang tepat."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "4F + F = 95 => 5F = 95 => F = 19. 3 tahun lagi = 19 + 3 = 22.",
+        "trik_cepat": "Total rasio = 4 + 1 = 5 -> 95 / 5 = 19 -> tambah 3 tahun = 22.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Selalu periksa kalimat akhir apakah menanyakan umur sekarang atau umur beberapa tahun ke depan (+3 tahun).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1092",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika semua harta benda Manto terbawa banjir, maka ia menderita. Manto tidak menderita. Kesimpulan yang sah adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Semua harta benda Manto tidak terbawa banjir.",
+    "opsi_b": "Ada harta benda Manto yang tidak terbawa banjir.",
+    "opsi_c": "Semua harta benda Manto terbawa banjir.",
+    "opsi_d": "Ada harta benda Manto terbawa banjir.",
+    "opsi_e": "Tidak ada banjir",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kesimpulannya adalah “Tidak semua harta benda Manto tidak terbawa banjir”, atau “Ada harta benda Manto yang tidak terbawa banjir”.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Jika semua harta benda Manto terbawa banjir, maka ia menderita",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Implikasi: (Semua harta terbawa) -> Menderita."
+        },
+        {
+          "frasa": "Manto tidak menderita",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Modus tollens menghasilkan negasi kuantor universal: ~(Semua terbawa) ≡ Ada harta benda Manto yang tidak terbawa banjir."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Jebakan umum: negasi dari 'semua A adalah B' bukan 'semua A tidak B', melainkan 'ada A yang tidak B'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Modus tollens menegasikan 'semua harta benda Manto terbawa banjir' menjadi 'ada (tidak semua) harta benda Manto yang tidak terbawa banjir'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan hasil modus tollens."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak menyimpulkan kondisi negasi dari 'semua terbawa banjir'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Banjir tetap bisa terjadi meskipun tidak semua harta benda Manto terbawa."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "(∀x terbawa) -> Menderita. Fakta: ~Menderita => ~(∀x terbawa) ≡ ∃x ~terbawa (Ada harta yang tidak terbawa).",
+        "trik_cepat": "Ingkari 'semua terbawa banjir' dengan mengganti 'semua' menjadi 'ada ... yang tidak' -> 'Ada harta benda Manto yang tidak terbawa banjir'.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Negasi logis dari pernyataan universal ('Semua S adalah P') adalah pernyataan partikular negatif ('Ada S yang bukan P'), bukan 'Semua S bukan P'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1094",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika setiap anak di taman kanak-kanak (TK) mendapatkan bolu pisang sebanyak 3 buah, sedangkan persediaan bolu pisang sebanyak 150 buah. Maka, berapa banyak anak murid di TK tersebut apabila ada 14 anak murid yang tidak masuk pada hari pembagian bolu tersebut?",
+    "gambar_url": null,
+    "opsi_a": "50",
+    "opsi_b": "52",
+    "opsi_c": "58",
+    "opsi_d": "64",
+    "opsi_e": "68",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "150 Banyak siswa yang hadir = = 50 orang. 3 Total siswa = 50+14 = 64 orang.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mendapatkan bolu pisang sebanyak 3 buah, sedangkan persediaan bolu pisang sebanyak 150 buah",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Anak yang hadir menerima bolu = 150 / 3 = 50 anak."
+        },
+        {
+          "frasa": "ada 14 anak murid yang tidak masuk",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Total seluruh murid TK = 50 + 14 = 64 anak."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "50 adalah jumlah anak yang hadir saja, belum ditambah 14 anak yang tidak masuk."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan penjumlahan anak yang tidak hadir."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan penjumlahan anak yang tidak hadir."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Murid yang hadir = 150 / 3 = 50 anak. Total murid di TK tersebut = 50 + 14 = 64 anak."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan 4 anak dari total sebenarnya."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Hadir = 150 / 3 = 50. Total murid = 50 + 14 = 64.",
+        "trik_cepat": "150 : 3 = 50 (yang masuk), tambah 14 (yang absen) = 64.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan data siswa absen di akhir soal; angka 50 (siswa hadir) selalu dipasang sebagai pengecoh di opsi pertama.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1095",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Diketahui suatu barisan aritmatika dengan suku ke-5 dan suku ke-9 berturut-turut adalah 18 dan 34. Tentukanlah suku ke-25 barisan tersebut?",
+    "gambar_url": null,
+    "opsi_a": "88",
+    "opsi_b": "98",
+    "opsi_c": "108",
+    "opsi_d": "118",
+    "opsi_e": "128",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jika 𝑎 sebagai suku pertama dan 𝑏 sebagai beda antar suku, maka berlaku: 𝑈 = 𝑎+4𝑏 = 18 5 𝑈 = 𝑎+8𝑏 = 34 _ 9 4𝑏 = 16 𝑏 = 4 𝑎+4𝑏 = 18 𝑎+4(4) = 18 𝑎 = 2 𝑈 = 𝑎+24𝑏 = 2+24(4) = 98. 25",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "suku ke-5 dan suku ke-9 berturut-turut adalah 18 dan 34",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "b = (34 - 18) / (9 - 5) = 16 / 4 = 4; U25 = U9 + 16b = 34 + 64 = 98."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih 10 dari nilai U25."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "4b = 34 - 18 = 16 => b = 4, a = 18 - 4(4) = 2. Maka U25 = 2 + 24(4) = 98."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan 10 dari nilai U25."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan 20 dari nilai U25."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan 30 dari nilai U25."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "b = (34 - 18)/(9 - 5) = 4. U25 = U9 + (25 - 9)b = 34 + 16(4) = 34 + 64 = 98.",
+        "trik_cepat": "Cari b = (34-18)/(9-5) = 4. Langsung lompat dari U9 ke U25 (+16 langkah): 34 + 16(4) = 98 (tanpa mencari a).",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Untuk mencari suku jauh pada deret aritmetika, langsung melompat dari suku terbesar yang diketahui: Un = Uk + (n - k)b.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1097",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Ibu membeli 9 kg beras dan 10 pon terigu. Selain itu beliau membeli 40 ons tepung beras. Di tengah jalan, kantong beras bocor, sehingga berkurang 1.000 gram. Berat belanjaan ibu yang tersisa adalah .... kg.",
+    "gambar_url": null,
+    "opsi_a": "15",
+    "opsi_b": "17",
+    "opsi_c": "19",
+    "opsi_d": "21",
+    "opsi_e": "25",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Berat belanjaan = 9 kg + 10 pon + 40 ons – 1.000 g = 9 kg + 5 kg + 4 kg – 1 kg = 17 kg.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "9 kg beras dan 10 pon terigu. Selain itu beliau membeli 40 ons tepung beras. Di tengah jalan, kantong beras bocor, sehingga berkurang 1.000 gram",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "10 pon = 5 kg; 40 ons = 4 kg; 1.000 gram = 1 kg -> sisa = 9 + 5 + 4 - 1 = 17 kg."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan konversi pon atau ons ke kilogram."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "9 kg + (10 / 2 kg) + (40 / 10 kg) - 1 kg = 9 + 5 + 4 - 1 = 17 kg."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika lupa mengurangi 1 kg beras yang bocor (atau salah konversi)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan konversi satuan ons/pon."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika mengira 1 pon = 1 kg atau salah konversi ons."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "9 kg + 5 kg (10 pon) + 4 kg (40 ons) - 1 kg (1.000 g) = 17 kg.",
+        "trik_cepat": "Ingat konversi lokal: 1 kg = 2 pon = 10 ons = 1.000 g. Jadi 9 + 5 + 4 - 1 = 17 kg.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dalam soal pasar Indonesia, gunakan patokan baku 1 kg = 2 pon = 10 ons (100 gram/ons).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1098",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "104, 6, 1040, 36, 10400, 216, ....",
+    "gambar_url": null,
+    "opsi_a": "621296",
+    "opsi_b": "12400",
+    "opsi_c": "113600",
+    "opsi_d": "104000",
+    "opsi_e": "108640",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Suku ganjil 104_1040_10400_104000 (x10) . Suku genap 6_36_216 (x6)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "104, 6, 1040, 36, 10400, 216, ....",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Deret dua larik: suku ganjil dikali 10 (104, 1.040, 10.400, 104.000); suku genap dikali 6 (6, 36, 216)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan bagian dari larik ganjil maupun genap."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Menambahkan 2.000 secara keliru pada 10.400."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Angka depan tidak mempertahankan pola 104..."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Suku yang ditanyakan adalah suku ke-7 (larik ganjil): 104 (x10) -> 1.040 (x10) -> 10.400 (x10) -> 104.000."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Angka depan berubah dan tidak mengikuti kelipatan 10."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Larik ganjil: 104, 1.040, 10.400, 104.000 (x10). Larik genap: 6, 36, 216 (x6).",
+        "trik_cepat": "Titik-titik berada di posisi ke-7 (ganjil) -> tinggal tambah satu nol pada 10.400 = 104.000.",
+        "estimasi_detik": 4
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan pola deret dua larik yang sangat kontras antara suku ganjil (kelipatan 10) dan suku genap (perpangkatan 6).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1099",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Proyek pembangunan 1 komplek rumah subsidi mampu dikerjakan oleh 27 orang selama 40 hari. Karena mendekati musim hujan, kepala proyek menginginkan agar pekerjaan selesai dalam waktu 30 hari. Maka banyak tambahan pekerja yang diperlukan adalah ….",
+    "gambar_url": null,
+    "opsi_a": "7",
+    "opsi_b": "8",
+    "opsi_c": "9",
+    "opsi_d": "10",
+    "opsi_e": "11",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "27 orang → 40 hari 𝑥 orang → 30 hari 27 30 27 3 9 1 = → = → = → 𝑥 = 36. 𝑥 40 𝑥 4 𝑥 4 Maka banyak tambahan pekerja yang diperlukan 36−27 = 9 orang.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "27 orang selama 40 hari",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Total beban kerja = 27 x 40 = 1.080 orang-hari."
+        },
+        {
+          "frasa": "selesai dalam waktu 30 hari. Maka banyak tambahan pekerja",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Total pekerja = (27 x 40) / 30 = 36 orang -> tambahan = 36 - 27 = 9 orang."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kurang 2 pekerja dari jumlah tambahan yang dibutuhkan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kurang 1 pekerja dari jumlah tambahan yang dibutuhkan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Total pekerja untuk 30 hari = (27 x 40) / 30 = 36 orang. Tambahan pekerja = 36 - 27 = 9 orang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan 1 pekerja dari jumlah tambahan yang dibutuhkan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan 2 pekerja dari jumlah tambahan yang dibutuhkan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "x = (27 x 40) / 30 = 36 pekerja. Tambahan = 36 - 27 = 9 orang.",
+        "trik_cepat": "Trik tambahan pekerja: (selisih hari / hari baru) x pekerja awal = (10 / 30) x 27 = 1/3 x 27 = 9 orang.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Gunakan rumus instan tambahan pekerja: (Hari_lama - Hari_baru) / Hari_baru x Pekerja_awal = (10/30) x 27 = 9.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1100",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Dua buah dadu dilempar undi bersama-sama sebanyak 144 kali. Frekuensi harapan munculnya mata dadu berjumlah 10 adalah ....",
+    "gambar_url": null,
+    "opsi_a": "12",
+    "opsi_b": "16",
+    "opsi_c": "20",
+    "opsi_d": "24",
+    "opsi_e": "32",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kemunculan dadu berjumlah 10 adalah {(4,6),(5,5),(6,4)} = 3 3 Frekuensi harapan munculnya mata dadu berjumlah 10 adalah ×144 = 12. 36",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dua buah dadu dilempar undi bersama-sama sebanyak 144 kali. Frekuensi harapan munculnya mata dadu berjumlah 10",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Jumlah 10 dari 2 dadu = {(4,6), (5,5), (6,4)} -> n(A) = 3, P(A) = 3/36 = 1/12 -> Fh = 1/12 x 144 = 12."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Banyak pasangan berjumlah 10 adalah 3 dari 36 ruang sampel {(4,6), (5,5), (6,4)}. Frekuensi harapan = (3/36) x 144 = 12 kali."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika keliru menganggap ada 4 pasangan berjumlah 10."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika keliru menganggap ada 5 pasangan berjumlah 10."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika keliru menganggap peluangnya 1/6 (6 pasangan)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai peluang 3/36 x 144."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "P(jumlah 10) = 3/36 = 1/12. Frekuensi harapan = 1/12 x 144 = 12.",
+        "trik_cepat": "Pasangan jumlah 10 = (4,6), (5,5), (6,4) -> 3/36 = 1/12. Bagi 144 dengan 12 -> 12.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hafalkan banyak titik sampel jumlah dua dadu (jumlah 10 atau 4 = 3 cara; jumlah 7 = 6 cara) agar tidak perlu mendaftar ulang.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1101",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Raisa dapat membaca 1.332 kata dalam waktu 18 menit. Berapa banyak kata yang dibaca Raisa jika ia hanya membaca dalam waktu 6 menit?",
+    "gambar_url": null,
+    "opsi_a": "224",
+    "opsi_b": "284",
+    "opsi_c": "314",
+    "opsi_d": "354",
+    "opsi_e": "444",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "1.332 kata → 18 menit 𝑥 kata → 6 menit 1332 18 = 𝑥 6 1332 3 = 𝑥 1 3𝑥 = 1332 𝑥 = 444.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "1.332 kata dalam waktu 18 menit",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Perbandingan senilai: waktu 6 menit adalah 1/3 dari 18 menit, sehingga jumlah kata = 1.332 / 3."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pembagian 1.332 / 3."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pembagian 1.332 / 3."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pembagian 1.332 / 3."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pembagian 1.332 / 3."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Perbandingan senilai: (6 / 18) x 1.332 = 1.332 / 3 = 444 kata."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Kata = (6 / 18) x 1.332 = 1.332 / 3 = 444.",
+        "trik_cepat": "18 menit ke 6 menit dibagi 3 -> bagi 1.332 dengan 3 (1200:3=400, 132:3=44) -> 444.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Cek rasio waktu terlebih dahulu (6/18 = 1/3) sebelum membagi angka besar.",
+      "perlu_review_manual": false
+    }
+  }
+]

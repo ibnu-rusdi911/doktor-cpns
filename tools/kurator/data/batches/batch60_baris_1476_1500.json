@@ -1,0 +1,1422 @@
+[
+  {
+    "id_soal": "TIU-1433",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Satu kelas berisi siswa wanita dan pria yang memiliki kesukaan terhadap mata pelajaran tertentu, 28 orang suka IPA, 29 orang suka IPS, 3 orang tidak suka keduanya, maka jumlah siswa tersebut adalah…",
+    "gambar_url": null,
+    "opsi_a": "28",
+    "opsi_b": "29",
+    "opsi_c": "31",
+    "opsi_d": "57",
+    "opsi_e": "60",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "60 S = 28+29+3 = 60",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Himpunan saling lepas dengan komplemen: tanpa informasi irisan, jumlah siswa adalah penjumlahan langsung ketiga kelompok (IPA + IPS + tidak keduanya).",
+    "kata_kunci": [
+      {
+        "frasa": "28 orang suka IPA",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "29 orang suka IPS",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "3 orang tidak suka keduanya",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya jumlah penyuka IPA."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya jumlah penyuka IPS."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menjumlahkan penyuka IPA dan yang tidak suka keduanya."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menjumlahkan 28 + 29 = 57, lupa menambahkan 3 orang yang tidak suka keduanya."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Total siswa = 28 + 29 + 3 = 60 orang."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "S = 28 + 29 + 3 = 60.",
+      "trik_cepat": "28 + 29 + 3 = 60.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1434",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Dari 100 orang pelari yang mengikuti lomba ada 40 yang ambil bagian lari 100m, dan 54 pelari yang ambil bagian di lari 200m sedangkan ada 16 orang yang tidak ambil bagian lari 100m maupun 200m, berapa jumlah pelari yang ambil bagian di kedua nomor tersebut...",
+    "gambar_url": null,
+    "opsi_a": "10",
+    "opsi_b": "12",
+    "opsi_c": "14",
+    "opsi_d": "16",
+    "opsi_e": "18",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "10 100 = 40+54-n+16 100 = 110 –n n = 10",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Diagram Venn mencari irisan dua himpunan: n(A ∩ B) = n(A) + n(B) + n(tidak keduanya) - S.",
+    "kata_kunci": [
+      {
+        "frasa": "100 orang pelari",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "40 yang ambil bagian lari 100m",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "54 pelari yang ambil bagian di lari 200m",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "16 orang yang tidak ambil bagian",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Irisan = (40 + 54 + 16) - 100 = 110 - 100 = 10 pelari."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 2 dari hasil 110 - 100."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 4 dari hasil 110 - 100."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menyalin jumlah yang tidak ikut."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan himpunan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "100 = 40 + 54 - n + 16 -> 100 = 110 - n -> n = 10.",
+      "trik_cepat": "(40 + 54 + 16) - 100 = 10.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1435",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Banyaknya himpunan x yang ada pada 20 < x < 77 yang habis dibagi 3 adalah....",
+    "gambar_url": null,
+    "opsi_a": "10",
+    "opsi_b": "14",
+    "opsi_c": "17",
+    "opsi_d": "19",
+    "opsi_e": "21",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "19 x = {21, 24, 27, 30, 33, 36, 39, 42, 45, ..., 75} U_n=a+(n-1)b→75=21+(n-1)3 75 = 21 + 3n – 3 57 = 3n 19 = n",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pencacahan kelipatan 3 dalam interval terbuka (20 < x < 77): bilangan dari 21 hingga 75, dihitung dengan (75 - 21)/3 + 1.",
+    "kata_kunci": [
+      {
+        "frasa": "20 < x < 77",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "habis dibagi 3",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu kecil untuk rentang 21–75."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu kecil untuk rentang 21–75."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 2 bilangan dari 19."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kelipatan 3 dari 21 s.d. 75: n = (75 - 21)/3 + 1 = 18 + 1 = 19."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 2 bilangan dari 19."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "a = 21, Un = 75, b = 3 -> n = (75 - 21)/3 + 1 = 19.",
+      "trik_cepat": "75/3 - 18/3 = 25 - 6 = 19.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1436",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Jumlah bilangan dari himpunan bilangan 0 < x<21 yang habis dibagi 4 adalah....",
+    "gambar_url": null,
+    "opsi_a": "3",
+    "opsi_b": "4",
+    "opsi_c": "5",
+    "opsi_d": "6",
+    "opsi_e": "7",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "5 x = {4, 8, 12, 16, 20}",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pencacahan kelipatan 4 dalam interval terbuka (0 < x < 21): {4, 8, 12, 16, 20}.",
+    "kata_kunci": [
+      {
+        "frasa": "0 < x<21",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "habis dibagi 4",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 2 bilangan."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melewatkan angka 20."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Bilangan antara 0 dan 21 yang habis dibagi 4 adalah {4, 8, 12, 16, 20}, berjumlah 5."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mengikutsertakan angka 0, padahal syaratnya x > 0."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 2 bilangan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "x = {4, 8, 12, 16, 20} -> n = 5.",
+      "trik_cepat": "20 / 4 = 5.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1437",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Tiga buah botol minuman masing-masing berisi 600 ml, 1000 ml, dan 1400 ml. Isi ketiga botol mengalami penyusutan sebesar 10%, 15%, dan 14%. Jika ketiganya dicampur dalam satu tempat, maka persentase penurunan isinya menjadi…",
+    "gambar_url": null,
+    "opsi_a": "13,50%",
+    "opsi_b": "14,50%",
+    "opsi_c": "15,50%",
+    "opsi_d": "16,50%",
+    "opsi_e": "17%",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "X = (0,1x600+0,15x1000+0,14x1400) / (3000) = (60+150+196)/3000 = 13,5%",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Rata-rata tertimbang persentase penyusutan: hitung total volume yang menyusut dari masing-masing botol, lalu bagi dengan total volume awal (3.000 ml).",
+    "kata_kunci": [
+      {
+        "frasa": "600 ml, 1000 ml, dan 1400 ml",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "penyusutan sebesar 10%, 15%, dan 14%",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Total susut = (0,1×600 + 0,15×1000 + 0,14×1400) = 60 + 150 + 196 = 406 ml; persentase = 406/3000 = 13,53% ≈ 13,50%."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu tinggi; melebihi rata-rata tertimbang."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil pembagian 406 / 3000."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melebihi seluruh persentase masing-masing botol."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melebihi seluruh persentase masing-masing botol."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "(60 + 150 + 196) / (600 + 1000 + 1400) = 406 / 3000 = 13,53% ≈ 13,50%.",
+      "trik_cepat": "406 / 30 = 13,53% -> 13,50%.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1438",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Berapakah bobot maksimum dari 20 Apel, jika 5 apel berbobot 5-7 ons per buah dan sisanya berbobot 5-10 ons per buah?",
+    "gambar_url": null,
+    "opsi_a": "110 ons",
+    "opsi_b": "175 ons",
+    "opsi_c": "150 ons",
+    "opsi_d": "200 ons",
+    "opsi_e": "185 ons",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bobot maksimum: 5 x 7 ons + 15 x 10 ons = 185 ons",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Optimasi nilai maksimum interval: ambil batas atas berat per buah untuk masing-masing kelompok apel (5 × 7 + 15 × 10).",
+    "kata_kunci": [
+      {
+        "frasa": "bobot maksimum",
+        "peran": "indikator_skor_tinggi"
+      },
+      {
+        "frasa": "20 Apel",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "5 apel berbobot 5-7 ons",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "sisanya berbobot 5-10 ons",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya mendekati bobot minimum (20 × 5 = 100 ons)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 10 ons dari batas atas."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menghitung 15 × 10 tanpa 5 apel pertama."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menggunakan batas atas 10 ons untuk seluruh 20 apel (20 × 10 = 200)."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Bobot maksimum = (5 × 7) + (15 × 10) = 35 + 150 = 185 ons."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "5 × 7 + (20 - 5) × 10 = 35 + 150 = 185 ons.",
+      "trik_cepat": "Ambil batas atas tiap rentang: 35 + 150 = 185.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1439",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Tulang manusia dibentuk dari 20% berat total manusia, berapa kilogram berat tulang tersebut jika berat seseorang 75 kg?",
+    "gambar_url": null,
+    "opsi_a": "12",
+    "opsi_b": "15",
+    "opsi_c": "18",
+    "opsi_d": "20",
+    "opsi_e": "25",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "20% x 75 = 15 kg",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Persentase langsung bagian dari total: 20% × 75 kg = 1/5 × 75 = 15 kg.",
+    "kata_kunci": [
+      {
+        "frasa": "20% berat total",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "berat seseorang 75 kg",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan 16% dari 75 kg."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "20% × 75 kg = (1/5) × 75 = 15 kg."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan 24% dari 75 kg."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menyalin angka 20%."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan 1/3 dari 75 kg."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "0,20 × 75 = 15 kg.",
+      "trik_cepat": "75 / 5 = 15 kg.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1440",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Balon pesawat udara mampu membawa 18 orang dewasa atau 24 orang anak. Pada suatu hari ada 12 orang dewasa yang akan terbang, berapa orang anak lagi paling banyak yang dapat ikut terbang hari itu?",
+    "gambar_url": null,
+    "opsi_a": "6",
+    "opsi_b": "8",
+    "opsi_c": "10",
+    "opsi_d": "12",
+    "opsi_e": "15",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dewasa : anak2 = 3 : 4 Tambahan anak = 4/3 dewasa yang keluar = 4/3 x 6 = 8 anak",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Konversi kapasitas sisa ekuivalen: 18 dewasa = 24 anak (3 dewasa = 4 anak), sehingga sisa kuota 6 dewasa setara dengan 6 × (4/3) = 8 anak.",
+    "kata_kunci": [
+      {
+        "frasa": "18 orang dewasa atau 24 orang anak",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "12 orang dewasa yang akan terbang",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "berapa orang anak lagi paling banyak",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan sisa kuota orang dewasa (18 - 12 = 6), belum dikonversi ke kapasitas anak."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sisa kuota = 18 - 12 = 6 dewasa; karena 3 dewasa = 4 anak, 6 dewasa = 8 anak."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melebihi batas kapasitas balon."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Setengah dari kapasitas penuh anak, bukan sisa kuota."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jauh melampaui kapasitas balon."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Sisa dewasa = 18 - 12 = 6. Anak = (24/18) × 6 = (4/3) × 6 = 8 anak.",
+      "trik_cepat": "12/18 = 2/3 penuh -> sisa 1/3 kapasitas anak = 1/3 × 24 = 8 anak.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1441",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Umur ayah saat ini 24 tahun lebih tua dari anaknya. Dua tahun yang lalu, umur ayah 4 kali lebih tua daripada umur anaknya. Berapa umur anak lima tahun yang akan datang ?",
+    "gambar_url": null,
+    "opsi_a": "15",
+    "opsi_b": "13",
+    "opsi_c": "17",
+    "opsi_d": "14",
+    "opsi_e": "12",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "A = Ayah, B = Anak (I) A = B + 24 (II) A – 2 = 4 (B – 2) B + 24 – 2 = 4B – 8 B + 22 = 4B – 8 30 = 3B 10 = B 5 tahun kemudian : 10 + 5 = 15 tahun",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Persamaan linear umur dua waktu: susun A = B + 24 dan (A - 2) = 4(B - 2), selesaikan untuk B, lalu tambahkan 5 tahun.",
+    "kata_kunci": [
+      {
+        "frasa": "24 tahun lebih tua",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Dua tahun yang lalu, umur ayah 4 kali lebih tua",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "umur anak lima tahun yang akan datang",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "B + 22 = 4B - 8 -> 3B = 30 -> B = 10 tahun sekarang, sehingga 5 tahun lagi = 10 + 5 = 15 tahun."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan/kekurangan 2 tahun dari hasil 10 + 5."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 2 tahun dari hasil 10 + 5."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 1 tahun dari hasil 10 + 5."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 3 tahun dari hasil 10 + 5."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Selisih umur tetap = 24. Dua tahun lalu: 4x - x = 24 -> 3x = 24 -> x = 8 (umur anak 2 tahun lalu). Sekarang = 10, 5 tahun lagi = 15.",
+      "trik_cepat": "Selisih 24 = (4 - 1) bagian = 3 bagian -> 1 bagian = 8 (2 tahun lalu) -> sekarang 10 -> 5 tahun lagi 15.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1442",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Suatu proyek dapat diselesaikan oleh 18 orang selama 15 hari. Jika proyek tersebut harus diselesaikan dalam waktu 5 hari. Berapa tambahan pegawai yang diperlukan ?",
+    "gambar_url": null,
+    "opsi_a": "54",
+    "opsi_b": "45",
+    "opsi_c": "36",
+    "opsi_d": "27",
+    "opsi_e": "18",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "18 x 15 = 270 270 / 5 = 54 Orang Tambahan = 54 – 18 = 36 orang",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan berbalik nilai dengan pertanyaan tambahan pekerja: hitung total pekerja baru (18 × 15 / 5 = 54) lalu kurangi pekerja awal (54 - 18 = 36).",
+    "kata_kunci": [
+      {
+        "frasa": "18 orang selama 15 hari",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "dalam waktu 5 hari",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "tambahan pegawai yang diperlukan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan total pegawai yang dibutuhkan (54 orang), bukan tambahan pegawainya."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengurangi atau membagi beban kerja."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Total pegawai = (18 × 15)/5 = 54 orang; tambahan = 54 - 18 = 36 orang."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 9 orang dari tambahan yang diperlukan."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan jumlah pegawai awal."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "P2 = (18 × 15) / 5 = 54. Tambahan = 54 - 18 = 36.",
+      "trik_cepat": "Waktu jadi 1/3 (15 -> 5), pekerja jadi 3× (18 -> 54), tambahan = 2 × 18 = 36.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1443",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Pada sebuah peta jarak 4/5 sentimeter mewakili 300 kilometer. Berarti jarak 2 sentimeter pada peta mewakili ...",
+    "gambar_url": null,
+    "opsi_a": "600",
+    "opsi_b": "650",
+    "opsi_c": "700",
+    "opsi_d": "750",
+    "opsi_e": "800",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "2 : 4/5 = x : 300 20/10 : 4/5 = x : 300 2,5 = x : 300 X = 750",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan senilai skala peta: (2 / (4/5)) × 300 km = 2,5 × 300 = 750 km.",
+    "kata_kunci": [
+      {
+        "frasa": "4/5 sentimeter mewakili 300 kilometer",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "2 sentimeter pada peta",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya mengalikan 2 × 300 tanpa membagi 4/5."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai rasio 2 : 0,8."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai rasio 2 : 0,8."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "2 : (4/5) = 2,5, sehingga jarak sebenarnya = 2,5 × 300 = 750 km."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 50 km dari hasil 2,5 × 300."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "x = (2 / 0,8) × 300 = 2,5 × 300 = 750 km.",
+      "trik_cepat": "0,8 cm = 300 km -> 1 cm = 375 km -> 2 cm = 750 km.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1444",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sepanjang sebuah jalan yang lurus, terdapat 5 rumah yang berjajar menghadap ke jalan tersebut. Pemilik rumah-rumah tersebut berasal dari 5 daerah yang berbeda. Mereka memiliki 5 jenis kucing peliharaan yang berbeda dan 5 merk handphone yang berbeda pula. Ketentuan tempat tinggal mereka adalah sebagai berikut : - Salah seorang dari mereka memelihara kucing Sphinx - Orang Magelang tinggal di sebelah kanan rumah pemilik Motorola - Tak satupun memiliki HP Nokia kecuali orang Pati - Jika ingin mengunjungi 4 orang tetangganya, pemilik kucing Anggora harus keluar rumah dan berjalan ke arah kiri - Pemilik Samsung tinggal di rumah paling ujung - Pemilik Motorola tidak memelihara kucing Persia maupun kucing Rumpy - Pemelihara kucing Ragdoll tinggal tepat disamping kanan rumah pemelihara kucing Rumpy - Pemilik kucing Persia adalah orang Magelang - Ketentuan setiap soal saling berkaitan satu sama lain Jika orang Magelang tinggal di rumah yang tengah, maka dipastikan rumah disampingnya memelihara kucing …",
+    "gambar_url": null,
+    "opsi_a": "Persia",
+    "opsi_b": "Rumpy",
+    "opsi_c": "Ragdoll",
+    "opsi_d": "Anggora",
+    "opsi_e": "Semua Jawaban Salah",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ANGGOR RUMPY RAGDO PERSI SPHINX MAG SAMS MOTOR Lihat gambar di atas, Ragdoll dan Sphinx ada di sebelah orang Magelang",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Penalaran analitis penempatan 5 rumah (posisi, daerah, kucing, HP): kunci terlebih dahulu posisi ekstrem (ujung kanan = Anggora) dan pasangan berurutan (Rumpy–Ragdoll).",
+    "kata_kunci": [
+      {
+        "frasa": "5 rumah yang berjajar",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Pemilik kucing Persia adalah orang Magelang",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Jika orang Magelang tinggal di rumah yang tengah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Persia dipelihara oleh orang Magelang sendiri (di rumah tengah), bukan rumah di sampingnya."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Rumpy terpisah satu rumah di kiri dari posisi tengah melalui Ragdoll."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berdasarkan pemetaan rumah pada pembahasan, di samping rumah orang Magelang terdapat pemelihara kucing Ragdoll."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Anggora berada di rumah ujung, tidak bersebelahan dengan rumah tengah."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Ragdoll benar berada di samping rumah tengah."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Susun posisi rumah 1 s.d. 5 dari syarat arah kiri/kanan dan letak orang Magelang di tengah (posisi 3), lalu baca tetangganya.",
+      "trik_cepat": "Pemelihara Persia adalah orang Magelang sendiri (coret Persia), dan Anggora di ujung (coret Anggora); pilih Ragdoll yang bersebelahan.",
+      "estimasi_detik": 45
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1445",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika pemilik Nokia tidak tinggal di rumah ujung, maka dipastikan ia memelihara …",
+    "gambar_url": null,
+    "opsi_a": "Ragdoll",
+    "opsi_b": "Spinx",
+    "opsi_c": "Anggora",
+    "opsi_d": "Rumpy",
+    "opsi_e": "Persia",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Anggora, lihat di tabel pembahasan nomor 58",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis penempatan 5 rumah; soal perlu review karena tidak menyertakan paragraf cerita aturan 5 rumah dari soal sebelumnya (TIU-1444).",
+    "kata_kunci": [
+      {
+        "frasa": "pemilik Nokia tidak tinggal di rumah ujung",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "dipastikan ia memelihara",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai tabel penempatan pada soal rujukan."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai tabel penempatan pada soal rujukan (ejaan juga tertulis 'Spinx')."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai tabel pembahasan rujukan TIU-1444, ia memelihara Anggora; sertakan teks premis 5 rumah saat review."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai tabel penempatan pada soal rujukan."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Persia dipelihara oleh orang Magelang."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Salin paragraf premis 5 rumah dari TIU-1444 ke kolom pertanyaan saat review.",
+      "trik_cepat": "Tandai untuk dilengkapi teks premisnya.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1446",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika orang Kudus memiliki HP Samsung, ada kemungkinan ia memelihara …",
+    "gambar_url": null,
+    "opsi_a": "Spinx",
+    "opsi_b": "Persia",
+    "opsi_c": "Ragdoll",
+    "opsi_d": "Rumpy",
+    "opsi_e": "Rumpy atau Anggora",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemilik samsung ada di ujung, karena tidak jelas disebutkan di ujung mana, maka ada 2 kemungkinan, yakni di ujung kanan atau kiri, sehingga sesuai dengan tabel di nomor 58, dia mungkin memelihara Rumpy atau Anggora",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis penempatan 5 rumah; soal perlu review karena tidak menyertakan paragraf cerita aturan 5 rumah dari soal sebelumnya (TIU-1444).",
+    "kata_kunci": [
+      {
+        "frasa": "orang Kudus memiliki HP Samsung",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "ada kemungkinan ia memelihara",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Bukan pemeliharaan di rumah ujung pada tabel rujukan."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Persia dipelihara orang Magelang."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Ragdoll berada di sebelah Rumpy, bukan ujung."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya mencakup salah satu dari dua ujung yang mungkin."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pemilik Samsung tinggal di ujung (kiri atau kanan), sehingga kucingnya bisa Rumpy atau Anggora; lengkapi premis saat review."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Salin paragraf premis 5 rumah dari TIU-1444 ke pertanyaan saat review, lalu periksa dua kemungkinan rumah ujung.",
+      "trik_cepat": "Tandai untuk dilengkapi teks premisnya.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1447",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika kemungkinan pada nomor 8 diatas salah, maka orang Kudus itu kemungkinan memelihara …",
+    "gambar_url": null,
+    "opsi_a": "Anggora",
+    "opsi_b": "Spinx",
+    "opsi_c": "Rumpy",
+    "opsi_d": "Ragdoll",
+    "opsi_e": "Persia",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ANGGOR RUMPY RAGDO PERSI SPHINX MAG SAMS MOTOR Kalau pernyataan nomor 60 salah, berarti, orang Kudus tidak bisa ada di kemungkinan di nomor 1 atau 5. Selain itu perlu diperhatikan pula untuk orang Pati, karena orang Pati pasti memiliki Nokia, maka Pati hanya bisa di kemungkinan di nomor 1 atau 6. Karena kemungkinan tersebut sudah diambil oleh orang Pati, maka yang mungkin untuk ditempati oleh oran",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis lanjutan penempatan 5 rumah; soal perlu review karena merujuk pada soal sebelumnya ('nomor 8 diatas') tanpa menyertakan teks premis 5 rumah.",
+    "kata_kunci": [
+      {
+        "frasa": "kemungkinan pada nomor 8 diatas salah",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "orang Kudus itu kemungkinan memelihara",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Sudah tereliminasi oleh syarat soal rujukan."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai tabel rujukan."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Sudah tereliminasi oleh syarat soal rujukan."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai pembahasan rujukan, posisi tersisa untuk orang Kudus adalah pemelihara Ragdoll; lengkapi premis saat review."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Persia dimiliki oleh orang Magelang."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Salin paragraf premis 5 rumah dari TIU-1444 ke pertanyaan saat review.",
+      "trik_cepat": "Tandai untuk dilengkapi teks premisnya.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1448",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Faktanya, orang Kudus tersebut tinggal disebelah kanan rumah pemilik Nokia, maka ia pasti memelihara",
+    "gambar_url": null,
+    "opsi_a": "Anggora",
+    "opsi_b": "Persia",
+    "opsi_c": "Ragdoll",
+    "opsi_d": "Rumpy",
+    "opsi_e": "Persia",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis lanjutan penempatan 5 rumah; soal perlu review karena tidak menyertakan teks premis 5 rumah dari TIU-1444 dan terdapat duplikasi opsi B dan E ('Persia').",
+    "kata_kunci": [
+      {
+        "frasa": "disebelah kanan rumah pemilik Nokia",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai posisi kanan pemilik Nokia pada skenario rujukan."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Persia dipelihara orang Magelang."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai kunci CSV ('C': Ragdoll) pada skenario rujukan 5 rumah; lengkapi teks premis dan perbaiki duplikasi opsi E saat review."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Rumpy berada di sebelah kiri Ragdoll."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Duplikasi teks 'Persia' dengan opsi B."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Salin paragraf premis 5 rumah dari TIU-1444 dan perbaiki duplikasi opsi E saat review.",
+      "trik_cepat": "Tandai untuk dilengkapi teks premisnya.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1449",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "E, J, N, Q, …",
+    "gambar_url": null,
+    "opsi_a": "A",
+    "opsi_b": "S",
+    "opsi_c": "T",
+    "opsi_d": "U",
+    "opsi_e": "V",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "(+4) 14 (+3) 17 (+2) 19, sehingga dilanjutkan oleh abjad ke 19, yaitu S",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf dengan selisih indeks menurun tetap (-1 setiap langkah): +5, +4, +3, +2.",
+    "kata_kunci": [
+      {
+        "frasa": "E, J, N, Q",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kembali ke awal abjad, bukan kelanjutan +2 dari Q."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "E(5) +5-> J(10) +4-> N(14) +3-> Q(17) +2-> S(19)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mengulang selisih +3 alih-alih +2."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melompat +4 dari Q(17)."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melompat +5 dari Q(17)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "5 (+5) 10 (+4) 14 (+3) 17 (+2) 19 = S.",
+      "trik_cepat": "Q + 2 (lewati R) = S.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1450",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "A, B, B, B, C, B, …",
+    "gambar_url": null,
+    "opsi_a": "D",
+    "opsi_b": "E",
+    "opsi_c": "F",
+    "opsi_d": "G",
+    "opsi_e": "H",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "(Cukup jelas)",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf larik ganda: posisi ganjil urut abjad (A, B, C, D) dan posisi genap konstan huruf 'B'.",
+    "kata_kunci": [
+      {
+        "frasa": "A, B, B, B, C, B",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Suku ke-7 berada pada jalur ganjil (A, B, C, ...), sehingga berikutnya adalah D."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melewati huruf D."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melewati huruf D dan E."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu jauh dari C."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu jauh dari C."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Posisi ganjil: A, B, C, D; posisi genap: B, B, B.",
+      "trik_cepat": "A (B) B (B) C (B) D.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1451",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "D, E, O, F, G, P, H, …",
+    "gambar_url": null,
+    "opsi_a": "Q",
+    "opsi_b": "I",
+    "opsi_c": "L",
+    "opsi_d": "A",
+    "opsi_e": "B",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "D, E, O, F, G, P, H, … (I) Abjad berwarna hitam memiliki pola abjad (+1), dan abjad berwarna merah juga memiliki pola abjad (+1).",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf berkelompok 3: dua huruf pertama tiap blok berurutan (+1: DE, FG, HI) diikuti satu huruf penyeling berurutan (O, P, Q).",
+    "kata_kunci": [
+      {
+        "frasa": "D, E, O, F, G, P, H",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan huruf penyeling yang muncul setelah I, bukan tepat setelah H."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Blok ketiga dimulai dengan H, sehingga huruf berikutnya adalah I (melengkapi pasangan HI)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti kelanjutan pasangan H-I."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mundur ke awal abjad."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mundur ke awal abjad."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "(D, E, O), (F, G, P), (H, I, Q) -> setelah H adalah I.",
+      "trik_cepat": "Urutan utama D, E, F, G, H, I diselingi O, P tiap 2 huruf.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1452",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "A, D, C, B, F, E, C, …",
+    "gambar_url": null,
+    "opsi_a": "G",
+    "opsi_b": "H",
+    "opsi_c": "I",
+    "opsi_d": "J",
+    "opsi_e": "K",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "A, D, C, B, F, E, C, … (H) Abjad berwarna hitam berpola abjad (+1), dan yang berwarna merah dan biru masing masing berpola abjad (+2) Logika MTK",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf tiga jalur paralel tiap 3 suku: suku ke-1 tiap blok naik +1 (A, B, C), suku ke-2 naik +2 (D, F, H), suku ke-3 naik +2 (C, E, G).",
+    "kata_kunci": [
+      {
+        "frasa": "A, D, C, B, F, E, C",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menambah +1 dari F(6), bukan +2."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pada jalur kedua setiap blok (D, F, ... dengan beda +2), setelah F(6) adalah H(8)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menambah +3 dari F(6)."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menambah +4 dari F(6)."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menambah +5 dari F(6)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Blok 1: A-D-C; Blok 2: B-F-E; Blok 3: C-H-G -> setelah C adalah H.",
+      "trik_cepat": "Posisi kedua tiap trio: D(4) -> F(6) -> H(8).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1453",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Kakak Tua terbang ke utara. Kakak Tua adalah burung.",
+    "gambar_url": null,
+    "opsi_a": "Beberapa burung terbang ke utara",
+    "opsi_b": "Semua burung adalah merpati",
+    "opsi_c": "Tidak setiap Kakak Tua yang terbang ke utara adalah burung",
+    "opsi_d": "Burung bukan Kakak Tua",
+    "opsi_e": "Tidak semua burung Kakak Tua terbang ke utara",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penyelaisaian Perhatikan kalimat yang tidak didahului oleh kata semua atau beberapa maka maksudnya adalah semua. Kakak Tua adalah sebagian dari burung yang terbang ke utara.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Silogisme kategoris dengan simpulan partikular eksistensial ('Beberapa'): karena Kakak Tua adalah bagian dari himpunan burung dan terbang ke utara, maka beberapa burung terbang ke utara.",
+    "kata_kunci": [
+      {
+        "frasa": "Kakak Tua terbang ke utara",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Kakak Tua adalah burung",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Karena semua Kakak Tua adalah burung dan terbang ke utara, maka minimal sebagian (beberapa) burung terbang ke utara."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menambahkan jenis 'merpati' yang tidak ada pada premis."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bertentangan dengan premis bahwa Kakak Tua adalah burung."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bertentangan langsung dengan premis kedua."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bertentangan dengan premis pertama yang mencakup Kakak Tua secara umum."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Semua K adalah T, dan semua K adalah B -> simpulan sah (konversi partikular): Beberapa B adalah T.",
+      "trik_cepat": "Kakak Tua ⊂ Burung -> sifat Kakak Tua (terbang ke utara) berlaku bagi 'beberapa burung'.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1454",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika Pernyatan \"Semua pegawai pajak adalah laki-laki\" salah, maka . . .",
+    "gambar_url": null,
+    "opsi_a": "Sementara pegawai pajak adalah laki-laki",
+    "opsi_b": "Sementara laki-laki adalah pegawai pajak",
+    "opsi_c": "Sementara pegawai pajak adalah bukan laki-laki",
+    "opsi_d": "Tidak ada pegawai pajak yang bukan laki-laki",
+    "opsi_e": "Tidak ada kesimpulan yang benar",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penyelesaian Kalimat yang salah berarti yang benar adalah ingkaran atau lawannya. Lawan semua adalah beberapa atau sementara.Maka beberapa pegawai pajak adalah bukan laki - laki.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Ingkaran kuantor universal: pernyataan 'Semua A adalah B' salah jika dan hanya jika negasinya benar, yaitu 'Sementara/Ada A adalah bukan B'.",
+    "kata_kunci": [
+      {
+        "frasa": "Semua pegawai pajak adalah laki-laki",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "salah",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan ingkaran yang meniadakan klaim 'Semua'."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Membalik subjek-predikat tanpa menegasi."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Ingkaran dari 'Semua pegawai pajak adalah laki-laki' adalah 'Sementara pegawai pajak adalah bukan laki-laki'."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Justru ekuivalen dengan pernyataan awal yang dinyatakan salah."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Terdapat ingkaran eksak pada opsi yang tersedia."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "~(∀x, P(x)) ≡ ∃x, ~P(x): Sementara pegawai pajak adalah bukan laki-laki.",
+      "trik_cepat": "Lawan 'Semua ... adalah ...' = 'Sementara/Ada ... adalah bukan ...'.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1455",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Jari-jari sebuah lingkaran diperbesar 40 % dari semula, berapakah persentase penambahan luas dan kelilingnya!",
+    "gambar_url": null,
+    "opsi_a": "93 % dan 60 %",
+    "opsi_b": "96 % dan 80 %",
+    "opsi_c": "95 % dan 80 %",
+    "opsi_d": "80 % dan 70 %",
+    "opsi_e": "60 % dan 80 %",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "96 % dan 80 % Luas lingkaran = πr2 Luas lingkaran setelah diperbesar = π (1,4r)2 = 1,96 πr2 Persentase penambahan luas = 96 % Keliling lingkaran = 2πr Keliling lingkaran setelah diperbesar = 2π(1,4r) = 2,8πr Persentase penambahan keliling = 80 % | NO A | B | C D | E | | ------ | --- | ----- | --- | 78 | --- | --- | ----- | --- | 79 | --- | --- | ----- | --- | 80 | ------ | --- | ----- | --- | 88 |",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perubahan persentase luas (k² - 1) dan keliling lingkaran (k - 1); soal perlu review karena jika r diperbesar 40% (1,4r), keliling menjadi 1,4× (naik 40%, bukan 80% seperti pada pembahasan dan kunci CSV 'B': '96 % dan 80 %').",
+    "kata_kunci": [
+      {
+        "frasa": "diperbesar 40 %",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "persentase penambahan luas dan kelilingnya",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Persentase luas bukan 93% dan keliling bukan 60%."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('B': 96% dan 80%), namun wajib direview karena kenaikan keliling 2π(1,4r) terhadap 2πr adalah 40%, bukan 80% (pembahasan lupa membagi 0,8 dengan 2)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Persentase luas dan keliling tidak tepat."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Persentase luas dan keliling tidak tepat."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Persentase luas dan keliling tidak tepat."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Luas baru = 1,4² = 1,96 (+96%). Keliling baru = 1,4 × keliling awal (+40%). Perbaiki opsi menjadi '96 % dan 40 %' saat review.",
+      "trik_cepat": "Keliling berbanding lurus dengan r (+40%), luas dengan r² (1,4² - 1 = +96%).",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1457",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika x = 2,4 – 1,98 + 0,009 dan y = 5,08, maka ...",
+    "gambar_url": null,
+    "opsi_a": "x = y",
+    "opsi_b": "x y",
+    "opsi_c": "x > y",
+    "opsi_d": "x ≈ y",
+    "opsi_e": "x ≅ y",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Karena x = 2,4 – 1,98 + 0,009 = 0,429 dan y = 5,08, maka x < y. 52. 1 2 4 7 11 16 22 Laki-laki + 1 + 2 + 3 + 4 + 5 + 6 =60 Ir. Soekarno dan Moh. Hatta sebagai presiden dan wakil negara  Presiden untuk sementara waktu dibantu oleh suatu Komite Nasional Jakarta tercantum Dekker/Multatuli (nama samaran). Buku negara yang disebut ini menceritakan Ipenderitaan bangsa Indonesia sewaktu dilaksanakan tanam merupakan suatu asas T paksa. (B) royong dalam di landas kontinen Indonesia adalah milik ekslusif negara RI. Maka TAP MPRS untuk menghindari eksploitasi kekayaan Pancasila merupakan pandangan hidup mengeluarkan Deklarasi Djuanda. (C) negara, membatasi kasasi. (A) wewenang organ-organ A untuk menguji peraturan daerah.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan kuantitatif aritmetika desimal (x = 0,429 dan y = 5,08); soal perlu review karena simbol '<' hilang pada opsi B ('x y'), kunci CSV ('D': x ≈ y) keliru, dan pembahasan memuat teks TWK yang bocor.",
+    "kata_kunci": [
+      {
+        "frasa": "x = 2,4 – 1,98 + 0,009",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "y = 5,08",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "0,429 tidak sama dengan 5,08."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Seharusnya 'x < y' sesuai bagian awal pembahasan, namun simbol '<' hilang saat ekspor dan tidak dipilih kunci CSV."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "0,429 tidak lebih besar dari 5,08."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('D': x ≈ y), namun wajib direview karena x = 0,429 jauh lebih kecil dari y = 5,08 (seharusnya x < y)."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "0,429 tidak kongruen/sama dengan 5,08."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "x = 2,4 - 1,98 + 0,009 = 0,429 < 5,08 = y (pulihkan '<' di opsi B, bersihkan pembahasan, dan koreksi kunci ke B saat review).",
+      "trik_cepat": "2,4 - 1,98 ≈ 0,42 < 5,08 -> x < y.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1459",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Seratus siswa di sekolah X mengikuti tes seleksi beasiswa dan skor rata-ratanya adalah 100. Banyaknya siswa kelas I yang mengikuti seleksi tersebut 50% lebih banyak dari siswa Ikelas II, dan skor rata-rata siswa kelas II 50% lebih tinggi dari skor rata-rata siswa kelas I. Skor rata-rata siswa kelas II adalah ... seleksi CPNS, sebanyak 200",
+    "gambar_url": null,
+    "opsi_a": "83,3A3",
+    "opsi_b": "125",
+    "opsi_c": "60 departemen kehutanan dan L",
+    "opsi_d": "40 mengikutinya. Jika diketahui",
+    "opsi_e": "55",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "N + N 1 N = 150% N I1 syarat saja tidak terpenuhi, maka tempat 1001 X = N1 1502 N + N = 100 1 2 150% N + 100% N = 100 2 IN = 40",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Rata-rata gabungan dua kelas; soal perlu review karena teks soal dan opsi A, C, D bocor potongan soal lain, serta kunci CSV ('E': 55) keliru dari hasil perhitungan sebenarnya R₂ = 125 (opsi B).",
+    "kata_kunci": [
+      {
+        "frasa": "Seratus siswa di sekolah X",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "skor rata-ratanya adalah 100",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Skor rata-rata siswa kelas II",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Memuat nilai rata-rata kelas I (83,33) dengan karakter korup '83,3A3'."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Secara matematis, N1=60, N2=40, R1=83,33, sehingga R2 = 1,5 × 83,33 = 125, namun tidak dipilih kunci CSV."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Memuat N1=60 yang bocor teks 'departemen kehutanan dan L'."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Memuat N2=40 yang bocor teks 'mengikutinya. Jika diketahui'."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('E': 55), namun wajib direview karena perhitungan menghasilkan skor rata-rata kelas II = 125 (opsi B) dan teks soal/opsi korup."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "N1 = 1,5 N2 dan N1+N2 = 100 -> N2 = 40, N1 = 60. 60(R1) + 40(1,5 R1) = 10.000 -> 120 R1 = 10.000 -> R2 = 1,5 R1 = 125 (koreksi kunci ke B saat review).",
+      "trik_cepat": "60 R1 + 60 R1 = 10.000 -> R1 = 83,33 -> R2 = 125.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  }
+]

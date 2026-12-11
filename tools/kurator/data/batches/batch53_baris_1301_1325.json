@@ -1,0 +1,1370 @@
+[
+  {
+    "id_soal": "TIU-1178",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Pak Drajad berbelanja dengan menggunakan mobil yang memiliki daya angkut 750 kg. Pak Drajad membeli 3 kuintal gula dan 7 karung beras yang masing-masing karung beras beratnya 50kg. Berat maksimal tepung terigu yang dapat dibelinya?",
+    "gambar_url": null,
+    "opsi_a": "100 kg",
+    "opsi_b": "50 kg",
+    "opsi_c": "75 kg",
+    "opsi_d": "115 kg",
+    "opsi_e": "125 kg",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Aritmetika konversi satuan berat (1 kuintal = 100 kg) dan kapasitas sisa: kurangi daya angkut total dengan jumlah berat barang yang sudah dibeli.",
+    "kata_kunci": [
+      {
+        "frasa": "daya angkut 750 kg",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "3 kuintal gula",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "7 karung beras yang masing-masing karung beras beratnya 50kg",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berat gula = 300 kg dan beras = 7 × 50 = 350 kg (total 650 kg), sehingga sisa kapasitas terigu = 750 - 650 = 100 kg."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu kecil; menyisakan 50 kg kapasitas angkut."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 25 kg dari sisa kapasitas sebenarnya."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melebihi daya angkut 750 kg."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melebihi daya angkut 750 kg."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Gula = 3 × 100 = 300 kg; beras = 7 × 50 = 350 kg. Sisa = 750 - (300 + 350) = 100 kg.",
+      "trik_cepat": "750 - 300 - 350 = 100 kg.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1179",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "5, 8, 13, 21, 34, 55, 89, 144, ...",
+    "gambar_url": null,
+    "opsi_a": "203",
+    "opsi_b": "213",
+    "opsi_c": "223",
+    "opsi_d": "233",
+    "opsi_e": "243",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret Fibonacci: setiap suku merupakan jumlah dari dua suku tepat sebelumnya.",
+    "kata_kunci": [
+      {
+        "frasa": "5, 8, 13, 21, 34, 55, 89, 144",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menjumlahkan digit puluhan pada 89 + 144."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 20 dari hasil penjumlahan 89 + 144."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 10 dari hasil penjumlahan 89 + 144."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Suku berikutnya adalah 89 + 144 = 233."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 10 dari hasil penjumlahan 89 + 144."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "5+8=13, 8+13=21, ..., 55+89=144, sehingga 89 + 144 = 233.",
+      "trik_cepat": "89 + 144 = 233 (cek digit satuan: 9 + 4 = 3).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1181",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "J, O, V, Q, ...",
+    "gambar_url": null,
+    "opsi_a": "J",
+    "opsi_b": "E",
+    "opsi_c": "F",
+    "opsi_d": "G",
+    "opsi_e": "H",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf berbasis urutan alfabet: konversi huruf ke indeks angka (J=10, O=15, V=22, Q=17) lalu lacak pola selisih simetris (+5, +7, -5, -7).",
+    "kata_kunci": [
+      {
+        "frasa": "J, O, V, Q",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dari indeks 10(J) -> 15(O) (+5) -> 22(V) (+7) -> 17(Q) (-5) -> 10(J) (-7)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Indeks huruf ke-5 (E) tidak sesuai pola langkah -7 dari Q(17)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Indeks huruf ke-6 (F) meleset 4 posisi."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Indeks huruf ke-7 (G) meleset 3 posisi."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Indeks huruf ke-8 (H) meleset 2 posisi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Ubah ke angka: J=10, O=15 (+5), V=22 (+7), Q=17 (-5), berikutnya 17 - 7 = 10 = J.",
+      "trik_cepat": "Pola simetris +5, +7, -5, -7 kembali ke huruf awal J.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1182",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Nilai ujian Rian termasuk urutan 16 dari atas dan juga urutan 16 dari bawah dalam kelasnya. Berapa banyak siswa yang berada di dalam kelas Rian?",
+    "gambar_url": null,
+    "opsi_a": "30 orang",
+    "opsi_b": "16 orang",
+    "opsi_c": "31 orang",
+    "opsi_d": "32 orang",
+    "opsi_e": "26 orang",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pencacahan posisi peringkat dari dua arah: Total = peringkat dari atas + peringkat dari bawah - 1 (agar individu yang sama tidak dihitung dua kali).",
+    "kata_kunci": [
+      {
+        "frasa": "urutan 16 dari atas",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "urutan 16 dari bawah",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 1 siswa dari perhitungan yang benar."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya mengambil angka peringkat, bukan jumlah siswa."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Total siswa = 16 + 16 - 1 = 31 orang."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menghitung Rian dua kali (16 + 16 = 32)."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai penjumlahan peringkat."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Jumlah siswa = 16 + 16 - 1 = 31 orang.",
+      "trik_cepat": "Atas + Bawah - 1 = 16 + 16 - 1 = 31.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1184",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika 2 < x < 4, 3 < y < 5, dan w = x + y, maka nilai w berada antara nilai ...",
+    "gambar_url": null,
+    "opsi_a": "5 dan 7",
+    "opsi_b": "4 dan 9",
+    "opsi_c": "5 dan 8",
+    "opsi_d": "5 dan 9",
+    "opsi_e": "4 dan 9",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Operasi pertidaksamaan interval penjumlahan: jumlahkan batas bawah dengan batas bawah dan batas atas dengan batas atas.",
+    "kata_kunci": [
+      {
+        "frasa": "2 < x < 4, 3 < y < 5",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "w = x + y",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Batas atas salah dihitung 4 + 3 = 7, bukan 4 + 5 = 9."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Batas bawah salah dihitung 4, bukan 2 + 3 = 5."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Batas atas kurang 1 dari 4 + 5 = 9."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Batas bawah w = 2 + 3 = 5 dan batas atas w = 4 + 5 = 9, sehingga 5 < w < 9."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Batas bawah salah dihitung 4."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "2 + 3 < x + y < 4 + 5 -> 5 < w < 9.",
+      "trik_cepat": "Jumlahkan kiri (2+3=5) dan kanan (4+5=9) -> antara 5 dan 9.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1185",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika 5% dari suatu bilangan adalah 6, maka 20% dari bilangan tersebut adalah ...",
+    "gambar_url": null,
+    "opsi_a": "1,2",
+    "opsi_b": "4,8",
+    "opsi_c": "24",
+    "opsi_d": "120",
+    "opsi_e": "600",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Proporsi persentase langsung: 20% adalah kelipatan 4 dari 5%, sehingga nilainya cukup dikalikan 4 tanpa mencari bilangan asal terlebih dahulu.",
+    "kata_kunci": [
+      {
+        "frasa": "5% dari suatu bilangan adalah 6",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "20% dari bilangan tersebut",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Membagi 6 dengan 5, bukan mengalikan dengan 4."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengonversi persen ke desimal."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Karena 20% = 4 × 5%, nilainya = 4 × 6 = 24."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan nilai 100% bilangan asal (6 / 0,05 = 120), bukan 20%-nya."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menempatkan koma desimal."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Bilangan = 6 / 0,05 = 120. Maka 20% × 120 = 24.",
+      "trik_cepat": "20% / 5% = 4 -> 4 × 6 = 24.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1189",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Cintia tidak dapat berada pada nomor…..",
+    "gambar_url": null,
+    "opsi_a": "Satu",
+    "opsi_b": "Tiga",
+    "opsi_c": "Dua",
+    "opsi_d": "Lima",
+    "opsi_e": "Empat",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis urutan peringkat; soal perlu review karena teks bacaan/premis aturan urutan keenam anak tidak disertakan dalam kolom pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "Cintia tidak dapat berada pada nomor",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kemungkinan valid sesuai premis yang hilang."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('B'), namun wajib dilengkapi teks premisnya saat review."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kemungkinan valid sesuai premis yang hilang."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kemungkinan valid sesuai premis yang hilang."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kemungkinan valid sesuai premis yang hilang."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lengkapi paragraf premis aturan urutan sebelum memetakan posisi terlarang bagi Cintia.",
+      "trik_cepat": "Tandai untuk dilengkapi teks premisnya karena pertanyaan berdiri sendiri tanpa aturan.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1190",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika Cintia selalu tepat di depan Erna, maka urutan yang benar dimulai dari yang paling cepat adalah…..",
+    "gambar_url": null,
+    "opsi_a": "Cintia – Erna – Ani – Dadang – Farhan – Budi",
+    "opsi_b": "Dadang – Cintia – Erna – Farhan – Budi – Ani",
+    "opsi_c": "Cintia – Erna – Dadang – Ani- Farhan – Budi",
+    "opsi_d": "Dadang – Budi – Cintia – Erna – Ani – Farhan",
+    "opsi_e": "Dadang – Cintia – Erna – Ani –Farhan – Budi",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis urutan kecepatan; soal perlu review karena teks bacaan/premis aturan keenam anak tidak disertakan dalam kolom pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "Cintia selalu tepat di depan Erna",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "dimulai dari yang paling cepat",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci urutan yang mengacu pada premis yang hilang."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci urutan yang mengacu pada premis yang hilang."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci urutan yang mengacu pada premis yang hilang."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci urutan yang mengacu pada premis yang hilang."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('E'), namun wajib dilengkapi teks premisnya saat review."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lengkapi paragraf premis aturan urutan kecepatan keenam anak saat review.",
+      "trik_cepat": "Syarat tambahan menempatkan blok Cintia–Erna secara berurutan.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1191",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Anak yang mungkin sebagai yang terlambat adalah…..",
+    "gambar_url": null,
+    "opsi_a": "Cintia",
+    "opsi_b": "Dadang",
+    "opsi_c": "Erna",
+    "opsi_d": "Ani",
+    "opsi_e": "Farhan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis posisi terakhir; soal perlu review karena teks bacaan/premis aturan tidak disertakan dalam kolom pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "yang terlambat",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci pada CSV."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci pada CSV."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci pada CSV."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('D'), namun wajib dilengkapi teks premisnya saat review."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci pada CSV."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lengkapi paragraf premis aturan urutan keenam anak sebelum menentukan posisi paling belakang.",
+      "trik_cepat": "Tandai untuk dilengkapi teks premisnya.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1192",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Ani tidak lebih lambat daripada Farhan, maka…..",
+    "gambar_url": null,
+    "opsi_a": "Daang lebih cepat daripada Cintia",
+    "opsi_b": "Cintia lebih cepat daripada Dadang",
+    "opsi_c": "Budi lebih cepat lambat daripada Dadang",
+    "opsi_d": "Ani lebih lambat daripada Cintia",
+    "opsi_e": "Erna lebih lambat daripada Budi",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis dengan syarat tambahan; soal perlu review karena teks bacaan/premis tidak disertakan serta terdapat typo pada opsi ('Daang', 'cepat lambat').",
+    "kata_kunci": [
+      {
+        "frasa": "Ani tidak lebih lambat daripada Farhan",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Terdapat typo 'Daang' dan tidak sesuai kunci CSV."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci CSV."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Terdapat typo 'lebih cepat lambat' dan tidak sesuai kunci CSV."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai kunci CSV."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('E'), namun wajib dilengkapi teks premis dan diperbaiki typo opsi saat review."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lengkapi paragraf premis aturan urutan dan perbaiki typo pada opsi.",
+      "trik_cepat": "Tandai untuk dilengkapi teks premisnya.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1193",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika bepergian ke Timbuktu maka harus datang ke Patena. Jika datang ke Patena maka harus melalui jembatan Torosi.",
+    "gambar_url": null,
+    "opsi_a": "Sebagian yang datang ke Patena melalui jembatan Torosi",
+    "opsi_b": "Sebagian yang pergi ke Timbuktu melalui jembatan Torosi",
+    "opsi_c": "Semua yang melalui jembatan Torosi tentu bepergian ke Timbuktu",
+    "opsi_d": "Semua yang bepergian ke Timbuktu harus melalui jembatan Torosi",
+    "opsi_e": "Semua yang tidak bepergian ke Timbuktu tidak melalui jembatan Torosi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Silogisme hipotetis berantai (P -> Q dan Q -> R menghasilkan P -> R) dalam bentuk kuantor universal 'Semua'.",
+    "kata_kunci": [
+      {
+        "frasa": "Jika bepergian ke Timbuktu maka harus datang ke Patena",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Jika datang ke Patena maka harus melalui jembatan Torosi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mempersempit premis universal menjadi 'Sebagian'."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mempersempit kesimpulan yang seharusnya berlaku untuk semua pelaku menjadi 'Sebagian'."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kesalahan membalik arah implikasi (konvers dari P -> R tidak sah)."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Merupakan hasil sah silogisme hipotetis (Timbuktu -> Patena -> jembatan Torosi) untuk semua yang ke Timbuktu."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kesalahan invers (~P -> ~R tidak sah)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "P -> Q dan Q -> R menghasilkan P -> R: Semua yang bepergian ke Timbuktu harus melalui jembatan Torosi.",
+      "trik_cepat": "Coret 'Patena' di tengah; jangan balik arah panah dan jangan ubah ke 'sebagian'.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1194",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Setiap kota yang memiliki pusat hibuaran mempunyai ciri rawan kejahatan. Ini karena pusat hiburan menyebabkan adanya keramaian yang menarik para penjahat, semantara semua penjahat adalah pelaku kriminal. Kesimpulan yang salah adalah…..",
+    "gambar_url": null,
+    "opsi_a": "Semua penjahat adalah kriminal",
+    "opsi_b": "Semua pusat hiburan menarik penjahat",
+    "opsi_c": "Semua kota banyak penjahat",
+    "opsi_d": "Penjahat tertarik adanya keramaian",
+    "opsi_e": "Pusat hiburan menyebabkan rawan kejahatan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Identifikasi kesimpulan yang salah/tidak berdasar: cari pernyataan yang menggeneralisasi syarat khusus ('kota yang memiliki pusat hiburan') ke seluruh objek ('Semua kota').",
+    "kata_kunci": [
+      {
+        "frasa": "Setiap kota yang memiliki pusat hibuaran mempunyai ciri rawan kejahatan",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Kesimpulan yang salah",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Benar sesuai pernyataan eksplisit 'semua penjahat adalah pelaku kriminal'."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Benar sesuai teks bahwa keramaian pusat hiburan menarik para penjahat."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Salah karena premis hanya membahas kota yang memiliki pusat hiburan, bukan semua kota."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Benar sesuai pernyataan langsung pada kalimat kedua."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Benar sesuai rangkaian sebab-akibat pada premis."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Periksa tiap opsi terhadap teks; klaim 'Semua kota banyak penjahat' melampaui cakupan premis.",
+      "trik_cepat": "Waspadai kata 'Semua kota' ketika premis hanya menyebut 'kota yang memiliki pusat hiburan'.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1195",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Lima belas persen dari 40 sama dengan 80 persen dari….",
+    "gambar_url": null,
+    "opsi_a": "7,5",
+    "opsi_b": "10",
+    "opsi_c": "15",
+    "opsi_d": "30",
+    "opsi_e": "45",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Persamaan persentase silang: hitung nilai ruas kiri lalu bagi dengan persentase ruas kanan.",
+    "kata_kunci": [
+      {
+        "frasa": "Lima belas persen dari 40",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "sama dengan 80 persen dari",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "15% × 40 = 6; maka 80% × x = 6 -> x = 6 / 0,8 = 7,5."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "80% dari 10 adalah 8, bukan 6."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "80% dari 15 adalah 12, bukan 6."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "80% dari 30 adalah 24, bukan 6."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "80% dari 45 adalah 36, bukan 6."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "0,15 × 40 = 0,80 × x -> 6 = 0,8x -> x = 6 / 0,8 = 7,5.",
+      "trik_cepat": "15 × 40 / 80 = 15 / 2 = 7,5.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1196",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "a + b = 30, maka hasil kali maksimum a dan b adalah….",
+    "gambar_url": null,
+    "opsi_a": "175",
+    "opsi_b": "225",
+    "opsi_c": "275",
+    "opsi_d": "125",
+    "opsi_e": "100",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Optimasi kuadratik jumlah konstan: hasil kali ab dengan a + b = S mencapai nilai maksimum saat a = b = S/2.",
+    "kata_kunci": [
+      {
+        "frasa": "a + b = 30",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "hasil kali maksimum",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil kali belum maksimum (misal 25 × 5 = 125 atau lainnya)."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Nilai maksimum ab tercapai saat a = b = 15, sehingga 15 × 15 = 225."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Melampaui batas maksimum (S/2)² = 225 untuk a + b = 30."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan hasil 25 × 5, bukan nilai maksimum."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan hasil perkalian pasangan jauh dari tengah."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "ab = a(30 - a) maksimum saat turunan 30 - 2a = 0 -> a = 15, b = 15 -> ab = 225.",
+      "trik_cepat": "Bagi dua sama rata: 15 × 15 = 225.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1201",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Ac yang berkualitas baik tidak mudah bocor. Ac yang dipasang di sekolah berkualitas jelek. Maka ….",
+    "gambar_url": null,
+    "opsi_a": "Tidak satupun ac di sekolah berkualitas baik",
+    "opsi_b": "Semua ac berkualitas baik",
+    "opsi_c": "Tidak lebih mahal ac yang dipasang di sekolah",
+    "opsi_d": "Ac di sekolah tidak mudah bocor",
+    "opsi_e": "Tidak dapat ditarik kesimpulan Ac yang berkualitas baik tidak mudah bocor. Ac yang dipasang di sekolah berkualitas jelek. Maka tidak satupun ac di sekolah berkualitas baik. 10 Semua pegawai yang disiplin masuk kerja pada pukul 07.00. Sebagian pegawai masuk kerja melebihi pukul 07.00. Maka TIU …. A. Semua pegawai disiplin masuk kerja B. Ada pegawa yang terlambat datang C. Sebagian pegawai belum masuk kerja D. Sebagaian pegawai tidak disiplin dalam bekerja E. Tidak satupun pegawai disiplin dalam bekerja Semua pegawai yang disiplin masuk kerja pada pukul 07.00. Sebagian pegawai masuk kerja melebihi pukul 07.00. Maka sebagaian pegawai tidak disiplin dalam bekerja Beras pandan wangi akan dicampur dengan beras cisadane dengan perbandingna massa a: b. Harga beras pandan wangi Rp18.000,00 dan harga beras cisadane Rp14.000,00. Jika harga beras pandan wangi naik 15% dan harga beras",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Silogisme modus tollens; soal perlu review karena opsi E terkontaminasi teks soal lain ('Semua pegawai yang disiplin...', 'Beras pandan wangi...') dan kunci CSV ('D': tidak mudah bocor) bertentangan dengan logika serta pembahasan yang bocor di opsi E ('Tidak satupun ac di sekolah berkualitas baik', opsi A).",
+    "kata_kunci": [
+      {
+        "frasa": "Ac yang berkualitas baik tidak mudah bocor",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Ac yang dipasang di sekolah berkualitas jelek",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Sesuai kesimpulan logis bahwa AC di sekolah berkualitas jelek sehingga tidak ada yang berkualitas baik, namun tidak dipilih kunci CSV."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bertentangan dengan premis kedua."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Membahas harga yang tidak ada di premis."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('D'), namun wajib direview karena bertentangan dengan premis serta pembahasan bocor yang menunjuk opsi A."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Terkontaminasi potongan dua soal lain."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Bersihkan teks bocor pada opsi E dan verifikasi ulang kunci jawaban agar sesuai kesimpulan 'Tidak satupun AC di sekolah berkualitas baik' (opsi A).",
+      "trik_cepat": "Kualitas jelek ≠ berkualitas baik -> tidak satupun berkualitas baik.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1210",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Yang duduk di kursi paling ujung, kecuali ….",
+    "gambar_url": null,
+    "opsi_a": "Hani",
+    "opsi_b": "Juju",
+    "opsi_c": "Cika",
+    "opsi_d": "Budiman",
+    "opsi_e": "Esti Yang duduk di ujung Hani, Cika, Juju dan Budiman. Jadi, Esti tidak duduk di ujung. Rapat MGMP di hadiri oleh 10 orang guru dari sekolah yang berbeda-beda. Lima guru matematika yang hadir terdiri dari Andika, Budiman, Cika, Dina, dan Esti serta dihadiri juga oleh guru fisika sebanyak lima orang antara lain Fika, Gito, Hani, Ilyas, dan Juju. Mereka duduk di sebuah meja persegi panjang dengan ketentuan sebagai berikut: Guru yang berbeda kelompok tidak ada duduk yang bersebelahan Guru dari kelompok matematika dan fisika menempati posisi duduk berhadapan. Cika duduk paling ujung, Andika duduk di tengah-tengah di sebelah kiri Budiman dan Dina. Juju duduk di bagian kanan paling ujung Fika duduk di antara Hani dan Ilyas dan berhadapan dengan Esti Cika dan Dina duduk tidak bersebelahan, dipisahkan dua orang.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis denah meja persegi panjang (10 orang); soal perlu review karena teks bacaan dan jawaban bocor masuk ke dalam opsi E.",
+    "kata_kunci": [
+      {
+        "frasa": "kursi paling ujung, kecuali",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hani duduk di salah satu kursi ujung."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Juju duduk di bagian kanan paling ujung."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Cika duduk di kursi paling ujung."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Budiman duduk di salah satu kursi ujung."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Esti berhadapan dengan Fika (yang berada di antara Hani dan Ilyas) sehingga tidak di ujung; pindahkan teks bacaan dari opsi E ke pertanyaan saat review."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pindahkan teks bacaan dari opsi E ke kolom pertanyaan saat review, lalu petakan 2 baris × 5 kursi: Cika-Dina-Andika-Esti-Budiman berhadapan dengan Hani-Fika-Ilyas-Gito-Juju.",
+      "trik_cepat": "Fika diapit Hani dan Ilyas (bukan di ujung), dan Esti berhadapan dengan Fika -> Esti bukan di ujung.",
+      "estimasi_detik": 45
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1211",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Fika duduk di sebelah kanan ….",
+    "gambar_url": null,
+    "opsi_a": "Juju",
+    "opsi_b": "Cika",
+    "opsi_c": "Hani",
+    "opsi_d": "Budiman",
+    "opsi_e": "Esti Fika duduk di sebelah kanan Hani. Rapat MGMP di hadiri oleh 10 orang guru dari sekolah yang berbeda-beda. Lima guru matematika yang hadir terdiri dari Andika, Budiman, Cika, Dina, dan Esti serta dihadiri juga oleh guru fisika sebanyak lima orang antara lain Fika, Gito, Hani, Ilyas, dan Juju. Mereka duduk di sebuah meja persegi panjang dengan ketentuan sebagai berikut: Guru yang berbeda kelompok tidak ada duduk yang bersebelahan Guru dari kelompok matematika dan fisika menempati posisi duduk berhadapan. Cika duduk paling ujung, Andika duduk di tengah-tengah di sebelah kiri Budiman dan Dina. Juju duduk di bagian kanan paling ujung Fika duduk di antara Hani dan Ilyas dan berhadapan dengan Esti Cika dan Dina duduk tidak bersebelahan, dipisahkan dua orang.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis posisi relatif kiri-kanan pada meja berhadapan; soal perlu review karena teks bacaan dan jawaban bocor masuk ke dalam opsi E.",
+    "kata_kunci": [
+      {
+        "frasa": "Fika duduk di sebelah kanan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Juju berada di ujung kanan deretan kelompok fisika."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Cika berada di deretan matematika yang berhadapan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Fika duduk di sebelah kanan Hani; pindahkan teks bacaan yang bocor di opsi E ke kolom pertanyaan saat review."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Budiman berada di deretan matematika yang berhadapan."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Esti duduk berhadapan dengan Fika; opsi ini juga memuat teks bocor jawaban dan bacaan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pindahkan bacaan dari opsi E ke pertanyaan, lalu gunakan syarat 'Fika duduk di antara Hani dan Ilyas' untuk menentukan posisi relatifnya.",
+      "trik_cepat": "Fika diapit Hani dan Ilyas; dari pilihan yang ada, hanya Hani yang bersebelahan langsung dengan Fika.",
+      "estimasi_detik": 40
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1212",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Pernyataan yang benar adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Esti duduk di paling ujung kanan",
+    "opsi_b": "Ilyas duduk tepat di tengah-tengah",
+    "opsi_c": "Hani duduk di tengah-tengah",
+    "opsi_d": "Hanya Cika yang duduk tidak di ujung",
+    "opsi_e": "Fika dan Gito duduk berhadapan Pernyataan yang benar Ilyas duduk di tengah-tengah. Rapat MGMP di hadiri oleh 10 orang guru dari sekolah yang berbeda-beda. Lima guru matematika yang hadir terdiri dari Andika, Budiman, Cika, Dina, dan Esti serta dihadiri juga oleh guru fisika sebanyak lima orang antara lain Fika, Gito, Hani, Ilyas, dan Juju. Mereka duduk di sebuah meja persegi panjang dengan ketentuan sebagai berikut: Guru yang berbeda kelompok tidak ada duduk yang bersebelahan Guru dari kelompok matematika dan fisika menempati posisi duduk berhadapan. Cika duduk paling ujung, Andika duduk di tengah-tengah di sebelah kiri Budiman dan Dina. Juju duduk di bagian kanan paling ujung Fika duduk di antara Hani dan Ilyas dan berhadapan dengan Esti Cika dan Dina duduk tidak bersebelahan, dipisahkan dua orang.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis verifikasi pernyataan pada denah duduk 10 guru; soal perlu review karena teks bacaan dan jawaban bocor masuk ke dalam opsi E.",
+    "kata_kunci": [
+      {
+        "frasa": "Pernyataan yang benar",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Ujung ditempati Hani, Cika, Juju, dan Budiman, bukan Esti."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Ilyas duduk tepat di tengah-tengah barisannya; pindahkan teks bacaan yang bocor di opsi E ke pertanyaan saat review."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hani duduk di kursi ujung."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Cika justru duduk di paling ujung."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Fika berhadapan dengan Esti, bukan Gito; opsi juga berisi teks bacaan bocor."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pindahkan teks bacaan dari opsi E ke pertanyaan, lalu cocokkan posisi tengah barisan fisika yang diisi Ilyas.",
+      "trik_cepat": "Cek kontradiksi langsung: Esti berhadapan dengan Fika (bukan Gito) dan Cika di ujung -> eliminasi opsi lain.",
+      "estimasi_detik": 40
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1213",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Esti duduk tepat di sebelah kiri ….",
+    "gambar_url": null,
+    "opsi_a": "Andika",
+    "opsi_b": "Gito",
+    "opsi_c": "Juju",
+    "opsi_d": "Cika",
+    "opsi_e": "Budiman Esti duduk tepat di sebelah kiri Andika. Pemerintah pusat mengeluarkan kebijakan larangan mudik lebaran di tahun ini guna menekan laju persebaran covid- 19. Namun ternyata momen larangan mudik digunakan oleh bupati salah satu daerah untuk menggenjot pundi-pundi dari sektor pariwisata di daerah tersebut. Meski beralibi bahwa tetap akan dilakukan penerapan protokol kesehatan di tempat-tempat wisata dengan menerjunkan 150 aparat, namun jumlah aparat penertib tidak sebanding dengan prediksi wisatawan lokal yang mencapai angka lebih dari satu juta jiwa. Kebijakan pemerintah daerah ini menuai banyak protes dari masyarakat dikarenakan terkesan tidak logis. Mudik di larang, tetapi berwisata malah dianjurkan. Kebijakan pemerintah daerah banyak mendapat kritikan pedas di media sosial. Anda selaku ASN yang juga hidup bermasyarakat dan tidak lepas dari media sosial tentulah tidak bisa menutup mata akan kejanggalan kebijakan ini.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis posisi kiri-kanan pada denah duduk 10 guru; soal perlu review karena teks bacaan denah hilang dari pertanyaan sementara opsi E bocor jawaban serta teks soal TKP.",
+    "kata_kunci": [
+      {
+        "frasa": "Esti duduk tepat di sebelah kiri",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Esti duduk tepat di sebelah kiri Andika berdasarkan skenario rapat MGMP; lengkapi bacaan pada pertanyaan dan bersihkan opsi E."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Gito berasal dari kelompok fisika di sisi berhadapan."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Juju berasal dari kelompok fisika di sisi berhadapan."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Cika tidak duduk bersebelahan dengan Esti."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Budiman di ujung bersebelahan dengan Andika/Esti lain; opsi E juga bocor teks soal TKP."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Sertakan kembali teks bacaan rapat MGMP pada pertanyaan dan hapus teks TKP yang bocor di opsi E.",
+      "trik_cepat": "Andika di tengah-tengah kelompok matematika, tepat di sebelah kanan Esti.",
+      "estimasi_detik": 35
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1219",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Jumlah dari empat bilangan bulat positif ganjil berurutan akan selalu …",
+    "gambar_url": null,
+    "opsi_a": "Bilangan prima",
+    "opsi_b": "Bilangan ganjil",
+    "opsi_c": "Bilangan bulat",
+    "opsi_d": "Dapat dibagi 2",
+    "opsi_e": "Dapat dibagi 6",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dapat dibagi 2 Cukup Jelas",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sifat paritas bilangan: penjumlahan empat bilangan ganjil selalu menghasilkan bilangan genap (habis dibagi 2).",
+    "kata_kunci": [
+      {
+        "frasa": "empat bilangan bulat positif ganjil berurutan",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Contoh 1+3+5+7 = 16 bukan bilangan prima."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Empat bilangan ganjil jika dijumlahkan selalu menghasilkan bilangan genap."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Benar merupakan bilangan bulat, tetapi sifat 'Dapat dibagi 2' lebih spesifik untuk jumlah 4 bilangan ganjil."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jumlah 4 bilangan ganjil selalu genap (contoh 1+3+5+7=16), sehingga selalu dapat dibagi 2."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Contoh 1+3+5+7 = 16 tidak habis dibagi 6."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Uji dengan contoh terkecil: 1 + 3 + 5 + 7 = 16 -> genap (dapat dibagi 2, bukan prima, tidak habis dibagi 6).",
+      "trik_cepat": "Substitusi 1+3+5+7 = 16 untuk langsung mencoret prima, ganjil, dan habis dibagi 6.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1220",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Jumlah lima bilangan bulat berurutan adalah 35. Berapa banyak bilangan prima dalam 5 bilangan bulat berurutan itu?",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "2",
+    "opsi_c": "3",
+    "opsi_d": "4",
+    "opsi_e": "5 55−11√3",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "2 Cukup Jelas",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Barisan bilangan bulat berurutan dengan jumlah diketahui: cari nilai tengah (rata-rata = jumlah / banyak suku) lalu hitung banyaknya bilangan prima; perlu review pembersihan teks bocor pada opsi E.",
+    "kata_kunci": [
+      {
+        "frasa": "lima bilangan bulat berurutan adalah 35",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "banyak bilangan prima",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melewatkan salah satu bilangan prima antara 5 dan 7."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Nilai tengah = 35/5 = 7, sehingga kelima bilangan adalah 5, 6, 7, 8, 9; bilangan primanya ada 2 yaitu 5 dan 7."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Keliru menganggap 9 sebagai bilangan prima."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai daftar bilangan 5, 6, 7, 8, 9."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mengandung teks rumus bocor '55−11√3' dan semua lima bilangan tidak mungkin prima."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Suku tengah = 35 / 5 = 7 -> barisan adalah 5, 6, 7, 8, 9. Yang prima hanya 5 dan 7 (2 bilangan).",
+      "trik_cepat": "35 / 5 = 7 -> {5, 6, 7, 8, 9} -> prima: 5 dan 7 -> 2.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1221",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Enam orang menggali parit selesai dalam 48 hari, berapa orang yang diperlukan untuk menggali selokan dalam 12 hari?",
+    "gambar_url": null,
+    "opsi_a": "6 orang",
+    "opsi_b": "16 orang",
+    "opsi_c": "24 orang",
+    "opsi_d": "12 orang",
+    "opsi_e": "10 orang",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "24 Jenis perbandingannya adalah perbandingan terbalik. Misalkan banyak orang yang diperlukan = x 48 𝑥 = 12 6 12x = 48 x 6 48 ×6 𝑥 = ; 𝑥 = 24 12",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan berbalik nilai pekerja dan waktu: P₁ × W₁ = P₂ × W₂.",
+    "kata_kunci": [
+      {
+        "frasa": "Enam orang",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "48 hari",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "12 hari",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan jumlah pekerja awal, tidak cukup untuk mempercepat 4× lipat."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil pembagian (6 × 48) / 12."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "6 × 48 = x × 12 -> x = 288 / 12 = 24 orang."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menggandakan pekerja menjadi 2× padahal waktu dipercepat 4×."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perbandingan berbalik nilai."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "P2 = (6 × 48) / 12 = 6 × 4 = 24 orang.",
+      "trik_cepat": "Waktu jadi 1/4 kali (48 -> 12), maka pekerja jadi 4 kali (6 × 4 = 24).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1222",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Seorang siswa membutuhkan waktu 2 jam 44 menit 300 detik untuk mengerjakan 60 soal TPA dan 40 soal Bahasa Inggris. Berapa menitkah sebenarnya waktu yang diperlukan oleh siswa tersebut untuk menyelesaikan ujiannya?",
+    "gambar_url": null,
+    "opsi_a": "269",
+    "opsi_b": "296",
+    "opsi_c": "199",
+    "opsi_d": "169",
+    "opsi_e": "196",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "169 Menit 2 jam = 120 menit  1 jam = 60 menit 44 menit = 44 menit 300 detik = 5 menit + 60 dtk=1 menit = 169 menit",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Konversi satuan waktu ke menit (1 jam = 60 menit, 1 menit = 60 detik) lalu jumlahkan seluruh komponen.",
+    "kata_kunci": [
+      {
+        "frasa": "2 jam 44 menit 300 detik",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Berapa menitkah",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 100 menit pada angka ratusan."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Angka terbalik dan kelebihan ratusan."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menambahkan konversi detik menjadi 35 menit."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "2 jam = 120 menit, ditambah 44 menit, ditambah 300/60 = 5 menit, total 169 menit."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengonversi jam atau detik."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "120 + 44 + (300 / 60) = 164 + 5 = 169 menit.",
+      "trik_cepat": "120 + 44 + 5 = 169.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1223",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Untuk kebutuhan rumah tangga selama sebulan, seorang ibu membeli 0,12 ton beras, 1,5 kwintal gula pasir, dan 60 kg minyak goreng. Secara keseluruhan berat barang yang dibeli ibu adalah ….pon",
+    "gambar_url": null,
+    "opsi_a": "380",
+    "opsi_b": "480",
+    "opsi_c": "580",
+    "opsi_d": "680",
+    "opsi_e": "780",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "780 Konversikan terlebih dahulu ke “Kg” 0,12 ton = 120 kg = 240 pon  1 kg = 2 pon 1,5 Kw = 150 kg`= 300 pon 60 kg =120 kg = 240 pon+ = 780 pon",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Konversi satuan berat ke pon (1 ton = 1.000 kg, 1 kuintal = 100 kg, 1 kg = 2 pon); soal perlu review karena pembahasan menggandakan 60 kg menjadi 120 kg sehingga kunci CSV ('E': 780 pon) keliru dari hasil sebenarnya 660 pon.",
+    "kata_kunci": [
+      {
+        "frasa": "0,12 ton beras, 1,5 kwintal gula pasir, dan 60 kg minyak goreng",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "pon",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai total konversi berat ke pon."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai total konversi berat ke pon."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai total konversi berat ke pon."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mendekati hasil benar 660 pon, tetapi masih selisih 20 pon."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('E'), namun wajib direview karena 120+150+60 = 330 kg = 660 pon (pembahasan salah menyalin 60 kg menjadi 120 kg)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "0,12 ton = 120 kg; 1,5 kw = 150 kg; minyak = 60 kg. Total = 330 kg × 2 = 660 pon (perbaiki opsi dan kunci saat review).",
+      "trik_cepat": "(120 + 150 + 60) × 2 = 330 × 2 = 660 pon.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1224",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Berapa jumlah maksimal kubus yang memiliki rusuk 9 cm yang dapat dimasukkan ke dalam balok yang memiliki panjang 20 cm, lebar 25 cm, dan tinggi 16 cm?",
+    "gambar_url": null,
+    "opsi_a": "10 kubus",
+    "opsi_b": "12 kubus",
+    "opsi_c": "14 kubus",
+    "opsi_d": "15 kubus",
+    "opsi_e": "20 kubus",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "10 Volume Kubus = rusuk x rusuk x rusuk = 9 cm x 9 cm x 9 cm =729 cm3 Volume Balok = panjang x lebar x tinggi = 20 cm x 25 cm x 16 cm = 8.000 cm3 Banyak kubus yang dapat dimasukkan ke dalam balok adalah = 8.000 cm3 : 729 cm3 = 10,97 dibulatkan menjadi 10 kubus",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan volume bangun ruang (pendekatan volume total balok dibagi volume kubus sesuai pembahasan sumber): hitung volume balok lalu bagi dengan volume satu kubus dan bulatkan ke bawah.",
+    "kata_kunci": [
+      {
+        "frasa": "rusuk 9 cm",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "panjang 20 cm, lebar 25 cm, dan tinggi 16 cm",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai pembahasan sumber, volume balok 20×25×16 = 8.000 cm³ dibagi volume kubus 9³ = 729 cm³ menghasilkan 10,97 yang dibulatkan menjadi 10 kubus."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melebihi hasil pembagian volume 8.000 / 729 = 10,97."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melebihi kapasitas volume balok."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melebihi kapasitas volume balok."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jauh melampaui kapasitas volume balok."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "V_balok = 20 × 25 × 16 = 8.000 cm³; V_kubus = 9³ = 729 cm³. Jumlah = floor(8.000 / 729) = 10 kubus.",
+      "trik_cepat": "8.000 / 729 ≈ 10,9 -> ambil bilangan bulatnya yaitu 10.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  }
+]

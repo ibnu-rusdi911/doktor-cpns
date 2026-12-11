@@ -1,0 +1,1374 @@
+[
+  {
+    "id_soal": "TIU-1530",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Mulut",
+    "gambar_url": null,
+    "opsi_a": "Leher",
+    "opsi_b": "Mata",
+    "opsi_c": "Dahi",
+    "opsi_d": "Hidung : pesek",
+    "opsi_e": "Pipi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "mulut : Monyong 67. Bumi : Matahari = bulan : D. Bumi hidung : pesek",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: pasangan kata 'Mulut : monyong' terpotong menjadi 'Mulut', dan opsi A/B/C/E berupa kata tunggal.",
+    "kata_kunci": [
+      {
+        "frasa": "Mulut",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi berupa kata tunggal tanpa pasangan analogi."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi berupa kata tunggal tanpa pasangan analogi."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi berupa kata tunggal tanpa pasangan analogi."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('Hidung : pesek') yang berpasangan dengan 'mulut : monyong' di pembahasan, namun pokok soal terpotong."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi berupa kata tunggal tanpa pasangan analogi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu perbaikan redaksi pokok soal menjadi 'Mulut : monyong = ...' dan penyeragaman format opsi.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1531",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Penghormatan Intensif",
+    "gambar_url": null,
+    "opsi_a": "Piagam",
+    "opsi_b": "Pensiun",
+    "opsi_c": "Hadiah",
+    "opsi_d": "Prestasi",
+    "opsi_e": "Lembur",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "penghormatan : jasa intensif : prestasi",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: 'penghormatan : jasa = intensif : prestasi' terpotong menjadi 'Penghormatan Intensif' dan opsi hanya kata tunggal.",
+    "kata_kunci": [
+      {
+        "frasa": "Penghormatan Intensif",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bentuk penghargaan fisik, bukan pasangan analogi yang utuh."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pensiun bukan pasangan yang tepat dalam redaksi soal yang terpotong."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Hadiah adalah bentuk pemberian, bukan pasangan analogi utuh."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('Prestasi') sesuai pembahasan 'penghormatan : jasa intensif : prestasi', namun soal terpotong."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Lembur adalah kerja tambahan, bukan pasangan analogi utuh."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu perbaikan redaksi menjadi 'Penghormatan : jasa = insentif : ...'.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1532",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tubuh",
+    "gambar_url": null,
+    "opsi_a": "Kurva",
+    "opsi_b": "Lidi",
+    "opsi_c": "Meja : kotak : puisi",
+    "opsi_d": "Buku : sampul",
+    "opsi_e": "Jalan : garis : pena",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "tubuh : pakaian buku : sampul Gamelan : C. Sharon",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: 'Tubuh : pakaian = Buku : sampul' terpotong menjadi 'Tubuh' dengan format opsi tidak seragam.",
+    "kata_kunci": [
+      {
+        "frasa": "Tubuh",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Format rusak berisi tiga kata tidak berelasi ('Meja : kotak : puisi')."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('Buku : sampul') yang sepadan dengan pelindung tubuh (pakaian), namun pokok soal terpotong."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Format rusak berisi tiga kata tidak berelasi ('Jalan : garis : pena')."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu perbaikan redaksi menjadi 'Tubuh : pakaian = ...' dan perbaikan opsi.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1536",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tiang",
+    "gambar_url": null,
+    "opsi_a": "Dinding : fondasi",
+    "opsi_b": "Teras",
+    "opsi_c": "Lantai",
+    "opsi_d": "Atap",
+    "opsi_e": "Genting",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "tiang : kokoh Pola deret atap : terlindung perkalian,",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: 'tiang : kokoh = atap : terlindung' terpotong menjadi kata tunggal 'Tiang' dan 'Atap'.",
+    "kata_kunci": [
+      {
+        "frasa": "Tiang",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Format opsi tidak konsisten dengan soal yang terpotong."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan fungsi."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan fungsi."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('Atap'), namun kata pasangan ': kokoh' dan ': terlindung' hilang dari soal/opsi."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan fungsi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu rekonstruksi lengkap analogi 'Tiang : kokoh = atap : terlindung'.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1537",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Merah",
+    "gambar_url": null,
+    "opsi_a": "Hijau",
+    "opsi_b": "Kuning",
+    "opsi_c": "Putih",
+    "opsi_d": "Hitam",
+    "opsi_e": "Salmon",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "merah : mawar dan lain-lain. putih : melati  Jika deret/angka",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: 'merah : mawar = putih : melati' terpotong menjadi kata warna tunggal tanpa nama bunga.",
+    "kata_kunci": [
+      {
+        "frasa": "Merah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Hanya nama warna tanpa konteks analogi."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Hanya nama warna tanpa konteks analogi."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('Putih') sesuai pembahasan 'merah : mawar = putih : melati', namun soal terpotong."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Hanya nama warna tanpa konteks analogi."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Hanya nama warna tanpa konteks analogi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu rekonstruksi lengkap analogi 'Merah : mawar = putih : melati'.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1538",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tajam",
+    "gambar_url": null,
+    "opsi_a": "Muka",
+    "opsi_b": "Palu",
+    "opsi_c": "Pulsa",
+    "opsi_d": "Dekat",
+    "opsi_e": "Sukar",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "tajam : tumpul naik tapi kemungkinan ada yang turun dekat : jauh atau angka kembar di tengah) dipastikan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi antonim terpotong pada sumber CSV: 'tajam : tumpul = dekat : jauh' terpotong menjadi 'Tajam' dan 'Dekat'.",
+    "kata_kunci": [
+      {
+        "frasa": "Tajam",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi terpotong tanpa pasangan antonim."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi terpotong tanpa pasangan antonim."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi terpotong tanpa pasangan antonim."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('Dekat') sesuai pembahasan 'tajam : tumpul = dekat : jauh', namun soal terpotong."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi terpotong tanpa pasangan antonim."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu rekonstruksi lengkap analogi 'Tajam : tumpul = dekat : jauh'.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1539",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Kulit : Sisik 4 8 . U",
+    "gambar_url": null,
+    "opsi_a": "Atap : jantung",
+    "opsi_b": "Dinding : cat",
+    "opsi_c": "Ngantuk",
+    "opsi_d": "Bayi",
+    "opsi_e": "Anak",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "dinding : cat terdiri dari lebih satu deret (melompat)",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi rusak OCR pada sumber CSV: pokok soal memuat teks sisa '4 8 . U' dan opsi C/D/E berupa kata tunggal tidak berpasangan.",
+    "kata_kunci": [
+      {
+        "frasa": "Kulit : Sisik",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pasangan 'Atap : jantung' tidak memiliki hubungan pelapis luar seperti kulit : sisik."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV B ('Dinding : cat') sebagai pelapis luar, namun soal perlu dibersihkan dari teks OCR rusak."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal terpotong."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal terpotong."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal terpotong."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Bersihkan pokok soal menjadi 'Kulit : sisik = ...' dan lengkapi pasangan opsi C–E.",
+      "trik_cepat": "Soal rusak OCR, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1544",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Bunga",
+    "gambar_url": null,
+    "opsi_a": "Tanam",
+    "opsi_b": "Murid",
+    "opsi_c": "Dokter",
+    "opsi_d": "Sekretaris",
+    "opsi_e": "Dosen",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "dosen : universitas",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: hanya tertulis 'Bunga' dan opsi kata tunggal, tidak memuat pasangan 'dosen : universitas'.",
+    "kata_kunci": [
+      {
+        "frasa": "Bunga",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV E ('Dosen') sesuai pembahasan 'dosen : universitas', namun soal terpotong."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu rekonstruksi lengkap pokok soal dan seluruh pasangan opsi analogi.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1545",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Padi",
+    "gambar_url": null,
+    "opsi_a": "Penyair",
+    "opsi_b": "Dokter",
+    "opsi_c": "Dukun",
+    "opsi_d": "Sawah",
+    "opsi_e": "Matahari : panas",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "penyair : puisi",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: pokok soal hanya 'Padi' tanpa pasangan, dan opsi A–D berupa kata tunggal.",
+    "kata_kunci": [
+      {
+        "frasa": "Padi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('Penyair') sesuai pembahasan 'penyair : puisi', namun soal terpotong."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Format berpasangan tidak seragam dengan opsi A–D."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu rekonstruksi lengkap pokok soal ('Petani : padi = ...') dan opsi A–D.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1546",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Presiden",
+    "gambar_url": null,
+    "opsi_a": "Ayah",
+    "opsi_b": "Kuping",
+    "opsi_c": "Kepala",
+    "opsi_d": "Rt",
+    "opsi_e": "Menteri",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ayah : keluarga",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: pokok soal hanya 'Presiden' dan seluruh opsi berupa kata tunggal tanpa pasangan.",
+    "kata_kunci": [
+      {
+        "frasa": "Presiden",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('Ayah') sesuai pembahasan 'ayah : keluarga' (presiden : negara), namun soal terpotong."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi kata tunggal tanpa pasangan analogi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu rekonstruksi lengkap analogi 'Presiden : negara = ayah : keluarga'.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1549",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "SANGKURIANG",
+    "gambar_url": null,
+    "opsi_a": "Oedipus",
+    "opsi_b": "Ranggawarsita",
+    "opsi_c": "Himalaya",
+    "opsi_d": "Gangga",
+    "opsi_e": "Tensing",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sankuriang : Sunda= A. Oedipus : Yunani",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal analogi terpotong/rusak pada sumber CSV: 'Sangkuriang : Sunda = Oedipus : Yunani' terpotong menjadi kata tunggal tanpa asal daerah/mitologi.",
+    "kata_kunci": [
+      {
+        "frasa": "SANGKURIANG",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('Oedipus') sebagai tokoh legenda berpola mirip, namun pasangan asal budayanya terpotong."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Pujangga sastra Jawa, bukan tokoh mitologi analogis."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nama pegunungan."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nama sungai."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nama tokoh pendaki/suku."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlu rekonstruksi lengkap analogi 'Sangkuriang : Sunda = Oedipus : Yunani'.",
+      "trik_cepat": "Soal analogi terpotong, tandai perlu review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1565",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "7,7 : 2,5 - (2/4 x ¾) =",
+    "gambar_url": null,
+    "opsi_a": "5,050",
+    "opsi_b": "4,252",
+    "opsi_c": "3,605",
+    "opsi_d": "2,625",
+    "opsi_e": "1,850 4/5 + 3/5 + 3/8 + 6/8 + 1½ A. 4,20 14,80 C. 22,00 16,20 E. 4,025",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "7,7 : 2,5 – (2/4 x ¾)= 232 hasilnya pasti berekor 9 75 : 25 = 3 Ambil 696 yaitu 6. Jika ekornya kita jumlahkan -1/2 x 3/4 = 3/8, maka 9 + 6 = 15. Perhatikan angka 5. 52 = 25, maka 3 – 3/8 = mendekati 3 maka pasti hasil akarnya berekor 5. Ada tiga jawaban yang mendekati 2,625. kemungkinan jawaban, yaitu b, c, e. Opsi d tidak mungkin",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Salah ketik OCR pada angka soal ('7,7' seharusnya '7,5' agar menghasilkan 2,625) disertai teks bocoran soal lain pada opsi E dan pembahasan.",
+    "kata_kunci": [
+      {
+        "frasa": "7,7 : 2,5",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "(2/4 x ¾)",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil operasi pecahan dan desimal."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil operasi pecahan dan desimal."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil operasi pecahan dan desimal."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('2,625'), yang benar jika angka soal 7,5 : 2,5 - 0,375 = 3 - 0,375 = 2,625 (dengan 7,7 hasilnya 2,705)."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks bocoran dari soal pecahan lain."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "7,5 : 2,5 - (2/4 × 3/4) = 3 - 0,375 = 2,625 (perbaiki typo 7,7 -> 7,5 dan bersihkan opsi E).",
+      "trik_cepat": "7,5/2,5 = 3; 3 - 0,375 = 2,625 (perlu review typo 7,7).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1567",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "setiap siswa dalam satu kelas suka basket pada atau sepak bola. Jika di dalam kelas ada 30 siswa, yang suka basket ada 27 siswa, yang suka sepak bola ada 22 basket dan sepak bola.",
+    "gambar_url": null,
+    "opsi_a": "3",
+    "opsi_b": "5",
+    "opsi_c": "8",
+    "opsi_d": "11 10.35 kecepatan rata-rata",
+    "opsi_e": "19",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : E",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Diagram Venn irisan dua himpunan, namun kalimat pertanyaan di akhir terpotong dan opsi D tercampur teks bocoran soal lain.",
+    "kata_kunci": [
+      {
+        "frasa": "30 siswa",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "suka basket ada 27 siswa",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "suka sepak bola ada 22",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih total siswa dan penyuka basket (30 - 27 = 3), bukan irisan keduanya."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih penyuka basket dan sepak bola (27 - 22 = 5)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Siswa yang hanya menyukai basket saja (27 - 19 = 8)."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Siswa yang hanya menyukai sepak bola (22 - 19 = 3), ditambah teks bocoran soal kecepatan rata-rata."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Irisan = (27 + 22) - 30 = 49 - 30 = 19 siswa."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "n(B ∩ S) = 27 + 22 - 30 = 19. Perbaiki redaksi kalimat tanya dan bersihkan opsi D.",
+      "trik_cepat": "(27 + 22) - 30 = 19.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1568",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Seorang pedagang menjual sebuah barang dengan harga Rp. 50.000,- dan mempunyai laba 25% dari harga belinya. Berapakah harga beli barang tersebut?",
+    "gambar_url": null,
+    "opsi_a": "Rp. 120.000,-",
+    "opsi_b": "Rp. 100.000,yang",
+    "opsi_c": "Rp. 20.000,-",
+    "opsi_d": "Rp. 96.000,C.164",
+    "opsi_e": "Rp. 64.000,D.1.74",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : E Untung (U) = Jual (J) – Beli (B) U = J – B 5/4 = 80.000  B = 80.000 x 4/5 = 64.000",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Salah ketik OCR pada harga jual ('Rp. 50.000,-' seharusnya 'Rp. 80.000,-' sesuai pembahasan agar harga beli = Rp. 64.000) dan bocoran teks pada opsi B, D, E.",
+    "kata_kunci": [
+      {
+        "frasa": "Rp. 50.000,-",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "laba 25%",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan harga beli dari harga jual."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mengandung teks bocoran 'yang' dan bukan hasil bagi 125%."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya 25% dari 80.000, bukan harga beli."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mengandung teks bocoran 'C.164'."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV E (64.000 untuk harga jual 80.000), namun soal tertulis 50.000 (seharusnya beli = 40.000) dan opsi E tercampur teks 'D.1.74'."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Dengan harga jual 80.000 dan laba 25%: Beli = 80.000 × 100/125 = 64.000 (perbaiki typo 50.000 -> 80.000).",
+      "trik_cepat": "80.000 × 4/5 = 64.000 (perlu review typo soal & opsi).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1569",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Sandra mengendarai mobil dari kota A ke kota",
+    "gambar_url": null,
+    "opsi_a": "80 km B. 70 km anak mendapatkan sama banyak",
+    "opsi_b": "Rute perjalanannya sebagai berikut : 25%, harga ia berangkat dari kola A menuju timur sejauh km, kemudian belok ke utara 20 km, belok lagi ke timur 10 km, belok lagi ke utara 10 km. A - B?",
+    "opsi_c": "60 km setiap jenisnya. Berapa orang anak",
+    "opsi_d": "50 km",
+    "opsi_e": "40 km",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : D Gambarlah ! 39. Jawaban : A Ingat rumus volume tabung : V = R2t Perhatikan bahwa jari-jari (R) dikuadratkan dan tinggi (t) hanya dikalikan Volume tabung = luas alas x tinggi = л R2. t (cid:3023)(cid:3043) (cid:3095)(cid:3019)(cid:2870) .(cid:3047) = (cid:3023)(cid:3044) (cid:3095) (cid:3019)(cid:2870).(cid:3047) (cid:3117) ( (cid:3019)(cid:3018))(cid:2870) .(cid:2870) (cid:3047)(cid:3018) = (cid:3118) (cid:3019)(cid:3018)(cid:2870) .(cid:3047)(cid:3018) (cid:3117) .(cid:2870) Dengan rumus phytagoras : = (cid:3120) (cid:2869) (AB)2 = (40)2 + (30)2 = (cid:2869)/(cid:2870) = 1600 + 900 = 2500 (cid:2869) = ½ AB = 50 jawabannya 50 Km",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal jarak Pythagoras rusak OCR: kalimat soal terpotong di pertanyaan dan bocor ke opsi B tanpa jarak timur pertama (30 km), plus bocoran teks di opsi A dan C.",
+    "kata_kunci": [
+      {
+        "frasa": "kota A ke kota",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks bocoran soal lain ('B. 70 km anak mendapatkan sama banyak')."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Berisi potongan teks pertanyaan yang hilang dari pokok soal."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks bocoran soal lain ('setiap jenisnya. Berapa orang anak')."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('50 km') dari segitiga siku-siku 30-40-50, namun naskah soal rusak dan harus direkonstruksi."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jarak perpindahan ke timur saja (40 km), bukan jarak lurus."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Triple Pythagoras (30, 40, 50) -> jarak A-B = √(40² + 30²) = 50 km. Wajib perbaiki naskah soal dan opsi A–C.",
+      "trik_cepat": "Triple 3-4-5 -> 50 km (soal rusak OCR, perlu review).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1570",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Empat orang membangun jembatan untuk sungai dan selesai dalam 15 hari. Jika jembatan ingin diselesaikan dalam 6 hari, makaberapa orang yang diperlukan menyelesaikannya?",
+    "gambar_url": null,
+    "opsi_a": "12 orang",
+    "opsi_b": "10 orang",
+    "opsi_c": "8 orang terdiri dari guru dan dosen adalah 40 tahun.",
+    "opsi_d": "4 orang Jika unmr",
+    "opsi_e": "6 orang tahun dan umur rata-rata para dosen adalah",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : B 5L = 1200 Kasus perbandingan berbalik nilai. Artinya L = 240 semakin banyak pekerja, semakin cepat waktu karena U = 4L maka U = 4 x 240 = 960pasang pengerjaannya. 4 orang  15 hari x  6 hari Abaikan dulu perbedaan waktunya. Berangkat 4/x = 6/15 dari S jam 5 pagi. Tiba 4 jam kemudian, berarti 6 x = 60 jam 9 waktu kota S. Karena waktu kota S lebih x = 60/6 = 10 orang cepat 3 jam dari kota M, maka waktu jam 9 dikurangi 3 jam, menjadi pukul 6 pagi waktu",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan berbalik nilai pekerja-waktu (4 × 15 = 6 × x), namun opsi C, D, dan E tercampur teks bocoran soal lain.",
+    "kata_kunci": [
+      {
+        "frasa": "Empat orang",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "15 hari",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "6 hari",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 2 orang dari hasil perhitungan 60 / 6 = 10."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jumlah pekerja = (4 × 15) / 6 = 60 / 6 = 10 orang."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mengandung teks bocoran soal rata-rata umur guru dan dosen."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mengandung teks bocoran soal lain ('Jika unmr')."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mengandung teks bocoran soal lain."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "4 × 15 = x × 6 -> x = 60 / 6 = 10 orang (bersihkan opsi C–E).",
+      "trik_cepat": "(4 × 15) / 6 = 10 orang.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1571",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dalam sebuah kandang terdapat 50 ekor ayam. Terdiri dari 27 ekor ayam jantan yang 18 di antaranya berwarna hitam. Jika yang berwarna hitam di kandang tersebut ada 35 ekor, maka banyaknya ayam betina yang isi tidak berwama hitam adalah...",
+    "gambar_url": null,
+    "opsi_a": "6 1 : 2",
+    "opsi_b": "7 2 : 1",
+    "opsi_c": "8 1 : 4",
+    "opsi_d": "10 4 : 1",
+    "opsi_e": "12 1 : 1",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : A Ts = 1 jam Metode analisis langsung dan bertahap. Artinya sedan baru menyalip setelah 1 jam. 50 ayam terdiri dari 27 jantan, maka 23 betina, Jadi 08.40 + 1 Jam = 09.40 27 jantan terdiri dari 18 hitam maka 18 hitam total dikandang, 35 hitam maka 17 betina hitam. Dengan demikian ayam betina yang 49. Jawaban : C tidak hitam ada 6 ekor. Lihat pembahasan nomor 39. Jawabannya : 6 Jawabannya 1 : 1",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Klasifikasi himpunan dua variabel (jantan/betina vs hitam/tidak hitam), namun seluruh opsi A–E tercampur teks perbandingan rasio dari soal lain.",
+    "kata_kunci": [
+      {
+        "frasa": "50 ekor ayam",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "27 ekor ayam jantan",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "18 di antaranya berwarna hitam",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "berwarna hitam di kandang tersebut ada 35 ekor",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Betina = 50 - 27 = 23; betina hitam = 35 - 18 = 17; betina tidak hitam = 23 - 17 = 6 (opsi tercampur teks '1 : 2')."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nilai salah dan tercampur teks '2 : 1'."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nilai salah dan tercampur teks '1 : 4'."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nilai salah dan tercampur teks '4 : 1'."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nilai salah dan tercampur teks '1 : 1'."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Betina = 23; Betina hitam = 35 - 18 = 17; Betina non-hitam = 23 - 17 = 6 (bersihkan teks rasio di opsi).",
+      "trik_cepat": "(50 - 27) - (35 - 18) = 23 - 17 = 6.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1572",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sebuah keluarga memiliki 5 orang anak. Salah satu berumur x tahun dan ada anak yang berumur 2 tahun. 3 anak berumur x + 2, x + 4, 2x - 3 tahun. Jika rata- yang masing-masing beratnya k kg, maka rata hitung umur mereka 16 tahun. Berapa umur anak tertua?",
+    "gambar_url": null,
+    "opsi_a": "11 tahun",
+    "opsi_b": "15 tahun",
+    "opsi_c": "19 tahun",
+    "opsi_d": "22 tahun",
+    "opsi_e": "27 tahun",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : E y = p + 1 + 1 = p + 2 Jumlah anak ada 5, maka rata-rata hitung y = x + 2 adalah dijumlah dan dibagi 5 : y – x = 2 > 0 y>x. ((cid:3025)(cid:2878)(cid:2870)(cid:2878)( (cid:3025)(cid:2878)(cid:2870))(cid:2878) ((cid:3025)(cid:2878)(cid:2872))(cid:2878) ((cid:2870)(cid:3025)(cid:2879)(cid:2871) )) 16 = (cid:2873) (cid:2873)(cid:3025)(cid:2878)(cid:2873) 52. Jawaban : C. x = y 16 = (cid:2873) Keterangan : 16 . 5 = 5x + 5 x = k x 1 = k 80 = 5x + 5 y = 1 x k = k 75 = 5x  x = 75/5 = 15 x = y yang ditanyakan adalah anak sulung, maka yang dicari adalah yang paling tua. Dari persamaan dapat diketahui bahwa yang Keterangan : paling besar adalah 2x – 3. Maka umur anak (cid:1876) =√72−√78, hasilnya bernilai negatif (< 0) sulung : y = 1/74 -1/76, hasilnya bernilai Positif karena 2 (15) – 3 = 27 1/74 > 1/76 Jadi x < y",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Persamaan linear rata-rata usia 5 anak, namun redaksi soal menyisipkan teks bocoran soal lain ('yang masing-masing beratnya k kg, maka').",
+    "kata_kunci": [
+      {
+        "frasa": "5 orang anak",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "berumur x tahun",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "berumur 2 tahun",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "x + 2, x + 4, 2x - 3 tahun",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "16 tahun",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan nilai anak tertua dari persamaan rata-rata."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya berhenti pada nilai x = 15, lupa menghitung umur anak tertua (2x - 3)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Nilai x + 4 = 19, bukan yang tertua karena 2(15) - 3 = 27."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil substitusi x = 15."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jumlah umur = 5 × 16 = 80 = 5x + 5 -> x = 15 -> anak tertua = 2(15) - 3 = 27 tahun."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "(x + 2 + x + 2 + x + 4 + 2x - 3)/5 = 16 -> x + 1 = 16 -> x = 15 -> 2(15) - 3 = 27 tahun (bersihkan teks bocoran soal).",
+      "trik_cepat": "x + 1 = 16 -> x = 15 -> 2(15) - 3 = 27.",
+      "estimasi_detik": 18
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1574",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika x adalah sisi bujur sangkar yang luasnya = 100, dan y empat persegi panjang yang luasnya = 100 dan sisi pendeknya = 5 berapakah xy?",
+    "gambar_url": null,
+    "opsi_a": "80",
+    "opsi_b": "100",
+    "opsi_c": "200",
+    "opsi_d": "250",
+    "opsi_e": "300",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : C. 200 terletak bagian paling kanan, pernyataan 4) Keterangan : menunjukkan bahwa V berada di antara S dan 2 muda dari Nana. Oleh karena itu, Ane adalah 2 2 = 3,64 Dari pernyataan 1) dan 3) dapat diketahui R. Jadi , urutan nilai terendah adalah S, V, R, adalah makanan yang paling tidak disukai U, T. dari kelima jenis makanan. Oleh kareana itu, urutan jenis makanan dari yang paling tidak",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal geometri luas persegi dan persegi panjang, namun definisi variabel y tidak lengkap ('y empat persegi panjang') dan pembahasan dasar berasal dari soal lain.",
+    "kata_kunci": [
+      {
+        "frasa": "luasnya = 100",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "sisi pendeknya = 5",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil kali x dan sisi panjang persegi panjang."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya luas masing-masing bangun (100), bukan hasil kali xy."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "x = √100 = 10; sisi panjang persegi panjang y = 100 / 5 = 20 -> xy = 10 × 20 = 200."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kesalahan perkalian atau penentuan sisi panjang."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kesalahan perhitungan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "x = 10, y = 100/5 = 20 -> xy = 200 (perjelas definisi y sebagai sisi panjang dan ganti pembahasan).",
+      "trik_cepat": "10 × (100/5) = 200.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1575",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika tabung P tingginya dua kali tabung Q dan panjang jari-jarinya setengah panjang jari-jari tabung Q, perbandingan isi tabung P terhariap isi tabung Q? antara x dan y tak dapat",
+    "gambar_url": null,
+    "opsi_a": "1:04",
+    "opsi_b": "1:02",
+    "opsi_c": "1:01",
+    "opsi_d": "2:01",
+    "opsi_e": "4:01",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : B. 1 : 2 Keterangan : R = jari-jari, V = volume t = 2 t P Q y = √3(cid:2870) + 4(cid:2870) =√9 + 16 (cid:3017) 2 (cid:3018) (cid:2024)(cid:1844)(cid:2870) .(cid:1872) x = y (cid:1848) (cid:3017) = (cid:1848) (cid:2024) (cid:1844)(cid:2870).(cid:1872) (cid:3018)",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan volume tabung (V = πr²t), namun pertanyaan berisi teks bocoran dan seluruh opsi terkonversi format jam Excel ('1:02' seharusnya '1 : 2').",
+    "kata_kunci": [
+      {
+        "frasa": "tingginya dua kali",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "jari-jarinya setengah",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Format rusak '1:04' (maksudnya 1 : 4); lupa mengalikan faktor tinggi 2 kali."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "V_P / V_Q = (1/2)² × 2 = 1/2 (1 : 2), namun di CSV tertulis '1:02' akibat format Excel."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Format rusak '1:01' (1 : 1); tidak menguadratkan perbandingan jari-jari."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terbalik menjadi 2 : 1 (tertulis '2:01')."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terbalik menjadi 4 : 1 (tertulis '4:01')."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "V_P : V_Q = (1/2)² × 2 : 1² × 1 = 1/2 : 1 = 1 : 2 (perbaiki format rasio Excel & teks bocoran).",
+      "trik_cepat": "(1/2)² × 2 = 1/2 -> 1 : 2.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1578",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Susilo adalah siswa yang paling pandai di kelasnya. Edi kalah pandai dibanding Leonardo. Tetapi Leonardo sama pandainya dengan Viki. Viki lebih pandai dari Natsir. Maka….",
+    "gambar_url": null,
+    "opsi_a": "Leonardo tidak lebih pandai dari Edi.",
+    "opsi_b": "Edi tidak kalah pandai dari Susilo.",
+    "opsi_c": "Viki lebih pandai dari Susilo.",
+    "opsi_d": "Viki lebih pandai dari Edi.",
+    "opsi_e": "Natsir lebih pandai dari Leonardo.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Susilo adalah siswa yang paling pandai di kelasnya. Edi kalah pandai dibanding Leonardo. Tetapi Leonardo sama pandainya pandai dari Edi. [d] rutin. Sementara office boy adalah karyawan ... A. Wisatawan asing yang berpaspor adalah B. Semua wisatawan asing berpaspor Belanda C. Yang berpaspor Belanda pasti wisatawan Jawaban yang sesuai : sementara peserta rapat rutin adalah office boy [c]",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis urutan kepandaian, namun kunci jawaban CSV ('C') bertentangan dengan premis ('Susilo paling pandai') dan pembahasan tercampur soal lain.",
+    "kata_kunci": [
+      {
+        "frasa": "Susilo adalah siswa yang paling pandai",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Edi kalah pandai dibanding Leonardo",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Leonardo sama pandainya dengan Viki",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bertentangan dengan premis bahwa Edi kalah pandai dibanding Leonardo."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Susilo paling pandai di kelasnya, sehingga semua siswa termasuk Edi kalah pandai dari Susilo."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C secara ketat, padahal pernyataan ini salah karena Susilo paling pandai; jawaban yang benar secara logis adalah D ('Viki lebih pandai dari Edi')."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Secara logika penalaran ini adalah kesimpulan yang benar (Viki = Leonardo > Edi), sehingga kunci CSV wajib dikoreksi."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Terbalik dari premis 'Viki lebih pandai dari Natsir' dan Viki = Leonardo."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Susilo > Leonardo = Viki > Edi, Natsir. Kesimpulan benar = D, bukan C. Wajib koreksi kunci CSV.",
+      "trik_cepat": "Kunci CSV salah (C bertentangan dengan premis pertama), wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1580",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Semua hewan adalah makhluk hidup. Semua makhluk hidup akan mati. Kijang adalah 25. Semua penyanyi dangdut pandai bergoyang. hewan bertanduk. Tidak semua hewan bertanduk memakan rumput. Nurlaila adalah penyanyi, tetapi tidak bisa",
+    "gambar_url": null,
+    "opsi_a": "Kijang dapat memakan rumput. bergoyang.",
+    "opsi_b": "Kijang tidak dapat memakan nimput.",
+    "opsi_c": "Sennia hewan tidak akan mati.",
+    "opsi_d": "Semua hewan akan mati.",
+    "opsi_e": "Tidak semua hewan bertanduk akan mati.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Terkadang di dalam soal tidak semua kalimat bisa digunakan untuk menarik kesimpulan. Biasanya ada beberapa yang Maka kami harap Anda jangan bingung apalagi terkecoh. Semua hewan adalah makhluk hidup. Semua makhluk hidup akan Kesimpulan : Semua hewan akan mati [d]",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Silogisme universal ('Semua hewan adalah makhluk hidup' + 'Semua makhluk hidup akan mati'), namun teks pertanyaan dan opsi A–C tercampur soal lain serta salah ketik OCR.",
+    "kata_kunci": [
+      {
+        "frasa": "Semua hewan adalah makhluk hidup",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Semua makhluk hidup akan mati",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Premis menyatakan tidak semua hewan bertanduk memakan rumput, dan tercampur kata 'bergoyang.'."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Terlalu menyimpulkan secara negatif dan mengandung typo OCR 'nimput.'."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kontradiksi dengan premis serta mengandung typo OCR 'Sennia'."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Silogisme langsung: Semua hewan = makhluk hidup, semua makhluk hidup akan mati -> Semua hewan akan mati."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kontradiksi karena kijang dan semua hewan bertanduk termasuk hewan yang akan mati."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "A -> B dan B -> C, maka A -> C (Semua hewan akan mati). Bersihkan bocoran teks no. 25 dan typo OCR.",
+      "trik_cepat": "Semua hewan -> makhluk hidup -> mati = Semua hewan akan mati.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1586",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "DEMAH 19. ADAGIUM",
+    "gambar_url": null,
+    "opsi_a": "DONGENG",
+    "opsi_b": "PERIBAHASA",
+    "opsi_c": "SASTRA",
+    "opsi_d": "PANTUN",
+    "opsi_e": "PUISI",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sinonim kata DEMAH adalah TUAM. 21. Daim mempunyai arti langgeng; tetap selama-lamanya. Sinonim kata DAIM Jawaban: B yang paling tepat adalah ABADI.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal sinonim tergabung dalam satu baris CSV ('DEMAH' dan '19. ADAGIUM'), dengan opsi A–E merujuk ke 'ADAGIUM'.",
+    "kata_kunci": [
+      {
+        "frasa": "DEMAH 19. ADAGIUM",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Dongeng adalah cerita rakyat khayalan, bukan peribahasa."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Adagium (KBBI) bersinonim dengan peribahasa atau pepatah; perlu pemisahan dari kata DEMAH."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Sastra terlalu luas sebagai padanan adagium."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pantun adalah puisi lama bersajak a-b-a-b."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Puisi adalah karya sastra berirama, bukan adagium."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Adagium = peribahasa/pepatah. Pisahkan baris soal DEMAH dari ADAGIUM.",
+      "trik_cepat": "Adagium = peribahasa (soal tergabung, perlu review).",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1587",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "KONKAF 20. ABONEMEN",
+    "gambar_url": null,
+    "opsi_a": "KEANGGOTAAN",
+    "opsi_b": "BIASA",
+    "opsi_c": "REGULER",
+    "opsi_d": "EKSKLUSIF",
+    "opsi_e": "LANGGANAN",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Persamaan kata KONKAF adalah CE- Jawaban: D KUNG. Jawaban: E",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal sinonim tergabung ('KONKAF' dan '20. ABONEMEN'), sedangkan kunci CSV 'D' ('EKSKLUSIF') tidak cocok untuk ABONEMEN (seharusnya 'E. LANGGANAN') maupun KONKAF ('CEKUNG').",
+    "kata_kunci": [
+      {
+        "frasa": "KONKAF 20. ABONEMEN",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Keanggotaan dekat dengan makna langganan, tetapi bukan padanan baku abonemen."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak berkaitan dengan abonemen maupun konkaf."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak berkaitan dengan abonemen maupun konkaf."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('EKSKLUSIF'), padahal untuk ABONEMEN jawaban yang benar adalah E ('LANGGANAN') dan soal tergabung dengan KONKAF."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Abonemen dalam KBBI berarti berlangganan/langganan (seharusnya kunci yang benar)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan KONKAF (= cekung) dan ABONEMEN (= langganan, E), serta perbaiki kunci CSV D.",
+      "trik_cepat": "Soal tergabung dan kunci CSV salah, wajib review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1588",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "TOBANG 21. DAIM",
+    "gambar_url": null,
+    "opsi_a": "ESA",
+    "opsi_b": "FANA",
+    "opsi_c": "HINA",
+    "opsi_d": "ABADI",
+    "opsi_e": "KUAT",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menurut KBBI, Tobang artiya pesuruh tentara atau polisi yang bertugas mem- 23. Aristokrat merupakan berkaitan debelikan rokok, menyiapkan makanan, ngan kaum bangsawan. Sinonim ARISdan membersihkan perlengkapan mi- TOKRAT adalah FEODAL. liter. Sinonim kata TOBANG adalah PEJawaban: C SURUH. Jawaban: B 24. KUOSIEN artinya HASIL PEMBAGIAN.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal sinonim tergabung ('TOBANG' dan '21. DAIM'), sedangkan kunci CSV 'C' ('HINA') tidak cocok untuk DAIM (seharusnya 'D. ABADI') maupun TOBANG ('PESURUH').",
+    "kata_kunci": [
+      {
+        "frasa": "TOBANG 21. DAIM",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Esa berarti tunggal."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Fana adalah antonim dari daim."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('HINA'), padahal untuk DAIM jawaban yang benar sesuai pembahasan adalah D ('ABADI') dan soal tergabung dengan TOBANG."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Daim (KBBI) berarti tetap selama-lamanya / abadi (seharusnya kunci yang benar)."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kuat bukan padanan kata daim maupun tobang."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan TOBANG (= pesuruh) dan DAIM (= abadi, D), serta perbaiki kunci CSV C.",
+      "trik_cepat": "Soal tergabung dan kunci CSV salah, wajib review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  }
+]

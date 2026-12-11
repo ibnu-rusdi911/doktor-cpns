@@ -1,0 +1,1414 @@
+[
+  {
+    "id_soal": "TIU-1261",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Daren memiliki selembar pita. Saat bertemu saudara sepupunya, pita tersebut dibagi 2 sama panjang. Kemudian sepupu Daren tersebut membagi pita pemberian Daren tadi dengan 2 orang adiknya, ia mendapat setengah bagian, adik pertama mendapat sepertiga bagian dan sisanya untuk adik kedua. Berapa bagiankah yang diterima adik kedua?",
+    "gambar_url": null,
+    "opsi_a": "01-Apr",
+    "opsi_b": "01-Dec",
+    "opsi_c": "01-Aug",
+    "opsi_d": "01-Oct",
+    "opsi_e": "01-May",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "1/12 Cukup Jelas",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Pecahan bertingkat pembagian pita; soal perlu review karena opsi jawaban terkonversi menjadi format tanggal Excel ('01-Apr' untuk 1/4, '01-Dec' untuk 1/12, dst.).",
+    "kata_kunci": [
+      {
+        "frasa": "dibagi 2 sama panjang",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "mendapat setengah bagian, adik pertama mendapat sepertiga bagian",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "sisanya untuk adik kedua",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Terformat Excel dari pecahan 1/4 (bagian sepupu Daren dari pita awal)."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sisa bagian = 1/2 × (1 - 1/2 - 1/3) = 1/2 × 1/6 = 1/12; kembalikan format '01-Dec' ke '1/12' saat review."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari pecahan 1/8."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari pecahan 1/10."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari pecahan 1/5."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Bagian sepupu = 1/2 pita. Sisa adik kedua = 1/2 × (1 - 1/2 - 1/3) = 1/2 × 1/6 = 1/12.",
+      "trik_cepat": "1/2 × (1 - 5/6) = 1/12.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1262",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "0,14025 : 0,5 = q : 0,2 x 0,12 Nilai q adalah …",
+    "gambar_url": null,
+    "opsi_a": "0,4657",
+    "opsi_b": "0,4675",
+    "opsi_c": "0,4655",
+    "opsi_d": "0,4756",
+    "opsi_e": "0,4765",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "0,4675 Cukup Jelas",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Aljabar operasi bilangan desimal: hitung nilai ruas kiri lalu selesaikan persamaan perbandingan untuk q.",
+    "kata_kunci": [
+      {
+        "frasa": "0,14025 : 0,5 = q : 0,2 x 0,12",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Digit ribuan dan puluhan ribu tertukar (0,4657 vs 0,4675)."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "0,14025 / 0,5 = 0,2805; lalu (q / 0,2) × 0,12 = 0,6 q = 0,2805 -> q = 0,4675."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah membagi angka desimal pada dua digit akhir."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Digit perseratusan dan perseribuan tidak tepat."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Digit perseratusan dan perseribuan tidak tepat."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "0,14025 / 0,5 = 0,2805. Ruas kanan = (0,12 / 0,2) q = 0,6 q. Maka q = 0,2805 / 0,6 = 0,4675.",
+      "trik_cepat": "0,2805 / 0,6 = 2,805 / 6 = 0,4675.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1263",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Perbandingan umur Doni dan Dono adalah 3:9. Jika jumlah umur mereka adalah 24 tahun, berapa umur Dono?",
+    "gambar_url": null,
+    "opsi_a": "17",
+    "opsi_b": "18",
+    "opsi_c": "19",
+    "opsi_d": "20",
+    "opsi_e": "21",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "18 Misal: Doni = Di ; Dono = Do Maka perbandingannya 𝐷𝑖 3 = 𝐷𝑜 9 𝐷𝑖+𝐷𝑜 = 24 Karena yang ditanya umur Dono, maka perbandingannya diubah menjadi 3 𝐷𝑖 = 𝐷𝑜 9 Jadi, 𝐷𝑖+𝐷𝑜 = 24 3 𝐷𝑜+𝐷𝑜 = 24 9 12 24 𝐷𝑜 = 24 → 𝐷𝑜 = 9 12 9 9 𝐷𝑜 = 24× →𝐷𝑜 = 18 12 Jawaban B",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan senilai dengan jumlah diketahui: Nilai = (rasio target / jumlah rasio) × total.",
+    "kata_kunci": [
+      {
+        "frasa": "3:9",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "jumlah umur mereka adalah 24 tahun",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "umur Dono",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 1 tahun dari hasil perbandingan."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Umur Dono = (9 / (3 + 9)) × 24 = (9 / 12) × 24 = 18 tahun."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 1 tahun dari hasil perbandingan."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menjumlahkan rasio penyebut."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menghitung bagian rasio."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Dono = (9 / 12) × 24 = 9 × 2 = 18 tahun.",
+      "trik_cepat": "3 : 9 = 1 : 3 -> total 4 bagian = 24 -> 1 bagian = 6 -> Dono = 3 × 6 = 18.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1264",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika populasi suatu Negara bertambah 12 orang setiap 5 menit, berapa banyak pertambahan populasinya selama 2 jam 5 menit?",
+    "gambar_url": null,
+    "opsi_a": "300",
+    "opsi_b": "400",
+    "opsi_c": "500",
+    "opsi_d": "600",
+    "opsi_e": "700",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "300 2 𝑗𝑎𝑚 5 𝑚𝑒𝑛𝑖𝑡 = 125 𝑚𝑒𝑛𝑖𝑡 Maka 125 ×12 = 300 5 Jawaban A",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Laju pertambahan konstan terhadap waktu: konversi seluruh durasi ke menit, bagi dengan interval, lalu kalikan dengan pertambahan per interval.",
+    "kata_kunci": [
+      {
+        "frasa": "12 orang setiap 5 menit",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "2 jam 5 menit",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "2 jam 5 menit = 125 menit; terdapat 125/5 = 25 interval -> 25 × 12 = 300 orang."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan menghitung jumlah interval."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengalikan 25 × 12."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengonversi jam ke menit."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jauh melampaui 25 × 12."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "125 menit / 5 menit = 25 kali pertambahan -> 25 × 12 = 300 orang.",
+      "trik_cepat": "25 × 12 = 300.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1265",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Delapan tahun yang lalu usia Eko adalah 1/3 dari usianya yang sekarang. Lima belas tahun yang akan datang perbandingan antara usia Eko dan Fajar adalah 3:5. Berapa tahunkah usia Fajar lima tahun yang akan datang?",
+    "gambar_url": null,
+    "opsi_a": "15",
+    "opsi_b": "25",
+    "opsi_c": "35",
+    "opsi_d": "45",
+    "opsi_e": "55",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "35 Misal: Eko = E ; Fajar = F E — 8= 1/3E  E – 1/3 E = 8 2/3 E = 8  E = 8 X 3/2  E = 12 𝐸+15 3 = 𝐹+15 5 5 (E+15) = 3 (F+15) 5E + 75 = 3F + 45 5x12 +75= 3F +45 60 + 75 = 3F +45 60+75-45= 3F 90 = 3F F = 90/3 = 30 (usia sekarang) Jadi, usia Fajar 5 tahun mendatang 30 + 5 = 35 Jawaban C",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Persamaan linear dua tahap untuk perbandingan umur lintas waktu: cari umur sekarang dari kondisi masa lalu, proyeksikan ke masa depan, lalu tambahkan selisih tahun yang ditanyakan.",
+    "kata_kunci": [
+      {
+        "frasa": "Delapan tahun yang lalu usia Eko adalah 1/3 dari usianya yang sekarang",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Lima belas tahun yang akan datang perbandingan antara usia Eko dan Fajar adalah 3:5",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "usia Fajar lima tahun yang akan datang",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan perbandingan umur 15 tahun mendatang."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu kecil untuk usia Fajar 5 tahun mendatang."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "E - 8 = E/3 -> E = 12; lalu (12+15)/(F+15) = 3/5 -> F+15 = 45 -> F = 30, sehingga 5 tahun lagi = 35."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan usia Fajar 15 tahun mendatang (45), bukan 5 tahun mendatang."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 20 tahun dari hasil sebenarnya."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "2/3 E = 8 -> E = 12. 15 tahun lagi E = 27 -> F+15 = (5/3)×27 = 45 -> F = 30. 5 tahun lagi F = 30 + 5 = 35.",
+      "trik_cepat": "E=12 -> 15 tahun lagi E=27 (×9 dari rasio 3) -> F+15 = 5×9 = 45 -> kurangi 10 tahun untuk posisi 5 tahun lagi = 35.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1266",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Bobby melihat jam dinding menunjukkan pukul 17.30. sudut terkecil yang dibentuk antara jarum pendek dan jarum panjang adalah….",
+    "gambar_url": null,
+    "opsi_a": "00",
+    "opsi_b": "100",
+    "opsi_c": "150",
+    "opsi_d": "350",
+    "opsi_e": "450",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "150 Pada pukul 17.30, jarum panjang berada di angka 6 dan jarum pendek berada di antara angka 5 dan 6 (tengah-tengah). Dari angka 5 s.d. 6 membentuk sudut sebesar 300 karena setiap 1 menit membentu 60  60 x 5 = 300 Sehingga karena berada di tengah-tengah, maka besar sudut terkecil pada pukul 17.30 adalah 300/2 = 150 Jawaban C",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Sudut terkecil jarum jam: |(30 × jam) - (5,5 × menit)|; perlu review penulisan simbol derajat pada opsi ('00', '100', '150' seharusnya '0°', '10°', '15°').",
+    "kata_kunci": [
+      {
+        "frasa": "pukul 17.30",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "sudut terkecil",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mewakili 0° (jarum pendek dan panjang tidak berimpit pada 17.30)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mewakili 10° (tidak sesuai pergeseran jarum pendek setengah langkah)."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pada 17.30 (05.30), jarum panjang di angka 6 dan jarum pendek di tengah antara 5 dan 6, membentuk sudut 30°/2 = 15° (tercetak '150' tanpa simbol derajat)."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mewakili 35°."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mewakili 45°."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Sudut = |30(5) - 5,5(30)| = |150 - 165| = 15°.",
+      "trik_cepat": "Menit 30 = jarum pendek geser setengah jarak angka (30°/2 = 15°).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1267",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Diameter sebuah lingkaran adalah (2x – 4) cm. Jika kelilingnya adalah 44 cm. Berapakah nilai x?",
+    "gambar_url": null,
+    "opsi_a": "9",
+    "opsi_b": "11",
+    "opsi_c": "13",
+    "opsi_d": "14",
+    "opsi_e": "15",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "9 22 Keliling lingkaran = 2 x 𝑥 𝑟 7 22 44 cm = 2 x 𝑥 𝑟 7 r = 7 cm Diameter = 2 x r = 2 x 7 = 14 cm Diameter = 2x – 4 14 = 2x – 4 X = 9",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Aljabar pada keliling lingkaran: cari diameter dari keliling K = π × d, lalu selesaikan persamaan linear 2x - 4 = d.",
+    "kata_kunci": [
+      {
+        "frasa": "(2x – 4) cm",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "kelilingnya adalah 44 cm",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "d = 44 / (22/7) = 14 cm; maka 2x - 4 = 14 -> 2x = 18 -> x = 9."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jika x = 11, diameter = 18 cm (keliling ≠ 44 cm)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jika x = 13, diameter = 22 cm."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan nilai diameter (14 cm), bukan nilai x."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jika x = 15, diameter = 26 cm."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "d = 44 × 7 / 22 = 14. 2x - 4 = 14 -> x = 9.",
+      "trik_cepat": "Keliling 44 -> d = 14 -> 2x = 18 -> x = 9.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1268",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "Suku ke- 35 dari deret berikut 3, 6, 9, 12 ,… adalah …",
+    "gambar_url": null,
+    "opsi_a": "93",
+    "opsi_b": "105",
+    "opsi_c": "113",
+    "opsi_d": "125",
+    "opsi_e": "133",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "105 Suku ke- 35 dari deret berikut 3, 6, 9, 12 ,… a = 3 b = 3 𝑈 = 𝑎+(𝑛−1)𝑏 𝑛 𝑈 = 3+(35−1)3 35 = 3 + (34.3) = 3+102 = 105",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Barisan aritmetika kelipatan 3: Un = 3n.",
+    "kata_kunci": [
+      {
+        "frasa": "Suku ke- 35",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "3, 6, 9, 12",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan suku ke-31."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "U35 = 3 + (35 - 1) × 3 = 3 × 35 = 105."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan kelipatan 3."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan kelipatan 3."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan kelipatan 3."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "a = 3, b = 3 -> U35 = 3 × 35 = 105.",
+      "trik_cepat": "3 × 35 = 105.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1269",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "Suku ke-14 dari deret berikut 1, 4, 9, 16, 25, … adalah …",
+    "gambar_url": null,
+    "opsi_a": "121",
+    "opsi_b": "144",
+    "opsi_c": "169",
+    "opsi_d": "196",
+    "opsi_e": "225",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "169 Suku ke-14 dari deret berikut 1, 4, 9, 16, 25, … 12, 22, 32, … Jadi suku ke 14 adalah 132 = 169",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Barisan bilangan kuadrat Un = n²; soal perlu review karena pembahasan menghitung suku ke-13 (13² = 169) sehingga kunci CSV ('C': 169) keliru dari suku ke-14 (14² = 196, opsi D).",
+    "kata_kunci": [
+      {
+        "frasa": "Suku ke-14",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "1, 4, 9, 16, 25",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan suku ke-11 (11²)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan suku ke-12 (12²)."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('C': 169), namun wajib direview karena 169 adalah suku ke-13 (13²), sedangkan suku ke-14 adalah 14² = 196 (opsi D)."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Secara matematis 14² = 196 adalah suku ke-14 yang benar, tetapi tidak dipilih kunci CSV."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan suku ke-15 (15²)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Un = n² -> U14 = 14² = 196 (koreksi kunci CSV dari C ke D saat review).",
+      "trik_cepat": "14² = 196.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1270",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "A B B C D E E F G H …",
+    "gambar_url": null,
+    "opsi_a": "H",
+    "opsi_b": "I",
+    "opsi_c": "J",
+    "opsi_d": "K",
+    "opsi_e": "L",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "H A B B C D E E F G H H I",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf dengan pengulangan setiap tiga langkah berurutan (A B B | C D E E | F G H H | I...).",
+    "kata_kunci": [
+      {
+        "frasa": "A B B C D E E F G H",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Huruf yang digandakan berjarak 3 langkah abjad (B, E, H), sehingga setelah H adalah H lagi."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Huruf I muncul setelah pengulangan H, bukan langsung setelah H pertama."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melompati H kedua dan I."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu jauh dari posisi H."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu jauh dari posisi H."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Kelompok 4 huruf dengan huruf terakhir kembar atau pola A (BB) C D (EE) F G (HH).",
+      "trik_cepat": "B kembar, C-D tunggal, E kembar, F-G tunggal, H kembar -> H.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1274",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Di tempat parkir sebuah rumah ada 6 buah garasi untuk 6 penghuninya. Karena bentuk dan kualitasnya berbeda, 6 penghuni tersebut diberi hak parkir pada tempat-tempat tertentu sebagai berikut:  F tidak boleh parkir di nomor 4 dan 6  G hanya boleh parkir di 5 dan 6  H hanya boleh parkir di 1 dan 3  I hanya boleh parkir di 2 dan 4  J hanya boleh parkir di 1, 3, dan 5  K tidak boleh parkir di 3 dan 6 Dari sekelompok anak terdapat 20 anak gemar bulutangkis, 15 anak gemar tenis meja, dan 17 anak gemar keduanya. Jumlah anak dalam kelompok tersebut adalah…",
+    "gambar_url": null,
+    "opsi_a": "15",
+    "opsi_b": "17",
+    "opsi_c": "18",
+    "opsi_d": "20",
+    "opsi_e": "35",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "18 S = 20+15-17 = 18",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Himpunan diagram Venn gabungan dua himpunan: n(A ∪ B) = n(A) + n(B) - n(A ∩ B); soal perlu review karena ditempeli paragraf asing 6 garasi parkir di awal pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "20 anak gemar bulutangkis",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "15 anak gemar tenis meja",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "17 anak gemar keduanya",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan jumlah penyuka tenis meja saja tanpa menyertakan penyuka bulutangkis lainnya."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan jumlah yang gemar keduanya."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jumlah anak = 20 + 15 - 17 = 18; hapus paragraf asing 6 garasi di awal teks saat review."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya mengambil jumlah penggemar bulutangkis."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menjumlahkan 20 + 15 tanpa mengurangi irisan 17."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "S = 20 + 15 - 17 = 18 anak.",
+      "trik_cepat": "20 + 15 - 17 = 18.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1275",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Di tempat parkir sebuah rumah ada 6 buah garasi untuk 6 penghuninya. Karena bentuk dan kualitasnya berbeda, 6 penghuni tersebut diberi hak parkir pada tempat-tempat tertentu sebagai berikut:  F tidak boleh parkir di nomor 4 dan 6  G hanya boleh parkir di 5 dan 6  H hanya boleh parkir di 1 dan 3  I hanya boleh parkir di 2 dan 4  J hanya boleh parkir di 1, 3, dan 5  K tidak boleh parkir di 3 dan 6 Dalam suatu kelas terdapat 37 siswa, setelah dicatat terdapat 28 anak senang olahraga, 26 anak senang membaca, dan 5 orang anak tidak senang olahraga maupun membaca. Banyak anak yang senang olahraga dan senang membaca adalah…",
+    "gambar_url": null,
+    "opsi_a": "18",
+    "opsi_b": "20",
+    "opsi_c": "22",
+    "opsi_d": "24",
+    "opsi_e": "26",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "22 37 = 28 + 26 – n +5 37 = 59 – n n = 22",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Himpunan diagram Venn mencari irisan: n(A ∩ B) = n(A) + n(B) + n(lainnya) - S; soal perlu review karena ditempeli paragraf asing 6 garasi parkir di awal pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "37 siswa",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "28 anak senang olahraga",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "26 anak senang membaca",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "5 orang anak tidak senang olahraga maupun membaca",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih 4 siswa dari perhitungan irisan."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih 2 siswa dari perhitungan irisan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Irisan = (28 + 26 + 5) - 37 = 59 - 37 = 22 siswa; hapus paragraf asing 6 garasi saat review."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lupa atau salah menghitung kategori 'tidak senang keduanya'."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menyalin jumlah anak senang membaca."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "37 = 28 + 26 - x + 5 -> x = 59 - 37 = 22.",
+      "trik_cepat": "S + I = L -> 37 + I = 28 + 26 + 5 -> I = 59 - 37 = 22.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1276",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Di tempat parkir sebuah rumah ada 6 buah garasi untuk 6 penghuninya. Karena bentuk dan kualitasnya berbeda, 6 penghuni tersebut diberi hak parkir pada tempat-tempat tertentu sebagai berikut:  F tidak boleh parkir di nomor 4 dan 6  G hanya boleh parkir di 5 dan 6  H hanya boleh parkir di 1 dan 3  I hanya boleh parkir di 2 dan 4  J hanya boleh parkir di 1, 3, dan 5  K tidak boleh parkir di 3 dan 6 Sekarang anda mengikuti ujian CPNS, apabila jumlah peserta sebanyak 12.800 orang tetapi kursi yang diperebutkan hanya 500 kursi, dan pada saat tes berlangsung ada 8% peserta yang tidak mengikuti tes tersebut, maka peluang lolos tes tersebut adalah….",
+    "gambar_url": null,
+    "opsi_a": "3,6%",
+    "opsi_b": "3,9%",
+    "opsi_c": "4,2%",
+    "opsi_d": "4,6%",
+    "opsi_e": "4,9%",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "4,2% 92% yang ikut = 11.776 orang 500 ×100%= 4,2% 11776",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Persentase peluang lolos dari peserta hadir: hitung peserta hadir (92% × 12.800) lalu bagi kuota kursi dengan peserta hadir; soal perlu review karena ditempeli paragraf asing 6 garasi parkir.",
+    "kata_kunci": [
+      {
+        "frasa": "12.800 orang",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "500 kursi",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "8% peserta yang tidak mengikuti tes",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu rendah dari rasio 500 / 11.776."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Membagi 500 dengan total awal 12.800 (3,9%) tanpa mengurangi 8% yang absen."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Peserta hadir = 92% × 12.800 = 11.776; peluang = (500 / 11.776) × 100% ≈ 4,2%; hapus paragraf 6 garasi saat review."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Pembulatan terlalu tinggi."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Pembulatan terlalu tinggi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Hadir = 0,92 × 12.800 = 11.776. Peluang = 500 / 11.776 × 100% = 4,24% ≈ 4,2%.",
+      "trik_cepat": "500 / 12.800 = 3,9%; karena pembagi turun 8%, hasil naik ~8% dari 3,9% menjadi ~4,2%.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1283",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Momentum ...",
+    "gambar_url": null,
+    "opsi_a": "Waktu yang tepat",
+    "opsi_b": "Saat yang dinanti",
+    "opsi_c": "Rencana",
+    "opsi_d": "Waktu yang tidak tepat",
+    "opsi_e": "Sukses yang tertunda",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Waktu yang tidak tepat Momentum adalah waktu yang tepat. Jadi jawaban yang tepat adalah D waktu yang tidak tepat.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kosakata (antonim tanpa instruksi eksplisit); soal perlu review karena tidak mencantumkan tanda lawan kata ('><' atau 'antonim') sehingga kunci CSV ('D': Waktu yang tidak tepat) bertentangan dengan definisi 'Momentum' ('Waktu yang tepat').",
+    "kata_kunci": [
+      {
+        "frasa": "Momentum",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan arti sebenarnya (sinonim) dari momentum, namun bukan kunci yang tercatat pada CSV."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Makna yang berdekatan secara konotatif."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak berkaitan langsung dengan arti momentum."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('D'), namun wajib direview untuk memastikan apakah soal ini memang dimaksudkan sebagai antonim ('Momentum >< ...')."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Ungkapan yang tidak tepat."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Tambahkan penanda antonim ('><') atau perbaiki kunci ke A ('Waktu yang tepat') jika soal dimaksudkan sebagai sinonim.",
+      "trik_cepat": "Periksa instruksi soal apakah mencari sinonim atau antonim sebelum menjawab.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1286",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Jumlah bilangan prima antara angka 40 dan 50 adalah …",
+    "gambar_url": null,
+    "opsi_a": "70",
+    "opsi_b": "84",
+    "opsi_c": "88",
+    "opsi_d": "90",
+    "opsi_e": "131",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "131 Cukup Jelas",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Identifikasi dan penjumlahan bilangan prima dalam rentang tertentu (40 < p < 50 -> 41, 43, 47).",
+    "kata_kunci": [
+      {
+        "frasa": "bilangan prima antara angka 40 dan 50",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu kecil; tidak mencakup ketiga bilangan prima."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya menjumlahkan 41 + 43 = 84, melupakan 47."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya menjumlahkan 41 + 47 = 88, melupakan 43."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya menjumlahkan 43 + 47 = 90, melupakan 41."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Bilangan prima antara 40 dan 50 adalah 41, 43, dan 47; jumlahnya 41 + 43 + 47 = 131."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "41 + 43 + 47 = 131 (49 = 7×7 bukan prima).",
+      "trik_cepat": "Cek satuan: 1 + 3 + 7 = 11 (berakhir 1) -> 131.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1287",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Jarak kota M dan N dipeta yang menggunakan skala 1:50.000 adalah 5 cm, berapakah jarak sesungguhnya antara kota M dan N?",
+    "gambar_url": null,
+    "opsi_a": "5 Km",
+    "opsi_b": "4,5 Km",
+    "opsi_c": "3 Km",
+    "opsi_d": "2,5 Km",
+    "opsi_e": "1 Km",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "2,5 km 𝑗𝑎𝑟𝑎𝑘 𝑝𝑎𝑑𝑎 𝑝𝑒𝑡𝑎 𝑠𝑘𝑎𝑙𝑎 = 𝑗𝑎𝑟𝑎𝑘 𝑠𝑒𝑏𝑒𝑛𝑎𝑟𝑛𝑦𝑎 1 5 = 50.000 𝑗𝑎𝑟𝑎𝑘 𝑠𝑒𝑏𝑒𝑛𝑟𝑎𝑛𝑦𝑎 𝑗𝑎𝑟𝑎𝑘 𝑠𝑒𝑏𝑒𝑛𝑎𝑟𝑛𝑦𝑎 = 5×50.000 𝑗𝑎𝑟𝑎𝑘 𝑠𝑒𝑏𝑒𝑛𝑎𝑟𝑛𝑦𝑎 = 250.000 𝑐𝑚 𝑗𝑎𝑟𝑎𝑘 𝑠𝑒𝑏𝑒𝑛𝑎𝑟𝑛𝑦𝑎 = 2,5 𝑘𝑚 Jawaban D",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Skala peta: Jarak sebenarnya = Jarak peta × penyebut skala, lalu konversi dari cm ke km (dibagi 100.000).",
+    "kata_kunci": [
+      {
+        "frasa": "skala 1:50.000",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "5 cm",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 2× lipat dari hasil konversi."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengalikan 5 × 50.000."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengalikan 5 × 50.000."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jarak sebenarnya = 5 × 50.000 cm = 250.000 cm = 2,5 km."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengonversi cm ke km."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "5 × 50.000 = 250.000 cm = 2,5 km.",
+      "trik_cepat": "1:50.000 berarti 1 cm = 0,5 km -> 5 cm = 2,5 km.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1288",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Pada sebuah tiang yang tinggi, disandarkan sebuah tangga yang panjangnya 13 m. kemudian, pada sisi lain dari tiang itu juga disandarkan tangga yang sama, sehingga membentuk segitiga sama kaki. Hitunglah tinggi yang dicapai dari permukaan tanah oleh kedua tangga tersebut jika jarak antartangga 10 m?",
+    "gambar_url": null,
+    "opsi_a": "10 m",
+    "opsi_b": "10,5 m",
+    "opsi_c": "11 m",
+    "opsi_d": "12 m",
+    "opsi_e": "12,5",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "12 13 m 13 m 5 m 5 m T = Tinggi 𝑇 = √132−52 𝑇 = √169−25 𝑇 = √144 𝑇 = 12 Jawaban D",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Teorema Pythagoras pada segitiga sama kaki yang dibagi dua oleh tiang tegak: sisi miring = 13 m, setengah alas = 10/2 = 5 m.",
+    "kata_kunci": [
+      {
+        "frasa": "panjangnya 13 m",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "segitiga sama kaki",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "jarak antartangga 10 m",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan bagian dari tripel Pythagoras dengan sisi miring 13 dan alas 5."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Angka perkiraan yang tidak memenuhi √(13² - 5²)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 1 m dari tripel 5-12-13."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tinggi = √(13² - 5²) = √(169 - 25) = √144 = 12 m."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 0,5 m dari nilai tepat 12 m."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Setengah jarak antartangga = 10/2 = 5 m. Tinggi = √(13² - 5²) = 12 m.",
+      "trik_cepat": "Ingat tripel Pythagoras 5 - 12 - 13 -> tinggi = 12 m.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1289",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Sebuah balok mempunyai luas sisi yang berbeda masing-masing sebesar 40 cm2, 54 cm2, 30 cm2. Hitunglah panjang balok tersebut!",
+    "gambar_url": null,
+    "opsi_a": "4√2",
+    "opsi_b": "5√2",
+    "opsi_c": "6√2",
+    "opsi_d": "8√2",
+    "opsi_e": "9√2",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "6√2 Panjang x lebar = 40 cm2 (1) Panjang x tinggi = 54 cm2 (2) Lebar x tinggi = 30 cm2 (3) Lebar = l Panjang = p Tinggi = t 40 Dari persamaan (1), kita bisa mendapatkan persamaan = l =  (4) 𝑝 Kita masukkan persamaan (4) ke persamaan (3) = 40 𝑥 𝑡 = 30 𝑝 𝑝 Sehingga 𝑡 = 30 𝑥  (5) 40 Terakhir, masukan persamaan (5) ke persamaan (2), maka = 30 𝑝 𝑥 𝑝 = 54 40 54 𝑥 40 p2 = = 72 30 p = √72 = 6√2",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Aljabar dimensi balok dari tiga luas sisi (pl, pt, lt): p² = (pl × pt) / lt.",
+    "kata_kunci": [
+      {
+        "frasa": "40 cm2, 54 cm2, 30 cm2",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "panjang balok",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil kuadratnya 32, bukan 72."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil kuadratnya 50, bukan 72."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "p² = (40 × 54) / 30 = 72 -> p = √72 = 6√2."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil kuadratnya 128, bukan 72."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil kuadratnya 162, bukan 72."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "pl = 40, pt = 54, lt = 30. Maka p² = (pl × pt) / lt = (40 × 54) / 30 = 72 -> p = 6√2.",
+      "trik_cepat": "p = √((40 × 54) / 30) = √72 = 6√2.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1290",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Bila masing-masing rusuk sebuah kubus bertambah 25 %, hitunglah persentase pertambahan untuk Luas Permukaan kubus dan Volume kubus!",
+    "gambar_url": null,
+    "opsi_a": "95 % dan 56,25 %",
+    "opsi_b": "90 % dan 45 %",
+    "opsi_c": "85 % dan 30 %",
+    "opsi_d": "75 % dan 56,25 %",
+    "opsi_e": "56,25 % dan 56,25 %",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "95 % dan 56,25 % Kita misalkan rusuk kubus = r Volume kubus mula mula = r x r x r = r3 Rusuk ditambah 25 % , sehingga menjadi = 1,25r Volume setelah diubah = 1,25r x 1,25r x 1,25r = 1,953125 dibulatkan menjadi 1,95r3 Volume kubus naik sebesar = ((1,95r3 – r3)/r3) * 100 % = 95 % Luas Permukaan Kubus mula-mula = 6 x r x r = 6r2 Luas Permukaan setelah diubah = 6 x 1,25r x 1,25r = 9,375r2 Luas Permuka",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perubahan persentase dimensi bangun ruang: jika rusuk dikali k = 1,25, luas permukaan dikali k² = 1,5625 (+56,25%) dan volume dikali k³ = 1,953125 (+95,3% ≈ +95%).",
+    "kata_kunci": [
+      {
+        "frasa": "rusuk sebuah kubus bertambah 25 %",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Luas Permukaan kubus dan Volume kubus",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kenaikan volume ≈ 95% (1,25³ - 1) dan kenaikan luas permukaan = 56,25% (1,25² - 1), meski urutannya pada opsi ditulis volume lebih dulu."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil pemangkatan 1,25² dan 1,25³."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil pemangkatan 1,25² dan 1,25³."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mengalikan 25% × 3 = 75% untuk volume, mengabaikan efek majemuk."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menyamakan kenaikan volume dengan kenaikan luas permukaan (56,25%)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "LP baru = 1,25² = 1,5625 (+56,25%); V baru = 1,25³ = 1,953125 (≈ +95%).",
+      "trik_cepat": "1,25² = 1,5625 (56,25%) dan 1,25³ ≈ 1,95 (95%).",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1291",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Manakah di antara segitiga berikut yang merupakan segitiga siku-siku :",
+    "gambar_url": null,
+    "opsi_a": "I dan ii",
+    "opsi_b": "Ii dan iii",
+    "opsi_c": "Iii dan iv",
+    "opsi_d": "I dan iii",
+    "opsi_e": "I dan iv",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "I dan iii Kita harus mengetahui teorema phytagoras = a2 = b2 + c2 Ingat, agar lebih mempermudah kita menghafalkan, sisi yang paling panjang adalah sisi yang miring (menjadi a di rumus ini) I. 102 = 62 + 82 100 = 36 + 64 (benar) II. 262 = 72 + 242 676 ≠ 49 + 576 (tidak benar) III. 652 = 632 + 162 4225 = 3969 + 256 (benar) IV. 362 = 122 + 352 1296 ≠ 144 + 1225 (tidak benar)",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Identifikasi tripel Pythagoras (a² + b² = c²); soal perlu review karena daftar ukuran segitiga I, II, III, IV hilang dari teks pertanyaan (hanya muncul di pembahasan).",
+    "kata_kunci": [
+      {
+        "frasa": "segitiga siku-siku",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pada pembahasan, ukuran II (7, 24, 26) bukan segitiga siku-siku (7²+24²=625 ≠ 26²)."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Memuat II yang bukan tripel Pythagoras."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pada pembahasan, ukuran IV (12, 35, 36) bukan tripel Pythagoras (12²+35²=1369 ≠ 36²)."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pada pembahasan, I (6, 8, 10) dan III (16, 63, 65) memenuhi a² + b² = c²; salin daftar I–IV ke kolom pertanyaan saat review."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Memuat IV yang bukan tripel Pythagoras."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Salin daftar sisi segitiga I–IV dari pembahasan ke pertanyaan, lalu uji c² = a² + b².",
+      "trik_cepat": "Cek kesamaan digit satuan kuadrat dua sisi pendek terhadap kuadrat sisi terpanjang.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1292",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "Dari deret 4, 9, 14, 19, 24, …, 294 adalah suku ke …",
+    "gambar_url": null,
+    "opsi_a": "49",
+    "opsi_b": "54",
+    "opsi_c": "59",
+    "opsi_d": "64",
+    "opsi_e": "69",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "59 294 adalah suku ke … a = 4 b = 5 𝑈 = 𝑎+(𝑛−1)𝑏 𝑛 294 = 4+(𝑛−1)5 294 = 4+5𝑛−5 294-4+5 = 5n 295 = 5n 59 = n",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Mencari indeks suku ke-n pada barisan aritmetika: n = (Un - a)/b + 1.",
+    "kata_kunci": [
+      {
+        "frasa": "4, 9, 14, 19, 24",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "294 adalah suku ke",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Suku ke-49 adalah 244, bukan 294."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Suku ke-54 adalah 269, bukan 294."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "a = 4, b = 5 -> n = (294 - 4)/5 + 1 = 290/5 + 1 = 58 + 1 = 59."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Suku ke-64 adalah 319, bukan 294."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Suku ke-69 adalah 344, bukan 294."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "294 = 4 + (n - 1)5 -> 290 = 5(n - 1) -> n - 1 = 58 -> n = 59.",
+      "trik_cepat": "(294 - 4)/5 + 1 = 58 + 1 = 59.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1293",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "Dari deret 4, 9, 14, 19, 24, …, jumlah 5 suku pertama bilangan ganjilnya adalah …",
+    "gambar_url": null,
+    "opsi_a": "125",
+    "opsi_b": "135",
+    "opsi_c": "145",
+    "opsi_d": "155",
+    "opsi_e": "165",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "145 Dari deret 4, 9, 14, 19, 24, …, jumlah 5 suku pertama bilangan ganjilnya adalah a = 9 b = 10 S 1 n= n [2a+(n-1)b] 2 S 1 5= .5 [(2.9)+(5-1)10] 2 5 = [18+(4.10)] 2 5 = (18+40) 2 5 = .58 2 =145",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Jumlah n suku pertama dari sub-barisan bilangan ganjil dalam deret aritmetika: ambil suku bernilai ganjil (9, 19, 29, 39, 49) dengan beda b = 10.",
+    "kata_kunci": [
+      {
+        "frasa": "4, 9, 14, 19, 24",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "jumlah 5 suku pertama bilangan ganjilnya",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 20 dari hasil penjumlahan 9+19+29+39+49."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 10 dari hasil penjumlahan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Lima suku ganjil pertama adalah 9, 19, 29, 39, 49 -> jumlah = 5 × nilai tengah (29) = 145."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 10 dari hasil penjumlahan."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 20 dari hasil penjumlahan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Sub-deret ganjil: a = 9, b = 10 -> S5 = (5/2)(2×9 + 4×10) = (5/2)(58) = 145.",
+      "trik_cepat": "5 suku ganjil berurutan = 9, 19, 29, 39, 49 -> 5 × suku tengah (29) = 145.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1294",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "A, B, C, G, H, I, M, N, …, …",
+    "gambar_url": null,
+    "opsi_a": "O, P",
+    "opsi_b": "O, Q",
+    "opsi_c": "O, R",
+    "opsi_d": "O, S",
+    "opsi_e": "O, T",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "O, S A, B, C, D,E,F G, H, I, J,K,L M, N, O, P,Q,R, S, T, U",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf berkelompok 3-3 dengan jeda lompatan 3 huruf di antara tiap kelompok: (A,B,C) -> lewati D,E,F -> (G,H,I) -> lewati J,K,L -> (M,N,O) -> lewati P,Q,R -> (S,...).",
+    "kata_kunci": [
+      {
+        "frasa": "A, B, C, G, H, I, M, N",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak melompati P, Q, R setelah O."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya melompati P setelah O."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya melompati P dan Q setelah O."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Melengkapi kelompok (M, N, O), lalu melompati 3 huruf (P, Q, R) menuju S."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melompati 4 huruf setelah O."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Blok 3 huruf: ABC, (DEF), GHI, (JKL), MNO, (PQR), STU -> dua huruf berikutnya adalah O, S.",
+      "trik_cepat": "Lengkapi M, N, [O], lalu lompat 3 huruf (P,Q,R) -> [S].",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1298",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Kamar Motel yang terdiri dari dua lantai dan delapan kamar. Kamar 1-4 berada di lantai 1 dan kamar 5-8 ada di lantai 2 dengan kamar 5 di atas kamar 1. Kamar Motel tersebut akan disewa oleh delapan mahasiswa yang sedang liburan, yakni Andri, Baim, Cintya, Dede, Edis, Fiyo, Gladis, dan Hari dengan ketentuan sebagai berikut:  Andri dan Baim selantai dengan jarak dua kamar  Edis dan Fiyo karena seorang kekasih ingin selalu berdampingan  Cintya tidak mau di lantai 2  Gladis dan Hari tidak selantai  Gladis tidak ingin di atas Andri atau Baim  Dede ingin menempati kamar 6 Dalam sebuah kelas terdapat 30 siswa gemar kimia, 25 siswa gemar fisika, 18 siswa gemar keduanya. Banyak siswa dalam kela sadalah . . .",
+    "gambar_url": null,
+    "opsi_a": "73",
+    "opsi_b": "63",
+    "opsi_c": "47",
+    "opsi_d": "37",
+    "opsi_e": "30",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "37 S = 30+25-18 = 37",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Himpunan diagram Venn gabungan dua himpunan: n(A ∪ B) = n(A) + n(B) - n(A ∩ B); soal perlu review karena ditempeli paragraf asing Kamar Motel di awal pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "30 siswa gemar kimia",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "25 siswa gemar fisika",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "18 siswa gemar keduanya",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menjumlahkan semua angka 30 + 25 + 18 = 73."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kesalahan pengurangan irisan."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih 10 dari total yang benar."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Total siswa = 30 + 25 - 18 = 37; hapus paragraf asing Kamar Motel saat review."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya mengambil jumlah penyuka kimia."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "S = 30 + 25 - 18 = 37 siswa.",
+      "trik_cepat": "30 + 25 - 18 = 37.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1300",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Kamar Motel yang terdiri dari dua lantai dan delapan kamar. Kamar 1-4 berada di lantai 1 dan kamar 5-8 ada di lantai 2 dengan kamar 5 di atas kamar 1. Kamar Motel tersebut akan disewa oleh delapan mahasiswa yang sedang liburan, yakni Andri, Baim, Cintya, Dede, Edis, Fiyo, Gladis, dan Hari dengan ketentuan sebagai berikut:  Andri dan Baim selantai dengan jarak dua kamar  Edis dan Fiyo karena seorang kekasih ingin selalu berdampingan  Cintya tidak mau di lantai 2  Gladis dan Hari tidak selantai  Gladis tidak ingin di atas Andri atau Baim  Dede ingin menempati kamar 6 Dari 8 orang siswa kelas G, akan dipilih pasangan untuk menjadi pengurus kelas. Berapa banyak pasangan yang mungkin terjadi?",
+    "gambar_url": null,
+    "opsi_a": "56",
+    "opsi_b": "48",
+    "opsi_c": "36",
+    "opsi_d": "28",
+    "opsi_e": "24",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "28 | | 8! | 8.7.6! | 8.7 56 | | | | --- | ----- | ------ | ------ | ----- | --- | | | 2𝐶8 = | = | = = | = 28 | |",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kombinasi pemilihan pasangan dari 8 objek tanpa memperhatikan urutan: C(8, 2) = (8 × 7) / 2 = 28; soal perlu review karena ditempeli paragraf asing Kamar Motel di awal pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "8 orang siswa kelas G",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "banyak pasangan yang mungkin",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menggunakan permutasi P(8, 2) = 8 × 7 = 56, lupa membagi 2!."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil C(8, 2)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan hasil C(9, 2), bukan C(8, 2)."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "C(8, 2) = (8 × 7) / 2 = 28 pasangan; hapus paragraf asing Kamar Motel saat review."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu kecil dari C(8, 2)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "C(8, 2) = 8! / (2! 6!) = (8 × 7) / 2 = 28.",
+      "trik_cepat": "(8 × 7) / 2 = 28.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  }
+]

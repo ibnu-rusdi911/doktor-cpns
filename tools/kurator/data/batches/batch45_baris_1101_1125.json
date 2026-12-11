@@ -1,0 +1,1522 @@
+[
+  {
+    "id_soal": "TIU-0609",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "PRIBADI : KELOMPOK : MASYARAKAT : ….",
+    "gambar_url": null,
+    "opsi_a": "saya : kita : mereka",
+    "opsi_b": "huruf : kata : roman",
+    "opsi_c": "jarang : sering : selalu",
+    "opsi_d": "padi : karung : lumbung",
+    "opsi_e": "makan : minum : perbuatan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "PRIBADI : KELOMPOK : MASYARAKAT",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Analogi tingkatan satuan dari unit terkecil (pribadi) -> gabungan menengah (kelompok) -> kesatuan terbesar (masyarakat)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Merupakan variasi kata ganti orang, bukan susunan hierarki pembentuk karya/komunitas."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sebagaimana pribadi membentuk kelompok dan kelompok membentuk masyarakat, huruf membentuk kata dan kumpulan kata membentuk roman (karya sastra)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Merupakan gradasi frekuensi waktu, bukan susunan unsur pembentuk kesatuan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Karung dan lumbung adalah wadah penyimpan padi, bukan satuan yang tersusun dari unsur sebelumnya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Makan dan minum bukan unsur hierarkis pembentuk perbuatan secara bertingkat."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pribadi (unsur dasar) -> Kelompok (kumpulan unsur) -> Masyarakat (kesatuan utuh). Pola sama: Huruf -> Kata -> Roman.",
+        "trik_cepat": "Cek relasi 'bagian menyusun keseluruhan bertingkat': pribadi < kelompok < masyarakat sejajar dengan huruf < kata < roman.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Analogi tiga kata bertingkat (A : B : C) umumnya menguji hierarki ukuran, komposisi, atau gradasi intensitas.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0610",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "JARANG : KADANG-KADANG : SERING : …..",
+    "gambar_url": null,
+    "opsi_a": "tidak : mau : sama sekali",
+    "opsi_b": "sedikit : banyak : ratusan",
+    "opsi_c": "wajar : enak : nikmat",
+    "opsi_d": "dahan : ranting : daun",
+    "opsi_e": "buruk : cantik : berseri",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "JARANG : KADANG-KADANG : SERING",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Gradasi kuantitas/frekuensi yang terus meningkat dari rendah, sedang, ke tinggi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak membentuk tiga tingkat gradasi kuantitas yang meningkat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti pola gradasi jumlah yang terus meningkat: sedikit -> banyak -> ratusan, sejajar dengan jarang -> kadang-kadang -> sering."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Wajar tidak termasuk gradasi kenikmatan yang sejajar dengan enak dan nikmat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Dahan -> ranting -> daun justru berurutan dari bagian besar ke kecil (menurun)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Buruk ke cantik merupakan lonjakan antonim, bukan gradasi searah."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Relasi gradasi naik: jarang < kadang-kadang < sering sepadan dengan sedikit < banyak < ratusan.",
+        "trik_cepat": "Pastikan arah gradasi konsisten naik dari kata ke-1 hingga kata ke-3 -> hanya 'sedikit : banyak : ratusan' yang naik murni.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada analogi gradasi tiga kata, periksa arah perubahan (naik vs turun) agar tidak terjebak urutan terbalik.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0611",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "SELAMAT : BAHAYA : HATI-HATI : …….",
+    "gambar_url": null,
+    "opsi_a": "Pernagi : kebiuasaan : nasehat",
+    "opsi_b": "Berhasil :soal : tekun",
+    "opsi_c": "Rajin : malas : berlatih",
+    "opsi_d": "Ramah : musuh : benci",
+    "opsi_e": "Gagal : ujian : bodoh",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "SELAMAT : BAHAYA : HATI-HATI",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Untuk selamat dari bahaya harus bersikap hati-hati; sejajar dengan untuk berhasil menghadapi soal harus bersikap tekun."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Terdapat kata rusak ('Pernagi : kebiuasaan') dan bukan pasangan sebab-akibat sikap."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Supaya selamat menghadapi bahaya perlu bersikap hati-hati, sebagaimana supaya berhasil menghadapi soal perlu bersikap tekun."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Rajin dan malas adalah antonim, tidak membentuk pola (hasil positif : tantangan : sikap)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Ramah terhadap musuh tidak berpasangan dengan sikap benci."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "jebakan_negasi_atau_dikotomi",
+          "alasan": "Gagal merupakan hasil negatif, kebalikan dari selamat."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pola: [Hasil Positif] : [Tantangan] : [Sikap Kunci] -> Selamat : Bahaya : Hati-hati = Berhasil : Soal : Tekun.",
+        "trik_cepat": "Buat kalimat penghubung: 'Agar [1] dari [2], bersikaplah [3]' -> Agar berhasil pada soal, bersikaplah tekun.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Analogi tiga kata dapat diuji cepat dengan menyisipkan kata hubung kausal ke dalam satu kalimat utuh.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0612",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "TERMOMETER : TEMPERATURE : JAM : ……",
+    "gambar_url": null,
+    "opsi_a": "Dingin",
+    "opsi_b": "Waktu",
+    "opsi_c": "Arloji",
+    "opsi_d": "beku",
+    "opsi_e": "mendidih",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "TERMOMETER : TEMPERATURE : JAM",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Relasi alat ukur dan besaran yang diukurnya."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Dingin adalah kondisi suhu, bukan besaran yang diukur oleh jam."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Termometer adalah alat untuk mengukur temperatur (suhu), sebagaimana jam adalah alat untuk mengukur waktu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Arloji adalah jenis lain dari jam (sinonim alat), bukan besaran yang diukur."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Beku merupakan wujud/kondisi suhu, tidak berkaitan dengan jam."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Mendidih merupakan kondisi suhu, tidak berkaitan dengan jam."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Termometer mengukur temperatur; Jam mengukur waktu.",
+        "trik_cepat": "Relasi alat -> besaran ukur: jam digunakan untuk mengukur waktu (singkirkan sinonim alat 'arloji').",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Waspadai pengecoh sinonim alat (seperti arloji untuk jam) pada soal analogi alat dan fungsi ukurnya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0613",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "POTENSIAL : AKTUAL : ……..: YANG AKAN DATANG",
+    "gambar_url": null,
+    "opsi_a": "Dini",
+    "opsi_b": "Lama",
+    "opsi_c": "Mungkin",
+    "opsi_d": "kini",
+    "opsi_e": "pasti",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "POTENSIAL : AKTUAL",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Potensial (belum terjadi/masa depan) berlawanan dengan aktual (nyata saat ini), sepadan dengan yang akan datang dan kini."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Dini berarti awal waktu, bukan pasangan langsung dari 'yang akan datang'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Lama merujuk pada durasi, bukan waktu sekarang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Mungkin merupakan modalitas, bukan penunjuk waktu sekarang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Potensial >< aktual (belum nyata >< nyata saat ini) berpadanan makna kontras dengan yang akan datang >< kini."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pasti adalah modalitas kepastian, bukan lawan waktu dari yang akan datang."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Potensial (kemungkinan masa depan) >< Aktual (nyata sekarang); pasangan kontras untuk 'yang akan datang' adalah 'kini'.",
+        "trik_cepat": "Cari lawan waktu dari 'yang akan datang' -> kini.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada analogi dua pasangan antonim abstrak, terjemahkan istilah serapan ('potensial', 'aktual') ke padanan waktu sederhananya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0614",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "KOMPETISI : KOOPERSI : ………: RIVAL",
+    "gambar_url": null,
+    "opsi_a": "Lama",
+    "opsi_b": "Musuh",
+    "opsi_c": "Main",
+    "opsi_d": "kawan",
+    "opsi_e": "dagang",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "KOMPETISI : KOOPERSI",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Kompetisi (persaingan) berantonim dengan kooperasi (kerja sama)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Lama adalah lawan dari baru/sebentar, tidak terkait dengan rival."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Musuh adalah sinonim dari rival, bukan antonimnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Main tidak berpasangan antonim dengan rival."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kompetisi berlawanan makna dengan kooperasi (kerja sama), sebagaimana kawan berlawanan makna dengan rival (pesaing)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Dagang adalah aktivitas ekonomi, bukan lawan kata dari rival."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Kompetisi >< Kooperasi, maka Kawan >< Rival.",
+        "trik_cepat": "Identifikasi hubungan antonim di ruas kiri -> cari lawan kata dari 'rival' yaitu 'kawan' (abaikan sinonimnya 'musuh').",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dalam analogi berelasi antonim, opsi pengecoh hampir selalu menyisipkan sinonim kata target (seperti 'musuh' untuk 'rival').",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0615",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Suatu lembaran seng lebarnya 4 2/3 kaki (empat dua per tiga kaki). 1 kaki = 30 cm. Seng ini dipotong-potong menjadi beberapa bagian yang masing-masing 4 inchi (1 inchi = 2 1/2 cm) Berapakah potongan (bagian) yang diperoleh dari lembaran tersebut …..",
+    "gambar_url": null,
+    "opsi_a": "16 potong",
+    "opsi_b": "12 potong",
+    "opsi_c": "23 potong",
+    "opsi_d": "24 potong",
+    "opsi_e": "14 potong",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "4 2/3 kaki",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Panjang seng = (14/3) x 30 cm = 140 cm."
+        },
+        {
+          "frasa": "4 inchi (1 inchi = 2 1/2 cm)",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Panjang tiap potongan = 4 x 2,5 cm = 10 cm."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan mengalikan pecahan campuran 4 2/3 dengan 30."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pembagian panjang seng dengan ukuran potongan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil 140 / 10."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil 140 / 10."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Panjang total = (14/3) x 30 = 140 cm; ukuran 1 potong = 4 x 2,5 = 10 cm; banyak potongan = 140 / 10 = 14 potong."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Seng = 4 2/3 x 30 = 14/3 x 30 = 140 cm. Potongan = 4 x 2,5 = 10 cm. Jumlah = 140 / 10 = 14 potong.",
+        "trik_cepat": "Ubah 4 2/3 jadi 14/3 -> 14/3 x 30 = 140 cm; bagi 10 cm (4 x 2,5) -> 14 potong.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada konversi satuan campuran (kaki & inci ke cm), ubah pecahan campuran menjadi pecahan biasa terlebih dahulu agar mudah dicoret.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0616",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Penjual mengantar 9 mangkok soup ke sebuah ook. Dia hanya mampu membawa 2 mangkok soup. Berapakah penjual harus pergi untuk mengantar 9 mangkok soup tersebut?",
+    "gambar_url": null,
+    "opsi_a": "3 kali",
+    "opsi_b": "4 kali",
+    "opsi_c": "5 kali",
+    "opsi_d": "6 kali",
+    "opsi_e": "9 kali",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengantar 9 mangkok soup",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Total muatan = 9 mangkok."
+        },
+        {
+          "frasa": "hanya mampu membawa 2 mangkok soup",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Kapasitas angkut = 2 mangkok per perjalanan -> pembulatan ke atas dari 9/2 = 5 kali."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "3 kali hanya cukup mengantar maksimal 6 mangkok."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "4 kali hanya cukup mengantar 8 mangkok, menyisakan 1 mangkok yang belum terantar."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "9 / 2 = 4,5 kali; karena perjalanan tidak bisa setengah kali untuk sisa 1 mangkok, penjual harus pergi sebanyak 5 kali."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Berlebihan karena 5 kali sudah cukup mengantar hingga 10 mangkok."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Mengasumsikan hanya membawa 1 mangkok setiap kali jalan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Banyak perjalanan = ceil(9 / 2) = 4 kali (8 mangkok) + 1 kali (1 mangkok sisa) = 5 kali.",
+        "trik_cepat": "9 : 2 = 4 sisa 1 -> sisa 1 tetap butuh 1 trip penuh -> 4 + 1 = 5 kali.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal kapasitas angkut benda diskrit, setiap sisa pembagian sekecil apa pun wajib dibulatkan ke atas (ceiling).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0617",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seorang pembuat jalan harus memasang tegel yang panjangnya6 dm dan tebalnya 40 cm, ia membutuhkan 600 buah tegel. Berapaka meter persegikah jalan itu?",
+    "gambar_url": null,
+    "opsi_a": "240 m2",
+    "opsi_b": "244 m2",
+    "opsi_c": "142 m2",
+    "opsi_d": "144 m2",
+    "opsi_e": "146 m2",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "panjangnya6 dm dan tebalnya 40 cm, ia membutuhkan 600 buah tegel",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "6 dm = 0,6 m; 40 cm = 0,4 m; luas total = 600 x 0,6 x 0,4 m2."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika keliru memakai lebar 0,6 m (600 x 0,6 x 0,6 = 216 atau 240)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan hitung perkalian 600 x 0,24."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih 2 m2 akibat kesalahan perkalian desimal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Luas 1 tegel = 0,6 m x 0,4 m = 0,24 m2; luas jalan = 600 x 0,24 = 6 x 24 = 144 m2."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan hitung perkalian 6 x 24."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "0,6 m x 0,4 m x 600 = 0,24 x 600 = 24 x 6 = 144 m2.",
+        "trik_cepat": "Kalikan 6 x 4 = 24, lalu 24 x 6 = 144 m2.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ubah dm dan cm langsung menjadi meter (0,6 m dan 0,4 m) agar tidak perlu membagi 10.000 di akhir.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0618",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Nilai Peter termasuk urutan ke 16 dari atas dan juga urutan ker 16 daari bawah dalam kelasnya. Berapakah banyaknya siswa dalam kelas tersebut?",
+    "gambar_url": null,
+    "opsi_a": "16 orang",
+    "opsi_b": "26 orang",
+    "opsi_c": "30 orang",
+    "opsi_d": "31 orang",
+    "opsi_e": "32 orang",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "urutan ke 16 dari atas dan juga urutan ker 16 daari bawah",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Posisi Peter terhitung dua kali (dari atas dan bawah), sehingga total = 16 + 16 - 1."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya mengambil angka urutan tanpa menjumlahkan posisi dari arah berlawanan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai dengan rumus urutan dua arah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika mengurangi 2 siswa secara keliru (16 + 16 - 2)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ada 15 siswa di atas Peter dan 15 siswa di bawah Peter, ditambah Peter sendiri = 15 + 1 + 15 = 31 orang (atau 16 + 16 - 1 = 31)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Jebakan klasik menghitung Peter dua kali (16 + 16 = 32)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Total siswa = urutan dari atas + urutan dari bawah - 1 = 16 + 16 - 1 = 31 orang.",
+        "trik_cepat": "Jumlahkan kedua posisi lalu kurangi 1 (karena orang yang sama dihitung 2 kali): 16 + 16 - 1 = 31.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal antrean/peringkat dari dua arah, selalu kurangi 1 dari hasil penjumlahan agar objek tengah tidak terhitung ganda.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0619",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seorang memiliki rumah yang harganya Rp. 9.000.000,00. Dalam penilaian pajak rumah itu dinilai dua pertiga (2/3) dari harga tersebut diatas pajaknya 12,50 tiap Rp. 1000,00. Berapakah pajak yang harus dia bayar?",
+    "gambar_url": null,
+    "opsi_a": "Rp 750.000,00",
+    "opsi_b": "Rp 95.000,00",
+    "opsi_c": "Rp 75.000,00",
+    "opsi_d": "Rp 112.500,00",
+    "opsi_e": "Rp 1.125.000,00",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Rp. 9.000.000,00. Dalam penilaian pajak rumah itu dinilai dua pertiga (2/3)",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Nilai kena pajak = 2/3 x 9.000.000 = Rp6.000.000."
+        },
+        {
+          "frasa": "pajaknya 12,50 tiap Rp. 1000,00",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pajak = (6.000.000 / 1.000) x 12,50 = 6.000 x 12,50 = Rp75.000."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kelebihan satu digit nol (Rp750.000)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan menghitung 6.000 x 12,50."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Nilai pajak = 2/3 x 9.000.000 = 6.000.000. Banyak kelipatan Rp1.000 = 6.000, maka pajak = 6.000 x 12,50 = Rp75.000,00."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Terjadi jika lupa mengalikan faktor 2/3 (langsung 9.000 x 12,50 = 112.500)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Lupa mengalikan 2/3 sekaligus kelebihan satu digit nol."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "NJOP pajak = 2/3 x 9.000.000 = 6.000.000. Pajak = (6.000.000 / 1.000) x 12,5 = 6.000 x 12,5 = Rp75.000,00.",
+        "trik_cepat": "2/3 dari 9 juta = 6 juta -> bagi 1.000 = 6.000 -> 6.000 x 12,5 (= 6.000 x 100/8) = 75.000.",
+        "estimasi_detik": 12
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hati-hati dengan angka nol berlebih pada opsi jebakan pajak; ubah 12,5 menjadi 100/8 untuk perkalian kilat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0621",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Yang mana yang berlainan?",
+    "gambar_url": null,
+    "opsi_a": "15/16",
+    "opsi_b": "Nov-13",
+    "opsi_c": "02-Mar",
+    "opsi_d": "04-Jul",
+    "opsi_e": "May-17",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Yang mana yang berlainan?",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Opsi B sampai E terkorupsi konversi tanggal Excel ('Nov-13', '02-Mar', '04-Jul', 'May-17' dari pecahan 11/13, 2/3, 4/7, 5/17)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('A'), di mana 15/16 adalah satu-satunya pecahan dengan pembilang dan penyebut bukan bilangan prima (atau selisih genap/komposit), namun opsi B-E rusak terformat tanggal Excel; wajib review manual."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Opsi korup ('Nov-13' berasal dari pecahan 11/13 yang terformat tanggal Excel)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Opsi korup ('02-Mar' berasal dari pecahan 2/3 yang terformat tanggal Excel)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Opsi korup ('04-Jul' berasal dari pecahan 4/7 yang terformat tanggal Excel)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Opsi korup ('May-17' berasal dari pecahan 5/17 yang terformat tanggal Excel)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pecahan asli opsi A-E adalah 15/16, 11/13, 2/3, 4/7, 5/17; penyebut 16 merupakan bilangan komposit/genap sedangkan penyebut lainnya bilangan prima ganjil.",
+        "trik_cepat": "Pada soal klasifikasi pecahan, periksa apakah penyebut atau pembilangnya ganjil/prima vs genap/komposit.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: kembalikan format tanggal Excel pada opsi B-E menjadi teks pecahan biasa (11/13, 2/3, 4/7, 5/17).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0624",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "berapakan nilai dari 1.036/0,04",
+    "gambar_url": null,
+    "opsi_a": "108,33",
+    "opsi_b": "25,90",
+    "opsi_c": "259",
+    "opsi_d": "2590",
+    "opsi_e": "28,33",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "1.036/0,04",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Dalam notasi desimal di soal ini 1.036 merujuk pada 1,036 sehingga 1,036 / 0,04 = 103,6 / 4 = 25,90."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil pembagian 103,6 / 4."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dengan menggeser koma desimal dua tempat ke kanan: 1,036 / 0,04 = 103,6 / 4 = 25,90."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan letak koma desimal (kelebihan faktor 10)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan letak koma desimal (kelebihan faktor 100)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil pembagian dengan 4."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "1,036 / 0,04 = (1,036 x 100) / (0,04 x 100) = 103,6 / 4 = 25,90.",
+        "trik_cepat": "Taksir kasar: 1 / 0,04 = 25 -> hasilnya pasti sedikit di atas 25 -> 25,90.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Gunakan penaksiran cepat (1 : 0,04 = 25) untuk langsung mengunci posisi koma desimal tanpa terjebak opsi 259 atau 2.590.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0625",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Berapakah 6/7 dari 87,5% ?",
+    "gambar_url": null,
+    "opsi_a": "125",
+    "opsi_b": "75",
+    "opsi_c": "259",
+    "opsi_d": "2590",
+    "opsi_e": "38,33",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "6/7 dari 87,5%",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "87,5% = 7/8, sehingga 6/7 x 7/8 = 6/8 = 75% (opsi B), berbeda dengan kunci CSV yang tertulis E (38,33)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hasil lebih dari 100% padahal 6/7 < 1."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Secara matematis 6/7 x 87,5% = 6/7 x 7/8 = 75% adalah jawaban benar, namun tidak cocok dengan kunci CSV."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Angka nyasar dari soal lain (259)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Angka nyasar dari soal lain (2590)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('E': 38,33), padahal hasil hitung tepat adalah 75% (opsi B); wajib review manual untuk memperbaiki kunci jawaban."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "87,5% = 87,5/100 = 7/8. Maka 6/7 x 7/8 = 6/8 = 3/4 = 75%.",
+        "trik_cepat": "Hafalkan pecahan istimewa: 87,5% = 7/8. Coret angka 7 -> 6/8 = 75%.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: koreksi kunci jawaban dari E (38,33) ke B (75) dan lengkapi tanda '%' pada opsi.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0634",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika p = 4 dan q = 3 serta r = (p+q)/r",
+    "gambar_url": null,
+    "opsi_a": "8 4/5",
+    "opsi_b": "8 2/5",
+    "opsi_c": "70/12",
+    "opsi_d": "3 5/6",
+    "opsi_e": "5  5/6 ",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "p = 4 dan q = 3 serta r = (p+q)/r",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Soal terpotong dan definisi r melingkar (r = (p+q)/r); pertanyaan inti hilang."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak dapat diverifikasi karena soal terpotong dan definisi variabel r tidak lengkap."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('B': 8 2/5), namun rumus r pada soal korup dan kalimat pertanyaan hilang; wajib review manual."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak dapat diverifikasi karena soal terpotong."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak dapat diverifikasi karena soal terpotong."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak dapat diverifikasi karena soal terpotong."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Soal tidak dapat diselesaikan secara unik sebelum rumus r dan ekspresi yang ditanyakan dilengkapi.",
+        "trik_cepat": "Periksa kelengkapan definisi variabel sebelum mensubstitusi angka.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: perbaiki persamaan r serta tambahkan kalimat pertanyaan yang terpotong.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0635",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika p = 2 dan q = 3 serta r = p + 2pq + q, berapakah pqr?",
+    "gambar_url": null,
+    "opsi_a": "150",
+    "opsi_b": "Jun-25",
+    "opsi_c": "6",
+    "opsi_d": "75",
+    "opsi_e": "50",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "p = 2 dan q = 3 serta r = p + 2pq + q",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pangkat kuadrat hilang dari rumus r = p^2 + 2pq + q^2; bila tanpa kuadrat hasilnya 102, bukan 150, dan opsi B korup ('Jun-25')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('A': 150) yang berasal dari rumus r = p^2 + 2pq + q^2 = 25 sehingga pqr = 2 x 3 x 25 = 150, namun pangkat kuadrat hilang di soal dan opsi B korup tanggal Excel ('Jun-25'); wajib review manual."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Opsi korup ('Jun-25' adalah pecahan 6/25 yang terformat tanggal Excel)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "6 hanya nilai dari p x q tanpa dikalikan r."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hanya hasil 3 x 25 tanpa dikali 2."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hanya hasil 2 x 25 tanpa dikali 3."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Dengan perbaikan rumus r = p^2 + 2pq + q^2 = (p + q)^2 = (2 + 3)^2 = 25, maka pqr = 2 x 3 x 25 = 150.",
+        "trik_cepat": "Kenali bentuk baku (p + q)^2 = 5^2 = 25 -> 2 x 3 x 25 = 150.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: kembalikan pangkat kuadrat pada 'r = p^2 + 2pq + q^2' dan perbaiki opsi B ('Jun-25' -> '6/25').",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0637",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Seorang ingin memasang iklan sebanyak 3 baris untuk menjual barangnya. Untuk hari pertama ia harus membayar Rp 250,00 tiap baris. Untuk 5 hari berikutnya ia harus membayar Rp 150,00 tiap baris dan unutk hari-hari berikutnya ia membayar Rp 100,00 tiap baris. Ia membayar Rp 6.000,00 berapa hari iklan itu terpasang?",
+    "gambar_url": null,
+    "opsi_a": "20 hari",
+    "opsi_b": "30 hari",
+    "opsi_c": "16 hari",
+    "opsi_d": "40 hari",
+    "opsi_e": "15 hari",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "3 baris",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Setiap tarif per baris dikalikan 3."
+        },
+        {
+          "frasa": "hari pertama ia harus membayar Rp 250,00 tiap baris. Untuk 5 hari berikutnya ia harus membayar Rp 150,00 tiap baris dan unutk hari-hari berikutnya ia membayar Rp 100,00 tiap baris",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Hari 1 = 750; 5 hari berikut = 2.250; sisa biaya 3.000 / 300 per hari = 10 hari."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai perhitungan tarif bertingkat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai sisa hari pada tarif Rp100/baris."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Hari ke-1: 3 x 250 = 750; 5 hari berikut: 5 x 3 x 150 = 2.250 (total 6 hari = 3.000). Sisa 6.000 - 3.000 = 3.000 untuk 3.000 / (3 x 100) = 10 hari. Total = 1 + 5 + 10 = 16 hari."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika lupa mengalikan 3 baris pada perhitungan hari sisa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kurang 1 hari karena lupa menghitung hari pertama."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "6 hari pertama = 3(250 + 5x150) = 3(1.000) = 3.000. Sisa 3.000 / (3 x 100) = 10 hari. Total = 6 + 10 = 16 hari.",
+        "trik_cepat": "Bagi total bayar dengan 3 baris dulu: 6.000 / 3 = 2.000 per baris. 1 hari (250) + 5 hari (750) = 1.000 -> sisa 1.000 / 100 = 10 hari -> 1 + 5 + 10 = 16 hari.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bagi total biaya dengan jumlah baris (3) di awal agar angka perhitungan tarif bertingkat jauh lebih kecil.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0638",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Edi biasa bekerja 6 jam sehari. Ia bekerja dari jam 8.00 pagi. Hari ini ia bekerja sampai jam 15.15. Berapa menit lebih lamakah ia bekerja hari ini?",
+    "gambar_url": null,
+    "opsi_a": "92",
+    "opsi_b": "82",
+    "opsi_c": "74",
+    "opsi_d": "75",
+    "opsi_e": "72",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "biasa bekerja 6 jam sehari. Ia bekerja dari jam 8.00 pagi. Hari ini ia bekerja sampai jam 15.15",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Jam pulang normal = 08.00 + 6 jam = 14.00; lembur sampai 15.15 = 1 jam 15 menit = 75 menit."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan mengonversi 1 jam 15 menit ke menit."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan jam kerja."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih 1 menit dari 75 menit."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Durasi kerja hari ini = 15.15 - 08.00 = 7 jam 15 menit; kelebihannya dari 6 jam adalah 1 jam 15 menit = 60 + 15 = 75 menit."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan waktu."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Normal pulang: 08.00 + 6 jam = 14.00. Bekerja hingga 15.15 -> lebih lama 1 jam 15 menit = 75 menit.",
+        "trik_cepat": "08.00 + 6 jam = 14.00 -> ke 15.15 selisih 1 jam 15 menit = 75 menit.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tambahkan durasi normal ke jam mulai terlebih dahulu untuk langsung melihat selisih menit lemburnya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0639",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Bila roda berputar 9 kali maka roda kedua berputar 24 kali. Bila yang pertama berputar 27 kali berapa kali perputaran roda yang kedua?",
+    "gambar_url": null,
+    "opsi_a": "92 kali",
+    "opsi_b": "82 kali",
+    "opsi_c": "74 kali",
+    "opsi_d": "84 kali",
+    "opsi_e": "72 kali",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "roda berputar 9 kali maka roda kedua berputar 24 kali. Bila yang pertama berputar 27 kali",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Perbandingan senilai: 27 / 9 = 3 kali lipat, sehingga roda kedua = 3 x 24 = 72 kali (opsi E), berbeda dengan kunci CSV (B: 82 kali)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil dari 3 x 24."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('B': 82 kali), padahal perbandingan senilai menghasilkan (27 / 9) x 24 = 72 kali (opsi E); wajib review manual."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil dari 3 x 24."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil dari 3 x 24."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Secara matematis (27 / 9) x 24 = 72 kali adalah jawaban yang benar, namun tidak cocok dengan kunci CSV."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "9 putaran -> 24 putaran. 27 putaran = (27/9) x 24 = 3 x 24 = 72 kali.",
+        "trik_cepat": "Roda 1 dikali 3 (9 -> 27), maka roda 2 juga dikali 3 (24 x 3 = 72 kali).",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: koreksi kunci jawaban dari B (82 kali) menjadi E (72 kali).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0640",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Dua buah baja yang berpenampang lingkaran masing-masing mempunyai jari-jari 1½ cm dan 0,625 cm. Berapa beda diameter antara kedua penampang tersebut?",
+    "gambar_url": null,
+    "opsi_a": "0,750 cm",
+    "opsi_b": "1,750 cm",
+    "opsi_c": "0,875 cm",
+    "opsi_d": "1,55 cm",
+    "opsi_e": "0,725 cm",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "jari-jari 1½ cm dan 0,625 cm. Berapa beda diameter",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Diameter = 2 x jari-jari, sehingga beda diameter = 2 x (1,5 - 0,625) = 2 x 0,875 = 1,750 cm."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan desimal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "d1 = 2 x 1,5 = 3 cm; d2 = 2 x 0,625 = 1,25 cm. Selisih diameter = 3 - 1,25 = 1,750 cm."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "0,875 cm adalah selisih jari-jari (1,5 - 0,625), lupa dikalikan 2 untuk menjadi diameter."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan 3 - 1,25."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan hitung selisih desimal."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "d1 = 2(1,5) = 3,00 cm; d2 = 2(0,625) = 1,25 cm. Beda diameter = 3,00 - 1,25 = 1,750 cm.",
+        "trik_cepat": "Kurangi jari-jari: 1,5 - 0,625 = 0,875 -> kalikan 2 (karena ditanya diameter) -> 1,750 cm.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Waspadai jebakan pertanyaan yang memberi data jari-jari tetapi menanyakan selisih diameter (jangan lupa kali 2).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0641",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "6 : 9 + 7 x 9 – 5 x 9 =",
+    "gambar_url": null,
+    "opsi_a": "2,66",
+    "opsi_b": "9,66",
+    "opsi_c": "12,66",
+    "opsi_d": "18,66",
+    "opsi_e": "45,66",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "6 : 9 + 7 x 9 – 5 x 9",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Prioritas operasi: (6:9) + (7x9) - (5x9) = 0,67 + 63 - 45 = 18,66 (opsi D), berbeda dengan kunci CSV (C: 12,66)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan urutan operasi hitung."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan urutan operasi hitung."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('C': 12,66), padahal menurut aturan prioritas KABATAKU hasilnya 0,66... + 63 - 45 = 18,66 (opsi D); wajib review manual."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Secara matematis 6/9 + 2 x 9 = 0,66... + 18 = 18,66 adalah hasil yang benar, namun tidak sesuai kunci CSV."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan penjumlahan atau pengurangan suku."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "(6 : 9) + (7 x 9) - (5 x 9) = 0,66... + (7 - 5) x 9 = 0,66... + 18 = 18,66.",
+        "trik_cepat": "Faktorkan (7 - 5) x 9 = 18, lalu tambahkan 6/9 = 0,66 -> 18,66.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual: koreksi kunci jawaban dari C (12,66) menjadi D (18,66).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0643",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Bila x – y > 0 dan y > 1, maka =",
+    "gambar_url": null,
+    "opsi_a": "x > 0",
+    "opsi_b": "x < 1",
+    "opsi_c": "x > 1",
+    "opsi_d": "1 < y < 2",
+    "opsi_e": "–1 < y < 2",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "x – y > 0 dan y > 1",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "x - y > 0 berarti x > y; digabung dengan y > 1 menghasilkan x > y > 1 -> x > 1."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Benar bahwa x > 0, tetapi terlalu longgar dibanding batas paling ketat x > 1."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan x > y > 1."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dari x - y > 0 diperoleh x > y, dan karena y > 1 maka secara transitif berlaku x > 1."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak ada batas atas untuk nilai y."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan syarat y > 1."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "x - y > 0 => x > y. Karena y > 1, maka x > y > 1 => x > 1.",
+        "trik_cepat": "Pindahkan -y ke kanan: x > y, sambung dengan y > 1 -> x > 1.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada pertidaksamaan aljabar sederhana, susun rantai pertidaksamaan transitif (x > y > 1) untuk melihat batas terketat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0644",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Sebuak kotak mempunyai ketebalan 3 cm. Bila panjang 15 cm dan tebalnya 10 cm. Berapa isi kotak itu ?",
+    "gambar_url": null,
+    "opsi_a": "450",
+    "opsi_b": "350 cm3",
+    "opsi_c": "225 cm3",
+    "opsi_d": "150 cm3",
+    "opsi_e": "135cm3",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ketebalan 3 cm. Bila panjang 15 cm dan tebalnya 10 cm",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Volume balok = p x l x t = 15 x 10 x 3 = 450 cm3 (kata 'tebalnya' 10 cm merujuk pada dimensi lebar)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Volume (isi) kotak = 3 x 15 x 10 = 450 (cm3)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil perkalian 3 x 15 x 10."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hasil dari 15 x 15, bukan 3 x 15 x 10."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya mengalikan 15 x 10 tanpa faktor 3."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan perkalian 3 x 45."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Volume kotak = 3 cm x 15 cm x 10 cm = 450 cm3.",
+        "trik_cepat": "Kalikan ketiga dimensi: 3 x 15 = 45, kali 10 = 450.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Untuk volume bangun ruang balok/kotak, langsung kalikan ketiga ukuran dimensinya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0645",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Amir akan membuat poster menyambut sumpah pemuda. Ia merancang poster berbentuk segitiga dengan tinggi 12 meter. Kalau luas poster = 96 meter, berapakah alasnya?",
+    "gambar_url": null,
+    "opsi_a": "36 m",
+    "opsi_b": "26m",
+    "opsi_c": "18m",
+    "opsi_d": "16m",
+    "opsi_e": "8m",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "berbentuk segitiga dengan tinggi 12 meter. Kalau luas poster = 96 meter",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Luas segitiga = 1/2 x alas x tinggi -> 96 = 1/2 x alas x 12 -> 6 x alas = 96."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil 192 / 12."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil 192 / 12."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pembagian 96 / 6."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Luas = 1/2 x a x t => 96 = 1/2 x a x 12 => 6a = 96 => a = 16 m."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Terjadi jika lupa faktor 1/2 pada rumus luas segitiga (langsung 96 / 12 = 8 m)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "a = (2 x Luas) / t = (2 x 96) / 12 = 192 / 12 = 16 m.",
+        "trik_cepat": "Bagi tinggi dengan 2 dulu: 12 / 2 = 6, lalu 96 / 6 = 16 m.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal luas segitiga, jangan lupa mengalikan 2 atau membagi tinggi/alas dengan 2 (jebakan lupa 1/2 hampir selalu ada di opsi).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0647",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tuna grahita",
+    "gambar_url": null,
+    "opsi_a": "Cacat mental",
+    "opsi_b": "Tidak mengetahui",
+    "opsi_c": "Cacat tubuh",
+    "opsi_d": "Tak bergairah",
+    "opsi_e": "Tuli",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "tuna grahita = cacat mental",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tuna grahita",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Istilah baku bahasa Indonesia untuk disabilitas intelektual / keterbelakangan mental."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tuna grahita dalam KBBI berarti cacat pikiran/lemah daya tangkap (cacat mental)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak mengetahui bukan arti dari istilah tuna grahita."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Cacat tubuh disebut tuna daksa, bukan tuna grahita."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tak bergairah tidak berkaitan dengan istilah ketunaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Tuli (gangguan pendengaran) disebut tuna rungu, bukan tuna grahita."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Padanan istilah 'tuna': grahita = mental/pikiran, daksa = fisik/tubuh, rungu = pendengaran, netra = penglihatan, wicara = bicara.",
+        "trik_cepat": "Ingat pasangan 'grahita = mental/intelektual' -> Cacat mental.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hafalkan daftar awalan 'tuna-' (netra, rungu, wicara, daksa, grahita, susila) untuk menyingkirkan pengecoh sejenis.",
+      "perlu_review_manual": false
+    }
+  }
+]

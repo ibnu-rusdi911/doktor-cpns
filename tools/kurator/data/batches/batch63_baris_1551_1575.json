@@ -1,0 +1,1374 @@
+[
+  {
+    "id_soal": "TIU-1589",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "POLIANTUS 22. GRAFID",
+    "gambar_url": null,
+    "opsi_a": "HAMIL",
+    "opsi_b": "PASANG SURUT",
+    "opsi_c": "KETURUNAN",
+    "opsi_d": "KIKIR",
+    "opsi_e": "PROFETIK",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sinonim yang tepat untuk kata POLIANTUS adalah TANAMAN HIAS. Jawaban: C",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal sinonim tergabung ('POLIANTUS' dan '22. GRAFID'), dengan opsi mengarah ke GRAFID/gravid ('HAMIL') tetapi kunci CSV 'C' ('KETURUNAN').",
+    "kata_kunci": [
+      {
+        "frasa": "POLIANTUS 22. GRAFID",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Gravid (grafid) dalam istilah medis berarti hamil."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak berkaitan dengan poliantus maupun gravid."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('KETURUNAN'), padahal tidak cocok untuk POLIANTUS (tanaman hias) maupun GRAFID (hamil)."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kikir berarti pelit."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Profetik bersifat kenabian."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal POLIANTUS dan GRAFID, serta perbaiki kunci jawaban CSV.",
+      "trik_cepat": "Soal tergabung dan kunci CSV tidak sesuai, wajib review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1596",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "IKHTISAR 41. HATTA",
+    "gambar_url": null,
+    "opsi_a": "DEPAN",
+    "opsi_b": "KEMARIN",
+    "opsi_c": "BESOK",
+    "opsi_d": "SEHINGGA",
+    "opsi_e": "LALU",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ikhtisar artinya ringkasan karangan ilpenggambaran kembali. Hijrah artinya miah yang ringkas dan padat. Sinonim perubahan (sikap, tingkah laku, dan kata ikhtisar adalah KOMPENDIUM. sebagainya) ke arah yang lebih baik. Jawaban: C Defalkasi artinya penggelapan dengan nota fiktif milik pihak lain yang diperca-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal sinonim tergabung ('IKHTISAR' dan '41. HATTA'), opsi merujuk ke kata penghubung 'HATTA' ('SEHINGGA') sedangkan kunci CSV 'C' ('BESOK').",
+    "kata_kunci": [
+      {
+        "frasa": "IKHTISAR 41. HATTA",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tidak bermakna hatta maupun ikhtisar."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Keterangan waktu lampau, bukan makna hatta."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('BESOK'), padahal tidak sesuai dengan IKHTISAR (ringkasan) maupun HATTA (lalu/sehingga)."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hatta bermakna maka/lalu/sehingga."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hatta dalam KBBI bermakna lalu/maka."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal IKHTISAR dan HATTA, serta perbaiki opsi dan kunci CSV.",
+      "trik_cepat": "Soal tergabung dan kunci CSV tidak sesuai, wajib review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1597",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "DEMARKASI 42. SINYALEMEN",
+    "gambar_url": null,
+    "opsi_a": "JANGKAUAN",
+    "opsi_b": "KETERIKATAN",
+    "opsi_c": "BERITA ACARA",
+    "opsi_d": "KASUS",
+    "opsi_e": "PERINGATAN",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Persamaan kata demarkasi adalah per- yakan pada seseorang. Stagnasi artinya batasan. keadaan terhenti atau tidak bergerak. Sedangkan perestroika artinya sama Jawaban: B dengan reformasi yaitu pembaruan da-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal sinonim tergabung ('DEMARKASI' dan '42. SINYALEMEN'), opsi mengarah ke SINYALEMEN ('PERINGATAN') tetapi kunci CSV 'B' ('KETERIKATAN').",
+    "kata_kunci": [
+      {
+        "frasa": "DEMARKASI 42. SINYALEMEN",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Bukan sinonim demarkasi maupun sinyalemen."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV B ('KETERIKATAN'), padahal DEMARKASI = perbatasan dan SINYALEMEN = peringatan/tanda."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Berita acara adalah laporan tertulis."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Kasus bukan padanan sinyalemen."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Sinyalemen (KBBI) berarti peringatan atau petunjuk."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal DEMARKASI dan SINYALEMEN, serta koreksi kunci jawaban.",
+      "trik_cepat": "Soal tergabung dan kunci CSV salah, wajib review manual.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1645",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "16, 480, 36, 240, 56, 120, ..., ..., ..., ...",
+    "gambar_url": null,
+    "opsi_a": "74, 50, 102, 20",
+    "opsi_b": "68, 64, 90, 32",
+    "opsi_c": "Solo : Adi Sumarmo",
+    "opsi_d": "Semarang : Karyadi",
+    "opsi_e": "Solo : Radya Pustaka",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sumarmo. TIPS: itu pola pertama merupakan deret biDisket digunakan untuk menyimpan langan dengan beda +20. Sedangkan data, sedangkan bank digunakan untuk pola kedua merupakan deret bilangan menyimpan uang. dengan rasio :2. Sehingga lanjutan dari Jadi, padanan hubungan kata (analogi) deret tersebut adalah: dari Data : Disket adalah Uang : Bank. Kancing digunakan untuk menutup pintu, sedangkan kunci digunakan untuk menutup pintu. Jadi, padanan hubungan kata (analogi) Jadi, dari pembahasan di atas dapat didari Baju : Kancing adalah Pintu : Kunci. simpulkan bahwa lanjutan dari deret di atas adalah 76, 60, 96, dan 30. Jawaban: D Lebah menghasilkan madu, dan cendrawasih menghasilkan bulu yang",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Deret angka dua larik (+20 dan :2), namun opsi C–E tercampur soal analogi kota/bandara dan kunci CSV 'D' ('Semarang : Karyadi') salah.",
+    "kata_kunci": [
+      {
+        "frasa": "16, 480, 36, 240, 56, 120",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lanjutan benar adalah 76, 60, 96, 30, bukan 74, 50, 102, 20."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola larik +20 dan :2."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Teks bocoran dari soal analogi kota-bandara."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('Semarang : Karyadi'), padahal ini teks bocoran soal lain; jawaban numerik seharusnya 76, 60, 96, 30."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Teks bocoran dari soal analogi kota-museum."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Ganjil: 16, 36, 56 (+20) -> 76, 96; Genap: 480, 240, 120 (:2) -> 60, 30. Perbaiki opsi C–E dan kunci.",
+      "trik_cepat": "76, 60, 96, 30 (opsi C–E dan kunci CSV rusak, perlu review).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1647",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "15, 22, 29, 36, …, …, …",
+    "gambar_url": null,
+    "opsi_a": "40, 48, 55",
+    "opsi_b": "43, 50, 57",
+    "opsi_c": "Kayu",
+    "opsi_d": "Kunci",
+    "opsi_e": "Rumah",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Deret di atas mempunyai pola dimana angka berikutnya bertambah 7 dengan angka sebelumnya. Sehingga lanjutan dari pola deret tersebut dapat ditentukan sebagai berikut: Jadi, dari pembahasan di atas diperoleh lanjutan dari deret tersebut adalah 144, 121, dan 100. Jawaban: D Jadi, dari pembahasan diperoleh lanjut- 6. TIPS: an dari deret di atas adalah 43, 50 dan Deret di atas mempunyai pola dimana beda sebelumnya. Sehingga lanjutan Jawaban: B dari deret di atas dapat ditentukan sebagai berikut:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Deret aritmetika (+7), namun opsi C–E tercampur soal verbal ('Kayu', 'Kunci', 'Rumah') dan kunci CSV 'D' ('Kunci') salah.",
+    "kata_kunci": [
+      {
+        "frasa": "15, 22, 29, 36",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih tidak konsisten +7 (36 + 7 = 43, bukan 40)."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jawaban matematis yang benar: 36+7=43, 43+7=50, 50+7=57."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Teks bocoran dari soal analogi/verbal."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV D ('Kunci'), padahal merupakan teks bocoran soal lain; kunci seharusnya B ('43, 50, 57')."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Teks bocoran dari soal analogi/verbal."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Setiap suku +7 -> 43, 50, 57 (opsi B). Bersihkan opsi C–E dan koreksi kunci menjadi B.",
+      "trik_cepat": "+7 terus -> 43, 50, 57 (kunci CSV D salah, perlu review).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1648",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "180, 178, 174, 168, …, …, …",
+    "gambar_url": null,
+    "opsi_a": "174, 162, 144",
+    "opsi_b": "172, 160, 142",
+    "opsi_c": "Suara",
+    "opsi_d": "Daging",
+    "opsi_e": "Kulit C. 72, 46, 86, 34 D. 76, 60, 96, 30",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "TIPS: Deret di atas mempunyai pola dimana bilangan berikutnya akan dikurangi angka kelipatan 2. Sehingga lanjutan Jadi, dari pembahasan diperoleh landari deret di atas dapat ditentukan sejutan dari deret tersebut adalah 30, 36, bagai berikut: dan 43. Jawaban: B 57. suku berikutnya bertambah satu dari",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Deret selisih bertingkat (-2, -4, -6, -8, -10, -12), namun kunci CSV 'B' ('172, 160, 142') tidak sesuai perhitungan (seharusnya 160, 150, 138) dan opsi C–E rusak.",
+    "kata_kunci": [
+      {
+        "frasa": "180, 178, 174, 168",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Angka pertama 174 lebih besar dari suku sebelumnya (168)."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV B ('172, 160, 142'), padahal 168 - 8 = 160, 160 - 10 = 150, 150 - 12 = 138."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Teks bocoran soal verbal ('Suara')."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Teks bocoran soal verbal ('Daging')."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Tercampur teks soal verbal dan opsi deret lain."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "180(-2)178(-4)174(-6)168(-8)160(-10)150(-12)138. Seluruh opsi dan kunci perlu diperbaiki.",
+      "trik_cepat": "Seharusnya 160, 150, 138 (opsi & kunci CSV rusak, perlu review).",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1652",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "225, 196, 169, …, …, … 11. 180, 41, 170, 51, …, …, …, 83, 116",
+    "gambar_url": null,
+    "opsi_a": "156, 65, 138",
+    "opsi_b": "160, 59, 134",
+    "opsi_c": "143, 41, 132",
+    "opsi_d": "154, 73, 142",
+    "opsi_e": "148, 54, 128",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "TIPS: Deret di atas mempunyai pola dimana Jadi, dari perhitungan diperoleh lanmerupakan kuadrat dari bilangan asli jutan dari deret di atas adalah 135, 104 dengan urutan mundur. Sehingga landan 405. jutan dari deret di atas dapat ditentuJawaban: C kan sebagai berikut:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung dalam satu baris ('225, 196, 169...' dan '11. 180, 41, 170, 51...') dengan opsi tidak cocok.",
+    "kata_kunci": [
+      {
+        "frasa": "225, 196, 169",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "11. 180, 41, 170, 51",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak cocok dengan deret pertama maupun kedua."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak cocok dengan pola deret yang tertulis."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('143, 41, 132'), namun naskah soal tergabung dua nomor dan pembahasan merujuk ke deret lain (135, 104, 405)."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak cocok dengan pola deret yang tertulis."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak cocok dengan pola deret yang tertulis."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret kuadrat mundur (144, 121, 100) dari soal nomor 11, lalu sesuaikan opsi.",
+      "trik_cepat": "Dua soal tergabung dan opsi tidak sinkron, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1655",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "5, 13, 9, 18, 15, 25, …, …, … 14. 47, 45, 59, 47, 40, 64, …, …, …, 47, 30",
+    "gambar_url": null,
+    "opsi_a": "50, 37, 67",
+    "opsi_b": "47, 35, 69",
+    "opsi_c": "44, 32, 73",
+    "opsi_d": "40, 41, 77",
+    "opsi_e": "46, 38, 63",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Deret di atas pola yang Deret di atas mempunyai pola dimana sama, dimana bilangan berikutnya seterdapat dua pola. Pola yang pertama lalu bertambah bertambah dua dari beda sebelumnya. Sehingga lanjutan dari deret di atas da- tambah pat ditentukan sebagai berikut: Pola kedua ialah dimana bilangan berikutnya dikurangi 4 dari bilangan sebelumnya. Sehingga lanjutan dari deret di atas dapat ditentukan sebagai berikut: Jadi, dari perhitungan diperoleh lanjutan dari deret di atas adalah 23, 34 dan 33. Jadi, dari perhitungan diperoleh lanjtan Jawaban: A dari deret tersebut adalah 29, 10, dan 32.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung dalam satu baris ('5, 13, 9, 18, 15, 25...' dan '14. 47, 45, 59, 47, 40, 64...').",
+    "kata_kunci": [
+      {
+        "frasa": "5, 13, 9, 18, 15, 25",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "14. 47, 45, 59, 47, 40, 64",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('50, 37, 67') yang mendekati kelanjutan soal no. 14 (47, 35, 69 lebih konsisten dengan pola 47 tetap, -5, +5), sehingga perlu pemisahan dan verifikasi."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Untuk soal no. 14 dengan pola 3 larik (47 tetap; 45->40->35; 59->64->69), hasil sebenarnya 47, 35, 69."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola kedua deret."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola kedua deret."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola kedua deret."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan dua soal deret yang tergabung serta cocokkan opsi dan kunci masing-masing.",
+      "trik_cepat": "Dua soal tergabung dalam satu baris, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1656",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "79, 17, 73, 22, 66, 28, …, …, … , … 15. 45, 54, 51, 62, 57, 70, …, …, …, 86",
+    "gambar_url": null,
+    "opsi_a": "60, 75, 85",
+    "opsi_b": "61, 76, 76",
+    "opsi_c": "62, 77, 73",
+    "opsi_d": "63, 78, 69",
+    "opsi_e": "65, 73, 67",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "TIPS: Deret diatas mempunyai dua pola, yaitu pola yang pertama ialah pola bilangan turun dimana angka berikutnya Pola yang kedua bilangan berikutnya mempunyai selisih lumnya. Sehingga lanjutan dari pola di dari deret di atas adalah 58, 35, 49, dan 43. Jawaban: A",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung dalam satu baris ('79, 17, 73, 22, 66, 28...' dan '15. 45, 54, 51, 62, 57, 70...').",
+    "kata_kunci": [
+      {
+        "frasa": "79, 17, 73, 22, 66, 28",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "15. 45, 54, 51, 62, 57, 70",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('60, 75, 85') yang belum sesuai dengan pola no. 15 (45, 51, 57 -> 63; 54, 62, 70 -> 78; 63+6=69), sehingga wajib direview."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola kedua deret."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola kedua deret."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Untuk deret no. 15, pola dua larik (+6 dan +8) menghasilkan 63, 78, 69."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola kedua deret."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal deret pertama (58, 35, 49, 43) dari soal no. 15 (63, 78, 69) dan koreksi kunci.",
+      "trik_cepat": "Dua soal tergabung dalam satu baris, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1657",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "20,22, 23, 18, 26, 14, …, …, … 16. 2, 3, 5, 4, 9, 25, …, …, …, 64",
+    "gambar_url": null,
+    "opsi_a": "16, 81, 625",
+    "opsi_b": "18, 88, 726",
+    "opsi_c": "14, 77, 659",
+    "opsi_d": "22, 96, 824",
+    "opsi_e": "25, 104, 918",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "mempunyai TIPS: dengan beda selalu ialah dimana bilangan berikutnya di- 3 dari bilangan sebelumnya.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung dalam satu baris ('20,22, 23, 18, 26, 14...' dan '16. 2, 3, 5, 4, 9, 25...').",
+    "kata_kunci": [
+      {
+        "frasa": "20,22, 23, 18, 26, 14",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "16. 2, 3, 5, 4, 9, 25",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untuk deret no. 16 (2,3,5 -> kuadratnya 4,9,25 -> kuadratnya 16,81,625 -> akar 64=8), namun baris soal masih tergabung dengan soal sebelumnya."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil kuadrat dari 4, 9, 25."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil kuadrat dari 4, 9, 25."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil kuadrat dari 4, 9, 25."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil kuadrat dari 4, 9, 25."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal no. 16 (pola kuadrat 3 suku: 4², 9², 25² = 16, 81, 625) dari deret sebelumnya.",
+      "trik_cepat": "4², 9², 25² = 16, 81, 625 (perlu pemisahan dua soal tergabung).",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1660",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "75, 13, 67, 26, 59, …, …, …, 43 25. 1, 2, 3, 5, 8, 13, …, …, …",
+    "gambar_url": null,
+    "opsi_a": "15, 26, 49",
+    "opsi_b": "17, 29, 51",
+    "opsi_c": "18, 32, 52",
+    "opsi_d": "19, 35, 57",
+    "opsi_e": "21, 34, 55",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "lalu dikali -2. Sedangkan pola pertama TIPS: merupakan perkalian antara pengkali Deret di atas mempunyai dua pola yang pertama dengan -2. Sehingga lanjutan sama, yaitu dimana bilangan berikut- dari deret di atas dapat ditentukan senya akan dikurangi 8 dan dikuangi 12 bagai berikut: secara bergantian. Sehingga lanjutan dari deret di atas dapat ditentukan sebagai berikut: Jadi, dari perhitungan diperoleh lanjutan deret di atas adalah 20, 84, dan -44. Jadi, dari perhitungan diperoleh lanjut- Jawaban: E an dari deret di atas adalah 42, 24, dan TIPS: Jawaban: A Deret di atas mempunyai pola pangkat tiga dari bilangan asli dengan susunan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung dalam satu baris ('75, 13, 67, 26, 59...' dan '25. 1, 2, 3, 5, 8, 13...').",
+    "kata_kunci": [
+      {
+        "frasa": "75, 13, 67, 26, 59",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "25. 1, 2, 3, 5, 8, 13",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti deret Fibonacci."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti deret Fibonacci."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti deret Fibonacci."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti deret Fibonacci."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untuk deret no. 25 (Fibonacci: 8+13=21, 13+21=34, 21+34=55), namun baris soal masih tergabung dengan soal sebelumnya."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret no. 25 (Fibonacci: 21, 34, 55) dari deret pertama di pokok soal.",
+      "trik_cepat": "Fibonacci: 8+13=21, 13+21=34, 21+34=55 (perlu pemisahan soal).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1661",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "40, 44, 36, 52, …, …, …, 26. 2, 4, 12, 48, …, …, …",
+    "gambar_url": null,
+    "opsi_a": "120, 768, 8640",
+    "opsi_b": "142, 846, 8892",
+    "opsi_c": "180, 898, 8790",
+    "opsi_d": "222, 1248, 9842",
+    "opsi_e": "240, 1440, 10080",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "naik. Sehingga lanjutan dari deret di TIPS: atas dapat ditentukan sebagai berikut: Deret di atas mempunyai dua pola, yaitu yang pertama bilangan berikutnya merupakan bilangan sebelumnya dikurangi 8. Pola kedua ialah bilangan berikutnya merupakan bilangan sebelumnya dikali 2. Sehingga lanjutan dari deret di atas dapat ditentukan sebagai Jadi, dari perhitungan diperoleh lanjutberikut: an dari deret di atas adalah 8, 27, dan 64. Jawaban: C Jadi, dari pembahasan di atas diperoleh 23. Pembahasan: bahwa lanjutan dari deret tersebut ada- TIPS: lah 52, 51, dan 104. Deret di atas mempunyai dua pola yang sama yang saling selang-seling. DiJawaban: A mana deret tersebut mempunyai beda yang selang-seling yaitu -8 dan -10. Se-",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung ('40, 44, 36, 52...' dan '26. 2, 4, 12, 48...') serta kunci CSV 'C' ('180, 898, 8790') salah untuk deret faktorial no. 26 (seharusnya E: 240, 1440, 10080).",
+    "kata_kunci": [
+      {
+        "frasa": "40, 44, 36, 52",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "26. 2, 4, 12, 48",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "48 × 5 = 240, bukan 120."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perkalian berurut ×5, ×6, ×7."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('180, 898, 8790'), padahal deret no. 26 (×2, ×3, ×4, ×5, ×6, ×7) menghasilkan 240, 1440, 10080 (opsi E)."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perkalian berurut ×5, ×6, ×7."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hasil matematis yang benar untuk no. 26: 48×5=240, 240×6=1440, 1440×7=10080."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret no. 26 (×2, ×3, ×4, ×5, ×6, ×7 -> 240, 1440, 10080) dan perbaiki kunci CSV menjadi E.",
+      "trik_cepat": "×5, ×6, ×7 = 240, 1440, 10080 (soal tergabung & kunci CSV salah).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1665",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "110, 98, 86, …, …, …, 38, 26 36. 9, 85, 14, 79, 21, 71, …, …, …, …",
+    "gambar_url": null,
+    "opsi_a": "30, 61, 41, 49",
+    "opsi_b": "34, 67, 46, 35",
+    "opsi_c": "37, 78, 48, 31",
+    "opsi_d": "33, 65, 45, 53",
+    "opsi_e": "28, 58, 44, 57",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung dalam satu baris ('110, 98, 86...' dan '36. 9, 85, 14, 79, 21, 71...') tanpa pembahasan.",
+    "kata_kunci": [
+      {
+        "frasa": "110, 98, 86",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "36. 9, 85, 14, 79, 21, 71",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untuk no. 36: ganjil +5,+7,+9,+11 (9,14,21,30,41) dan genap -6,-8,-10,-12 (85,79,71,61,49) -> 30, 61, 41, 49; namun soal masih tergabung."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti pola selisih bertingkat +2 dan -2."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti pola selisih bertingkat +2 dan -2."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti pola selisih bertingkat +2 dan -2."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti pola selisih bertingkat +2 dan -2."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret no. 36 (30, 61, 41, 49) dari deret pertama (74, 62, 50) dan lengkapi pembahasan.",
+      "trik_cepat": "Larik 1 (+5,+7,+9,+11) -> 30, 41; Larik 2 (-6,-8,-10,-12) -> 61, 49 (soal tergabung).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1666",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "28, 30, 47, 25, 33, 50, …, …, …, 19, 39 37. 17, 80, 23, 72, 29, 64, …, …, …, …",
+    "gambar_url": null,
+    "opsi_a": "35, 56, 41, 48",
+    "opsi_b": "31, 62, 47, 57",
+    "opsi_c": "33, 58, 43, 50",
+    "opsi_d": "47, 57, 65, 71",
+    "opsi_e": "42, 48, 56, 64",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jadi, dari pembahasan diperoleh lanjutan dari deret di atas adalah 74, 62, Jadi, dari perhitungan diperoleh awalan dan 50. dari deret di atas adalah 28, 108, dan 33. Jawaban: C",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung dalam satu baris ('28, 30, 47, 25, 33, 50...' dan '37. 17, 80, 23, 72, 29, 64...').",
+    "kata_kunci": [
+      {
+        "frasa": "28, 30, 47, 25, 33, 50",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "37. 17, 80, 23, 72, 29, 64",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Untuk no. 37: ganjil +6 (17,23,29,35,41) dan genap -8 (80,72,64,56,48) -> 35, 56, 41, 48 (seharusnya kunci)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola +6 dan -8."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('33, 58, 43, 50'), padahal hasil perhitungan no. 37 adalah 35, 56, 41, 48 (opsi A) dan soal tergabung."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola +6 dan -8."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola +6 dan -8."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan dua soal tergabung dan koreksi kunci.",
+      "trik_cepat": "Dua soal tergabung, wajib review.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1667",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "13, 4, 18, 12, 23, 36, …, …, …, 324 38. 60, 9, 51, 27, 42, …, …, …, …",
+    "gambar_url": null,
+    "opsi_a": "65, 41, 186, 31",
+    "opsi_b": "73, 37, 214, 27",
+    "opsi_c": "81, 33, 243, 24",
+    "opsi_d": "85, 30, 276, 21",
+    "opsi_e": "91, 27, 314, 17",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "34. Pembahasan: TIPS: TIPS: Deret di atas terdiri dari tiga pola, yaitu Deret di atas mempunyai dua pola, yapola pertama deret bilangan dengan itu yang pertama adalah deret huruf beda yang tetap yaitu -3. Pola kedua alfabeta dengan beda +4. Sedangkan ialah deret bilangan dengan beda yang pola kedua merupakan deret dengan konstan yaitu +3. Sedangkan pola ke- suku berikutnya merupakan hasil kali tiga yaitu deret bilangan dengan beda perkalian antara suku sebelumnya diyang tetap yaitu +3. Sehingga lanjutan kali 3. Sehingga lanjutan dari deret di dari deret di atas dapat ditentukan se- atas dapat ditentukan sebagai berikut: bagai berikut: Jadi, dari pembahasan di atas dapat disimpulkan bahwa lanjutan dari deret di Jadi, dari pembahasan diperoleh lanjutatas adalah 108, Q, dan 324. an dari deret di atas adalah 22, 36, dan Jawaban: A TIPS:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung dalam satu baris ('13, 4, 18, 12, 23, 36...' dan '38. 60, 9, 51, 27, 42...'), plus kunci CSV 'A' salah untuk no. 38 (seharusnya C: 81, 33, 243, 24).",
+    "kata_kunci": [
+      {
+        "frasa": "13, 4, 18, 12, 23, 36",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "38. 60, 9, 51, 27, 42",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('65, 41, 186, 31'), padahal untuk no. 38 polanya ×3 (9, 27, 81, 243) dan -9 (60, 51, 42, 33, 24) sehingga jawaban benar adalah C."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola ×3 dan -9."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hasil matematis yang benar untuk no. 38: 81, 33, 243, 24."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola ×3 dan -9."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola ×3 dan -9."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan dua soal tergabung dan koreksi kunci no. 38 menjadi C (81, 33, 243, 24).",
+      "trik_cepat": "Soal tergabung dan kunci CSV A salah (seharusnya C).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1668",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "B, 12, G, 36, L, …, …, …, V, 972 39. 14, 30, 20, 18, 25, 20, …, …., …, …",
+    "gambar_url": null,
+    "opsi_a": "32, 28, 20, 22",
+    "opsi_b": "29, 26, 24, 34",
+    "opsi_c": "28, 30, 30, 22",
+    "opsi_d": "24, 26, 22, 24",
+    "opsi_e": "22, 20, 20, 26",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Deret di atas mempunyai dua pola yang TIPS: sama, yaitu dimana bilangan berikutDeret di atas mempunyai dua pola, nya akan dikurangi 8 dan dikuangi 12 yaitu yang pertama ialah deret bilangsecara bergantian. Sehingga lanjutan an dengan beda selalu tetap yaitu +5. dari deret di atas dapat ditentukan seSedangkan pola kedua yaitu deret bibagai berikut: langan dengan rasio yang sama, yaitu ×3. Sehingga awalan dari deret di atas dapat ditentukan sebagai berikut: 53.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret tergabung dalam satu baris ('B, 12, G, 36, L...' dan '39. 14, 30, 20, 18, 25, 20...'), dengan opsi merujuk ke no. 39 tetapi pembahasan milik soal pertama.",
+    "kata_kunci": [
+      {
+        "frasa": "B, 12, G, 36, L",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "39. 14, 30, 20, 18, 25, 20",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 39."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 39."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('28, 30, 30, 22') untuk no. 39, namun baris soal tergabung dan pembahasan tidak sinkron."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 39."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 39."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal deret huruf-angka dari soal no. 39 serta sinkronkan pembahasan.",
+      "trik_cepat": "Dua soal tergabung dalam satu baris, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1672",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "3, 4, 5, 9, 16, 25, …, …, …, … 49. 34, 7, 8, 36, 21, 16, 38, 63, …, …, …",
+    "gambar_url": null,
+    "opsi_a": "56, 22, 258",
+    "opsi_b": "48, 28, 224",
+    "opsi_c": "42, 32, 218",
+    "opsi_d": "37, 36, 203",
+    "opsi_e": "32, 40, 189",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jadi, dari pembahasan di atas dapat diJadi, dari pembahasan dapat disimpulsimpulkan bahwa lanjutan dari deret di kan bahwa lanjutan dari deret di atas atas adalah 24, 99, 25, dan 48. adalah 61, 116, dan 67. Jawaban: C",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung ('3, 4, 5, 9, 16, 25...' dan '49. 34, 7, 8, 36, 21, 16, 38, 63...') dan kunci CSV 'C' ('42, 32, 218') salah untuk no. 49 (seharusnya 32, 40, 189 di opsi E).",
+    "kata_kunci": [
+      {
+        "frasa": "3, 4, 5, 9, 16, 25",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "49. 34, 7, 8, 36, 21, 16, 38, 63",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola tiga larik no. 49."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola tiga larik no. 49."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('42, 32, 218'), padahal pola no. 49 (8×2=16×2=32; 34,36,38,+2=40; 7×3=21×3=63×3=189) menghasilkan E ('32, 40, 189')."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola tiga larik no. 49."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hasil matematis yang benar untuk no. 49: 32, 40, 189."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan dua soal tergabung dan koreksi kunci no. 49 menjadi E ('32, 40, 189').",
+      "trik_cepat": "Soal tergabung dan kunci CSV C salah (seharusnya E).",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1673",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "43, 89, 49, 96, 55, 105, …, …, … 50. 82, 80, 75, 82, 75, 80, 82, …, …, …",
+    "gambar_url": null,
+    "opsi_a": "77, 87, 97",
+    "opsi_b": "79, 91, 102",
+    "opsi_c": "70, 85, 82",
+    "opsi_d": "67, 83, 93",
+    "opsi_e": "85, 87, 89",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "TIPS: TIPS: Deret di atas mempunyai pola suku Deret di atas mempunyai sebuah pola berikutnya merupakan kuadrat dari biyaitu deret bilangan mempunyi beda langan sebelumnya. Pada deret di atas yang tetap yaitu -11. Sehingga lanjutan terdapat tiga pola yang sama, sehingga dari deret di atas dapat ditentukan selanjutan dari deret di atas dapat ditenbagai berikut: tukan sebagai berikut: Jadi, dari pembahasan diperoleh lanjutan dari deret di atas adalah 45, 34, dan 23. Jadi, lanjutan dari deret di atas adalah Jawaban: C 81, 256, 625, dan 6561. Jawaban: D 47. Pembahasan: TIPS:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret angka tergabung dalam satu baris ('43, 89, 49, 96, 55, 105...' dan '50. 82, 80, 75, 82, 75, 80, 82...').",
+    "kata_kunci": [
+      {
+        "frasa": "43, 89, 49, 96, 55, 105",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "50. 82, 80, 75, 82, 75, 80, 82",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 50 maupun deret pertama."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 50."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV C ('70, 85, 82') untuk pola no. 50 (82 tetap; 80, 75, 70; 75, 80, 85), namun soal masih tergabung dan pembahasan tidak cocok."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 50."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 50."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan soal no. 50 dari soal pertama dan perbaiki pembahasan dasar.",
+      "trik_cepat": "Dua soal tergabung dan pembahasan tertukar, wajib review manual.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1674",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "F, E, D, L, K, J, …, …, G",
+    "gambar_url": null,
+    "opsi_a": "I, N",
+    "opsi_b": "I, H",
+    "opsi_c": "45, 34, 23",
+    "opsi_d": "43, 33, 21",
+    "opsi_e": "41, 29, 19",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: E Urutan huruf dalam abjad: DEFG H I J K L Urutan deret huruf: Urutan huruf dalam abjad: F E D L K J … … G N O P Q R S T U V W Polanya: Urutan deret huruf: W W T … … Q N N Polanya: Kumpulan huruf antara G sampai O dibagi menjadi tiga kelompok yang masing-masing kelompok terdiri dari tiga huruf. Pola penyusunannya adalah kePola penyusunanya adalah satu huruf lompok 1, kelompok 3 lalu kelompok 2. pertama dimunculkan, dua huruf selanSetiap huruf pertama dan ketiga dalam jutnya ditiadakan, begitu seterusnya. kelompok saling tukar posisi. Huruf-huruf yang dimunculkan terseJadi, jawaban yang tepat adalah I dan but ditulis dobel dan dibalik urutan huH. rufnya. Jawaban: B Jadi, jawaban yang tepat adalahT dan Q.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Deret huruf 'F, E, D, L, K, J, …, …, G' dengan jawaban benar B ('I, H'), namun opsi C–E tercampur angka dan kunci CSV 'E' ('41, 29, 19') salah.",
+    "kata_kunci": [
+      {
+        "frasa": "F, E, D, L, K, J, …, …, G",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Urutan huruf mundur setelah J seharusnya I, H, bukan I, N."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jawaban huruf yang benar (pembahasan menyebut I dan H), yaitu blok mundur (F,E,D), (L,K,J), (I,H,G)."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi angka bocoran dari soal deret angka lain."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Opsi angka bocoran dari soal deret angka lain."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV E ('41, 29, 19'), padahal merupakan teks bocoran soal angka; kunci seharusnya B ('I, H')."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Blok 3 huruf mundur: FED | LKJ | IHG -> I, H (opsi B). Ganti opsi C–E dengan pasangan huruf dan koreksi kunci ke B.",
+      "trik_cepat": "FED | LKJ | IHG -> I, H (opsi & kunci CSV rusak, perlu review).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1676",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "E, G, I, …, … 10. S, …, …, P, M, M, J, J",
+    "gambar_url": null,
+    "opsi_a": "T, R",
+    "opsi_b": "S, P",
+    "opsi_c": "U, V",
+    "opsi_d": "P, R",
+    "opsi_e": "Q, R",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jadi, jawaban yang tepat adalah K dan Jadi, jawaban yang tepat adalah L dan M. R. Jawaban: B",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('E, G, I...' dan '10. S, …, …, P, M, M, J, J').",
+    "kata_kunci": [
+      {
+        "frasa": "E, G, I, …, …",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "10. S, …, …, P, M, M, J, J",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola berpasangan mundur -3 pada soal no. 10."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untuk no. 10 (S, S, P, P, M, M, J, J -> S, P; pembahasan juga menyebut L dan M dari variasi abjad lain), namun dua soal tergabung."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 10."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 10."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 10."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret 'E, G, I, K, M' dari soal no. 10 dan perbaiki konsistensi pembahasan.",
+      "trik_cepat": "Dua soal deret huruf tergabung, wajib review manual.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1677",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "E, F, F, G, H, H, …, …, J, K 11. U, S, Q, O, …",
+    "gambar_url": null,
+    "opsi_a": "P",
+    "opsi_b": "L",
+    "opsi_c": "K",
+    "opsi_d": "M",
+    "opsi_e": "N",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "7. Pembahasan: Urutan huruf dalam abjad: Urutan huruf dalam abjad: E F G H I J K J K L M N O Urutan deret huruf: Urutan deret huruf: E F F G H H …, …, J K J O K … L M Polanya: Polanya: Kumpulan huruf antara J sampai O diPola penyusunan deret huruf ini adalah bagi menjadi dua kelompok. Pola pesatu huruf pertama ditulis satu kali, satu nyusunan huruf ini dapat dilihat dari huruf selanjutnya ditulis dua kali, begi- gambar iustrasi. tu seterusnya. Jadi, jawaban yang tepat adalah N. Jadi, jawaban yang tepat adalah I dan J. Jawaban: D",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('E, F, F, G, H, H...' dan '11. U, S, Q, O, …').",
+    "kata_kunci": [
+      {
+        "frasa": "E, F, F, G, H, H",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "11. U, S, Q, O, …",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "U(21), S(19), Q(17), O(15) turun -2 -> 13 (M), bukan P."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf ke-12 (L), kelebihan langkah mundur."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf ke-11 (K)."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Untuk soal no. 11: selisih -2 (U, S, Q, O, M), namun baris soal masih tergabung dengan deret sebelumnya."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Pembahasan menyebut N dari fragmen soal lain, bukan U-S-Q-O."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret no. 11 ('U, S, Q, O, ...' -> M) dari deret sebelumnya dan perbaiki pembahasan.",
+      "trik_cepat": "U-S-Q-O (-2) -> M (dua soal tergabung, perlu review).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1682",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Q, T, U, R, S, … 23. H, K, J, L, O, …, …, S, R",
+    "gambar_url": null,
+    "opsi_a": "N, P",
+    "opsi_b": "P, M",
+    "opsi_c": "R, Q",
+    "opsi_d": "Q, N",
+    "opsi_e": "M, N",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Polanya: Urutan huruf dalam abjad: Q R S T U V Urutan deret huruf: Q T U R S… Polanya: Kumpulan huruf antara O sampai W dibagi menjadi tiga bagian yang setiap bagiannnya terdiri dari tiga huruf. Huruf ketiga dari masing-masing bagian pindah posisi di depan huruf pertama. Jadi, jawaban yang tepat adalah W dan V. Pola perhatikan gambar di atas. Jadi, jawaban yang tepat adalah V. Jawaban: A Jawaban: E Urutan huruf dalam abjad:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('Q, T, U, R, S...' dan '23. H, K, J, L, O, …, …, S, R').",
+    "kata_kunci": [
+      {
+        "frasa": "Q, T, U, R, S",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "23. H, K, J, L, O, …, …, S, R",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('N, P') untuk soal no. 23, namun dua soal tergabung dan pembahasan tidak sinkron."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola urutan blok huruf no. 23."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola urutan blok huruf no. 23."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola urutan blok huruf no. 23."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola urutan blok huruf no. 23."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret pertama dari soal no. 23 dan sinkronkan pembahasan.",
+      "trik_cepat": "Dua soal deret huruf tergabung, wajib review manual.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1683",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "O, N, Y, M, L, …, …, J 24. I, J, J, N, O, O, .., .., T",
+    "gambar_url": null,
+    "opsi_a": "P, P",
+    "opsi_b": "P, R",
+    "opsi_c": "S, T",
+    "opsi_d": "Q, R",
+    "opsi_e": "T, U",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "J K L M N O P Q R ST U Urutan huruf dalam abjad: Urutan deret huruf: J K L M N O J K L M Q P O … … T S R Urutan deret huruf: Polanya: O N Y M L … … J Polanya: Empat huruf pertama ditulis sesuai deKumpulan huruf-huruf antara J dan O ngan urutan huruf dalam abjad. Empat dibagi menjadi tiga bagian yang dipi- huruf berikutnya ditulis dengan cara disahkan oleh huruf Y. Penulisan huruf- balik, begitu seterusnya. huruf ini disusun dengan cara dibalik. Jadi, jawaban yang tepat adalah N dan Jadi, jawaban yang tepat adalah Y dan U. K. Jawaban: B",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('O, N, Y, M, L...' dan '24. I, J, J, N, O, O, .., .., T').",
+    "kata_kunci": [
+      {
+        "frasa": "O, N, Y, M, L",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "24. I, J, J, N, O, O, .., .., T",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola jeda huruf pada soal no. 24."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV B ('P, R') untuk soal no. 24, namun baris soal tergabung dengan soal sebelumnya dan pembahasan merujuk ke deret lain."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 24."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 24."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai pola deret no. 24."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan deret pertama dari soal no. 24 dan perbaiki pembahasan.",
+      "trik_cepat": "Dua soal deret huruf tergabung, wajib review manual.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1686",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "…, R, M, H 33. N, O, Q, P, R, S, …, …, V, W",
+    "gambar_url": null,
+    "opsi_a": "T, U",
+    "opsi_b": "U, T",
+    "opsi_c": "S, T",
+    "opsi_d": "T, S",
+    "opsi_e": "X, Y",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Urutan huruf dalam abjad: H I J K L M N O P Q R S T U V W Urutan deret huruf: ... T O J Polanya: Pola penyusunan huruf adalah dengan cara proses peniadaan beberapa huruf. Satu huruf pertama dimunculkan, lalu dua huruf setelahnya ditiadakan, begitu seterusnya. Huruf-huruf hasil proses peniadaan tersebut disusun dengan cara dibalik. Pola penyusunan deret huruf dimulai Jadi, jawaban yang tepat adalah D. dari huruf H sampai W. Satu huruf diJawaban: E munculkan, empat huruf setelahnya ditiadakan. Huruf yang dimunculkan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung ('…, R, M, H' dan '33. N, O, Q, P, R, S, …, …, V, W') serta kunci CSV 'E' ('X, Y') tidak cocok untuk no. 33 (seharusnya T, U di opsi A).",
+    "kata_kunci": [
+      {
+        "frasa": "…, R, M, H",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "33. N, O, Q, P, R, S, …, …, V, W",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Untuk no. 33: blok (N,O), tukar (Q,P), (R,S), tukar (U,T) atau urut (T,U), (V,W); pembahasan tercampur dengan soal sebelumnya."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Jika pola blok 2 huruf bergantian dibalik: (N,O), (Q,P), (R,S), (U,T), (V,W) -> U, T."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai kelanjutan abjad N–W."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai kelanjutan abjad N–W."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV E ('X, Y'), padahal huruf yang hilang berada di antara S dan V, sehingga wajib direview."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan dua soal tergabung dan koreksi kunci jawaban no. 33 (antara S dan V adalah U, T atau T, U).",
+      "trik_cepat": "Soal tergabung dan kunci CSV E salah, wajib review manual.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1687",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "G, I, J, L, …, O 34. G, H, I, L, K, …, M, …, O",
+    "gambar_url": null,
+    "opsi_a": "L, P",
+    "opsi_b": "P, R",
+    "opsi_c": "J, N",
+    "opsi_d": "N, P",
+    "opsi_e": "Q, J",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: A Kumpulan huruf dari L sampai T dibagi menjadi tiga bagian yang dipisahkan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dua soal deret huruf tergabung dalam satu baris ('G, I, J, L, …, O' dan '34. G, H, I, L, K, …, M, …, O') dengan kunci CSV 'A' ('L, P') tidak cocok.",
+    "kata_kunci": [
+      {
+        "frasa": "G, I, J, L, …, O",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "34. G, H, I, L, K, …, M, …, O",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV A ('L, P'), padahal untuk no. 34 huruf antara K dan O yang hilang tidak menghasilkan L, P (seharusnya J, N di opsi C)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai urutan abjad G–O."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pasangan J, N melengkapi blok (G,H,I), (L,K,J), (M,N,O)."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melewati huruf O."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai urutan abjad G–O."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Pisahkan dua soal tergabung dan koreksi kunci no. 34 menjadi C ('J, N').",
+      "trik_cepat": "Soal tergabung dan kunci CSV A salah, wajib review manual.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  }
+]

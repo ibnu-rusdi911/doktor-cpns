@@ -1,0 +1,1547 @@
+[
+  {
+    "id_soal": "TIU-0991",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Toha adalah seorang pengusaha layanglayang yang seharia-harinya bekerja dibantu oleh istri dan anaknya. Biaya total per bulan yang dikeluarkan untuk memproduksi x layang-layang dinyatakan dengan f(x) = 2x2 + 500x + 5.000. Jika harga sebuah layang-layang adalah Rp. 4.500,00 maka keuntungan maksimum yang diperoleh Toha adalah…",
+    "gambar_url": null,
+    "opsi_a": "Rp. 1.987.000,00",
+    "opsi_b": "Rp. 1.990.000,00",
+    "opsi_c": "Rp. 1.992.000,00",
+    "opsi_d": "Rp. 1.995.000,00",
+    "opsi_e": "Rp. 2.000.000,00",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : D Diketahui fungsi biaya f(x) = 2x2 + 500x + 5.000 dan fungsi pendapatan g(x) = 4.500x karena harga layang- layang adalah Rp. 4.500 per buah.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "f(x) = 2x2 + 500x + 5.000. Jika harga sebuah layang-layang adalah Rp. 4.500,00 maka keuntungan maksimum",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Fungsi untung U(x) = 4.500x - (2x^2 + 500x + 5.000) = -2x^2 + 4.000x - 5.000; maksimum saat U'(x) = 0 -> x = 1.000."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan mengurangi biaya tetap Rp5.000."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan mengurangi konstanta biaya tetap."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan substitusi nilai x = 1.000."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "U(x) = -2x^2 + 4.000x - 5.000 -> U'(x) = -4x + 4.000 = 0 -> x = 1.000. U(1.000) = -2(1.000.000) + 4.000.000 - 5.000 = Rp1.995.000,00."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Rp2.000.000 adalah keuntungan variabel sebelum dikurangi biaya tetap Rp5.000."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "U(x) = 4.500x - (2x^2 + 500x + 5.000) = -2x^2 + 4.000x - 5.000. Puncak x = 4.000/4 = 1.000 -> U = 2.000.000 - 5.000 = 1.995.000.",
+        "trik_cepat": "Selisih harga-biaya linier = 4.500 - 500 = 4.000 -> x = 4.000 / (2 x 2) = 1.000 -> laba variabel = 1/2 x 4.000 x 1.000 = 2.000.000 -> kurangi 5.000 = 1.995.000.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal optimasi laba kuadratik, hitung x puncak lalu kurangi separuh nilai suku linier dengan biaya tetapnya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0992",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Berikut adalah kalimat yang tidak menggunakan majas asosiasi adalah...",
+    "gambar_url": null,
+    "opsi_a": "Semangatnya keras bagaikan baja",
+    "opsi_b": "Kecantikannya murni bak berlian",
+    "opsi_c": "Wajahnya pucat seperti mayat",
+    "opsi_d": "Wajahnya bersemu merah karena bertemu belahan hatinya",
+    "opsi_e": "Kulitnya bersinar layaknya matahari",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pembahasan Jawaban: D Majas asosiasi atau perumpamaan adalah perbandingan terhadap dua hal yang pada hakikatnya berbeda, tetapi sengaja dianggap sama. Majas ini ditandai oleh penggunaan kata bagai, bagaikan, seumpama, seperti, dan laksana.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak menggunakan majas asosiasi",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Majas asosiasi ditandai kata pembanding eksplisit seperti 'bagai', 'bagaikan', 'bak', 'seperti', 'layaknya'."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggunakan kata pembanding 'bagaikan' (majas asosiasi)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggunakan kata pembanding 'bak' (majas asosiasi)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggunakan kata pembanding 'seperti' (majas asosiasi)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kalimat ini menyatakan sebab-akibat secara lugas tanpa kata pembanding perumpamaan ('belahan hati' adalah metafora, bukan asosiasi)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggunakan kata pembanding 'layaknya' (majas asosiasi)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Majas asosiasi membandingkan dua hal berbeda dengan kata hubung eksplisit (bagaikan, bak, seperti, layaknya, laksana).",
+        "trik_cepat": "Pindai kata penanda perbandingan ('bagaikan', 'bak', 'seperti', 'layaknya') -> pilih satu-satunya kalimat yang tidak memilikinya.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Majas asosiasi (simile) sangat mudah dikenali dari partikel pembandingnya; eliminasi empat kalimat yang memakai partikel tersebut.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0993",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "2, 4, –1, –2, 1/2 , 1, − 1/4 , ....",
+    "gambar_url": null,
+    "opsi_a": "12",
+    "opsi_b": "− 12",
+    "opsi_c": "0",
+    "opsi_d": "14",
+    "opsi_e": "4",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : B",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "2, 4, –1, –2, 1/2 , 1, − 1/4 , ....",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Larik ganjil dan genap dikalikan -1/2 tiap pasang, sehingga setelah -1/4 adalah -1/2; tanda garis miring pecahan hilang pada opsi ('12', '− 12', '14')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tanda pecahan hilang ('12' seharusnya '1/2') dan bernilai positif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Setiap pasangan suku adalah (n, 2n) sehingga pasangan dari -1/4 adalah 2 x (-1/4) = -1/2; perlu review manual karena tanda '/' hilang pada opsi ('− 12' seharusnya '− 1/2')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Deret geometri tidak bernilai nol."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tanda pecahan hilang ('14' seharusnya '1/4')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai pola pengali 2 pada tiap pasangan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pasangan (x, 2x): (2, 4) | (-1, -2) | (1/2, 1) | (-1/4, -1/2). Pola dikali 2 lalu dibagi -4.",
+        "trik_cepat": "Suku genap selalu 2 kali suku ganjil di depannya: 2 x (-1/4) = -1/2.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk mengembalikan tanda garis miring pecahan pada opsi A ('1/2'), B ('-1/2'), dan D ('1/4').",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0997",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Sediakan kawat sepanjang 10 m untuk membuat model kerangka balok dengan ukuran balok dengan ukuran panjang 20 cm, lebar 17 cm, dan tinggi 13 cm. Banyak model kerangka balok yang dapat dihasilkan adalah …",
+    "gambar_url": null,
+    "opsi_a": "3 buah",
+    "opsi_b": "4 buah",
+    "opsi_c": "5 buah",
+    "opsi_d": "6 buah",
+    "opsi_e": "7 buah",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : C Panjang rusuk yang dibutuhkan untuk membuat 1 buah balok : Panjang rusuk = (4 x 20) + (4 x 17) + (4 x 13) = 200 cm Banyak balok yang dapat dibuat = 𝟏𝐦 = 𝟏𝟎𝟎𝟎 𝐜𝐦 𝟐𝟎𝟎 𝐜𝐦 𝟐𝟎𝟎 𝐜𝐦 = 5 buah.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kawat sepanjang 10 m",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Total kawat = 10 m = 1.000 cm."
+        },
+        {
+          "frasa": "panjang 20 cm, lebar 17 cm, dan tinggi 13 cm",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Panjang kerangka 1 balok = 4(p + l + t) = 4(20 + 17 + 13) = 200 cm."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kurang dari kapasitas maksimal kawat 1.000 cm."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "4 balok hanya memakai 800 cm kawat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Panjang kawat 1 balok = 4 x (20 + 17 + 13) = 4 x 50 = 200 cm. Banyak kerangka = 1.000 / 200 = 5 buah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "6 balok membutuhkan 1.200 cm (melebihi kawat tersedia)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "7 balok membutuhkan 1.400 cm."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Kawat 1 balok = 4(20 + 17 + 13) = 200 cm. Banyak balok = 1.000 cm / 200 cm = 5 buah.",
+        "trik_cepat": "Jumlahkan p+l+t = 50 cm -> kali 4 rusuk = 200 cm/balok -> 1.000 : 200 = 5 buah.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jumlahkan dulu (p + l + t) baru dikalikan 4 agar perhitungan kerangka balok lebih cepat daripada mengalikan satu per satu.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0998",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Dari angka 1-6 akan disusun bilangan tiga digit dimana tidak ada angka yang berulang. Banyaknya bilangan yang mungkin dapat disusun ...",
+    "gambar_url": null,
+    "opsi_a": "30",
+    "opsi_b": "80",
+    "opsi_c": "100",
+    "opsi_d": "120",
+    "opsi_e": "240",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban D Dari 6 angka tersedia akan disuun 3 digit angka, maka banyak susunan: 6P3 = 6! / (6-3)! = 6x5x4x3!/3! = 120 bilangan berbeda",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "angka 1-6 akan disusun bilangan tiga digit dimana tidak ada angka yang berulang",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Permutasi 3 unsur dari 6 angka berbeda: 6 x 5 x 4."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hanya mengalikan 6 x 5 tanpa digit ketiga."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil 6 x 5 x 4."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil 6 x 5 x 4."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tersedia 6 angka (1 sampai 6) tanpa pengulangan untuk 3 posisi -> 6 x 5 x 4 = 120 bilangan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Dua kali lipat dari hasil permutasi yang tepat."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "6P3 = 6 x 5 x 4 = 120 bilangan.",
+        "trik_cepat": "Karena angka 0 tidak ikut, cukup kalikan mundur 3 angka dari 6: 6 x 5 x 4 = 120.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Penyusunan k digit berbeda dari n angka bukan nol selalu langsung dihitung dengan n x (n-1) x ... sebanyak k faktor.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0999",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dari 10 orang siswa yang terdiri dari 7 putra dan 3 putri akan membentuk tim yang beranggotakan 5 orang. Jika di syaratkan anggota tim tersebut paling banyak 2 putri, maka banyaknya tim yang dapat di bentuk...",
+    "gambar_url": null,
+    "opsi_a": "168",
+    "opsi_b": "189",
+    "opsi_c": "210",
+    "opsi_d": "231",
+    "opsi_e": "252",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : D Dari 10 orang siswa yang terdiri dari 7 putra dan 3 putri akan membentuk tim yang beranggotakan 5 orang. Dengan syarat anggota tim tersebut paling banyak 2 putri, maka terdapat 3 keadaan: 1. Terdiri dari 2 putri dan 3 putra 3C2.7C3 = 3!/(3-2)!.2! x 7!/(7-3)!.3! = 105 2. Terdiri dari 1 putri dan 4 putra 3C1.7C4 = 3!/(3-1)!.1! x 7!/(7-4)!.4! = 105 3. Terdiri dari 5 putra 7C5 = 7!/(7-5)!.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "7 putra dan 3 putri akan membentuk tim yang beranggotakan 5 orang",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Total pemilihan tanpa syarat = C(10, 5) = 252."
+        },
+        {
+          "frasa": "paling banyak 2 putri",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Boleh 0, 1, atau 2 putri -> komplemennya hanya kasus 3 putri = C(3,3) x C(7,2) = 21."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai jumlah ketiga kasus kombinasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika lupa menghitung kasus 5 putra (0 putri)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "210 hanya penjumlahan kasus 2 putri (105) dan 1 putri (105)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kasus: (2Pi,3Pa)=3x35=105; (1Pi,4Pa)=3x35=105; (0Pi,5Pa)=1x21=21. Total = 105 + 105 + 21 = 231 (atau C(10,5) - C(3,3)C(7,2) = 252 - 21 = 231)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "252 adalah total kombinasi bebas C(10, 5) tanpa batasan maksimal 2 putri."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "C(3,2)C(7,3) + C(3,1)C(7,4) + C(3,0)C(7,5) = 105 + 105 + 21 = 231.",
+        "trik_cepat": "Pakai komplemen: Total C(10,5) = 252, kurangi kasus terlarang (3 putri & 2 putra = 1 x C(7,2) = 21) -> 252 - 21 = 231.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika syarat 'paling banyak' mencakup banyak kasus, hitung total bebas lalu kurangi kasus yang melanggar batas untuk menghemat waktu.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1000",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sebuah truk berangkat menuju kota S pada pukul 08.10 dengan kecepatan 40km/jam. Sebuah sedan menyusul dari tempat yang sama pada pukul 08.40 dengan kecepatan 60 km/jam. Jika rute keduanya sama dan tidak ada yang berhenti, maka pukul berapakah sedan menyalip truk?",
+    "gambar_url": null,
+    "opsi_a": "10.2",
+    "opsi_b": "10",
+    "opsi_c": "9.4",
+    "opsi_d": "9.35",
+    "opsi_e": "9.45",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : C St, Vt, Tt adalah jarak, kecepatan, waktu untuk truk Ss, Vs, Ts adalah jarak , kecepatan, waktu untuk sedan. Truk berangkat jam 08.10 sedangkan sedan berangkat 08.40. selisihnya ada 30 menit atau ½ jam. Waktu truk jelas lebih lama karena berangkat lebih dulu sehingga Tt = Ts + ½ Menyalip berarti jarak tempuh sedan dan truk sama. Rumus jarak adalah : jarak = kecepatan x waktu. St = Ss V",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "08.10 dengan kecepatan 40km/jam. Sebuah sedan menyusul dari tempat yang sama pada pukul 08.40 dengan kecepatan 60 km/jam",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Selisih start = 30 menit (0,5 jam) -> jarak kejar = 40 x 0,5 = 20 km -> waktu susul = 20 / (60 - 40) = 1 jam -> 09.40."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Format jam terpotong Excel ('10.2' untuk 10.20) dan hasil tidak sesuai."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Format jam terpotong Excel ('10' untuk 10.00) dan meleset 20 menit."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Waktu susul = (40 x 0,5) / (60 - 40) = 20 / 20 = 1 jam setelah sedan berangkat (08.40 + 1 jam = 09.40); perlu review manual karena nol akhir terpotong menjadi '9.4'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Meleset 5 menit dari waktu susul yang tepat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Meleset 5 menit dari waktu susul yang tepat."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Jarak awal truk = 40 x 0,5 = 20 km. Waktu susul = 20 / (60 - 40) = 1 jam -> 08.40 + 01.00 = 09.40.",
+        "trik_cepat": "Selisih kecepatan = 20 km/jam, jarak awal truk (1/2 jam) = 20 km -> menyusul tepat 1 jam dari 08.40 = 09.40.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk mengembalikan format penulisan jam dua digit menit pada opsi ('9.4' -> '09.40', '10.2' -> '10.20', '10' -> '10.00').",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-1001",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sesuai pertandingan, tim basket yang terdiri dari 5 orang akan berfoto bersama pelatih. Banyak cara mereka dapat berfoto bersama jika posisi pelatih berada di paling kiri atau paling kanan adalah...cara",
+    "gambar_url": null,
+    "opsi_a": "10",
+    "opsi_b": "20",
+    "opsi_c": "60",
+    "opsi_d": "120",
+    "opsi_e": "240",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: E Banyaknya cara susunan dari 5 orang pemain dan seorang pelatih (syarat pelatih paling kiri/paling kanan) dapat kita cari: • banyak cara susunan pemain (5 orang masing-masing satu posisi yang dapat ditempati), maka dengan kaidah = 5x4x3x2x1 = 120 • Banyak cara posisi berdiri pelatih = 2x1 = 2 Sehingga, banyak cara susunan berbedanya adalah : 120 x 2 = 240 (E)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tim basket yang terdiri dari 5 orang akan berfoto bersama pelatih",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Susunan 5 pemain = 5! = 120 cara."
+        },
+        {
+          "frasa": "posisi pelatih berada di paling kiri atau paling kanan",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Posisi pelatih = 2 pilihan -> total = 2 x 5! = 240 cara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Menghitung 5 x 2 tanpa permutasi faktorial."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil 2 x 5!."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Setengah dari 5!."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "120 hanya menghitung permutasi 5 pemain (5!) tanpa mengalikan 2 pilihan posisi pelatih (kiri/kanan)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pelatih punya 2 pilihan posisi (ujung kiri atau ujung kanan) dan 5 pemain bertukar di tengah sebanyak 5! = 120 cara -> total = 2 x 120 = 240 cara."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Banyak cara = (pilihan ujung pelatih) x (permutasi pemain) = 2 x 5! = 2 x 120 = 240.",
+        "trik_cepat": "2 ujung x 5! = 2 x 120 = 240.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika satu orang dikunci di ujung ('kiri atau kanan'), jangan lupa kalikan permutasi anggota sisanya dengan 2.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1002",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Anang menabung di bank dengan tabungan bulan pertama 50.000. Tabungan bulan ke dua 100.000, ketiga 150.000, dan seterusnya dengan setiap bulan bertambah tetap. Banyak tabungan anang setelah 1 tahun adalah...",
+    "gambar_url": null,
+    "opsi_a": "2.000.000,-",
+    "opsi_b": "2.700.000,-",
+    "opsi_c": "3.000.000,-",
+    "opsi_d": "3.500.000,-",
+    "opsi_e": "3.900.000,-",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : E Membentuk barisan aritmatika dengan : a = 50.000 b = 50.000 n = 1 tahun (12 bulan) Sn = n/2 (2a + (n-1)b) S12 = 12/2 (2x50.000 + (12-1)50.000) S12 = 6 (100.000 + 550.000) S12 = 6 (650.000) S12 = 3.900.000,- (E)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tabungan bulan pertama 50.000. Tabungan bulan ke dua 100.000, ketiga 150.000",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Deret aritmetika dengan a = 50.000 dan beda b = 50.000."
+        },
+        {
+          "frasa": "setelah 1 tahun",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "n = 12 bulan -> S12 = (12/2) x (2a + 11b)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terlalu kecil dari jumlah deret 12 bulan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil S12."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil S12."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil S12."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "S12 = (12/2) x (100.000 + 11 x 50.000) = 6 x 650.000 = Rp3.900.000,-."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "S12 = 50.000 x (1 + 2 + ... + 12) = 50.000 x (12 x 13 / 2) = 50.000 x 78 = 3.900.000.",
+        "trik_cepat": "Keluarkan 50.000 -> jumlah 1 s.d. 12 = 78 -> 78 x 50.000 = 3.900.000.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika a = b, faktorkan nilai a agar perhitungan deret cukup menjumlahkan bilangan asli 1 + 2 + ... + n = n(n+1)/2.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1003",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "Jumlah 10 suku pertama dari deret 1,2,4,8,... adalah...",
+    "gambar_url": null,
+    "opsi_a": "512",
+    "opsi_b": "1.023",
+    "opsi_c": "1.024",
+    "opsi_d": "2.047",
+    "opsi_e": "2.048",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : B Deret geometri dengan : a = 1 r = 2 n = 20 Jumlah 10 suku pertama: Sn = a(r^n-1)/(r-1) S10 = 1(2^10-1)/(2-1) S10 = 1.024-1/2-1 S10 = 1.023 (B)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Jumlah 10 suku pertama dari deret 1,2,4,8,...",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Deret geometri dengan a = 1, r = 2, n = 10 -> S10 = (2^10 - 1) / (2 - 1)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "512 adalah nilai suku ke-10 (U10 = 2^9), bukan jumlah 10 suku pertama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "S10 = 1 x (2^10 - 1) / (2 - 1) = 1.024 - 1 = 1.023."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "1.024 adalah nilai 2^10 (suku ke-11), lupa dikurangi 1."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "2.047 adalah jumlah 11 suku pertama (S11)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "2.048 adalah nilai 2^11."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "S10 = (2^10 - 1) / (2 - 1) = 1.024 - 1 = 1.023.",
+        "trik_cepat": "Hafalkan 2^10 = 1.024 -> jumlah 10 suku pertama deret 1,2,4,8... selalu 2^10 - 1 = 1.023.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Untuk deret 1 + 2 + 4 + ... sebanyak n suku, hasilnya selalu 2^n - 1 (selalu bilangan ganjil).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1004",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Seluruh peserta audisi CARI BAKAT mengisi formulir. Sebagian peserta audisi CARI BAKAT membawa pas foto.",
+    "gambar_url": null,
+    "opsi_a": "Seluruh peserta audisi CARI BAKAT membawa pas foto.",
+    "opsi_b": "Sebagian peserta audisi CARI BAKAT mengisi formulir.",
+    "opsi_c": "Sebagian peserta audisi CARI BAKAT mengisi formulir dan membawa pas foto.",
+    "opsi_d": "Seluruh peserta audisi CARI BAKAT mengisi formulir dan membawa pas foto.",
+    "opsi_e": "Tidak semua membawa pas foto",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : C",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Seluruh peserta audisi CARI BAKAT mengisi formulir",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Semua peserta -> mengisi formulir."
+        },
+        {
+          "frasa": "Sebagian peserta audisi CARI BAKAT membawa pas foto",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sebagian peserta yang membawa pas foto itu pasti juga mengisi formulir."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggeneralisasi kuantor 'sebagian' menjadi 'seluruh'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya melemahkan premis pertama tanpa menggabungkan premis kedua."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena seluruh peserta mengisi formulir, maka sebagian peserta yang membawa pas foto tersebut pasti mengisi formulir dan membawa pas foto."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggeneralisasi sifat membawa pas foto untuk seluruh peserta."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya menyimpulkan ulang premis kedua tanpa mengaitkan syarat mengisi formulir."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Peserta ⊆ Formulir, dan ∃ Peserta ∈ Pas foto -> ∃ Peserta ∈ (Formulir ∩ Pas foto).",
+        "trik_cepat": "Subjek sama -> gabungkan sifat universal ('mengisi formulir') dan partikular ('membawa pas foto') dengan kata 'Sebagian'.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Silogisme bersubjek sama ('Semua S adalah A; Sebagian S adalah B') selalu sah menyimpulkan 'Sebagian S adalah A dan B'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1005",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sebuah bola tepat berada di dalam tabung sehingga bola menyinggung setiap sisi tabung. Jika volume tabung 369 cm3, tentukan volume bola!",
+    "gambar_url": null,
+    "opsi_a": "246",
+    "opsi_b": "230",
+    "opsi_c": "180",
+    "opsi_d": "160",
+    "opsi_e": "150",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : A",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bola tepat berada di dalam tabung sehingga bola menyinggung setiap sisi tabung. Jika volume tabung 369 cm3",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Jari-jari sama (r) dan tinggi tabung t = 2r -> rasio V_bola : V_tabung = (4/3 pi r^3) : (2 pi r^3) = 2 : 3."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena bola menyinggung seluruh sisi tabung, tinggi tabung = 2r. Maka V_bola = (2/3) x V_tabung = (2/3) x 369 = 246 cm3."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil dari 2/3 x 369."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terlalu kecil (kurang dari setengah 369)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil dari 2/3 x 369."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil dari 2/3 x 369."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "V_bola / V_tabung = (4/3 pi r^3) / (pi r^2 (2r)) = 2/3. V_bola = 2/3 x 369 = 246 cm3.",
+        "trik_cepat": "Hafalkan rasio Archimedes: bola tepat di dalam tabung selalu bervolume 2/3 volume tabung -> 2/3 x 369 = 246.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Untuk bola menyinggung tabung (t = 2r), perbandingan V_kerucut : V_bola : V_tabung selalu tetap 1 : 2 : 3.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1006",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "Suatu pin kartu ATM terdiri dari 3 angka berbeda, tetapi angka pertama tidak boleh nol. Peluang bahwa kartu ATM tersebut mempunyai nomor cantik 123, 234, 345, 567, 678, atau 789 adalah….",
+    "gambar_url": null,
+    "opsi_a": "3/500",
+    "opsi_b": "3/448",
+    "opsi_c": "3/360",
+    "opsi_d": "3/324",
+    "opsi_e": "3/243",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : D",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "3 angka berbeda, tetapi angka pertama tidak boleh nol",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Ruang sampel n(S) = 9 x 9 x 8 = 648."
+        },
+        {
+          "frasa": "nomor cantik 123, 234, 345, 567, 678, atau 789",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Banyak kejadian n(A) = 6 -> peluang = 6 / 648 = 1 / 108 = 3 / 324."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika menggunakan n(S) = 1.000 (boleh berulang dan boleh diawali nol)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan menghitung ruang sampel digit kedua atau ketiga."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika menghitung n(S) = 10 x 9 x 8 = 720 (mengizinkan angka pertama nol)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "n(S) = 9 x 9 x 8 = 648; n(A) = 6 nomor cantik. Peluang = 6 / 648 = 3 / 324."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika menggunakan n(S) = 9 x 9 x 6."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "n(S) = 9 x 9 x 8 = 648. P(A) = 6 / 648 = 3 / 324.",
+        "trik_cepat": "Digit 1 bukan nol = 9 cara, digit 2 (boleh nol, beda digit 1) = 9 cara, digit 3 = 8 cara -> 6 / (9x9x8) = 3 / 324.",
+        "estimasi_detik": 12
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Syarat 'tidak boleh nol di awal' dan 'angka berbeda' menghasilkan n(S) = 9 x 9 x 8 (bukan 10 x 9 x 8 maupun 9 x 8 x 7).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1007",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Jumlah n suku pertama deret aritmetika dinyatakan dgn Sn = 2n² +4n. Suku ke-9 dari deret tsb adl..",
+    "gambar_url": null,
+    "opsi_a": "30",
+    "opsi_b": "34",
+    "opsi_c": "38",
+    "opsi_d": "42",
+    "opsi_e": "46",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : C U9= S9-S8 = 2 (9²-8²) + 4(9-8) = 2 (17) +4 = 38",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Sn = 2n² +4n. Suku ke-9",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Un = Sn - S(n-1), sehingga U9 = S9 - S8."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan selisih kuadrat atau salah mengali koefisien."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Merupakan nilai suku ke-8 (U8 = 34), bukan suku ke-9."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "U9 = S9 - S8 = 2(9^2 - 8^2) + 4(9 - 8) = 2(17) + 4 = 38."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Merupakan nilai suku ke-10 (U10 = 42)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Merupakan nilai suku ke-11 (U11 = 46)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "U9 = S9 - S8 = (2(81)+36) - (2(64)+32) = 198 - 160 = 38.",
+        "trik_cepat": "Dari Sn = an^2 + bn, gunakan turunan kilat: Un = 2an + (b - a) -> U9 = 4(9) + (4 - 2) = 36 + 2 = 38.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika Sn = an^2 + bn, suku ke-n dapat dicari seketika dengan rumus cepat Un = 2an + (b - a) tanpa menghitung S9 dan S8.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1008",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Suatu kelas terdiri atas 48 anak. Dari seluruh anak yang mengikuti kegiatan ekstrakulikuler, tercatat 20 anak mengikuti ekstra kesenian, 25 anak ekstra olahraga, 12 anak ekstra pramuka, 10 anak mengikuti ekstra kesenian dan olahraga, 5 anak mengikuti ekstra kesenian dan pramuka, 6 anak mengikuti ekstra olahraga dan pramuka, sedangkan 4 anak ekstra kesenian, olahraga, dan pramuka. Jumlah anak yang mengikuti kegiatan ekstra kulikuler adalah ...",
+    "gambar_url": null,
+    "opsi_a": "48 anak",
+    "opsi_b": "45 anak",
+    "opsi_c": "42 anak",
+    "opsi_d": "40 anak",
+    "opsi_e": "43 anak",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban D Diketahui: n(s) = 48 n(k n o) = 10 n(k) = 20 n(k n p) = 5 n(o) = 25 n(o n p) = 6 n(p) = 12 n(k n o n p) = 4 x = jumlah anak ikut ekstrakulikurel? Solusi X = n(k) + n(o) + n(p) – n(k n o) – n(k n p) – n(o n p) + n(k n o n p) = 20 + 25 + 12 – 10 – 5 – 6 + 4 = 40 (D)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "20 anak mengikuti ekstra kesenian, 25 anak ekstra olahraga, 12 anak ekstra pramuka, 10 anak mengikuti ekstra kesenian dan olahraga, 5 anak mengikuti ekstra kesenian dan pramuka, 6 anak mengikuti ekstra olahraga dan pramuka, sedangkan 4 anak ekstra kesenian, olahraga, dan pramuka",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Rumus inklusi-eksklusi tiga himpunan: n(K ∪ O ∪ P) = 20 + 25 + 12 - 10 - 5 - 6 + 4 = 40."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "48 adalah jumlah seluruh siswa di kelas (semesta), bukan yang ikut ekstrakurikuler."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan atau penjumlahan irisan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan tanda pada irisan tiga himpunan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Gabungan = (20 + 25 + 12) - (10 + 5 + 6) + 4 = 57 - 21 + 4 = 40 anak."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan penjumlahan himpunan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "n(K ∪ O ∪ P) = 20 + 25 + 12 - 10 - 5 - 6 + 4 = 40.",
+        "trik_cepat": "Tambah tunggal (57), kurang ganda (21), tambah tiga (4) -> 57 - 21 + 4 = 40.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data jumlah kelas (48 anak) adalah pengecoh jika yang ditanyakan adalah jumlah anak yang mengikuti minimal satu kegiatan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1009",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Tak satupun penjahat yang mengakui kejahatannya. Semua koruptor adalah penjahat.",
+    "gambar_url": null,
+    "opsi_a": "Tak satupun koruptor yang mengakui kejahatannya",
+    "opsi_b": "Tak satupun koruptor yang tidak mengakui kejahatannya",
+    "opsi_c": "Ada koruptor yang mengakui kejahataanya",
+    "opsi_d": "Yang mengakui kejahatannya adalah koruptor",
+    "opsi_e": "Penjahat yang tidak mengakui kejahatannya bukan koruptor",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : A",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tak satupun penjahat yang mengakui kejahatannya",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Penjahat -> tidak mengakui kejahatan."
+        },
+        {
+          "frasa": "Semua koruptor adalah penjahat",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Koruptor ⊆ Penjahat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena semua koruptor adalah penjahat dan tak seorang pun penjahat mengakui kejahatannya, maka tak satu pun koruptor yang mengakui kejahatannya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "jebakan_negasi_atau_dikotomi",
+          "alasan": "Negasi ganda ('tak satupun ... tidak mengakui') justru bermakna semua koruptor mengakui kejahatannya (berlawanan dengan premis)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan langsung dengan kedua premis."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis bahwa koruptor adalah penjahat yang tidak mengakui kejahatannya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak didukung premis; penjahat yang tidak mengakui bisa saja koruptor."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Koruptor -> Penjahat -> Tidak mengakui kejahatan. Simpulan: Tak satu pun koruptor yang mengakui kejahatannya.",
+        "trik_cepat": "Ganti kata 'penjahat' pada premis pertama dengan 'koruptor' -> 'Tak satupun koruptor yang mengakui kejahatannya'.",
+        "estimasi_detik": 6
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Waspadai opsi jebakan negasi ganda ('tak satupun ... tidak ...') yang membalik makna kalimat menjadi positif.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1010",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Sekelompok mahasiswa yang terdiri dari 10 orang akan mengadakan rapat dan duduk mengelilingi sebuah meja, ada berapa carakah kelima mahasiswa tersebut dapat diatur pada sekeliling meja tersebut?",
+    "gambar_url": null,
+    "opsi_a": "362280 cara",
+    "opsi_b": "326880 cara",
+    "opsi_c": "362880 cara",
+    "opsi_d": "328680 cara",
+    "opsi_e": "368880 cara",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: C P5 = (10-1)! = 9.8.7.6.5.4.3.2.1 = 362880 cara",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "10 orang akan mengadakan rapat dan duduk mengelilingi sebuah meja, ada berapa carakah kelima mahasiswa",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Inkonsistensi teks: awal menyebut '10 orang', lalu menanyakan 'kelima mahasiswa'; kunci memakai (10-1)! = 9! = 362.880."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Digit tengah tertukar dari 362.880."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Digit awal tertukar dari 362.880."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Permutasi siklis untuk 10 orang = (10 - 1)! = 9! = 362.880 cara; perlu review manual karena teks soal inkonsisten menyebut '10 orang' lalu 'kelima mahasiswa'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Digit awal tertukar dari 362.880."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Digit tengah tertukar dari 362.880."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Permutasi siklis 10 orang = (10 - 1)! = 9! = 362.880 cara.",
+        "trik_cepat": "Hafalkan 7! = 5.040, 8! = 40.320, 9! = 362.880 (ekor 80 dan 362...).",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk memperbaiki frasa 'kelima mahasiswa' menjadi 'kesepuluh mahasiswa' agar konsisten dengan angka 10 di awal.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-1011",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika x adalah sisi bujur sangkar yang luasnya 100 cm2 dan y adalah alas segitiga siku-siku yang luasnya 150 cm2 dengan tinggi 2x, berapakah nilai 2xy?",
+    "gambar_url": null,
+    "opsi_a": "100",
+    "opsi_b": "225",
+    "opsi_c": "300",
+    "opsi_d": "325",
+    "opsi_e": "360",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: C",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "x adalah sisi bujur sangkar yang luasnya 100 cm2",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "x = sqrt(100) = 10 cm."
+        },
+        {
+          "frasa": "y adalah alas segitiga siku-siku yang luasnya 150 cm2 dengan tinggi 2x",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "t = 20 -> 1/2 x y x 20 = 150 -> y = 15; maka 2xy = 2 x 10 x 15 = 300."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hanya luas persegi awal, bukan nilai 2xy."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil 2 x 10 x 15."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "x = sqrt(100) = 10; t = 2x = 20; 1/2 x y x 20 = 150 => y = 15. Jadi 2xy = 2(10)(15) = 300."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan substitusi nilai y."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan perkalian 2xy."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "x = 10, t = 20 -> 10y = 150 -> y = 15. Nilai 2xy = 2(10)(15) = 300.",
+        "trik_cepat": "Dari rumus luas segitiga: 1/2 x y x (2x) = xy = 150! Jadi tidak perlu mencari x dan y: langsung 2xy = 2 x 150 = 300.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan aljabar tersembunyi: luas segitiga beralas y dan bertinggi 2x adalah 1/2(y)(2x) = xy, sehingga 2xy langsung sama dengan 2 x Luas segitiga.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1012",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Untuk membentuk panitia sebuah acara, ada 2 org calon ketua, 3 calon sekretaris，dan 2 calon bendahara, serta tdk ada seorangpun yg dicalonkan pasa dua atau lebih jabatan yg berbeda. Jika susunan panitia terdiri dari seorang ketua, seorang sekretaris, dan seorang bendahara , ada berapa cara susunan panitia tsb dibentuk?",
+    "gambar_url": null,
+    "opsi_a": "18 cara",
+    "opsi_b": "16 cara",
+    "opsi_c": "12 cara",
+    "opsi_d": "8 cara",
+    "opsi_e": "10 cara",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : C Karena masing² posisi hanya diambil 1 calon dan tdk ada seorangpun yg merangkap jabatan, maka banyak cara penyusunan = 2x3x2 =12 cara",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "2 org calon ketua, 3 calon sekretaris，dan 2 calon bendahara, serta tdk ada seorangpun yg dicalonkan pasa dua atau lebih jabatan",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Kaidah pencacahan perkalian langsung untuk himpunan kandidat terpisah: 2 x 3 x 2."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan mengalikan kandidat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan mengalikan kandidat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena kandidat tiap jabatan terpisah dan masing-masing dipilih 1 orang, banyak susunan = 2 x 3 x 2 = 12 cara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil 2 x 3 x 2."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bukan hasil 2 x 3 x 2."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Banyak cara = 2 x 3 x 2 = 12 cara.",
+        "trik_cepat": "Kandidat tidak merangkap jabatan -> langsung kalikan semua pilihan: 2 x 3 x 2 = 12.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika tiap jabatan punya daftar calon tersendiri tanpa rangkap, cukup kalikan jumlah calon di masing-masing jabatan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1014",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Ahmad membeli sepatu sebanyak 20 pasang dengan harga masing-masing Rp 35.000,00 per pasang. 20% dari sepatu tersebut dijual dengan kerugian 10% dan sisanya dijual dengan keuntungan 50%. Berapa jumlah uang yang diterima Ahmad dari keseluruhan penjualan sepatu tersebut?",
+    "gambar_url": null,
+    "opsi_a": "Rp 500.000,00",
+    "opsi_b": "Rp 750.000,00",
+    "opsi_c": "Rp 926.000,00",
+    "opsi_d": "Rp 966.000,00",
+    "opsi_e": "Rp 1.000.000,00",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban D Ahmad membeli sepatu sebanyak 20 pasang dengan harga masing-masing Rp 35.000,00 per pasang. - 20% dari sepatu tersebut dijual dengan kerugian 10%, berarti Harga jual per pasang = harga beli – rugi = Rp 35.000,00 – (10% × Rp 35.000,00) = Rp 35.000,00 –Rp 3.500,00 = Rp 31.500,00 Penjualan = 20% × 20 × Rp 31.500,00 = 4 × Rp 31.500,00 = Rp 126.000,00 - Sisanya dijual dengan keuntungan 50% Ha",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "20 pasang dengan harga masing-masing Rp 35.000,00",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Modal total = 20 x 35.000 = Rp700.000."
+        },
+        {
+          "frasa": "20% dari sepatu tersebut dijual dengan kerugian 10% dan sisanya dijual dengan keuntungan 50%",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "4 pasang x 31.500 = 126.000; 16 pasang x 52.500 = 840.000; total = 966.000."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Lebih kecil daripada modal pembelian Rp700.000."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan menghitung persentase untung."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih Rp40.000 akibat kesalahan perkalian harga jual."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "4 pasang dijual @ 0,9 x 35.000 = 126.000; 16 pasang dijual @ 1,5 x 35.000 = 840.000. Total uang diterima = 126.000 + 840.000 = Rp966.000,00."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Pembulatan berlebihan dari hasil penjualan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "(4 x 31.500) + (16 x 52.500) = 126.000 + 840.000 = Rp966.000,00.",
+        "trik_cepat": "Modal = 700.000. Persentase untung bersih = 0,2(-10%) + 0,8(+50%) = -2% + 40% = +38%. Total terima = 1,38 x 700.000 = 966.000.",
+        "estimasi_detik": 12
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Gunakan rata-rata tertimbang persentase untung/rugi: 20%(-10%) + 80%(+50%) = +38%, lalu kalikan 138% dengan modal total.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1015",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Pola kalimat Indonesia pernah juga berjaya sama dengan pola kalimat ...",
+    "gambar_url": null,
+    "opsi_a": "Dagangan mereka kadang-kadang tidak laku.",
+    "opsi_b": "Dia bersedia berkorban demi kepentingan negara.",
+    "opsi_c": "Puisi itu di tulis untuk sahabatnya yang telah tiada.",
+    "opsi_d": "Uangnya disimpan di dalam lemari",
+    "opsi_e": "Kami bertemu orang itu di Indonesia.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban A Pola kalimat pada soal adalah “SKP”. Pola kalimat “dagangan mereka kadang-kadang tidak laku” adalah pola “SKP”.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Indonesia pernah juga berjaya",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pola kalimat: Indonesia (S) + pernah juga (K) + berjaya (P) -> S-K-P."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memiliki pola identik S-K-P: Dagangan mereka (S) + kadang-kadang tidak (K) + laku (P)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Berpola S-P-K (Dia [S] + bersedia berkorban [P] + demi kepentingan negara [K])."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Berpola S-P-K (Puisi itu [S] + ditulis [P] + untuk sahabatnya... [K])."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Berpola S-P-K (Uangnya [S] + disimpan [P] + di dalam lemari [K])."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Berpola S-P-O-K (Kami [S] + bertemu [P] + orang itu [O] + di Indonesia [K])."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Indonesia (S) - pernah juga (Keterangan aspek/waktu) - berjaya (Predikat adjektiva/verba). Sejajar dengan Dagangan mereka (S) - kadang-kadang tidak (K) - laku (P).",
+        "trik_cepat": "Cek posisi keterangan di antara Subjek dan Predikat (S-K-P) -> hanya 'Dagangan mereka kadang-kadang tidak laku' yang menaruh keterangan tepat sebelum predikat.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan letak keterangan waktu/frekuensi ('pernah', 'kadang-kadang'); jika berada di tengah kalimat, polanya adalah S-K-P, bukan S-P-K.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1016",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika 2p + q, 6p + q, dan 14p + q adalah tiga suku deret geometri yang berurutan, maka rasio deretnya adalah…",
+    "gambar_url": null,
+    "opsi_a": "01-Feb",
+    "opsi_b": "01-Mar",
+    "opsi_c": "02-Mar",
+    "opsi_d": "2",
+    "opsi_e": "3",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : D",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "2p + q, 6p + q, dan 14p + q adalah tiga suku deret geometri",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Syarat geometri U2^2 = U1 x U3 menghasilkan q = 2p -> barisan 4p, 8p, 16p -> r = 2; opsi A-C korup format tanggal Excel."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Opsi korup ('01-Feb' dari pecahan 1/2 yang terformat tanggal Excel)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Opsi korup ('01-Mar' dari pecahan 1/3 yang terformat tanggal Excel)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Opsi korup ('02-Mar' dari pecahan 2/3 yang terformat tanggal Excel)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "(6p + q)^2 = (2p + q)(14p + q) => 36p^2 + 12pq + q^2 = 28p^2 + 16pq + q^2 => 8p^2 = 4pq => q = 2p. Suku menjadi 4p, 8p, 16p sehingga rasio = 2; perlu review karena opsi A-C korup tanggal Excel."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak memenuhi rasio 8p / 4p."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "U2^2 = U1 U3 => (6p+q)^2 = (2p+q)(14p+q) => 8p^2 = 4pq => q = 2p. Rasio = (6p+2p)/(2p+2p) = 8p/4p = 2.",
+        "trik_cepat": "Cek selisih antar-suku: U2 - U1 = 4p, U3 - U2 = 8p. Karena selisihnya berlipat 2, rasionya juga 2 -> r = 2.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk memperbaiki opsi A, B, dan C yang terkonversi format tanggal Excel ('1/2', '1/3', '2/3').",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-1017",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Persamaan kuadrat x2 – 5x + 6 = 0 mempunyai akar – akar x1 dan x2. Persamaan kuadrat yang akar – akarnya x1 – 3 dan x2 – 3 adalah …",
+    "gambar_url": null,
+    "opsi_a": "x2 – 2x = 0",
+    "opsi_b": "x2 – 2x + 30 = 0",
+    "opsi_c": "x2 + x = 0",
+    "opsi_d": "x2 + x – 30 = 0",
+    "opsi_e": "x2 + x + 30 = 0",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : C akar – akarnya : x1 – 3 = y --> x1 = y + 3 x2 – 3 = y --> x2 = y + 3 substitusi nilai “x1” atau “x2” kepersamaan kuadrat dalam soal, sehingga menjadi : x2 – 5x + 6 = 0 PK Baru : (y + 3)2 – 5(y + 3) + 6 = 0 y2 + 6y + 9 – 5y – 15 + 6 = 0 y2 + y = 0",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "x2 – 5x + 6 = 0 mempunyai akar – akar x1 dan x2. Persamaan kuadrat yang akar – akarnya x1 – 3 dan x2 – 3",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Substitusi balik x = y + 3 ke persamaan asal: (y+3)^2 - 5(y+3) + 6 = 0 -> y^2 + y = 0."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika salah mensubstitusi (x - 3) alih-alih (x + 3)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan tanda dan konstanta."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Substitusi invers (x + 3) ke x^2 - 5x + 6 = 0: (x + 3)^2 - 5(x + 3) + 6 = x^2 + 6x + 9 - 5x - 15 + 6 = x^2 + x = 0."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Konstanta -30 keliru karena seharusnya 9 - 15 + 6 = 0."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Konstanta +30 keliru."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Akar lama: x^2 - 5x + 6 = 0 -> (x-2)(x-3)=0 -> x1=2, x2=3. Akar baru: 2-3=-1 dan 3-3=0 -> x(x+1)=0 -> x^2 + x = 0.",
+        "trik_cepat": "Karena x^2 - 5x + 6 = 0 mudah difaktorkan (akar 2 dan 3), kurangi langsung dengan 3 -> akar baru -1 dan 0 -> x(x + 1) = x^2 + x = 0.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika persamaan kuadrat asal mudah difaktorkan, langsung cari akar numeriknya lalu bentuk persamaan baru tanpa perlu substitusi aljabar.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1018",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Akar-akar persamaan kuadrat 3x2 + 2x - 5 = 0 adalah x1 dan x2. Hitunglah nilai dari 1/x1 + 1/x2.",
+    "gambar_url": null,
+    "opsi_a": "1/x1 + 1/x2 = 0,1",
+    "opsi_b": "1/x1 + 1/x2 = 0,2",
+    "opsi_c": "1/x1 + 1/x2 = 0,3",
+    "opsi_d": "1/x1 + 1/x2 = 0,4",
+    "opsi_e": "1/x1 + 1/x2 = 0,5",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : D Dari persamaan kuadrat di soal dikertahui a = 3, b = 2, dan c = -5. x1 + x2 = -b/a ⇒ x1 + x2 = -2/3 x1.x2 = c/a ⇒ x1 . x2 = -5/3 1/x1 + 1/x2 = (x1 + x2) / (x1.x2) ⇒ 1/x1 + 1/x2 = (-2/3) / (-5/3) ⇒ 1/x1 + 1/x2 = -2/3 . (-3/5) ⇒ 1/x1 + 1/x2 = 2/5 ⇒ 1/x1 + 1/x2 = 0,4",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "3x2 + 2x - 5 = 0 adalah x1 dan x2. Hitunglah nilai dari 1/x1 + 1/x2",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "1/x1 + 1/x2 = (x1 + x2)/(x1 x2) = (-b/a)/(c/a) = -b/c."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil -b/c."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil -b/c."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil -b/c."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "1/x1 + 1/x2 = -b / c = -2 / (-5) = 2/5 = 0,4."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai hasil -b/c."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "x1 + x2 = -2/3, x1 x2 = -5/3. 1/x1 + 1/x2 = (-2/3) / (-5/3) = 2/5 = 0,4.",
+        "trik_cepat": "Rumus instan 1/x1 + 1/x2 = -b/c -> -2 / (-5) = 2/5 = 0,4.",
+        "estimasi_detik": 5
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Untuk ax^2 + bx + c = 0, nilai (1/x1 + 1/x2) selalu sama dengan -b/c.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-1030",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Dina lebih cermat daripada Doni. Dono lebih cermat daripada Dini, tetapi lebih cerobh daripada Doni.",
+    "gambar_url": null,
+    "opsi_a": "Dono secermat Dina",
+    "opsi_b": "Dini lebih ceroboh dari Doni",
+    "opsi_c": "Dini paling cermat",
+    "opsi_d": "Dono paling ceroboh",
+    "opsi_e": "Dini secermat Doni",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban B Urutan yang paling cermat Dina – Doni – dono – Dini, maka jawaban yang sesuai adalah B, yaitu Dini lebih ceroboh daripada Doni ) + ( √𝟗 𝟑 − √𝟗) + (√𝟒 − √𝟗 ) + ( √𝟒 𝟑 − √𝟗 ) =",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dina lebih cermat daripada Doni. Dono lebih cermat daripada Dini, tetapi lebih cerobh daripada Doni",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Urutan kecermatan: Dina > Doni > Dono > Dini; terdapat salah ketik 'cerobh' dan bocoran fragmen rumus matematika di akhir pembahasan dasar."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Dina paling cermat, sedangkan Dono berada di urutan ketiga."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Urutan cermat dari tertinggi ke terendah adalah Dina > Doni > Dono > Dini, sehingga Dini lebih ceroboh daripada Doni; perlu review ringan untuk salah ketik 'cerobh' dan bocoran fragmen soal lain di akhir pembahasan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "jebakan_negasi_atau_dikotomi",
+          "alasan": "Dini justru berada di posisi paling tidak cermat (paling ceroboh)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Dini lebih ceroboh daripada Dono, sehingga Dini yang paling ceroboh."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Dini berada di bawah Dono dan Doni."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Dina > Doni, dan Doni > Dono > Dini => urutan lengkap: Dina > Doni > Dono > Dini. Jadi Dini lebih ceroboh dari Doni.",
+        "trik_cepat": "Susun rantai '>' : Dina > Doni > Dono > Dini -> Dini paling bawah sehingga pasti lebih ceroboh daripada Doni.",
+        "estimasi_detik": 8
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual ringan untuk menghapus fragmen persamaan akar kuadrat yang bocor di akhir pembahasan dasar dan memperbaiki ejaan 'cerobh'.",
+      "perlu_review_manual": true
+    }
+  }
+]

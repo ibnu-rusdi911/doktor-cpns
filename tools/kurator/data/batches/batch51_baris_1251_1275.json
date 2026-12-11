@@ -1,0 +1,1430 @@
+[
+  {
+    "id_soal": "TIU-1102",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Tujuh orang anak yaitu Manol, Nini, Opi, Peno, Qoni, Reni, dan Sani sedang naik roller coaster yang terdiri atas beberapa kereta yang saling berkaitan. Mereka menaiki 3 kereta terdepan, dengan muatan maksimal 1 kereta adalah 4 orang. Karena telah diisi orang lain, kereta pertama hanya dapat diisi 2 orang dari mereka. Kereta kedua dapat diisi 3 orang dari mereka, dan kereta ketiga dapat diisi 2 orang dari mereka. Aturannya sebagai berikut. - Manol di kereta yang sama dengan Reni. - Sani tidak satu kereta dengan pani atau Qoni. Reni tidak satu kereta dengan Qoni atau Peno. Bila Manol dan Qoni berada di kereta kedua, pernyataan berikut salah, kecuali ….",
+    "gambar_url": null,
+    "opsi_a": "Sani satu kereta dengan Peno.",
+    "opsi_b": "Opi dan Peno berada di kereta ketiga.",
+    "opsi_c": "Reni berada di satu kereta dengan Nini.",
+    "opsi_d": "Peno berada di satu kereta dengan Reni.",
+    "opsi_e": "Manol satu kereta dengan Peno.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bila Manol dan Qoni berada di kereta kedua, pernyataan berikut salah, kecuali Opi dan Peno berada di kereta ketiga, karena Peno tidak boleh bersama dengan Sani atau Nini (kereta pertama).",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis penempatan kelompok pada tiga kereta dengan syarat pasangan dan larangan; soal perlu review karena ada typo nama ('pani') serta kontradiksi premis antara 'Manol dan Qoni di kereta kedua' dengan 'Manol sama dengan Reni' dan 'Reni tidak satu kereta dengan Qoni'.",
+    "kata_kunci": [
+      {
+        "frasa": "Manol di kereta yang sama dengan Reni",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Reni tidak satu kereta dengan Qoni atau Peno",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      },
+      {
+        "frasa": "pernyataan berikut salah, kecuali",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak konsisten dengan pembatasan pasangan Sani dan kapasitas kereta."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai kunci jawaban pada data sumber meski premis soal mengandung kontradiksi yang perlu ditinjau ulang."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Reni harus satu kereta dengan Manol sesuai aturan pertama."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melanggar aturan eksplisit bahwa Reni tidak satu kereta dengan Peno."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jika Manol satu kereta dengan Reni, maka Peno tidak bisa bersama Manol karena Reni terpisah dari Peno."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Petakan kapasitas kereta (2, 3, 2) lalu eliminasi opsi yang melanggar aturan larangan pasangan; perbaiki typo 'pani' dan kontradiksi posisi Qoni saat review.",
+      "trik_cepat": "Periksa larangan langsung Reni-Peno dan Manol=Reni untuk mencoret opsi yang pasti mustahil.",
+      "estimasi_detik": 90
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1103",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Pembangunan sebuah perumahan direncanakan akan selesai dalam waktu 60 hari oleh 50 orang pekerja. Setelah dikerjakan selama 40 hari, pekerjaan dihentikan selama 16 hari karena adanya kebijakan PPKM dari Pemerintah. Jika kemampuan bekerja setiap orang sama dan agar perumahan tersebut selesai tepat waktu, berapa banyaknya pekerja tambahan yang diperlukan?",
+    "gambar_url": null,
+    "opsi_a": "120 orang",
+    "opsi_b": "160 orang",
+    "opsi_c": "180 orang",
+    "opsi_d": "200 orang",
+    "opsi_e": "240 orang",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "𝐽𝑢𝑚𝑙𝑎ℎ ℎ𝑎𝑟𝑖 ∶ 𝐽𝑢𝑚𝑙𝑎ℎ 𝑝𝑒𝑘𝑒𝑟𝑗𝑎 60 ∶ 50 40 ∶ 50 16 ∶ 0 𝑆𝑖𝑠𝑎 4 ∶ 𝑃 𝑃𝑒𝑛𝑦𝑒𝑙𝑒𝑠𝑎𝑖𝑎𝑛 𝑑𝑖𝑘𝑎𝑙𝑖𝑘𝑎𝑛 𝑙𝑢𝑟𝑢𝑠,𝑠𝑒ℎ𝑖𝑛𝑔𝑔𝑎 ∶ 60×50 = (40×50)+(16×0)+(4×𝑃) 3000 = 2000+0+4𝑃 1000 = 4𝑃 𝑃 = 250 𝐽𝑎𝑑𝑖 𝑡𝑎𝑚𝑏𝑎ℎ𝑎𝑛 𝑝𝑒𝑘𝑒𝑟𝑗𝑎 𝑎𝑑𝑎𝑙𝑎ℎ 250–50 = 200 𝑜𝑟𝑎𝑛𝑔.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan berbalik nilai pada proyek terhenti: hitung total beban kerja (hari × pekerja), kurangi progres yang sudah selesai, lalu bagi dengan sisa hari efektif.",
+    "kata_kunci": [
+      {
+        "frasa": "60 hari oleh 50 orang pekerja",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "dikerjakan selama 40 hari",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "dihentikan selama 16 hari",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "pekerja tambahan yang diperlukan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menghitung sisa hari kerja atau beban kerja yang tersisa."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil pembagian tidak tepat terhadap sisa 4 hari efektif."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Perkiraan jumlah pekerja yang belum sesuai perhitungan beban kerja."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sisa beban kerja = (60-40)×50 = 1000 hari-orang untuk 4 hari sisa, butuh 250 pekerja sehingga tambahannya 250 - 50 = 200 orang."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mendekati total pekerja akhir (250), bukan tambahan pekerja yang ditanyakan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Total = 60 × 50 = 3.000. Selesai = 40 × 50 = 2.000. Sisa = 1.000 untuk 60 - 40 - 16 = 4 hari, sehingga butuh 1.000/4 = 250 orang. Tambahan = 250 - 50 = 200 orang.",
+      "trik_cepat": "Tambahan pekerja = (pekerja awal × hari berhenti) / sisa hari = (50 × 16) / 4 = 200 orang.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1104",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Pak Marto bepergian dengan mobil dari kota A ke kota B yang berjarak 250 km dengan kecepatan rata-rata 60 km/jam, dan berangkat pukul 07.00 WIB. Adapun Pak Dalono dengan mobilnya berangkat dari kota B menuju kota A dengan kecepatan rata-rata 50 km/jam dan berangkat pukul 07.30. Pada pukul berapa mereka berdua akan berpapasan di tengah jalan apabila menggunakan rute yang sama namun berlawanan arah?",
+    "gambar_url": null,
+    "opsi_a": "Pukul 09.30",
+    "opsi_b": "Pukul 09.45",
+    "opsi_c": "Pukul 10.00",
+    "opsi_d": "Pukul 10.30",
+    "opsi_e": "Pukul 11.00",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "1 𝑃𝑎𝑘 𝑀𝑎𝑟𝑡𝑜 𝑚𝑒𝑛𝑑𝑎ℎ𝑢𝑙𝑢𝑖 𝑠𝑒𝑙𝑎𝑚𝑎 30 𝑚𝑒𝑛𝑖𝑡 𝑠𝑒𝑗𝑎𝑢ℎ = 60× = 30 𝑘𝑚. 2 𝑆𝑒𝑙𝑖𝑠𝑖ℎ 𝑗𝑎𝑟𝑎𝑘 250−30 220 𝑊𝑎𝑘𝑡𝑢 𝑏𝑒𝑟𝑝𝑎𝑝𝑎𝑠𝑎𝑛 = = = = 2 𝑗𝑎𝑚. 𝐽𝑢𝑚𝑙𝑎ℎ 𝑘𝑒𝑐𝑒𝑝𝑎𝑡𝑎𝑛 60+50 110 𝑀𝑒𝑟𝑒𝑘𝑎 𝑏𝑒𝑟𝑑𝑢𝑎 𝑎𝑘𝑎𝑛 𝑏𝑒𝑟𝑝𝑎𝑝𝑎𝑠𝑎𝑛 𝑝𝑢𝑘𝑢𝑙 07.30+2 𝑗𝑎𝑚 = 09.30.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Masalah berpapasan dengan waktu berangkat berbeda: hitung jarak yang sudah ditempuh pihak pertama sebelum pihak kedua berangkat, lalu bagi sisa jarak dengan jumlah kedua kecepatan.",
+    "kata_kunci": [
+      {
+        "frasa": "berjarak 250 km",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "kecepatan rata-rata 60 km/jam",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "berangkat pukul 07.00 WIB",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "berangkat pukul 07.30",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dalam 30 menit Pak Marto menempuh 30 km, sisa jarak 220 km dibagi (60+50) = 2 jam, berpapasan pukul 07.30 + 2 jam = 09.30."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Keliru menambahkan waktu tunggu atau pembagian selisih jarak."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menghitung dari pukul 08.00 atau salah menjumlah kecepatan."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Estimasi waktu tempuh terlalu lama untuk total kecepatan 110 km/jam."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak memperhitungkan kecepatan gabungan kedua mobil."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Jarak awal 30 menit = 60 × 0,5 = 30 km. Sisa jarak = 250 - 30 = 220 km. Waktu berpapasan = 220 / (60 + 50) = 2 jam setelah 07.30, yaitu pukul 09.30.",
+      "trik_cepat": "Selisih 0,5 jam = 30 km; sisa 220 km dibagi 110 km/jam = 2 jam; 07.30 + 2 jam = 09.30.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1105",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Lima anak Ana, Ani, Anu, Ane, Ano mengantri tiket di Bioskop. Ani adalah anak yang berada di barisan kedua di belakang Ana. Ana bukan anak kedua dalam antrian. Anu berada tepat di depan Ane. Jika Anu berdiri tepat di belakang Ani, maka Ano menempati posisi?",
+    "gambar_url": null,
+    "opsi_a": "Satu",
+    "opsi_b": "Dua",
+    "opsi_c": "Tiga",
+    "opsi_d": "Empat",
+    "opsi_e": "Lima",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Urutan antrian = Ana – ⋯ – Ani – Anu – Ane Maka Ano berada di antrian nomor 2.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Penalaran analitis urutan linear 5 objek: rangkai blok posisi yang berdekatan terlebih dahulu ('tepat di depan'/'tepat di belakang'), lalu tempatkan posisi tersisa.",
+    "kata_kunci": [
+      {
+        "frasa": "barisan kedua di belakang Ana",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Ana bukan anak kedua",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      },
+      {
+        "frasa": "Anu berada tepat di depan Ane",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Anu berdiri tepat di belakang Ani",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Posisi pertama ditempati Ana karena Ana diikuti selang satu anak menuju Ani-Anu-Ane."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Urutan lengkap adalah Ana (1), Ano (2), Ani (3), Anu (4), Ane (5), sehingga Ano di posisi kedua."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Posisi ketiga ditempati Ani, dua langkah di belakang Ana."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Posisi keempat ditempati Anu tepat di belakang Ani."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Posisi kelima ditempati Ane tepat di belakang Anu."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Rantai berurutan: Ani – Anu – Ane. Karena Ani dua langkah di belakang Ana, urutan menjadi Ana – [kosong] – Ani – Anu – Ane. Slot kosong posisi 2 diisi Ano.",
+      "trik_cepat": "Blok Ani-Anu-Ane mengambil 3 kursi berurutan di belakang, Ana di kursi 1, sisa kursi 2 milik Ano.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1106",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Enam anak A, B, C, D, E, dan F akan berfoto berjajar dalam satu baris. Banyaknya cara berfoto jika B, C, dan D harus selalu berdampingan adalah ….",
+    "gambar_url": null,
+    "opsi_a": "72",
+    "opsi_b": "84",
+    "opsi_c": "144",
+    "opsi_d": "360",
+    "opsi_e": "720",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "𝐴𝑛𝑔𝑔𝑎𝑝 𝐵,𝐶,𝑑𝑎𝑛 𝐷 𝑎𝑑𝑎𝑙𝑎ℎ 𝑠𝑒𝑝𝑎𝑘𝑒𝑡 𝑏𝑒𝑟𝑛𝑎𝑚𝑎 𝑃,𝑚𝑎𝑘𝑎 𝑗𝑢𝑚𝑙𝑎ℎ𝑛𝑦𝑎 𝑚𝑒𝑛𝑗𝑎𝑑𝑖 4 𝑜𝑟𝑎𝑛𝑔 𝑦𝑎𝑖𝑡𝑢 𝐴,𝑃,𝐸,𝑑𝑎𝑛 𝐹. 𝐵𝑎𝑛𝑦𝑎𝑘 𝑐𝑎𝑟𝑎 𝑚𝑒𝑛𝑦𝑢𝑠𝑢𝑛 4 𝑜𝑟𝑎𝑛𝑔 𝑡𝑒𝑟𝑠𝑒𝑏𝑢𝑡 𝑎𝑑𝑎𝑙𝑎ℎ 4! = 4×3×2×1 = 24 𝑐𝑎𝑟𝑎 𝑁𝑎𝑚𝑢𝑛 𝑑𝑖 𝑎𝑛𝑡𝑎𝑟𝑎 𝐵,𝐶,𝑑𝑎𝑛 𝐷 𝑑𝑎𝑝𝑎𝑡 𝑝𝑢𝑙𝑎 𝑑𝑖𝑠𝑢𝑠𝑢𝑛 𝑠𝑒𝑏𝑎𝑛𝑦𝑎𝑘 = 3! = 3×2×1 = 6 𝑐𝑎𝑟𝑎. 𝑆𝑒ℎ𝑖𝑛𝑔𝑔𝑎,𝑡𝑜𝑡𝑎𝑙 𝑐𝑎𝑟𝑎 𝑎𝑑𝑎𝑙𝑎ℎ 24×6 = 144 𝑐𝑎𝑟𝑎.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Permutasi dengan syarat berkelompok: ikat elemen yang harus berdampingan sebagai 1 blok, kalikan permutasi antarblok dengan permutasi internal di dalam blok.",
+    "kata_kunci": [
+      {
+        "frasa": "Enam anak A, B, C, D, E, dan F",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "B, C, dan D harus selalu berdampingan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hasil perkalian permutasi internal dan eksternal tidak tepat."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil perkalian faktorial yang valid untuk permutasi baris."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kelompok {B,C,D} dianggap 1 unit bersama A, E, F menjadi 4 objek: 4! × 3! = 24 × 6 = 144 cara."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan faktor pengali (seperti 6!/2)."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan 6! tanpa syarat berdampingan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Gabung B, C, D menjadi 1 blok -> total 4 elemen disusun 4! = 24 cara. Di dalam blok ada 3! = 6 susunan. Total = 24 × 6 = 144.",
+      "trik_cepat": "4! × 3! = 24 × 6 = 144.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1108",
+    "subtes": "TIU",
+    "topik_2026": "Deret Angka",
+    "pertanyaan": "3, 17, 35, 65, 99, 145, ....",
+    "gambar_url": null,
+    "opsi_a": "168",
+    "opsi_b": "170",
+    "opsi_c": "195",
+    "opsi_d": "196",
+    "opsi_e": "197",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "+32 +48 +80 3, 17, 35, 65, 99, 145, 195 +32 +64 +96 +32 +32",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret angka dua tingkat atau pola kuadrat genap bergantian (-1 dan +1): periksa selisih antarsuku (+14, +18, +30, +34, +46) atau pola n² ± 1.",
+    "kata_kunci": [
+      {
+        "frasa": "3, 17, 35, 65, 99, 145",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih dari 145 hanya +23, terlalu kecil dibanding kenaikan sebelumnya."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih dari 145 hanya +25, tidak mengikuti kenaikan selisih."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti pola 2²-1, 4²+1, 6²-1, 8²+1, 10²-1, 12²+1, sehingga suku berikutnya 14²-1 = 195."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan 14², lupa mengurangi 1."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan 14²+1, keliru tanda selang-seling (-1, +1)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Selisih antarsuku: +14, +18, +30, +34, +46. Selisih tingkat dua bergantian +4, +12, +4, +12, sehingga selisih berikutnya 46 + 4 = 50 -> 145 + 50 = 195.",
+      "trik_cepat": "Pola bilangan genap kuadrat ± 1: 14² - 1 = 196 - 1 = 195.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1109",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika diketahui 𝑚+𝑛 = 20, 𝑚𝑛 = 19 maka ....",
+    "gambar_url": null,
+    "opsi_a": "𝑚 < 𝑛",
+    "opsi_b": "𝑚 = 𝑛",
+    "opsi_c": "𝑚 > 𝑛",
+    "opsi_d": "𝑚−𝑛 > 1",
+    "opsi_e": "Hubungan 𝑚 dan 𝑛 tidak dapat ditentukan",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jika ditambah harus dapat 20 dan jika dikali sama dengan 19 maka bilangan yang dimaksud adalah 1 dan 19. Jika 𝑚 = 19 dan 𝑛 = 1 maka 𝑚 > 1, sedangkan jika 𝑚 = 1 dan 𝑛 = 19 maka 𝑚 < 𝑛, sehingga hubungan 𝑚 dan 𝑛 tidak dapat ditentukan.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan kuantitatif dua variabel simetris: persamaan jumlah dan hasil kali yang simetris terhadap m dan n menghasilkan dua pasangan nilai yang saling tertukar.",
+    "kata_kunci": [
+      {
+        "frasa": "𝑚+𝑛 = 20, 𝑚𝑛 = 19",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya benar jika m = 1 dan n = 19, mengabaikan kasus terbaliknya."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Jika m = n = 10, hasil kalinya 100, bukan 19."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya benar jika m = 19 dan n = 1, mengabaikan kasus terbaliknya."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak selalu benar karena saat m = 1 dan n = 19, nilai m - n = -18."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Karena pasangan (m, n) bisa (19, 1) atau (1, 19), hubungan m dan n tidak dapat ditentukan secara tunggal."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Faktorkan m(20 - m) = 19 -> m² - 20m + 19 = 0 -> (m-19)(m-1) = 0. Bisa m=19, n=1 (m>n) atau m=1, n=19 (m<n).",
+      "trik_cepat": "Persamaan simetris m+n dan mn tanpa syarat tambahan selalu berarti m dan n bisa bertukar nilai -> hubungan tidak dapat ditentukan.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1110",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Seandainya sekarang pukul 6 untuk jam dua puluh empatan yang berjalan terus menerus, maka pukul berapa 2021 jam kemudian?",
+    "gambar_url": null,
+    "opsi_a": "13",
+    "opsi_b": "12",
+    "opsi_c": "11",
+    "opsi_d": "10",
+    "opsi_e": "9",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "2021 dibagi 24 bersisa 5, maka 6 + 5 = 11.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Aritmetika modular pada siklus 24 jam: cari sisa pembagian jumlah jam oleh 24 lalu tambahkan ke jam awal.",
+    "kata_kunci": [
+      {
+        "frasa": "pukul 6",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "jam dua puluh empatan",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "2021 jam kemudian",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menghitung sisa pembagian 2021 oleh 24."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 1 jam dari hasil sisa pembagian yang benar."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "2021 = 24 × 84 + 5, sehingga 5 jam setelah pukul 6 adalah pukul 11."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kekurangan 1 jam dari hasil sisa pembagian yang benar."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah membagi dengan siklus 12 jam atau keliru sisa."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "2021 mod 24: 24 × 80 = 1920, sisa 101; 24 × 4 = 96, sisa 5. Pukul 6 + 5 = pukul 11.",
+      "trik_cepat": "2016 habis dibagi 24 (24×84), sisa 2021 - 2016 = 5; 6 + 5 = 11.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1111",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Seseorang membeli laptop. Satu bulan kemudian, laptop tersebut dijual kembali dikarenakan ada kebutuhan yang mendesak. Ia mengalami kerugian 12% dari harga belinya. Jika laptop tersebut laku dijual seharga Rp3.960.000,00, maka harga ia membeli laptop tersebut adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Rp5.000.000,00",
+    "opsi_b": "Rp4.750.000,00",
+    "opsi_c": "Rp4.500.000,00",
+    "opsi_d": "Rp4.250.000,00",
+    "opsi_e": "Rp4.000.000,00",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diketahui persentase rugi = 12% dan harga jual = Rp3.960.000,00. 100 100 Harga beli = ×3.960.000 = ×3.960.000 = 4.500.000. 100−12 88",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Aritmetika sosial mencari harga beli dari persentase rugi: Harga Beli = 100 / (100 - %rugi) × Harga Jual. Kunci CSV ('D') perlu direview karena tidak sesuai dengan perhitungan pada pembahasan ('Rp4.500.000,00').",
+    "kata_kunci": [
+      {
+        "frasa": "kerugian 12% dari harga belinya",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "laku dijual seharga Rp3.960.000,00",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "harga ia membeli",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu besar; 88% dari 5.000.000 adalah 4.400.000."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "88% dari 4.750.000 adalah 4.180.000, bukan 3.960.000."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Secara matematis 3.960.000 / 0,88 = 4.500.000 sesuai pembahasan, namun kunci CSV tercatat pada opsi lain."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban CSV ('D'), meski secara matematis 88% dari Rp4.250.000 hanya Rp3.740.000 sehingga wajib direview."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "88% dari 4.000.000 adalah 3.520.000."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Harga Beli = (100 / (100 - 12)) × 3.960.000 = (100/88) × 3.960.000 = 4.500.000 (verifikasi ulang kunci D pada CSV).",
+      "trik_cepat": "396 / 88 = 4,5 -> Rp4.500.000,00 (perlu koreksi kunci dari D ke C).",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1113",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Seorang pedagang membeli 3 karung beras dengan harga Rp2.040.000,00. Dalam tiap karung tersebut tertera bruto 100 kg dan tara 2%. Jika pedagang tersebut menjual beras dengan harga Rp7.200,00 per kg, maka besar keuntungan yang diperoleh adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Rp123.400,00",
+    "opsi_b": "Rp120.000,00",
+    "opsi_c": "Rp108.000,00",
+    "opsi_d": "Rp92.600,00",
+    "opsi_e": "Rp76.800,00",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Barang kotor (bruto) tiap karung 100 kg dengan tara 2%, maka berat bersih 98 kg. Pendapatan dari total penjualan = 98 x 3 x 7.200 = 2.116.800. Keuntungan = Rp2.116.800,00 – Rp2.040.000,00 = Rp76.800,00.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Aritmetika sosial bruto-tara-neto dan laba: hitung berat bersih (neto = bruto - tara) per karung, kalikan jumlah karung dan harga jual per kg, lalu kurangi modal beli.",
+    "kata_kunci": [
+      {
+        "frasa": "3 karung beras dengan harga Rp2.040.000,00",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "bruto 100 kg dan tara 2%",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Rp7.200,00 per kg",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "besar keuntungan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menghitung neto atau perkalian total penjualan."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menggunakan bruto 100 kg tanpa tara (300 × 7.200 = 2.160.000; untung 120.000)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kesalahan pengurangan modal atau persentase tara."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Perhitungan selisih penjualan dan modal tidak tepat."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Neto per karung 98 kg × 3 = 294 kg; penjualan 294 × 7.200 = Rp2.116.800; untung = Rp2.116.800 - Rp2.040.000 = Rp76.800,00."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Neto = 3 × (100 - 2) = 294 kg. Total jual = 294 × 7.200 = 2.116.800. Untung = 2.116.800 - 2.040.000 = 76.800.",
+      "trik_cepat": "294 × 7.200 berakhir digit 800, lalu 2.116.800 - 2.040.000 = 76.800.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1114",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Pompa air A mengalirkan air sebanyak 150 liter dalam 40 menit, sedangkan pompa B dapat mengalirkan air sebanyak 150 liter dalam waktu 50 menit. Berapa persen pompa air A memompa lebih cepat dari pompa B?",
+    "gambar_url": null,
+    "opsi_a": "60%",
+    "opsi_b": "45%",
+    "opsi_c": "30%",
+    "opsi_d": "27%",
+    "opsi_e": "25%",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Debit pompa air A = = 3,75 liter/menit. 150 40 150 15 4 15 = = Debit pompa air B = = 3 liter/menit. 50 Persentase pompa air A lebih cept dari B = 5 3,75−3 3 × 100% = 0,75 3 × 100% = 25%.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan persentase kecepatan kerja untuk volume sama: karena volume identik, rasio kecepatan berbanding terbalik dengan waktu (A/B = 50/40 = 1,25 -> lebih cepat 25%).",
+    "kata_kunci": [
+      {
+        "frasa": "150 liter dalam 40 menit",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "150 liter dalam waktu 50 menit",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "lebih cepat dari pompa B",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil perbandingan debit A dan B."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kesalahan pembagian selisih debit."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menjadikan penyebut atau selisih waktu."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Angka perkiraan yang tidak sesuai rasio 5/4."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Debit A = 3,75 L/menit dan B = 3 L/menit, sehingga (3,75 - 3)/3 × 100% = 25%."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Debit A = 150/40 = 3,75; Debit B = 150/50 = 3. Persentase lebih cepat = (3,75 - 3)/3 × 100% = 25%.",
+      "trik_cepat": "Volume sama -> rasio kecepatan A:B = 50:40 = 5:4 = 1,25 -> 25% lebih cepat.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1115",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "..... berhubungan dengan lemari kayu, sebagaimana penjahit berhubungan dengan ....",
+    "gambar_url": null,
+    "opsi_a": "Pohon – benang",
+    "opsi_b": "Tukang kayu – kain",
+    "opsi_c": "Pakaian – mesin jahit",
+    "opsi_d": "Tukang kayu – baju",
+    "opsi_e": "Kayu – pakaian",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tukang kayu membuat lemari kayu, sebagaimana penjahit membuat baju.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Analogi verbal hubungan profesi dan hasil karyanya (pembuat : produk).",
+    "kata_kunci": [
+      {
+        "frasa": "lemari kayu",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "penjahit",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pohon adalah bahan baku, bukan profesi pembuat lemari kayu."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kain adalah bahan baku yang diolah penjahit, bukan produk jadi seperti lemari kayu."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mesin jahit adalah alat kerja, sedangkan lemari kayu adalah hasil karya."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tukang kayu membuat lemari kayu, sebagaimana penjahit membuat baju."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kayu adalah bahan dasar, bukan pelaku profesi."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Padankan relasi [Profesi] menghasilkan [Produk]: Tukang kayu : lemari kayu :: Penjahit : baju.",
+      "trik_cepat": "Cek sisi kanan dulu: penjahit menghasilkan baju/pakaian; cek sisi kiri: yang membuat lemari kayu adalah tukang kayu.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1116",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Dalam satu tahun, populasi burung yang hidup di hutan Kalimantan bertambah 10%. Kemudian 9,5% dari burung-burung itu berpindah ke hutan lain untuk mencari makanan. Hal yang dapat disimpulkan mengenai populasi burung di hutan Kalimantan di akhir tahun adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Bertambah sebesar 0,5%",
+    "opsi_b": "Berkurang sebesar 0,5%",
+    "opsi_c": "Tetap tidak mengalami perubahan",
+    "opsi_d": "Bertambah sebesar 0,45%",
+    "opsi_e": "Berkurang sebesar 0,45%",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Misalkan banyaknya burung adalah 100 burung. Lalu bertambah 10% menjadi 110 burung. Kemudian 9,5% dari 110 burung adalah 10,45 pindah ke hutan lain, maka populasinya menjadi 110 − 10,45 = 99,55. Oleh karena itu maka persentase berkurangnya burung adalah = 100−99,55 100 × 100% = 0,45%.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perubahan persentase beruntun: pengurangan persentase kedua dihitung dari basis baru (110%), bukan dari basis awal (100%), sehingga hasil akhir tidak sama dengan selisih langsung 10% - 9,5%.",
+    "kata_kunci": [
+      {
+        "frasa": "bertambah 10%",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "9,5% dari burung-burung itu berpindah",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "populasi burung di hutan Kalimantan di akhir tahun",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mengurangkan langsung 10% - 9,5% = +0,5% tanpa memperhitungkan basis baru 110%."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah tanda dan salah basis persentase."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Perubahan +10% lalu -9,5% tidak saling meniadakan."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Angka 0,45% benar, tetapi arahnya berkurang bukan bertambah."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dari 100 menjadi 110, lalu berkurang 9,5% × 110 = 10,45 menjadi 99,55, sehingga turun 0,45%."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Misal awal = 100. Setelah +10% = 110. Berkurang 9,5% × 110 = 10,45. Akhir = 110 - 10,45 = 99,55 (berkurang 0,45%).",
+      "trik_cepat": "1,10 × (1 - 0,095) = 1,10 × 0,905 = 0,9955 -> turun 0,45%.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1120",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika {x = 0,178 + 6,017 + 5,278925} dan {y = 12}, manakah pernyataan benar? pukul",
+    "gambar_url": null,
+    "opsi_a": "x > y Koko. Pada pukul berapakah Moko tepat",
+    "opsi_b": "x < y akan menyusul Koko?",
+    "opsi_c": "x = y A. 13.16 WIB",
+    "opsi_d": "hubungan x dan y tak dapat ditentukan C. 13.28 WIB",
+    "opsi_e": "x ≠ y",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "x = 0,178 + 6,017 + 5,278925 ║y = 12 = 11,473925 ║ × 2 Jadi, x < y (B) Angka yang dicetak tebal ditambah 3 dan maka:",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan penjumlahan desimal terhadap bilangan bulat; soal perlu review karena teks soal dan opsi terkontaminasi potongan soal lain ('Koko', 'Moko', '13.16 WIB').",
+    "kata_kunci": [
+      {
+        "frasa": "x = 0,178 + 6,017 + 5,278925",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "y = 12",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah menjumlahkan nilai desimal x; opsi juga mengandung teks soal lain yang bocor."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Nilai x = 11,473925 lebih kecil dari y = 12; bersihkan teks bocor pada opsi saat review."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Nilai x tidak sama dengan 12; opsi mengandung teks soal lain yang bocor."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Nilai x dan y eksplisit berupa angka pasti sehingga hubungannya dapat ditentukan."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Meskipun x ≠ y benar secara umum, perbandingan ketidaksamaan x < y lebih spesifik."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "x = 0,178 + 6,017 + 5,278925 = 11,473925 < 12 = y.",
+      "trik_cepat": "Taksir angka depan: 0,1 + 6,0 + 5,2 = 11,3 (ditambah sisa desimal < 0,2) tetap < 12.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1121",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika 2x = 64b dan 3y pernyataan berikut yang benar?",
+    "gambar_url": null,
+    "opsi_a": "x > y posisi melingkar, banyaknya cara untuk",
+    "opsi_b": "x < y mengatur posisi duduk anggota kelompok",
+    "opsi_c": "x = y tersebut adalah ...",
+    "opsi_d": "hubungan x dan y tak dapat A. 720 ditentukan B. 1440",
+    "opsi_e": "x ≠ y C. 2520",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "2x = 64 ║3y = 81 2x = 26 ║3y = 34 8 × 2 = 16 dan 10 + 3 = 13. x = 6 ║y = 4 Jad, x > y (A) 24 23 21 22 20 19 17 18 10−14 + −8 2 −10",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan eksponen; soal perlu review karena penulisan persamaan terpotong/korup ('64b dan 3y') dan opsi terkontaminasi teks soal permutasi melingkar.",
+    "kata_kunci": [
+      {
+        "frasa": "2x = 64b",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "pernyataan berikut yang benar",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berdasarkan pembahasan sumber, 2^x = 64 (x=6) dan 3^y = 81 (y=4) sehingga x > y; perbaiki teks soal dan opsi yang bocor."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Berlawanan dengan hasil x = 6 dan y = 4 pada pembahasan sumber."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "x dan y bernilai berbeda pada pembahasan sumber."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Dengan soal utuh 2^x = 64 dan 3^y = 81, nilai x dan y pasti dapat ditentukan."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hubungan lebih spesifik adalah x > y."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Jika soal dipulihkan menjadi 2^x = 64 dan 3^y = 81, maka x = 6 dan y = 4 sehingga x > y.",
+      "trik_cepat": "Ubah ke basis pangkat: 64 = 2^6 dan 81 = 3^4.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1122",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dari suatu kelas yang orang siswa diperoleh nilai rata-rata kelas 7,00 untuk pelajaran saja. Jika nilai 5 siswa tertinggi dengan rata-rata 8,50 dan 10 nilai siswa terendah dengan 6,00 berapa nilai rata-rata siswa sisanya?",
+    "gambar_url": null,
+    "opsi_a": "6,60",
+    "opsi_b": "7,10",
+    "opsi_c": "7,60 jika bekerja melampaui pukul",
+    "opsi_d": "7,80",
+    "opsi_e": "Salah semua",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "25 abjad 177,5 = =7,10 (C) bergantian. Oleh karena itu, urutan huruf 25 (2) dan jawabannya",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Rata-rata gabungan kelas; soal perlu review karena jumlah siswa hilang dari pertanyaan, opsi C bocor teks lain, dan kunci CSV ('C': 7,60) bertentangan dengan pembahasan ('7,10').",
+    "kata_kunci": [
+      {
+        "frasa": "rata-rata kelas 7,00",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "5 siswa tertinggi dengan rata-rata 8,50",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "10 nilai siswa terendah dengan 6,00",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil perhitungan rata-rata sisa siswa."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jika total siswa 25, sisa 10 siswa memiliki rata-rata (175 - 42,5 - 60)/10 = 7,25 atau sesuai pembahasan 7,10, bukan 7,60."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('C'), namun wajib direview karena jumlah siswa tidak tercantum di soal dan ada teks bocor pada opsi."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai perhitungan rata-rata gabungan."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Opsi cadangan yang tidak dapat diverifikasi tanpa jumlah total siswa."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lengkapi jumlah total siswa terlebih dahulu saat review sebelum menghitung (Total×7,00 - 5×8,50 - 10×6,00) / (Total - 15).",
+      "trik_cepat": "Pastikan jumlah total siswa tersedia sebelum menerapkan rumus rata-rata gabungan.",
+      "estimasi_detik": 45
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1123",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Kecepatan Heri berlari adalah tiga kali kecepatan Zainal berjalan. Zainal berjalan pulang. Jika Heri kemudian berlari mengejar Zainal, pukul dua kali tinggi berapa Heri tepat menyusul Zainal?",
+    "gambar_url": null,
+    "opsi_a": "11.39 WIB",
+    "opsi_b": "11.42 WIB",
+    "opsi_c": "11.45 WIB",
+    "opsi_d": "11.49 WIB",
+    "opsi_e": "11.52 WIB",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "S = v.t susunan telah dibalik). v Heri = 3 v Zaenal 3v.t = (6 menit × v) + v.t (Karena kecepatan dihitung dalam jam, maka satuan menit dikonversi ke jam) 3vt = (0,1 . v) + vt 2vt = 0,1 . v t = 0,05 = 1/20 jam = 3 menit Heri tepat menyusul Zaenal pada pukul: 13.36 + 00.03 = 11.39 (A) 13 kjt = 12 kj t = 12/3 t = 12/3 t = 4 (A) = 30 . 24 = 720 (A) – 95 = 30. (C) πx rS2tSx2 = πrS2 58. + 3 + 3 + 3 2 4 ",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Masalah susul-menyusul; soal perlu review karena jam berangkat dan selisih waktu hilang/korup ('pukul dua kali tinggi'), serta kunci CSV ('D': 11.49) tidak cocok dengan pembahasan ('11.39').",
+    "kata_kunci": [
+      {
+        "frasa": "tiga kali kecepatan Zainal",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "mengejar Zainal",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Sesuai angka akhir pembahasan (11.39), namun bukan kunci yang tercatat pada CSV."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Selisih waktu tidak sesuai perhitungan 3 menit pada pembahasan."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hitungan waktu susul."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('D'), namun wajib direview karena waktu awal dan selisih menit hilang dari teks soal."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hitungan waktu susul."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Setelah jam berangkat dan selisih waktu dipulihkan, gunakan t_susul = (v_Z × Δt) / (v_H - v_Z).",
+      "trik_cepat": "Karena v_H = 3 v_Z, waktu menyusul setelah Heri berangkat selalu Δt / 2.",
+      "estimasi_detik": 35
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1124",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "X W U V T S Q R P",
+    "gambar_url": null,
+    "opsi_a": "M dan N",
+    "opsi_b": "N dan M",
+    "opsi_c": "M dan L",
+    "opsi_d": "L dan M",
+    "opsi_e": "N dan L",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "X W U V T S Q R P Q 16 15 bahwa polanya adalah urutan dengan dua huruf dibalik (1) adalah N, M, sehingga M, N (ingat sebelumnya",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Deret huruf berpasangan dengan pembalikan tiap pasangan kedua; soal perlu review karena deret terpotong di 'P' (kehilangan 'O' dan tanda '...') sebelum menanyakan 'M dan N'.",
+    "kata_kunci": [
+      {
+        "frasa": "X W U V T S Q R P",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pola menurun dari X-W, (V-U dibalik jadi U-V), T-S, (R-Q dibalik jadi Q-R), P-O, lalu (N-M dibalik jadi M dan N)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Urutan N dan M belum dibalik sesuai pola pasangan genap."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melewati huruf O dan N secara keliru."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melompati huruf N."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melompati huruf M."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Kelompokkan per 2 huruf mundur dari X: (X,W), (U,V), (T,S), (Q,R), (P,O), (M,N).",
+      "trik_cepat": "Setiap blok kedua dibalik urutannya; setelah P-O adalah blok M-N.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1126",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Tempat yang tidak mungkin setelah Alun-alun adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Keraton",
+    "opsi_b": "Candi Prambanan",
+    "opsi_c": "Candi Borobudur",
+    "opsi_d": "Malioboro",
+    "opsi_e": "Parangkritis",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tidak sesuai premis ketiga (Parangkritis harus ... dst).",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis urutan kunjungan tempat wisata; soal perlu review karena teks bacaan/premis aturan kunjungan tidak disertakan dalam kolom pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "tidak mungkin setelah Alun-alun",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kemungkinan valid menurut aturan yang hilang dari teks soal."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kemungkinan valid menurut aturan yang hilang dari teks soal."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kemungkinan valid menurut aturan yang hilang dari teks soal."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('D'), namun wajib dilengkapi premis bacaannya saat review."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kemungkinan valid menurut aturan yang hilang dari teks soal."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Tambahkan teks premis urutan kunjungan wisata sebelum menyusun diagram urutan.",
+      "trik_cepat": "Tanpa premis, soal tidak dapat diselesaikan secara deduktif; tandai untuk dilengkapi.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1129",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Konvensi",
+    "gambar_url": null,
+    "opsi_a": "Kebijakan",
+    "opsi_b": "Kesamaan",
+    "opsi_c": "Kesimpulan",
+    "opsi_d": "Kesepakatan",
+    "opsi_e": "Keputusan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "konvensi = kesepakatan 60. donasi = kontribusi",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sinonim istilah baku KBBI: padankan kata serapan 'konvensi' dengan maknanya dalam konteks kesepakatan atau permufakatan resmi.",
+    "kata_kunci": [
+      {
+        "frasa": "Konvensi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kebijakan adalah rangkaian konsep dan asas sebagai pedoman, bukan kesepakatan."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kesamaan berarti keadaan sama, bukan permufakatan."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Kesimpulan adalah ikhtisar atau hasil penalaran, bukan konvensi."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dalam KBBI, konvensi berarti permufakatan atau kesepakatan (terutama mengenai adat, tradisi, atau perjanjian)."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Keputusan adalah hasil penetapan, berbeda nuansa dari permufakatan bersama."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Identifikasi makna leksikal 'konvensi' di KBBI yaitu permufakatan atau kesepakatan.",
+      "trik_cepat": "Ingat frasa 'konvensi internasional' = perjanjian/kesepakatan antarnegara.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1130",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "PERLOP > < ______",
+    "gambar_url": null,
+    "opsi_a": "Masuk",
+    "opsi_b": "Kerja",
+    "opsi_c": "Datang",
+    "opsi_d": "Absen",
+    "opsi_e": "Pulang C. Rp 148.200",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Perlop = cuti (berhenti kerja beberapa Undang- dsb.). Lawannya adalah kerja. (B) dikemukakan dan didukung oleh Daerah Kabupaten/Kota. argumen-argumen. Lawannya adalah antitesis = pernyataan yang bertentangan dengan kebenaran (biasanya tidak bentuk didukung teori atau argumen-argumen).",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Antonim kata baku (> <): 'perlop' berarti cuti atau berhenti bekerja sementara, sehingga lawannya adalah 'kerja'; perlu review pembersihan teks bocor pada opsi E.",
+    "kata_kunci": [
+      {
+        "frasa": "PERLOP > <",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Masuk kurang tepat dibanding lawan langsung dari cuti kerja yaitu bekerja."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Perlop berarti cuti/berhenti kerja sementara, sehingga antonimnya adalah kerja."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Datang adalah lawan dari pergi, bukan dari perlop."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Absen justru dekat maknanya dengan tidak masuk/cuti, bukan antonim."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Pulang bukan antonim perlop; opsi ini juga mengandung teks bocor 'C. Rp 148.200'."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Perlop (KBBI) = cuti / berhenti bekerja beberapa waktu; antonimnya adalah kerja.",
+      "trik_cepat": "Simbol '> <' selalu meminta antonim (lawan kata): perlop (cuti) >< kerja.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1131",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "TESIS > < ______",
+    "gambar_url": null,
+    "opsi_a": "Sintetis",
+    "opsi_b": "Hipotesis",
+    "opsi_c": "Epitesis",
+    "opsi_d": "Antitesis",
+    "opsi_e": "Paratesis berapakah",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tesis adalah pernyataan atau teori untuk 5) Peraturan Presiden 6) Peraturan Daerah Provinsi dan 7) Peraturan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Antonim istilah akademik (> <): kunci CSV ('A': Sintetis) bertentangan dengan pembahasan ('antitesis', opsi D) serta terdapat teks bocor pada opsi E.",
+    "kata_kunci": [
+      {
+        "frasa": "TESIS > <",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('A'), namun wajib direview karena lawan kata tesis yang tepat sesuai pembahasan adalah antitesis (opsi D)."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hipotesis adalah dugaan sementara yang masih perlu dibuktikan."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Bukan lawan kata baku dari tesis."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Secara kebahasaan dan sesuai pembahasan sumber, antitesis adalah lawan kata tesis, namun tidak dipilih oleh kunci CSV."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Mengandung kata tidak baku dan teks bocor 'berapakah'."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Tesis adalah pernyataan/teori yang didukung argumen; lawannya menurut KBBI dan pembahasan adalah antitesis (perlu koreksi kunci ke D).",
+      "trik_cepat": "Tesis >< antitesis (awalan anti- menyatakan pertentangan).",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1137",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Seorang petani dengan cara manual dapat menggarap sawah seluas 600 m2 selama 6 jam dan jika menggunakan traktor, waktu yang dibutuhkan hanya 3 jam saja. Pada suatu saat, menggunakan traktor selama menit, traktor tersebut rusak dan petani tersebut harus menyelesaikan manual dengan menggunakan cangkul. Berapa lama waktu yang diperlukan untuk menyelesaikan pekerjaan tersebut?",
+    "gambar_url": null,
+    "opsi_a": "3 jam 0 menit",
+    "opsi_b": "1 jam 30 menit",
+    "opsi_c": "2 jam 30 menit",
+    "opsi_d": "6 jam 0 menit",
+    "opsi_e": "4 jam 30 menit",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Setelah dikerjakan dengan traktor selama 1.30, maka lahan yang tinggal 300 m2. Waktu menyelesaikannya adalah 300m2/100 = 3 jam.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Laju kerja gabungan (traktor lalu manual); soal perlu review karena durasi penggunaan traktor sebelum rusak hilang dari kalimat ('selama menit').",
+    "kata_kunci": [
+      {
+        "frasa": "600 m2 selama 6 jam",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "traktor, waktu yang dibutuhkan hanya 3 jam",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('A') dan pembahasan (sisa 300 m² diselesaikan manual dalam 3 jam), dengan catatan angka '1 jam 30' hilang dari teks soal."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan durasi pemakaian traktor (1 jam 30 menit) menurut pembahasan, bukan waktu sisa manual."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai sisa luas 300 m² pada kecepatan manual 100 m²/jam."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan waktu pengerjaan manual penuh 600 m² dari awal."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan total waktu gabungan (1 jam 30 menit + 3 jam), bukan waktu penyelesaian sisa pekerjaan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Kecepatan traktor = 600/3 = 200 m²/jam; kecepatan manual = 600/6 = 100 m²/jam. Pulihkan durasi traktor 90 menit saat review.",
+      "trik_cepat": "Jika traktor dipakai 1,5 jam (setengah dari 3 jam), sisa lahan 1/2 × 600 = 300 m², butuh 3 jam manual.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1138",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sebuah Salah satu diantara kelima lantai tersebut hanya memiliki dua ruangan. Empat lantai lainnya masing-masing empat ruangan. Jika A = tiga kali jumlah lantai gedung, dan B = jumlah ruangan di dalam gedung, maka ...",
+    "gambar_url": null,
+    "opsi_a": "A sama dengan B",
+    "opsi_b": "Hubungan antara A dan B tidak dapat ditentukan",
+    "opsi_c": "A lebih besar daripada B",
+    "opsi_d": "A lebih kecil daripada B orang",
+    "opsi_e": "A tidak sama dengan B",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "A = 3 × jumlah lantai = 3 × 5 = 15 B = jumlah ruangan = (4 × 4) + 2 = 18.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan kuantitatif; soal perlu review karena kalimat pembuka terpotong ('Sebuah Salah satu'), opsi D bocor kata 'orang', dan kunci CSV ('B') bertentangan dengan perhitungan A=15 < B=18.",
+    "kata_kunci": [
+      {
+        "frasa": "A = tiga kali jumlah lantai gedung",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "B = jumlah ruangan di dalam gedung",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "A = 15 tidak sama dengan B = 18."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('B'), namun perlu direview karena menurut pembahasan A = 15 dan B = 18 sehingga A lebih kecil dari B (opsi D)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "15 tidak lebih besar daripada 18."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Secara matematis A = 15 < B = 18 benar, tetapi opsi D tidak dipilih kunci CSV dan mengandung kata bocor 'orang'."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Benar bahwa A ≠ B, namun perbandingan ketidaksamaan lebih spesifik."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Dari 5 lantai: A = 3 × 5 = 15. B = (4 × 4) + 2 = 18. Perbaiki teks pembuka dan kunci jawaban ke D saat review.",
+      "trik_cepat": "A = 15 dan B = 18 -> A < B.",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1139",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Mita adalah karyawan pada perusahaan tekstil yang bertugas menyimpan data kenaikan produksi selama 5 periode. Setelah dicari, Mita menemukan empat setelah data kenaikan, yaitu 4%, 9%, 7%, dan 1 jam 30 5%. Satu data lagi, yaitu data ke-5. Jika Mita hanya ingat bahwa rata-rata hitung secara dan median dari lima data tersebut adalah sama, maka kenaikan produksi yang mungkin pada periode kelima adalah berkisar antara ...",
+    "gambar_url": null,
+    "opsi_a": "0 sampai 10%",
+    "opsi_b": "5% sampai 15%",
+    "opsi_c": "10% sampai 15%",
+    "opsi_d": "10% sampai 20%",
+    "opsi_e": "15% sampai 20%",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "x = 5 5× =Me Un = a + (n - 1)b 5 Ritcher. Min.5+ x=5 5 Max. 5+ 1 x=7 5 x = 10 (A) tinggal 48 menit, sehingga: 40 40.60 v= = 48 / 60 48 40.10 5.10 = = =50 km/jam 8 1 (B) Jika ingin tiba ½ jam (0,5) lebih cepat v2= adalah Rp 50 + D = 56 (C) 1 1 −a−b− + yang diperlukan untuk 2 8 3 1 −a−c− + 4 8 5 1 −b−c− + 7 8 (a+b+c)+ =1 (B) 1 3 5 2 + + =1 2 4 7 8 1 1 5 + + −(a+b+c)=1 2 2 7 5 1−1+ =(a+b+c) 7 5 (a+b+",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Statistika penyamaan mean dan median untuk 5 data; soal perlu review karena teks soal korup disisipi kata asing ('setelah', '1 jam 30', 'secara').",
+    "kata_kunci": [
+      {
+        "frasa": "lima data tersebut adalah sama",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "periode kelima",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Batas atas kurang mencakup kemungkinan data ke-5 menjadi nilai terbesar saat median = 7% (x = 10%) atau median = 9% (x = 20%)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Nilai minimum x adalah 0% (saat median 5%), bukan 5%, dan maksimum bisa mencapai 20%."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Rentang terlalu sempit, tidak mencakup kasus median = 9% (x = 20%)."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jika 4 data bersih adalah 4, 5, 7, 9 dan rata-rata = median, maka untuk median 7 didapat x=10 dan untuk median 9 didapat x=20; bersihkan teks soal saat review."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melewatkan nilai x = 10% saat median = 7%."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Data terurut (bersih): 4, 5, 7, 9, jumlah = 25. Jika median = 7 -> (25+x)/5 = 7 -> x = 10. Jika median = 9 -> (25+x)/5 = 9 -> x = 20.",
+      "trik_cepat": "Uji batas median 7 dan 9: (25+x)=35 -> x=10; (25+x)=45 -> x=20.",
+      "estimasi_detik": 40
+    },
+    "kalibrasi_tkp": null
+  }
+]

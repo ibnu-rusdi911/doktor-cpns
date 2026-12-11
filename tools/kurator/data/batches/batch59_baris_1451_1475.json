@@ -1,0 +1,1410 @@
+[
+  {
+    "id_soal": "TIU-1404",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Dari sebuah rapat ditentukan 8 kandidat (2 pria dan 6 wanita) yang akan menduduki posisi sebagai ketua, bendahara, dan sekretaris. Apabila yang wajib menjadi ketua adalah pria, berapa kemungkinan formasi yang dapat dibentuk?",
+    "gambar_url": null,
+    "opsi_a": "336",
+    "opsi_b": "240",
+    "opsi_c": "84",
+    "opsi_d": "42",
+    "opsi_e": "21",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "84 1P2 x 2P7 1P2=2!/1!=2 2P7=7!/5!=7.6.5!/5!=42 = 2 x 42 = 84",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Permutasi dengan syarat posisi khusus: isi posisi wajib (ketua dari 2 pria = 2 cara), lalu susun 2 posisi tersisa (bendahara dan sekretaris) dari 7 kandidat yang tersisa (P(7,2) = 42).",
+    "kata_kunci": [
+      {
+        "frasa": "8 kandidat (2 pria dan 6 wanita)",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "ketua, bendahara, dan sekretaris",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "wajib menjadi ketua adalah pria",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan P(8, 3) = 8 × 7 × 6 tanpa syarat ketua wajib pria."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Salah mengalikan pilihan kandidat."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Ketua (2 pria) × bendahara (7 sisa) × sekretaris (6 sisa) = 2 × 7 × 6 = 84 formasi."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya menghitung P(7, 2) = 42, lupa mengalikan 2 pilihan ketua pria."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan C(7, 2), bukan permutasi jabatan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "P(2, 1) × P(7, 2) = 2 × (7 × 6) = 84.",
+      "trik_cepat": "2 × 7 × 6 = 84.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1405",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika jarak dari X ke Y adalah 3 km, dan jarak dari Y ke Z adalah 2 km, maka...",
+    "gambar_url": null,
+    "opsi_a": "Jarak X ke Z > jarak X ke Y",
+    "opsi_b": "Jarak X ke Z < jarak X ke Y",
+    "opsi_c": "Jarak X ke Z = jarak X ke Y",
+    "opsi_d": "Jarak X ke Y = jarak X ke Z",
+    "opsi_e": "Tidak dapat ditentukan hubungannya.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbandingan jarak vektor/segitiga; soal perlu review karena tanpa arah/sudut, jarak X ke Z berada pada rentang 1 km ≤ XZ ≤ 5 km sehingga hubungan tidak dapat ditentukan (opsi E), bertentangan dengan kunci CSV ('A').",
+    "kata_kunci": [
+      {
+        "frasa": "jarak dari X ke Y adalah 3 km",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "jarak dari Y ke Z adalah 2 km",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('A'), namun wajib direview karena hanya benar jika X-Y-Z segaris searah (XZ=5 km); jika Z berada di antara X dan Y, XZ=1 km < 3 km."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya benar pada konfigurasi tertentu (misal X-Z-Y segaris)."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya benar jika segitiga XYZ sama kaki dengan XZ = 3 km."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Sama dengan opsi C, hanya benar pada sudut tertentu."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Secara geometri pertidaksamaan segitiga (1 ≤ XZ ≤ 5), jawaban yang benar adalah tidak dapat ditentukan, namun tidak dipilih kunci CSV."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Berdasarkan pertidaksamaan segitiga, |3 - 2| ≤ XZ ≤ 3 + 2 -> 1 ≤ XZ ≤ 5. Karena XZ bisa < 3, = 3, atau > 3, koreksi kunci ke E saat review.",
+      "trik_cepat": "Tanpa informasi arah/sudut, jarak XZ bervariasi dari 1 km hingga 5 km -> tidak dapat ditentukan.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1407",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Sebuah bak penampung air bervolume 20 liter akan diisi dengan sebuah kran dengan debit 1 liter/menit. Tanpa disadari bak tersebut bocor 10/3 cm3/detik. Berapa lama bak tersebut akan terisi penuh?",
+    "gambar_url": null,
+    "opsi_a": "15 Menit",
+    "opsi_b": "20 Menit",
+    "opsi_c": "25 Menit",
+    "opsi_d": "30 Menit",
+    "opsi_e": "35 Menit",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ocor = 10/3 cm3 per detik = 0,2 liter per menit Waktu = 20/(1-0,2) liter per menit = 25 menit",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Debit pengisian dan kebocoran (debit bersih = debit masuk - debit bocor); soal perlu review karena kunci CSV ('B': 20 Menit) bertentangan dengan perhitungan dan pembahasan ('25 menit', opsi C).",
+    "kata_kunci": [
+      {
+        "frasa": "bervolume 20 liter",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "debit 1 liter/menit",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "bocor 10/3 cm3/detik",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih cepat dari debit tanpa kebocoran."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('B': 20 menit), namun wajib direview karena 20 menit adalah waktu tanpa kebocoran, sedangkan dengan bocor 0,2 L/menit hasilnya 25 menit (opsi C)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Secara matematis dan sesuai pembahasan, 20 / (1 - 0,2) = 25 menit adalah jawaban benar, tetapi tidak dipilih kunci CSV."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu lama dari perhitungan 20 / 0,8."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terlalu lama dari perhitungan 20 / 0,8."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Bocor = (10/3) cm³/dtk × 60 = 200 cm³/mnt = 0,2 L/mnt. Debit bersih = 1 - 0,2 = 0,8 L/mnt. Waktu = 20 / 0,8 = 25 menit (koreksi kunci ke C saat review).",
+      "trik_cepat": "10/3 cm³/s = 200 mL/min = 0,2 L/min -> 20 / 0,8 = 25 menit.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1408",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dua buah bilangan apabila dijumlahkan maka jumlahnya 190. Selisih kedua bilangan tersebut adalah 52. Bilangan pertama lebih besar daripada bilangan kedua. Berapa nilai bilangan kedua ?",
+    "gambar_url": null,
+    "opsi_a": "50",
+    "opsi_b": "55",
+    "opsi_c": "60",
+    "opsi_d": "65",
+    "opsi_e": "70",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Persamaan : a + b = 190 a – b = 52+ 2a = 242 a = 121 maka a + b = 190 b = 190 -121 b = 69",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Sistem persamaan linear dua variabel (a + b = 190, a - b = 52); soal perlu review karena nilai bilangan kedua yang benar sesuai pembahasan adalah 69, tetapi tidak tersedia di opsi (opsi E tertulis '70').",
+    "kata_kunci": [
+      {
+        "frasa": "jumlahnya 190",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Selisih kedua bilangan tersebut adalah 52",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "nilai bilangan kedua",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil (190 - 52)/2."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil (190 - 52)/2."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil (190 - 52)/2."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil (190 - 52)/2."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('E': 70), namun wajib direview karena hasil eksak sesuai pembahasan adalah b = (190 - 52)/2 = 69."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "2b = 190 - 52 = 138 -> b = 69 (perbaiki opsi E dari 70 menjadi 69 saat review).",
+      "trik_cepat": "Bilangan kecil = (190 - 52)/2 = 69.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1409",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Sebuah percetakan dengan kecepatan konstan dapat menghasilkan 72 eksemplar buku dalam 15 menit. Berapa lama diperlukan untuk memfotokopi 264 lembar ?",
+    "gambar_url": null,
+    "opsi_a": "45",
+    "opsi_b": "50",
+    "opsi_c": "55",
+    "opsi_d": "60",
+    "opsi_e": "65",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "V = eks / waktu = 72 / 15 = 4,8 eks/menit Waktu = eks / V = 264 / 4,8 = 55 menit",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan senilai laju cetak konstan: Waktu = (264 / 72) × 15 menit.",
+    "kata_kunci": [
+      {
+        "frasa": "72 eksemplar buku dalam 15 menit",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "264 lembar",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya cukup untuk mencetak 216 satuan."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya cukup untuk mencetak 240 satuan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Laju = 72/15 = 4,8 per menit, sehingga waktu untuk 264 adalah 264 / 4,8 = 55 menit."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Untuk 1 jam (60 menit), tercetak 288 satuan."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 10 menit dari hasil perhitungan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "t = (264 / 72) × 15 = (11 / 3) × 15 = 11 × 5 = 55 menit.",
+      "trik_cepat": "Sederhanakan 264/72 (bagi 24) = 11/3 -> 11/3 × 15 = 55 menit.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1410",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Seutas kawat dipotong menjadi dua bagian sedemikian rupa sehingga panjang bagian pertama adalah 4 kali panjang bagian ke dua. Jika selisih kedua kawat adalah 48 meter, berapakah panjang tali yang panjang ?",
+    "gambar_url": null,
+    "opsi_a": "50",
+    "opsi_b": "52",
+    "opsi_c": "56",
+    "opsi_d": "58",
+    "opsi_e": "64",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "a – b = 48 4b – b = 48 3b = 48 b = 16 maka : a = 4b a = 4 (16) = 64",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan selisih dua bilangan (a = 4b dan a - b = 48): selisih rasio 3 bagian bernilai 48, maka bagian panjang = 4 × (48/3).",
+    "kata_kunci": [
+      {
+        "frasa": "4 kali panjang bagian ke dua",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "selisih kedua kawat adalah 48 meter",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "panjang tali yang panjang",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai kelipatan 4 dari 16."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai kelipatan 4 dari 16."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang 8 meter dari 4 × 16."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan kelipatan 4."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "4b - b = 48 -> 3b = 48 -> b = 16 m, sehingga tali yang panjang a = 4 × 16 = 64 m."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "3b = 48 -> b = 16 -> a = 4 × 16 = 64.",
+      "trik_cepat": "Rasio 4:1 selisihnya 3 bagian = 48 -> 1 bagian = 16 -> 4 bagian = 64.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1411",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Sebuah perusahaan penerbangan mengurangi jumlah penerbangan untuk jalur tertentu sebesar 25 pesen menjadi 24 kali sehari. Berapa jumlah penerbangan setiap hari sebelum ada pengurangan ?",
+    "gambar_url": null,
+    "opsi_a": "28",
+    "opsi_b": "30",
+    "opsi_c": "32",
+    "opsi_d": "36",
+    "opsi_e": "38",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "75% = 24 kali penerbangan Maka : 100 / 75 x 24 = 32 kali penerbangan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Persamaan persentase setelah pengurangan: nilai akhir 24 adalah 75% (100% - 25%) dari jumlah awal.",
+    "kata_kunci": [
+      {
+        "frasa": "sebesar 25 pesen",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "menjadi 24 kali sehari",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "sebelum ada pengurangan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jika awal 28, dikurangi 25% menjadi 21."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Menambahkan 25% dari 24 (24 + 6 = 30), bukan membagi dengan 75%."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "75% × awal = 24 -> awal = 24 × (100/75) = 24 × 4/3 = 32 kali sehari."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jika awal 36, dikurangi 25% menjadi 27."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jika awal 38, dikurangi 25% menjadi 28,5."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "0,75 × N = 24 -> N = 24 × 4 / 3 = 32.",
+      "trik_cepat": "3/4 N = 24 -> N = 32.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1413",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika yang pertama kali dikerjakan adalah L, maka yang mungkin dikerjakan pada urutan kedua adalah ...",
+    "gambar_url": null,
+    "opsi_a": "M",
+    "opsi_b": "N",
+    "opsi_c": "O",
+    "opsi_d": "P",
+    "opsi_e": "N atau K",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "M M, O, P tidak mungkin ada di urutan kedua, karena tidak sesuai dengan pernyataan yang ada.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis urutan pengerjaan tugas; soal perlu review karena teks bacaan/premis aturan urutan K, L, M, N, O, P tidak disertakan dalam kolom pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "pertama kali dikerjakan adalah L",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "urutan kedua",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('A': M), namun wajib dilengkapi teks premis aturannya saat review (pembahasan juga menyebut kontradiksi 'M, O, P tidak mungkin di urutan kedua')."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak dipilih kunci CSV."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai aturan pada soal rujukan."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak sesuai aturan pada soal rujukan."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak dipilih kunci CSV."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lengkapi teks premis aturan K–P dan verifikasi kesesuaian kunci jawaban dengan pembahasan saat review.",
+      "trik_cepat": "Tandai untuk dilengkapi teks premisnya.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1414",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Jika L dikerjakan pada urutan terakhir dan N dikerjakan pada urutan kedua, maka yang pertama dikerjakan adalah ...",
+    "gambar_url": null,
+    "opsi_a": "K",
+    "opsi_b": "M",
+    "opsi_c": "O",
+    "opsi_d": "P",
+    "opsi_e": "K atau P",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "M, O, dan P tidak memenuhi ketentuan untuk di posisi pertama",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis urutan pengerjaan tugas; soal perlu review karena teks bacaan/premis aturan urutan K, L, M, N, O, P tidak disertakan dalam kolom pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "L dikerjakan pada urutan terakhir dan N dikerjakan pada urutan kedua",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "yang pertama dikerjakan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('A': K), namun wajib dilengkapi teks premis aturannya saat review."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak memenuhi syarat posisi pertama pada soal rujukan."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak memenuhi syarat posisi pertama pada soal rujukan."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Tidak memenuhi syarat posisi pertama pada soal rujukan."
+      },
+      "E": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya K yang memenuhi syarat posisi pertama."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Lengkapi teks premis aturan K–P pada kolom pertanyaan saat review.",
+      "trik_cepat": "Tandai untuk dilengkapi teks premisnya.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1415",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Di suatu tempat praktik, seorang psikolog mempunyai jadwal konsultasi dengan 7 pasiennya yaitu P, Q, R, S, T, U, dan V. Setiap pasien memiliki satu jadwal konsultasi, dan tidak ada yang mempunyai jadwal konsultasi yang sama pada hari itu. Ketentuan terkait urutan jadwal konsultasi diatur sebagai berikut: - Q mempunyai jadwal konsultasi sebelum W - U mempunyai jadwal konsultasi sebelum P - Salah satu dari R atau T memiliki jadwal konsultasi di urutan ketiga - S mempunyai jadwal konsultasi tepat sesudah R atau tepat sebelum R. Jika W mempunyai jadwal konsultasi urutan kedua dan P urutan kelima, maka dari pernyataan berikut mana yang paling benar?",
+    "gambar_url": null,
+    "opsi_a": "R mempunyai jadwal konsultasi urutan keenam",
+    "opsi_b": "S mempunyai jadwal konsultasi urutan keempat",
+    "opsi_c": "S mempunyai jadwal konsultasi urutan ketujuh",
+    "opsi_d": "U mempunyai jadwal konsultasi urutan pertama",
+    "opsi_e": "U mempunyai jadwal konsultasi urutan keempat.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "U pasti di urutan keempat, karena U itu hanya ada 2 kemungkinan, ada di nomor 3 atau nomor 4. Untuk nomor 3 pasti akan ditempati oleh R atau T, tapi karena tepat setelah atau sebelum R ada S, maka R tidak mungkin di nomor 3. Sementara R atau S itu memang ada kemungkinan benar di posisi 6 atau 7, tapi tidak absolut, karena mereka bisa pindah di 2 posisi tersebut.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis penjadwalan 7 pasien dengan syarat posisi dan pasangan bersebelahan; soal perlu review karena daftar pasien menyebut 'V' sedangkan syarat pertama dan opsi menyebut 'W'.",
+    "kata_kunci": [
+      {
+        "frasa": "U mempunyai jadwal konsultasi sebelum P",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "Salah satu dari R atau T memiliki jadwal konsultasi di urutan ketiga",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "W mempunyai jadwal konsultasi urutan kedua dan P urutan kelima",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "R bisa di urutan 6 atau 7 (bertukar dengan S), sehingga tidak pasti."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "S harus tepat bersebelahan dengan R, dan R tidak dapat menempati posisi bersebelahan yang tepat jika posisi 3 diisi T dan posisi 4 diisi U."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "S bisa di urutan 6 atau 7 (bertukar dengan R), sehingga tidak pasti."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Urutan pertama harus diisi Q karena Q harus sebelum W yang berada di urutan kedua."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Urutan 1=Q, 2=W, 3=T (karena R harus berdampingan dengan S), 5=P, 6-7={R,S}, sehingga U wajib di urutan keempat; perbaiki huruf 'V' menjadi 'W' saat review."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "1=Q (sebelum W=2). Karena P=5 dan blok R-S butuh 2 kursi bersebelahan (hanya tersedia 6-7), maka urutan 3 wajib T, dan sisa kursi 4 wajib diisi U.",
+      "trik_cepat": "Blok R-S tidak muat di posisi 3-4 jika U harus sebelum P(5)? Muat hanya jika T di 3 tidak dipakai; karena 3 wajib R atau T -> T=3, U=4, R/S=6,7.",
+      "estimasi_detik": 45
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1416",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Urutan manakah yang sesuai dengan kondisi jadwal konsultasi di atas dari urutan 1 sampai 7?",
+    "gambar_url": null,
+    "opsi_a": "Q, S, R, P, W, U, T",
+    "opsi_b": "Q, U, W, R, S, T, P",
+    "opsi_c": "S, Q, R, T, W, U, P",
+    "opsi_d": "T, U, R, S, W, P, Q",
+    "opsi_e": "U, Q, T, P, R, S, W",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pernyataan A, B, C, D tidak sesuai dengan ketentuan.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penalaran analitis verifikasi urutan lengkap jadwal konsultasi; soal perlu review karena mengacu pada bacaan TIU-1415 ('di atas') tanpa menyertakan teks premisnya dan memuat ketidakkonsistenan V/W.",
+    "kata_kunci": [
+      {
+        "frasa": "kondisi jadwal konsultasi di atas",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "urutan 1 sampai 7",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Melanggar syarat U sebelum P dan posisi R/T di urutan 3."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Melanggar syarat R atau T di urutan ketiga."
+      },
+      "C": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Melanggar syarat S tepat sebelum/sesudah R dan posisi T di urutan 3."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Melanggar syarat Q sebelum W."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "U, Q, T, P, R, S, W memenuhi Q sebelum W, U sebelum P, T di urutan 3, serta R dan S bersebelahan; sertakan premis TIU-1415 saat review."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Uji setiap opsi terhadap 4 aturan utama: Q<W, U<P, pos3∈{R,T}, dan blok R-S bersebelahan.",
+      "trik_cepat": "Cek posisi ke-3 harus R atau T -> langsung eliminasi opsi A, B, dan cek syarat Q<W untuk eliminasi D.",
+      "estimasi_detik": 30
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1417",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seri huruf w a b w c d selanjutnya adalah …",
+    "gambar_url": null,
+    "opsi_a": "w e",
+    "opsi_b": "x f",
+    "opsi_c": "w f",
+    "opsi_d": "y z",
+    "opsi_e": "x e",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "(Sangat jelas)",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf berulang pembatas 'w' setiap dua huruf berurutan: w (a b) w (c d) w (e f).",
+    "kata_kunci": [
+      {
+        "frasa": "w a b w c d",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Setelah pasangan c d muncul pembatas w kembali, lalu huruf berikutnya e."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mengubah pembatas w menjadi x dan melompati e."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melompati huruf e."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak mengikuti pola pembatas w dan urutan abjad."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Mengubah pembatas w menjadi x."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Kelompokkan: (w a b), (w c d), (w e f) -> dua huruf berikutnya adalah w e.",
+      "trik_cepat": "w + pasangan berurutan (ab, cd, ef) -> w e.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1418",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seri huruf A z B y C x selanjutnya adalah...",
+    "gambar_url": null,
+    "opsi_a": "d v",
+    "opsi_b": "d w",
+    "opsi_c": "D V",
+    "opsi_d": "D W",
+    "opsi_e": "D w",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "(Sangat jelas)",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf larik ganda berlawanan arah dengan perbedaan kapitalisasi: huruf kapital maju dari awal abjad (A, B, C, D) dan huruf kecil mundur dari akhir abjad (z, y, x, w).",
+    "kata_kunci": [
+      {
+        "frasa": "A z B y C x",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf 'd' tidak kapital dan 'v' melompati 'w'."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf 'd' tidak kapital."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf kedua tidak huruf kecil dan melompati 'w'."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf kedua kapital ('W'), padahal jalur kedua berhuruf kecil."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Melanjutkan A, B, C -> D (kapital) dan z, y, x -> w (huruf kecil)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Jalur ganjil kapital maju: A, B, C, D. Jalur genap kecil mundur: z, y, x, w.",
+      "trik_cepat": "Perhatikan kapitalisasi: Besar-kecil -> D w.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1419",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seri huruf A B d c E F h selanjutnya adalah...",
+    "gambar_url": null,
+    "opsi_a": "I J",
+    "opsi_b": "g l",
+    "opsi_c": "j k",
+    "opsi_d": "G L",
+    "opsi_e": "j L",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "(Sangat jelas)",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Deret huruf berpasangan dengan perubahan kapitalisasi dan pembalikan arah: (A B) (d c) (E F) (h g) (I J); soal perlu review karena karakter huruf kapital 'I' pada opsi B, D, E terbaca OCR sebagai 'l' atau 'L' ('g l' seharusnya 'g I').",
+    "kata_kunci": [
+      {
+        "frasa": "A B d c E F h",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melewatkan pasangan huruf kecil 'g' sebelum I J."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Huruf setelah h dalam blok kecil-terbalik (d c, h g) adalah g, diikuti awal blok kapital berikutnya yaitu I (tercetak salah sebagai 'l' pada 'g l')."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Melompati huruf g dan I."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf 'G' kapital padahal seharusnya huruf kecil 'g'."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Huruf tidak sesuai urutan abjad g, I."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Blok: (A B) | (d c) | (E F) | (h g) | (I J) -> setelah h adalah g I (perbaiki OCR 'g l' menjadi 'g I' saat review).",
+      "trik_cepat": "Setiap blok genap dibalik huruf kecilnya (d-c, h-g), lalu lanjut blok ganjil kapital (I-J).",
+      "estimasi_detik": 20
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1420",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "B, D, G, K, …",
+    "gambar_url": null,
+    "opsi_a": "M",
+    "opsi_b": "N",
+    "opsi_c": "O",
+    "opsi_d": "P",
+    "opsi_e": "Q",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bila digantikan dengan urutan angka = 2, 4, 7, 11, … dimana memiliki pola 2 (+2) 4 (+3) 7 (+4) 11 (+5) 16 sehingga dilanjutkan oleh abjad ke 16 , yaitu P Logika MTK",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Deret huruf dengan kenaikan selisih bertingkat (+2, +3, +4, +5) berdasarkan urutan alfabet.",
+    "kata_kunci": [
+      {
+        "frasa": "B, D, G, K",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menambah +2 dari K(11)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menambah +3 dari K(11)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Hanya menambah +4 dari K(11)."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Indeks huruf: B(2) +2-> D(4) +3-> G(7) +4-> K(11) +5-> P(16)."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menambah +6 dari K(11)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "2 (+2) 4 (+3) 7 (+4) 11 (+5) 16 = P.",
+      "trik_cepat": "K(11) + 5 = 16 -> huruf ke-16 adalah P.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1421",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Pengurus panti asuhan seharusnya berjiwa sosial. Sebagian caleg pernah menjadi pengurus panti asuhan.",
+    "gambar_url": null,
+    "opsi_a": "Caleg itu selalu berjiwa social",
+    "opsi_b": "Semua orang yang pernah menjadi caleg adalah pengurus panti asuhan",
+    "opsi_c": "Sebagian pengurus panti asuhan ingin menjadi caleg",
+    "opsi_d": "Sebagian caleg seharusnya berjiwa social",
+    "opsi_e": "Semua pengurus panti asuhan berjiwa sosial",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penyelesaian Sebagian ketua RT pernah menjadi pengurus koperasi maka sebagian ketua RT seharusnya berjiwa sosial.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Silogisme kuantor universal-partikular; soal perlu review karena kunci CSV ('E': Semua pengurus panti asuhan berjiwa sosial) bertentangan dengan pembahasan yang merujuk ke simpulan partikular ('Sebagian ... seharusnya berjiwa sosial', opsi D).",
+    "kata_kunci": [
+      {
+        "frasa": "Pengurus panti asuhan seharusnya berjiwa sosial",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Sebagian caleg pernah menjadi pengurus panti asuhan",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menggeneralisasi seluruh caleg padahal premis menyebut 'Sebagian'."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Membalik dan menggeneralisasi premis partikular."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menambahkan kata 'ingin' yang tidak ada pada premis."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Secara logika silogisme (Semua pengurus seharusnya berjiwa sosial + Sebagian caleg = pengurus), simpulan sah adalah 'Sebagian caleg seharusnya berjiwa sosial', namun tidak dipilih kunci CSV."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci CSV ('E'), namun wajib direview karena hanya mengulang premis pertama (tanpa melibatkan 'Sebagian caleg') dan berbeda dari pola pembahasan."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Coret term tengah 'pengurus panti asuhan'; gabungkan 'Sebagian caleg' + 'seharusnya berjiwa sosial' -> opsi D (koreksi kunci dan teks pembahasan saat review).",
+      "trik_cepat": "Gabungkan dua premis dengan kuantor 'Sebagian', bukan mengulang satu premis saja.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1422",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Semua kertas HVS sangat berguna. Sebagian kertas yang sangat berguna harganya murah",
+    "gambar_url": null,
+    "opsi_a": "Semua kertas HVS harganya murah",
+    "opsi_b": "Semua kertas yang harganya murah adalah kertas HVS",
+    "opsi_c": "Sebagian kertas harganya murah-murah",
+    "opsi_d": "Kertas yang murah sangat berguna",
+    "opsi_e": "Semua kertas yang sangat berharga adalah kertas HVS",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penyelesaian Langsung bisa ditarik kesimpulan sebagian kertas harganya murah.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Penarikan simpulan dari premis universal dan partikular ('Semua' + 'Sebagian'): simpulan mengambil kuantor partikular 'Sebagian'.",
+    "kata_kunci": [
+      {
+        "frasa": "Semua kertas HVS sangat berguna",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "Sebagian kertas yang sangat berguna harganya murah",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menggunakan kuantor 'Semua' yang tidak didukung premis kedua."
+      },
+      "B": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menggunakan kuantor 'Semua' dan membalik himpunan secara tidak sah."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai pembahasan sumber, dapat ditarik simpulan partikular bahwa sebagian kertas harganya murah-murah."
+      },
+      "D": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Hanya membalik predikat premis kedua tanpa kuantor yang jelas."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mengubah kata 'berguna' menjadi 'berharga' serta menggeneralisasi 'Semua'."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Eliminasi opsi berkuantor 'Semua' yang melampaui premis partikular, lalu pilih simpulan berkuantor 'Sebagian'.",
+      "trik_cepat": "Semua + Sebagian -> wajib pilih simpulan 'Sebagian'.",
+      "estimasi_detik": 12
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1423",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sebuah belah ketupat memiliki 2 diagonal. Jika diagonal pertama diperbesar sebesar 6 kali dan diagonal kedua diperbesar sebesar 8 kali. Berapa perbandingan luas belah ketupat sebelum diperbesar dan setelah diperbesar?",
+    "gambar_url": null,
+    "opsi_a": "1:14",
+    "opsi_b": "1:30",
+    "opsi_c": "1:36",
+    "opsi_d": "1:48",
+    "opsi_e": "1:50",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "1 : 48 Luas Belah Ketupat 1 : Luas Belah Ketupat 2 1/2 x d1 x d2 : 1/2 x (6d1) x (8d2) = 1 : 48 | NO A | B | C D | E | | ------ | --- | ----- | --- | 71 | ------ | --- | ----- | --- | 79 | --- | --- | ----- | --- | 80 | --- | --- | ----- | --- | 81 | ------ | --- | ----- | --- | 89 | --- | --- | ----- | --- | 90 | ------ | --- | ----- | --- | 98 | --- | --- | ----- | --- | 99 | --- | --- | ----- |",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan luas belah ketupat (L = 1/2 × d₁ × d₂): jika d₁ dikali 6 dan d₂ dikali 8, maka luasnya menjadi 6 × 8 = 48 kali semula.",
+    "kata_kunci": [
+      {
+        "frasa": "diagonal pertama diperbesar sebesar 6 kali",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "diagonal kedua diperbesar sebesar 8 kali",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Menjumlahkan 6 + 8 = 14 alih-alih mengalikan 6 × 8."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil perkalian 6 × 8."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil perkalian 6 × 8."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "L₁ : L₂ = (1/2 d₁ d₂) : (1/2 · 6d₁ · 8d₂) = 1 : (6 × 8) = 1 : 48."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil perkalian 6 × 8."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "L_awal : L_akhir = 1 : (6 × 8) = 1 : 48.",
+      "trik_cepat": "1 : (6 × 8) = 1 : 48.",
+      "estimasi_detik": 8
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1426",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "x/y adalah suatu pecahan, jika x ditambah 1 dan y ditambah 2, maka hasilnya adalah 3/5. Jika x dikurangi 1 dan y ditambah 4, maka hasilnya adalah….",
+    "gambar_url": null,
+    "opsi_a": "01-Jul",
+    "opsi_b": "02-Jul",
+    "opsi_c": "01-Jun",
+    "opsi_d": "02-Jun",
+    "opsi_e": "02-Mar",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "x+1= 3, x= 2; y+2= 5, y= 3",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Substitusi nilai pembilang dan penyebut pecahan (x + 1 = 3 -> x = 2; y + 2 = 5 -> y = 3, sehingga (x-1)/(y+4) = 1/7); perlu review format seluruh opsi A–E yang terkonversi menjadi tanggal Excel.",
+    "kata_kunci": [
+      {
+        "frasa": "x ditambah 1 dan y ditambah 2, maka hasilnya adalah 3/5",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "x dikurangi 1 dan y ditambah 4",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dengan x = 2 dan y = 3, (2 - 1)/(3 + 4) = 1/7; perbaiki format '01-Jul' menjadi '1/7' saat review."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 2/7."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 1/6."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 2/6."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 2/3."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "Ambil bentuk paling sederhana x+1=3 (x=2) dan y+2=5 (y=3) -> (2-1)/(3+4) = 1/7.",
+      "trik_cepat": "x=2, y=3 -> (2-1)/(3+4) = 1/7.",
+      "estimasi_detik": 15
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1427",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Berapakah 90 % dari 5/6",
+    "gambar_url": null,
+    "opsi_a": "02-Jun",
+    "opsi_b": "05-Apr",
+    "opsi_c": "03-Jun",
+    "opsi_d": "¾",
+    "opsi_e": "04-Jun",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "90/100 x 5/6 = 3/4",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perkalian persentase dengan pecahan biasa: (90/100) × (5/6) = 3/4; perlu review format opsi A, B, C, E yang terkonversi menjadi tanggal Excel.",
+    "kata_kunci": [
+      {
+        "frasa": "90 % dari 5/6",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 2/6."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 5/4."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 3/6."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "(9/10) × (5/6) = 45/60 = 3/4."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Terformat Excel dari 4/6."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "(90/100) × (5/6) = (9/10) × (5/6) = 3/4.",
+      "trik_cepat": "Coret 5 dengan 10 (sisa 2 di bawah), 9/6 = 3/2 -> (3/2)/2 = 3/4.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1428",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Dari pecahan di bawah ini yang terbesar adalah.....",
+    "gambar_url": null,
+    "opsi_a": "68/125",
+    "opsi_b": "65/121",
+    "opsi_c": "67/123",
+    "opsi_d": "69/127",
+    "opsi_e": "62/124",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Cara yang paling cepat untuk mengerjakan soal ini adalah dengan mengetahui hasil bagi dari pecahannya, bukan dengan menyamakan penyebutnya. 68/125 = 0,544 65/121 = 0,537 67/123 = 0,5447 69/127 = 0,533",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan nilai pecahan besar mendekati 0,5: bandingkan selisih terhadap 1/2 (atau ubah ke desimal tiga angka di belakang koma).",
+    "kata_kunci": [
+      {
+        "frasa": "pecahan di bawah ini yang terbesar",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "68/125 = 0,5440, sedikit di bawah 67/123 = 0,5447."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "65/121 ≈ 0,5372."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "67/123 ≈ 0,5447 merupakan nilai terbesar dibanding keempat pecahan lainnya."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "69/127 ≈ 0,5433."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "62/124 = 0,5000."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "68/125 = 0,5440; 65/121 = 0,5372; 67/123 = 0,5447; 69/127 = 0,5433; 62/124 = 0,5000.",
+      "trik_cepat": "Uji kali silang dua kandidat terkuat (68/125 vs 67/123): 68×123 = 8.364 < 67×125 = 8.375 -> 67/123 terbesar.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1429",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Banyak garis yang dapat dibuat dari 8 titik yang tersedia, dengan tidak ada 3 titik yang segaris adalah …",
+    "gambar_url": null,
+    "opsi_a": "336",
+    "opsi_b": "240",
+    "opsi_c": "120",
+    "opsi_d": "42",
+    "opsi_e": "28",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "28 n! Ini adalah soal kombinasi : dimana C  n r (nr)!.r! 8! 8.7.6.5! 8.7 C    28 8 2 (82)!.2! 6!.2! 2.1",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kombinasi pembentukan garis lurus dari 8 titik (2 titik menentukan 1 garis tanpa urutan): C(8, 2) = (8 × 7) / 2 = 28.",
+    "kata_kunci": [
+      {
+        "frasa": "Banyak garis",
+        "peran": "indikator_skor_tinggi"
+      },
+      {
+        "frasa": "8 titik",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "tidak ada 3 titik yang segaris",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan permutasi P(8, 3), bukan C(8, 2)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil C(8, 2)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Merupakan C(10, 3), bukan C(8, 2)."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kurang tepat; bukan C(8, 2)."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "C(8, 2) = (8 × 7) / 2 = 28 garis."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "C(8, 2) = 8! / (6! 2!) = (8 × 7) / 2 = 28.",
+      "trik_cepat": "(8 × 7) / 2 = 28.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1430",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "Seorang murid diminta mengerjakan 8 dari 10 soal, tapi nomor 1 – 5 harus dikerjakan. Banyaknya pilihan yang dapat diambil murid tersebut adalah…",
+    "gambar_url": null,
+    "opsi_a": "4",
+    "opsi_b": "6",
+    "opsi_c": "8",
+    "opsi_d": "10",
+    "opsi_e": "12",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "10 Dari 10 soal, yang wajib dikerjakan nomor 1-5, sehingga masih harus dipilih 3 soal lagi untuk bisa menjadi 8 soal jadi dapat digunakan aturan kombinasi 3 dari 5: C53= 5!/[3!(5-3)!]= 10",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kombinasi dengan syarat wajib: kurangi total soal yang harus dikerjakan dan total soal tersedia dengan jumlah soal wajib (pilih 8 - 5 = 3 soal dari 10 - 5 = 5 soal tersisa).",
+    "kata_kunci": [
+      {
+        "frasa": "8 dari 10 soal",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "nomor 1 – 5 harus dikerjakan",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil C(5, 3)."
+      },
+      "B": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil C(5, 3)."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Bukan hasil C(5, 3)."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sisa soal yang dipilih = 8 - 5 = 3 soal dari 10 - 5 = 5 pilihan -> C(5, 3) = (5 × 4) / 2 = 10."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Kelebihan 2 dari C(5, 3)."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "C(10 - 5, 8 - 5) = C(5, 3) = C(5, 2) = (5 × 4) / 2 = 10.",
+      "trik_cepat": "C(5, 3) = 10.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1431",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Sebuah Kelompok yang beranggota 4 orang akan dipilih dari kumpulan 4 pria dan 7 wanita. Bila dalam panitia tersebut diharuskan ada paling sedikit 2 wanita, maka banyak cara memilihnya adalah…",
+    "gambar_url": null,
+    "opsi_a": "103",
+    "opsi_b": "330",
+    "opsi_c": "301",
+    "opsi_d": "303",
+    "opsi_e": "130",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "301 Dapat menggunakan aturan kombinasi: Ada 4 Pria dan 7 Wanita, dipilih 4 orang dengan paling sedikit 2 wanita: C42* C72 + C41 * C73+ C40 * C74 = 301",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kombinasi bersyarat minimal ('paling sedikit 2 wanita' dari 4 anggota): jumlahkan kasus (2W+2P), (3W+1P), dan (4W+0P).",
+    "kata_kunci": [
+      {
+        "frasa": "beranggota 4 orang",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "4 pria dan 7 wanita",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "paling sedikit 2 wanita",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Digit satuan dan puluhan tertukar dari 301."
+      },
+      "B": {
+        "tipe_pengecoh": "partial_rule_match",
+        "alasan": "Merupakan C(11, 4) = 330 tanpa syarat minimal 2 wanita."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "C(7,2)×C(4,2) + C(7,3)×C(4,1) + C(7,4)×C(4,0) = 21×6 + 35×4 + 35×1 = 126 + 140 + 35 = 301."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lebih 2 dari perhitungan 301."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Jauh di bawah jumlah kombinasi yang memenuhi syarat."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "126 + 140 + 35 = 301 (atau komplemen: C(11,4) - [C(7,1)C(4,3) + C(7,0)C(4,4)] = 330 - (28 + 1) = 301).",
+      "trik_cepat": "Pakai komplemen: total C(11,4)=330 dikurangi kasus 1W(28) dan 0W(1) -> 330 - 29 = 301.",
+      "estimasi_detik": 25
+    },
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TIU-1432",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Siswa SMA yang terdiri atas 6 siswa pria, dan 4 siswa perempuan akan mengikuti Olimpiade Matematika tingkat Provinsi. Banyak kemungkinan jika yang dipilih 5 siswa pria, dan 3 siswa perempuan adalah…",
+    "gambar_url": null,
+    "opsi_a": "12",
+    "opsi_b": "24",
+    "opsi_c": "36",
+    "opsi_d": "72",
+    "opsi_e": "120",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "C65 X C43 = 6 X 4 = 24",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kombinasi dua kelompok terpisah: kalikan C(6, 5) untuk memilih pria dengan C(4, 3) untuk memilih perempuan.",
+    "kata_kunci": [
+      {
+        "frasa": "6 siswa pria, dan 4 siswa perempuan",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "5 siswa pria, dan 3 siswa perempuan",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Setengah dari hasil C(6,5) × C(4,3)."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "C(6, 5) × C(4, 3) = 6 × 4 = 24 kemungkinan."
+      },
+      "C": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tidak sesuai hasil 6 × 4."
+      },
+      "D": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Tiga kali lipat dari 24."
+      },
+      "E": {
+        "tipe_pengecoh": "procedural_trap",
+        "alasan": "Lima kali lipat dari 24."
+      }
+    },
+    "jalur_kilat_tiu": {
+      "cara_baku": "C(6, 5) × C(4, 3) = 6 × 4 = 24.",
+      "trik_cepat": "C(n, n-1) = n -> 6 × 4 = 24.",
+      "estimasi_detik": 10
+    },
+    "kalibrasi_tkp": null
+  }
+]

@@ -227,3 +227,13 @@
 - **Stage:** Hotfix / Production Webhook
 - **Masalah:** Donasi nyata di SociaBuzz tidak memicu upgrade akun karena SociaBuzz mengirim token pada header `X-Callback-Token` dan/atau payload bersarang (`data.supporter.email`, `data.support.amount`).
 - **Perubahan:** Menambahkan dukungan header `x-callback-token`, parsing payload flat & nested (`payload.data.*`), `parseAmountIdr()` untuk nominal string/angka, serta structured logging di `app/src/routes/api/webhook/sociabuzz/+server.ts`.
+
+## 2026-12-11 — Fix Prioritas Nominal Gross (`amount`) & Fallback Email Webhook SociaBuzz
+- **File diubah:** `app/src/routes/api/webhook/sociabuzz/+server.ts`
+- **Masalah:**
+  1. Sebelumnya `amount_settled` diprioritaskan di atas `amount`. Pada transaksi asli SociaBuzz, `amount_settled` sudah dipotong fee platform 5% (mis. donasi Rp 10.000 menjadi `9500`), sehingga tidak memenuhi ambang batas `SUPPORTER_MIN_AMOUNT` (`10000`).
+  2. Jika field `email_supporter` kosong, email yang ditulis supporter di kolom pesan (`message`) belum ikut terdeteksi.
+- **Perbaikan:**
+  - Prioritas parsing nominal diubah menjadi `payload.amount` → `payload.amount_raw` → `data.amount` → `amount_settled`.
+  - Ditambahkan fallback regex untuk mengekstrak alamat email dari `message` jika `email_supporter` kosong.
+- **Verifikasi:** `npm --prefix app run check` lolos (0 error, 0 warning).

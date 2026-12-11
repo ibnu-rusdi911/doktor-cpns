@@ -73,7 +73,12 @@ export const POST: RequestHandler = async ({ request, platform, url }) => {
 	const supporterObj = (data.supporter && typeof data.supporter === 'object' ? data.supporter : {}) as Record<string, unknown>;
 	const supportObj = (data.support && typeof data.support === 'object' ? data.support : {}) as Record<string, unknown>;
 
-	const email = String(
+	const message = String(payload.message ?? data.message ?? supportObj.message ?? '')
+		.trim()
+		.slice(0, 500);
+
+	// Ambil email dari field resmi SociaBuzz; fallback ke email di dalam pesan dukungan jika kosong
+	let email = String(
 		payload.email_supporter ??
 			payload.supporter_email ??
 			payload.email ??
@@ -86,14 +91,23 @@ export const POST: RequestHandler = async ({ request, platform, url }) => {
 		.trim()
 		.toLowerCase();
 
+	if (!email || !email.includes('@')) {
+		const emailMatch = message.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}/);
+		if (emailMatch) {
+			email = emailMatch[0].toLowerCase();
+		}
+	}
+
+	// Prioritaskan nominal kotor (`amount` / `amount_raw`) sebelum `amount_settled` (net setelah potongan fee 5% SociaBuzz),
+	// agar dukungan Rp 10.000 tetap dihitung Rp 10.000 (bukan Rp 9.500).
 	const amountIdr = parseAmountIdr(
-		payload.amount_raw ??
-			payload.amount_settled ??
-			payload.amount ??
-			data.amount_raw ??
-			data.amount_settled ??
+		payload.amount ??
+			payload.amount_raw ??
 			data.amount ??
+			data.amount_raw ??
 			supportObj.amount ??
+			payload.amount_settled ??
+			data.amount_settled ??
 			0
 	);
 
@@ -106,10 +120,6 @@ export const POST: RequestHandler = async ({ request, platform, url }) => {
 	)
 		.trim()
 		.slice(0, 100);
-
-	const message = String(payload.message ?? data.message ?? supportObj.message ?? '')
-		.trim()
-		.slice(0, 500);
 
 	const txId =
 		String(payload.id ?? payload.transaction_id ?? data.id ?? data.transaction_id ?? '').trim() ||

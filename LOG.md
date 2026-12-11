@@ -237,3 +237,11 @@
   - Prioritas parsing nominal diubah menjadi `payload.amount` → `payload.amount_raw` → `data.amount` → `amount_settled`.
   - Ditambahkan fallback regex untuk mengekstrak alamat email dari `message` jika `email_supporter` kosong.
 - **Verifikasi:** `npm --prefix app run check` lolos (0 error, 0 warning).
+
+## 2026-12-11 — Ubah `SUPPORTER_MIN_AMOUNT` ke Rp 1.000 (Single Source of Truth) & Tambah Log Diagnostik Webhook
+- **File diubah:**
+  - `app/src/lib/types/skd.ts`: `SUPPORTER_MIN_AMOUNT` diubah dari `10000` ke `1000` untuk pengujian transaksi asli SociaBuzz.
+  - `app/src/lib/server/auth.ts`: `claimPendingSupporterTier` memakai `SUPPORTER_MIN_AMOUNT` agar satu sumber kebenaran.
+  - `app/src/routes/terms/+page.svelte`: nominal minimum supporter sekarang dinamis dari `SUPPORTER_MIN_AMOUNT`.
+  - `app/src/routes/api/webhook/sociabuzz/+server.ts`: tambah log `[sociabuzz] Webhook diproses` berisi `txId`, `email`, `amountIdr`, `insertedRows`, `totalSupported`, `minAmount`, dan `upgraded`.
+- **Verifikasi:** `npm --prefix app run check` lolos (0 error, 0 warning).

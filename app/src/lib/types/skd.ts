@@ -96,7 +96,7 @@ export type AccountTier = 'free' | 'supporter';
 
 export const GUEST_FREE_LIMIT = 10;
 export const LOGIN_DAILY_LIMIT = 110; // 1 modul penuh SKD per hari (reset 00:00 WIB)
-export const SUPPORTER_MIN_AMOUNT = 10000; // Rp 10.000 via SociaBuzz
+export const SUPPORTER_MIN_AMOUNT = 1000; // Rp 1.000 via SociaBuzz (ubah ke 10000 jika selesai uji coba)
 
 export const PASSING_GRADES_2026: Record<Subtes, number> = {
 	TWK: 65,

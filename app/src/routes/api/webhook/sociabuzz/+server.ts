@@ -140,15 +140,16 @@ export const POST: RequestHandler = async ({ request, platform, url }) => {
 	}
 
 	// Simpan catatan pembayaran secara idempoten (aman dari pengiriman ulang webhook)
-	await db
+	const insertRes = await db
 		.prepare(
 			`INSERT OR IGNORE INTO supporter_payments (tx_id, email, amount_idr, supporter_name, message, raw_payload_json)
 			 VALUES (?, ?, ?, ?, ?, ?)`
 		)
 		.bind(txId, email, amountIdr, supporterName || null, message || null, rawText.slice(0, 4000))
 		.run();
+	const insertedRows = Number((insertRes.meta as { changes?: number })?.changes ?? 0);
 
-	// Cek total support kumulatif email tersebut >= Rp 10.000
+	// Cek total support kumulatif email tersebut >= SUPPORTER_MIN_AMOUNT
 	const totalRow = await db
 		.prepare('SELECT COALESCE(SUM(amount_idr), 0) AS total FROM supporter_payments WHERE email = ?')
 		.bind(email)
@@ -168,6 +169,16 @@ export const POST: RequestHandler = async ({ request, platform, url }) => {
 			.run();
 		upgraded = Boolean((res.meta as { changes?: number })?.changes);
 	}
+
+	console.info('[sociabuzz] Webhook diproses', {
+		txId,
+		email,
+		amountIdr,
+		insertedRows,
+		totalSupported,
+		minAmount: SUPPORTER_MIN_AMOUNT,
+		upgraded
+	});
 
 	return json({
 		ok: true,

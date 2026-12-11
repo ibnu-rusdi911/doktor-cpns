@@ -1,4 +1,5 @@
 import type { Cookies } from '@sveltejs/kit';
+import { SUPPORTER_MIN_AMOUNT } from '$lib/types/skd';
 
 export const SESSION_COOKIE = 'skd_session';
 export const GUEST_COOKIE = 'skd_guest';
@@ -154,14 +155,14 @@ export async function getSessionUser(db: D1Database, token: string) {
 }
 
 /**
- * Jika pengguna sudah pernah support via SociaBuzz (>= Rp10.000) sebelum mendaftar,
+ * Jika pengguna sudah pernah support via SociaBuzz (>= SUPPORTER_MIN_AMOUNT) sebelum mendaftar,
  * otomatis naikkan tier akun barunya menjadi 'supporter'.
  */
 export async function claimPendingSupporterTier(
 	db: D1Database,
 	userId: string,
 	email: string,
-	minAmount = 1000
+	minAmount = SUPPORTER_MIN_AMOUNT
 ): Promise<boolean> {
 	const normalized = email.trim().toLowerCase();
 	const row = await db

@@ -1,3 +1,7 @@
+<script lang="ts">
+	import { SUPPORTER_MIN_AMOUNT } from '$lib/types/skd';
+</script>
+
 <svelte:head>
 	<title>Syarat & Ketentuan — Doktor CPNS</title>
 </svelte:head>
@@ -26,7 +30,7 @@
 			<ul class="list-disc space-y-1 pl-5">
 				<li><strong>Tamu (Free):</strong> Maksimal 10 pertanyaan gratis untuk mencoba fitur.</li>
 				<li><strong>Akun Login:</strong> Maksimal 1 modul penuh (110 soal) per hari dengan reset otomatis pukul 00:00 WIB.</li>
-				<li><strong>Akun Bebas (Supporter):</strong> Akses tanpa batas harian yang aktif otomatis setelah melakukan support sukarela minimal <strong>Rp 10.000</strong> melalui SociaBuzz menggunakan alamat email yang sama dengan akun Doktor CPNS. Dukungan via SociaBuzz bersifat sukarela dan tidak dapat dikembalikan (<em>non-refundable</em>).</li>
+				<li><strong>Akun Bebas (Supporter):</strong> Akses tanpa batas harian yang aktif otomatis setelah melakukan support sukarela minimal <strong>Rp {SUPPORTER_MIN_AMOUNT.toLocaleString('id-ID')}</strong> melalui SociaBuzz menggunakan alamat email yang sama dengan akun Doktor CPNS. Dukungan via SociaBuzz bersifat sukarela dan tidak dapat dikembalikan (<em>non-refundable</em>).</li>
 			</ul>
 		</section>
 

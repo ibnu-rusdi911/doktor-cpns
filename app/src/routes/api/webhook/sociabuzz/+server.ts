@@ -12,6 +12,16 @@ function timingSafeEqual(a: string, b: string): boolean {
 	return diff === 0;
 }
 
+function parseAmountIdr(val: unknown): number {
+	if (typeof val === 'number' && Number.isFinite(val)) return Math.round(val);
+	if (typeof val === 'string') {
+		const cleaned = val.replace(/[^0-9.-]/g, '');
+		const parsed = Number(cleaned);
+		if (Number.isFinite(parsed)) return Math.round(parsed);
+	}
+	return 0;
+}
+
 /**
  * Webhook Callback dari SociaBuzz TRIBE.
  * Mendeteksi email supporter & nominal >= Rp 10.000 untuk mengaktifkan Akun Bebas (`tier = 'supporter'`).
@@ -29,17 +39,20 @@ export const POST: RequestHandler = async ({ request, platform, url }) => {
 	if (rawText.length > 65536) {
 		return json({ error: 'Payload terlalu besar.' }, { status: 413 });
 	}
+
 	let payload: Record<string, unknown> = {};
 	try {
 		payload = JSON.parse(rawText || '{}');
 	} catch {
+		console.error('[sociabuzz] Invalid JSON payload');
 		return json({ error: 'Payload JSON tidak valid.' }, { status: 400 });
 	}
 
-	// Verifikasi token dari semua variasi header SociaBuzz, query ?token=..., atau field body `token`
+	// Verifikasi token dari semua variasi header SociaBuzz (termasuk X-Callback-Token), query ?token=..., atau body.token
 	const authHeader = request.headers.get('authorization') || '';
 	const bearerToken = authHeader.toLowerCase().startsWith('bearer ') ? authHeader.slice(7).trim() : '';
 	const receivedToken =
+		request.headers.get('x-callback-token') ||
 		request.headers.get('x-sociabuzz-token') ||
 		request.headers.get('x-sociabuzz-webhook-token') ||
 		request.headers.get('x-webhook-token') ||
@@ -48,30 +61,70 @@ export const POST: RequestHandler = async ({ request, platform, url }) => {
 		String(payload.token ?? '');
 
 	if (!receivedToken || !timingSafeEqual(receivedToken.trim(), expectedToken.trim())) {
+		console.warn('[sociabuzz] 401 token mismatch', {
+			hasToken: Boolean(receivedToken),
+			headerKeys: [...request.headers.keys()].filter((k) => k.includes('token') || k.includes('socia') || k.includes('auth'))
+		});
 		return json({ error: 'Unauthorized webhook token.' }, { status: 401 });
 	}
 
+	// Dukung payload flat maupun nested (`payload.data.*`)
+	const data = (payload.data && typeof payload.data === 'object' ? payload.data : {}) as Record<string, unknown>;
+	const supporterObj = (data.supporter && typeof data.supporter === 'object' ? data.supporter : {}) as Record<string, unknown>;
+	const supportObj = (data.support && typeof data.support === 'object' ? data.support : {}) as Record<string, unknown>;
+
 	const email = String(
-		payload.email_supporter ?? payload.supporter_email ?? payload.email ?? ''
+		payload.email_supporter ??
+			payload.supporter_email ??
+			payload.email ??
+			data.email_supporter ??
+			data.supporter_email ??
+			data.email ??
+			supporterObj.email ??
+			''
 	)
 		.trim()
 		.toLowerCase();
 
-	const amountRaw = Number(
-		payload.amount_raw ?? payload.amount_settled ?? payload.amount ?? 0
+	const amountIdr = parseAmountIdr(
+		payload.amount_raw ??
+			payload.amount_settled ??
+			payload.amount ??
+			data.amount_raw ??
+			data.amount_settled ??
+			data.amount ??
+			supportObj.amount ??
+			0
 	);
-	const amountIdr = Number.isFinite(amountRaw) ? Math.round(amountRaw) : 0;
 
-	const supporterName = String(payload.supporter ?? payload.supporter_name ?? '').trim().slice(0, 100);
-	const message = String(payload.message ?? '').trim().slice(0, 500);
+	const supporterName = String(
+		payload.supporter ??
+			payload.supporter_name ??
+			data.supporter_name ??
+			supporterObj.name ??
+			''
+	)
+		.trim()
+		.slice(0, 100);
+
+	const message = String(payload.message ?? data.message ?? supportObj.message ?? '')
+		.trim()
+		.slice(0, 500);
+
 	const txId =
-		String(payload.id ?? payload.transaction_id ?? '').trim() ||
+		String(payload.id ?? payload.transaction_id ?? data.id ?? data.transaction_id ?? '').trim() ||
 		`sb_${(await sha256Hex(`${email}:${amountIdr}:${rawText}`)).slice(0, 24)}`;
+
+	console.info('[sociabuzz] Webhook diterima', {
+		txId,
+		hasEmail: Boolean(email),
+		amountIdr,
+		topKeys: Object.keys(payload)
+	});
 
 	if (!email || !email.includes('@')) {
 		return json({ ok: true, ignored: true, reason: 'email_supporter kosong' });
 	}
-	// Tolak nominal <= 0 agar tidak bisa memanipulasi / mengurangi total akumulasi support
 	if (amountIdr <= 0) {
 		return json({ ok: true, ignored: true, reason: 'nominal tidak valid (<= 0)' });
 	}

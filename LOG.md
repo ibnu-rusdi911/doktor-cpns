@@ -222,3 +222,8 @@
 ### [2026-12-11 20:20 WIB] — Tambah Link "Dukung via SociaBuzz" di Footer
 - **Stage:** UI Polish
 - **Perubahan:** Menambahkan link `Dukung via SociaBuzz ↗` (menggunakan `data.sociabuzzUrl`) pada footer global di `app/src/routes/+layout.svelte`.
+
+### [2026-12-11 20:31 WIB] — Fix SociaBuzz `X-Callback-Token` & Nested Payload Parsing
+- **Stage:** Hotfix / Production Webhook
+- **Masalah:** Donasi nyata di SociaBuzz tidak memicu upgrade akun karena SociaBuzz mengirim token pada header `X-Callback-Token` dan/atau payload bersarang (`data.supporter.email`, `data.support.amount`).
+- **Perubahan:** Menambahkan dukungan header `x-callback-token`, parsing payload flat & nested (`payload.data.*`), `parseAmountIdr()` untuk nominal string/angka, serta structured logging di `app/src/routes/api/webhook/sociabuzz/+server.ts`.

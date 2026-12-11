@@ -1,0 +1,1402 @@
+[
+  {
+    "id_soal": "TWK-1599",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Tahap pembangunan ekonomi di Indo-",
+    "gambar_url": null,
+    "opsi_a": "Pernyataan nesia terjadi pada rentang tahun… baik kepada diri sendiri, maupun A. 1945-1968 kepada dunia luar, bahwa bang-",
+    "opsi_b": "1950-1965 sa Indonesia",
+    "opsi_c": "1969-1994 tindakan-tindakan",
+    "opsi_d": "1995-2000 harus dilaksanakan berhubungan",
+    "opsi_e": "1998-2020 dengan pernyataan kemerdekaan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tahap pembangunan ekonomi di Indo-",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks soal terpotong dan bercampur dengan fragmen soal lain akibat OCR dua kolom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan potongan kalimat Proklamasi dan rentang tahun 1945–1968."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Rentang 1950–1965 merupakan masa demokrasi liberal/terpimpin dan teks bercampur OCR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rentang 1969–1994 merupakan periode Pembangunan Jangka Panjang Tahap I (Pelita I–V); perlu review manual karena pertanyaan terpotong dan seluruh opsi tercampur OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan potongan kalimat lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan potongan kalimat lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena naskah soal terpotong dan seluruh pilihan jawaban tercampur teks soal lain akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1600",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Landasan perencanaan Pembangunan Nasional Indonesia adalah… B. dapatkan",
+    "gambar_url": null,
+    "opsi_a": "Pancasila lasan pada bagian pertama sampai",
+    "opsi_b": "UUD 1945 ketiga Pembukaan UUD 1945 dan",
+    "opsi_c": "Propenas bagian kedua proklamasi, yaitu su-",
+    "opsi_d": "Repelita atu pembentukan negara Republik",
+    "opsi_e": "Prolegnas Indonesia yang berdasarkan Panca-",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "harus dilaksanakan berhubungan Landasan perencanaan pembangunan dengan pernyataan kemerdekaan nasional adalah Program Pembanguntersebut. an Nasional Tahun (Propenas) yang merupakan arahan dasar untuk pembangunan nasional. Luar Negeri Republik Indonesia pada masa Orde Baru berdasarkan pada TAP MPRS No. XII/MPRS/1966.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Landasan perencanaan Pembangunan Nasional Indonesia",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mengacu pada Propenas (UU No. 25 Tahun 2000) sebelum digantikan sistem RPJP/RPJM (UU No. 25 Tahun 2004); teks opsi tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur potongan kalimat lain ('lasan pada bagian pertama...')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur potongan kalimat Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Propenas (Program Pembangunan Nasional) pernah menjadi landasan perencanaan pembangunan nasional; perlu review karena teks opsi tercampur OCR dan istilahnya sudah digantikan RPJPN/RPJMN."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Repelita adalah rencana pembangunan lima tahunan pada masa Orde Baru."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Prolegnas adalah program legislasi (pembentukan undang-undang), dan teks bercampur OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena seluruh opsi tercampur OCR dua kolom dan materi Propenas sudah diperbarui menjadi RPJPN/RPJMN.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1601",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berikut ini yang bukan merupakan cirisila, sebagaimana tercantum dalam ciri Hak Asasi Manusia, yaitu… pembukaan UUD 1945 alenia IV.",
+    "gambar_url": null,
+    "opsi_a": "Mutlak",
+    "opsi_b": "Hakiki",
+    "opsi_c": "Universal",
+    "opsi_d": "Tidak dapat dicabut",
+    "opsi_e": "Tidak dapat dibagi pejabat negara, keluarga dan kroninya maupun pihak swasta/konglomerat adalah isi… Ketetapan MPR RI TAP MPR RI No. XXI/1998 Ketetapan MPR RI Pasal 1 TAP MPR RI No. VI/1998 bangsa Indonesia telah merdeka dan yang segera tersebut. Bagian pertama Proklamasi menpenegasan dan penjeC. Pernyataan bangsa Indonesia bai k kepada diri sendiri, maupun kepada dunia luar, bahwa bangsa Indonesia",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ada sejak lahir Universal berarti hak asasi berlaku dapat dicabut berarti hak tidak bisa diserahkan pada merupakan taorientasi pepihak swasta/konglomerat 1969-1994 merupakan ta-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bukan merupakan ciriciri Hak Asasi Manusia",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Empat ciri pokok HAM adalah hakiki, universal, tidak dapat dicabut, dan tidak dapat dibagi (bukan mutlak tanpa batas); teks soal & opsi E tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "HAM tidak bersifat mutlak tanpa batas karena pelaksanaannya dibatasi oleh hak orang lain dan undang-undang (Pasal 28J UUD 1945); perlu review karena teks soal dan opsi E tercampur OCR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hakiki merupakan ciri utama HAM karena melekat sejak manusia lahir."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Universal berarti HAM berlaku bagi semua orang tanpa memandang perbedaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tidak dapat dicabut berarti HAM tidak bisa dihilangkan oleh pihak mana pun."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Ciri 'tidak dapat dibagi' tercampur dengan fragmen soal TAP MPR dan Proklamasi akibat OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan kebocoran teks OCR pada pertanyaan, opsi E, dan pembahasan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1602",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Aspirasi negara-negara Selatan untuk oleh pemerintah Indonesia paska Redapat berdialog dengan negara maju formasi, kecuali… (utara) disalurkan melalui…",
+    "gambar_url": null,
+    "opsi_a": "GF",
+    "opsi_b": "GNB",
+    "opsi_c": "MEE jam, Tidak Manusiawi atau Meren-",
+    "opsi_d": "APEC nen tang Penyiksaan dan Perlakuan",
+    "opsi_e": "ASEAN atau Penghukuman Lain yang Ke-",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "(UU No. 1 Th. 2000 tentang Pengesahan Aspirasi negara-negara Selatan untuk II Konvensi No. 183) dapat berdialog dengan negara maju Pilihan Jawaban D, Usia Minimum Un- (utara) disalurkan melalui Gerakan Non tuk Diperbolehkan Bekerja (UU No. 20 Blok. Th. 1999)",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Aspirasi negara-negara Selatan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dialog Selatan–Utara disalurkan melalui Gerakan Non-Blok (GNB); teks pertanyaan dan opsi C–E tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "GF bukan singkatan forum dialog Selatan–Utara yang baku."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Gerakan Non-Blok (GNB) menjadi wadah penyaluran aspirasi negara-negara berkembang (Selatan) kepada negara maju (Utara); perlu review karena teks soal dan opsi C–E rusak OCR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "MEE adalah organisasi ekonomi Eropa dan teksnya tercampur fragmen konvensi HAM."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "APEC adalah forum ekonomi Asia-Pasifik dan teksnya tercampur fragmen konvensi anti-penyiksaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "ASEAN adalah organisasi kawasan Asia Tenggara dan teksnya tercampur fragmen soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena teks pertanyaan dan opsi C–E tercampur dengan soal konvensi HAM akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1603",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kesatuan masyarakat hukum mempunyai batas daerah tertentu berwenang kepentingan masyarakat setempat menurut prakarsa sendiri berdasarkan aspirasi masyarakat dalam ikatan negara kesatuan Republik Indonesia merupakan pengertian dari… 42.",
+    "gambar_url": null,
+    "opsi_a": "Daerah otonom Presiden memegang kekuasaan kepa-",
+    "opsi_b": "Otonomi daerah",
+    "opsi_c": "Masyarakat",
+    "opsi_d": "Penduduk oleh konstitusi disebut dengan sistem",
+    "opsi_e": "Wilayah geografis pemerintahan…",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kesatuan masyarakat hukum mempunyai batas daerah tertentu",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Definisi Daerah Otonom dalam UU Pemerintahan Daerah; teks pertanyaan dan opsi A, D, E tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Daerah otonom adalah kesatuan masyarakat hukum yang mempunyai batas-batas wilayah berwenang mengatur urusan pemerintahan setempat; perlu review karena teks opsi A, D, E tercampur soal nomor 42."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Otonomi daerah adalah hak, wewenang, dan kewajiban daerah otonom (bukan kesatuan masyarakat hukumnya)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Masyarakat adalah kelompok manusia secara umum tanpa definisi batas wilayah hukum pemerintahan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen soal sistem pemerintahan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen soal sistem pemerintahan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan potongan soal nomor 42 yang masuk ke teks pertanyaan dan opsi A, D, E.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1604",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu fungsi negara, yaitu nega- A. ra bisa mengeksplorasi sumber alam yang dimiliki untuk meningkatkan kehidupan masyarakat agar lebih makmur dan sejahtera termasuk dalam fungsi…(SOAL HOTS) 43. Perhatikan pernyataan berikut ini!",
+    "gambar_url": null,
+    "opsi_a": "Fungsi pertahanan dan keamanan",
+    "opsi_b": "Fungsi keadilan merupakan hak asli",
+    "opsi_c": "Fungsi pengaturan dan keadilan 2) Hak otonom daerahnya diperoleh",
+    "opsi_d": "Fungsi kesejahteraan dan kemakdari pemerintah pusat muran 3) Daerah bagiannya berstatus Nega-",
+    "opsi_e": "Fungsi kekuasaan ra",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "kan kehidupan masyarakat agar lebih makmur dan sejahtera termasuk dalam fungsi kesejahteraan dan kemakmuran. d. pada pemerintah federal dan masing-masing negara bagian",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "meningkatkan kehidupan masyarakat agar lebih makmur dan sejahtera",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Merujuk pada fungsi kesejahteraan dan kemakmuran negara; teks soal dan opsi B–E tercampur soal nomor 43."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fungsi pertahanan dan keamanan berkaitan dengan perlindungan negara dari ancaman luar maupun dalam."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan butir pernyataan soal negara federal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan butir pernyataan soal otonomi daerah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Fungsi kesejahteraan dan kemakmuran bertujuan mengelola sumber daya untuk memakmurkan rakyat; perlu review karena teks soal dan opsi tercampur soal nomor 43."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan potongan kata dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena naskah pertanyaan dan opsi B–E tercampur dengan soal nomor 43 akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1605",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Alat negara yang bertugas untuk melin- C. dungi, mempertahankan, dan memelihara keutuhan dan kedaulatan negara adalah …",
+    "gambar_url": null,
+    "opsi_a": "ABRI 48. Negara",
+    "opsi_b": "TNI yang kalah dalam Perang Dunia I, di-",
+    "opsi_c": "POLRI letakkan",
+    "opsi_d": "Rakyat dat dari negara-negara yang menang",
+    "opsi_e": "Pemerintah perang di bawah pengawasan Dewan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "f. Kekuasaan yudikatif dijalankan Berdasarkan UUD 1945 Pasal 30 ayat 3 oleh Makamah Agung dan badan yang berbunyi: Tentara Nasional Indo­ peradilan dibawahnya. nesia terdiri atas Angkatan Darat, Ang­ g. Sistem pemerintahan ini juga katan Laut, dan Angkatan Udara sebagai mengambil unsur-unsur dari sisalat negara bertugas mempertahankan, tem pemerintahan parlementer melindungi, dan memelihara keutuhan dan melakukan pembaharuan undan kedaulatan negara. Jadi, alat ne- tuk menghilangkan kelemahangara yang bertugas untuk melindungi, kelemahan yang ada dalam sistem mempertahankan, dan memelihara ke- presidensial. Beberapa variasi dari utuhan dan kedaulatan negara adalah sistem pemerintahan presidensial TNI. di Indonesia adalah sebagai berikut;",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "melin- dungi, mempertahankan, dan memelihara keutuhan dan kedaulatan negara",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pasal 30 Ayat (3) UUD 1945 menetapkan TNI sebagai alat negara penjaga keutuhan dan kedaulatan; seluruh opsi tercampur soal nomor 48."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan awal soal nomor 48 ('48. Negara')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 30 Ayat (3) UUD 1945, TNI adalah alat negara yang bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara; perlu review karena seluruh opsi tercampur OCR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "POLRI bertugas menjaga keamanan dan ketertiban masyarakat, dan teks opsi tercampur OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen soal wilayah mandat Perang Dunia I."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen soal Liga Bangsa-Bangsa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan potongan soal nomor 48 yang masuk ke dalam pertanyaan dan seluruh opsi A–E.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1607",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Fungsi pembukaan UUD 1945 mencantumkan dasar negara yang tersusun secara hierarki dan piramida dan piramida di Indonesia menjadi ciri dan karakteristik bangsa merupakan fungsi pembukaan ke-…",
+    "gambar_url": null,
+    "opsi_a": "I",
+    "opsi_b": "II",
+    "opsi_c": "III",
+    "opsi_d": "IV",
+    "opsi_e": "Semua salah",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "pengayoman dan perlakuan dalam keFungsi pembukaan adilan hukum dan pemerintahan. mencantumkan dasar negara yang ter-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mencantumkan dasar negara yang tersusun secara hierarki",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Terdapat duplikasi frasa pada pertanyaan dan pembahasan dasar tercampur OCR soal lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea I memuat dalil objektif dan subjektif penolakan penjajahan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea II memuat cita-cita kemerdekaan Indonesia yang merdeka, bersatu, berdaulat, adil, dan makmur."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea III memuat pernyataan kemerdekaan atas berkat rahmat Allah Yang Maha Kuasa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Alinea IV Pembukaan UUD 1945 mencantumkan dasar negara Pancasila; perlu review karena kalimat pertanyaan mengandung pengulangan kata ('dan piramida dan piramida') dan pembahasan dasar tercampur OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jawaban sudah tersedia pada pilihan D."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk memperbaiki pengulangan kata pada pertanyaan dan membersihkan pembahasan dasar.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1608",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Amandemen UUD 1945 yang ketiga dikekuasaan lakukan pada tanggal… presiden.",
+    "gambar_url": null,
+    "opsi_a": "09-Sep-01",
+    "opsi_b": "9 Oktober 2001 tentang C. 9 November 2001 agar sudah didukung ketentuan kons-",
+    "opsi_c": "Rumusan Undang-Undang Dasar 1945",
+    "opsi_d": "9 Desember 2001 titusi",
+    "opsi_e": "10 Desember 2001 tentang kehidupan yang demokratis,",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Amandemen UUD 1945 yang ketiga yang dianut Undang – Undang Dadilakukan pada tanggal sar 1945 adalah dominan eksekutif 2001. (executife heavy), yakni kekuasaan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Amandemen UUD 1945 yang ketiga",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Amandemen Ketiga disahkan pada 9 November 2001, namun teks opsi B dan C rusak total akibat OCR dan format tanggal Excel."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal terformat Excel ('09-Sep-01') dan keliru bulan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan B justru berisi teks opsi C ('tentang C. 9 November 2001 agar...')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak parah karena teks tanggal 9 November 2001 bergeser ke opsi B sementara opsi C berisi 'Rumusan Undang-Undang Dasar 1945'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan fragmen kata 'titusi'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan potongan kalimat lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: teks jawaban benar (9 November 2001) bergeser masuk ke opsi B akibat kerusakan OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1609",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Perhatikan pernyataan-pernyataan berlu banyak memberikan kewenangikut ini! an kepada kekuasaan 1) Mengatur lambang negara untuk mengatur hal-hal 2) Berlaku tidak sempurna dengan undang-undang. 3) Adanya perlindungan HAM 9. Berikut ini yang bukan konsepsi pengaturan Rancangan Undang-Undang yang adalah…",
+    "gambar_url": null,
+    "opsi_a": "Urgensi dan tujuan penyusunan Manakah yang merupakan jenis-jenis",
+    "opsi_b": "Sasaran yang ingin diwujudkan penilaian terhadap UUD 1945?",
+    "opsi_c": "Pokok pikiran A. 1 dan 2",
+    "opsi_d": "Jangkauan serta arah pengaturan B. 2 dan 3",
+    "opsi_e": "Subjek yang akan diatur C. 3 dan 4",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ma dengan Gubernur; ⇒ Peraturan Daerah Kabupaten/ 1945: Kota dibuat oleh Dewan Pera. Normatif yaitu penilaian UUD 1945 wakilan Rakyat Daerah Kabuberlaku secara pengenalan hukum paten/Kota bersama b. Nominal yaitu penilaian terhadap Walikota; UUD 1945 berlaku tidak sempurna ⇒ Peraturan Desa/peraturan c. Semantic yaitu penilaian terhadap yang setingkat, dibuat UUD 1945 berlaku untuk umum badan perwakilan desa atau nama lainnya bersama ngan kepala desa atau nama Tujuan diadakannya amandemen UUD lainnya. 1945 adalah: a. Untuk mengembalikan UUD 1945",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Perhatikan pernyataan-pernyataan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan tentang jenis penilaian UUD 1945 bercampur dengan soal nomor 9 tentang konsepsi RUU, dan teks opsi A–E tidak sinkron."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi konsepsi RUU bercampur dengan pertanyaan jenis penilaian UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi konsepsi RUU bercampur dengan label 'A. 1 dan 2'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi frasa 'Pokok pikiran' bercampur dengan label 'B. 2 dan 3'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak parah karena dua pertanyaan berbeda (penilaian UUD & konsepsi RUU) beserta dua set pilihan jawabannya tercampur OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi frasa 'Subjek yang akan diatur' tanpa kesatuan konteks soal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: dua soal dan dua set pilihan jawaban tercampur menjadi satu akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1610",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lagu Kebangsaan Indonesia “Indonesia",
+    "gambar_url": null,
+    "opsi_a": "RIS; 14 September 1945 Raya” yang diciptakan oleh W.R Suprat-",
+    "opsi_b": "PPKI; 14 Agustus 1945 man termuat dalam UUD 1945 Pasal …",
+    "opsi_c": "MPAS; 14 Agustus 1950",
+    "opsi_d": "DPAS; 18 Agustus 1950",
+    "opsi_e": "DPR; 18 September 1945 bagai negara hukum",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "batasi hingga 2 periode. Lagu Kebangsaan Indonesia “Indonesia d. Presiden dan Wakil Presiden meruRaya” yang diciptakan oleh W.R Supratpakan statu pasangan dan dipilih man termuat dalam UUD 1945 Pasal langsung oleh rakyat. 36A. e. Presiden tidak lagi bertanggung jawab terhadap MPR karena MPR",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lagu Kebangsaan Indonesia “Indonesia",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Lagu Kebangsaan diatur pada Pasal 36B UUD 1945, namun seluruh opsi berisi nama lembaga/tanggal dan pembahasan keliru menyebut Pasal 36A."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama lembaga (RIS) dan tanggal yang bukan merupakan nomor pasal UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan berisi akhir kalimat pertanyaan ('man termuat dalam UUD 1945 Pasal …')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama lembaga dan tanggal dari soal berbeda."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak total karena pertanyaan menanyakan pasal Lagu Kebangsaan (seharusnya Pasal 36B) sedangkan seluruh opsi berisi nama lembaga dan tanggal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama lembaga dan tanggal dari soal berbeda."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan menanyakan Pasal 36B (Lagu Kebangsaan) tetapi dipasangkan dengan opsi lembaga/tanggal.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1611",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Fungsi Pembukaan UUD 1945 yang 2) Presiden tidak lagi memegang mencantumkan hierarki tata tertib hukekuasan membentuk Undangkum Indonesia dengan dasar Negara Undang, tetapi hanya berhak Pancasila sebagai puncak piramidamengajukan dan membahas Rannya yang menjadi ciri dan karakteristik cangan Undang-Undang. bangsa Indonesia terdapat dalam ali- 3) Periode Lembaga Kepresidenan dinea ke …(SOAL HOTS) batasi hingga 15 tahun.",
+    "gambar_url": null,
+    "opsi_a": "I 4) Presiden dan Wakil Presiden me-",
+    "opsi_b": "II rupakan wakil dari dua pasangan",
+    "opsi_c": "III dan dipilih langsung oleh rakyat.",
+    "opsi_d": "IV",
+    "opsi_e": "V Yang merupakan pengaruh positif pasca amandemen UUD 1945 ditunjukkan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "tidak lagi merupakan sebagai lemFungsi Pembukaan UUD 1945 yang baga pelaksana kedaulatan rakyat. mencantumkan hierarki tata tertib huf. MPR tidak lagi sebagai lembaga kum Indonesia dengan dasar Negara tertinggi negara. Pancasila sebagai puncak piramidanya g. DPR menjadi lembaga yang lebih yang menjadi cirri dan karakteristik supreme, karena kewenangan DPR bangsa Indonesia terdapat dalam alilebih besar dan hegomoninya lenea ke IV. bih dominan.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pembukaan UUD 1945 yang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks soal Alinea IV Pembukaan UUD 1945 bercampur dengan butir pernyataan soal pengaruh positif amandemen UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan 'I' bercampur dengan butir pernyataan nomor 4 dari soal lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan 'II' bercampur dengan lanjutan kalimat soal lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan 'III' bercampur dengan lanjutan kalimat soal lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pencantuman Pancasila sebagai puncak tata tertib hukum terdapat pada Alinea IV Pembukaan UUD 1945; perlu review karena teks pertanyaan dan opsi lain tercampur soal amandemen."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan 'V' bercampur dengan kalimat pertanyaan soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk memisahkan soal Alinea IV Pembukaan UUD 1945 dari fragmen soal pengaruh amandemen.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1612",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut UUD 1945 Pasal 1 ayat 1, Neoleh nomor… gara Indonesia adalah negara kesatuan",
+    "gambar_url": null,
+    "opsi_a": "1 dan 2 yang berbentuk …",
+    "opsi_b": "2 dan 3",
+    "opsi_c": "3 dan 4",
+    "opsi_d": "1 dan 3",
+    "opsi_e": "2 dan 4 ngan maksud untuk melaksanakan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menurut UUD 1945 Pasal 1 ayat 1, NePada Pasal 18 ayat 7 UU No 32 Tahun gara Indonesia adalah negara kesatuan 2004 tentang Pemerintahan Daerah diyang berbentuk Republik. jelaskan bahwa susunan dan tata cara",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UUD 1945 Pasal 1 ayat 1",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pasal 1 Ayat (1) menyatakan bentuk negara kesatuan adalah Republik, namun seluruh opsi berisi angka ('1 dan 2', dll.) dari soal lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kombinasi angka dari soal pernyataan bernomor, bukan bentuk negara Republik."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak total karena pertanyaan tentang Pasal 1 Ayat (1) UUD 1945 dipasangkan dengan pilihan kombinasi nomor dari soal sebelumnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kombinasi angka dari soal pernyataan bernomor."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kombinasi angka dari soal pernyataan bernomor."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi kombinasi angka yang tercampur potongan kalimat lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan tentang Pasal 1 Ayat (1) tidak memiliki pilihan jawaban yang sesuai (seharusnya Republik).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1614",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Batang tubuh UUD 1945 setelah diam- C. andemen berjumlah 21 bab. Bab II UUD 1945 menjelaskan mengenai ... D.",
+    "gambar_url": null,
+    "opsi_a": "Kekuasaan pemerintah",
+    "opsi_b": "MPR",
+    "opsi_c": "Kementrian 34. Referendum yang harus lebih dahulu",
+    "opsi_d": "Pemerintah Daerah mendapat",
+    "opsi_e": "DPR rakyat sebelum suatu undang-undang",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "dan wakil ketua MPR/DPR dengan Batang tubuh UUD 1945 setelah diam- memperhatikan umur anggota andemen berjumlah 21 bab. Bab II UUD yang tertua dan yang termuda 1945 menjelaskan mengenai MPR. f. Setiap pergantian periode kepemimpinan maka kabinet juga akan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Bab II UUD 1945 menjelaskan mengenai",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Bab II UUD 1945 mengatur tentang Majelis Permusyawaratan Rakyat (MPR); teks soal dan opsi C–E tercampur soal nomor 34."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kekuasaan Pemerintahan Negara diatur dalam Bab III UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Bab II UUD 1945 memang mengatur tentang Majelis Permusyawaratan Rakyat (MPR); perlu review manual karena pertanyaan dan opsi C–E tercampur soal nomor 34."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kementerian Negara diatur dalam Bab V, dan teks opsi tercampur soal nomor 34 tentang referendum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pemerintah Daerah diatur dalam Bab VI, dan teks opsi tercampur OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "DPR diatur dalam Bab VII, dan teks opsi tercampur fragmen kalimat soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan potongan soal nomor 34 yang masuk ke pertanyaan dan opsi C–E.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1616",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Negara memprioritaskan anggaran berkedaulatan rakyat. Bentuk dan kependidikan sekurang-kurangnya … daulatan ini diatur dalam UUD 1945 persen dari … untuk memenuhi kebuBab ... tuhan penyelenggaraan pendid ikan",
+    "gambar_url": null,
+    "opsi_a": "I nasional.",
+    "opsi_b": "II",
+    "opsi_c": "III",
+    "opsi_d": "IV",
+    "opsi_e": "V ra menter",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "an UUD 1945 beiri maksud Negara unBerdasarkan UUD 1945 pasal 31 ayat tuk mewujudkan keadilan sosial bagi (4) Negara memprioritaskan anggaran seluruh rakyat yang didasarkan pada pendidikan sekurang­kurangnya puluh persen dari anggaran pendapatan hak dan kewajiban yang sama untuk dan belanja negara serta dari anggaran menciptakan keadilan sosial dalam kependapatan dan belanja daerah untuk hidupan masyarakat. memenuhi kebutuhan penyelenggaraan pendidikan nasional. Secara garis besar isi dari bagian pasal-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "memprioritaskan anggaran",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan tentang anggaran pendidikan 20% (Pasal 31 Ayat 4) tercampur dengan soal tentang bab kedaulatan rakyat (Bab I), dan opsi berisi angka Romawi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV (Bab I untuk kedaulatan rakyat), namun soal rusak karena kalimat awal pertanyaan menanyakan persentase anggaran pendidikan (20% dari APBN/APBD)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bab II UUD 1945 membahas tentang MPR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bab III UUD 1945 membahas tentang Kekuasaan Pemerintahan Negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bab IV UUD 1945 (sebelum dihapus) membahas tentang DPA."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bab V membahas Kementerian Negara, dan teks tercampur potongan kata OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: dua soal berbeda (anggaran pendidikan 20% dan Bab I UUD 1945) bergabung akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1617",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Asas Pemilihan Umum diatur dalam … pakan isi dari TAP MPR No. 1/MPR/1983",
+    "gambar_url": null,
+    "opsi_a": "Pasal 2 UU No. 12 Tahun 2003 pasal…",
+    "opsi_b": "Pasal 3 UU No. 12 Tahun 2002",
+    "opsi_c": "Pasal 4 UU No. 12 Tahun 2003",
+    "opsi_d": "Pasal 2 UU No. 10 Tahun 2002",
+    "opsi_e": "Pasal 3 UU No. 10 Tahun 2003",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "keamanan negara (pasal 30) Berdasarkan pasal 2 UU No. 12 Th 2003, r. Bab XIII tentang pendidikan dan kebudayaan (pasal 31 sampai 32) Pemilu dilaksanakan berdasarkan asas s. Bab XIV tentang perekonomian nasional dan kesejahteraan social (pasal 33 sampai 34)",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Asas Pemilihan Umum diatur dalam",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks pertanyaan dan opsi A tercampur soal TAP MPR No. I/MPR/1983, serta merujuk UU Pemilu lama (UU No. 12/2003, kini UU No. 7/2017)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Asas Pemilu (Luber Jurdil) secara historis pernah diatur dalam Pasal 2 UU No. 12 Tahun 2003; perlu review karena teks tercampur OCR dan regulasi aktif saat ini adalah UU No. 7 Tahun 2017 serta Pasal 22E Ayat (1) UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun UU Pemilu yang dirujuk tidak tepat (2002)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nomor pasal yang dirujuk tidak tepat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nomor undang-undang dan tahun tidak tepat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nomor undang-undang dan pasal tidak tepat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena naskah tercampur OCR dan dasar hukum UU Pemilu sudah diperbarui ke UU No. 7 Tahun 2017.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1618",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berikut ini yang bukan merupakan alas- warga negara Indonesia atau waran perlunya amandemen UUD adalah…",
+    "gambar_url": null,
+    "opsi_a": "Alasan historis",
+    "opsi_b": "Alasan keamanan sosial E.",
+    "opsi_c": "Alasan filosofis",
+    "opsi_d": "Alasan yuridis",
+    "opsi_e": "Alasan praktis dan politis",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "nya secara murni dan konsekuen” merupakan isi dari TAP MPR No. 1/MPR/1983 1945 : pasal 104. a. Alasan Historis, karena UUD 1945",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bukan merupakan alas-",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Alasan perlunya amandemen UUD 1945 meliputi historis, filosofis, yuridis, serta praktis/politis (bukan keamanan sosial); teks soal dan opsi B tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Alasan historis termasuk dasar perlunya amandemen UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Alasan keamanan sosial bukan bagian dari klasifikasi alasan amandemen UUD 1945; perlu review karena teks pertanyaan dan opsi B mengandung artefak OCR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Alasan filosofis termasuk dasar perlunya amandemen UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Alasan yuridis termasuk dasar perlunya amandemen UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Alasan praktis dan politis termasuk dasar perlunya amandemen UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan artefak teks OCR pada pertanyaan dan opsi B.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1619",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berdasarkan UUD 1945 Pasal 14 Ayat 1, Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan dari… Negara dengan",
+    "gambar_url": null,
+    "opsi_a": "DPR",
+    "opsi_b": "MPR",
+    "opsi_c": "Dewan Pertimbangan",
+    "opsi_d": "Komisi Yudisial antara Ne-",
+    "opsi_e": "Mahkamah Agung",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "b. Ditetapkannya Berdasarkan UUD 1945 Pasal 14 Ayat 1, Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan dari Mahkamah Agung. tindak lanjut dari Proklamasi.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pasal 14 Ayat 1, Presiden memberi grasi dan rehabilitasi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Grasi dan rehabilitasi memerlukan pertimbangan Mahkamah Agung (MA); terdapat sisa teks OCR pada akhir soal dan opsi D."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR memberikan pertimbangan kepada Presiden untuk pemberian amnesti dan abolisi (Pasal 14 Ayat 2)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak memberikan pertimbangan dalam pemberian grasi dan rehabilitasi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dewan Pertimbangan Agung (DPA) telah dihapus setelah Amandemen UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Komisi Yudisial mengawasi hakim, dan teks opsi tercampur OCR ('antara Ne-')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 14 Ayat (1) UUD 1945, Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung; perlu review untuk membersihkan sisa teks OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan fragmen OCR pada pertanyaan dan opsi D.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1620",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Dalam kurun waktu 1945-1949, di Indo- proklamasi nesia terjadi perubahan sistem Kabinet Presidensial menjadi sistem Parlementer melalui suatu maklumat yang dikeluarkan pada tanggal… suatu",
+    "gambar_url": null,
+    "opsi_a": "14-Nov-47",
+    "opsi_b": "24-Nov-49",
+    "opsi_c": "14-Nov-45",
+    "opsi_d": "14-Nov-49",
+    "opsi_e": "18-Nov-49",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "pajak, pendidikan, dan agama. Dalam kurun waktu 1945-1949, di Indonesia terjadi perubahan sistem Kabinet Presidensial sistem Parlementer suatu yang dikeluarkan pada tanggal 14 Nomenghasilkan vember 1945. berikut ini: a. Pengukuhan Supersemar",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "perubahan sistem Kabinet Presidensial menjadi sistem Parlementer",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Maklumat Pemerintah tanggal 14 November 1945 mengubah sistem kabinet; teks soal mengandung OCR dan opsi tanggal terformat Excel."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal terformat Excel ('14-Nov-47') dan keliru tahun."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal terformat Excel ('24-Nov-49') dan keliru."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Maklumat Pemerintah 14 November 1945 menandai peralihan ke sistem kabinet parlementer (Kabinet Sjahrir I); perlu review karena teks soal tercampur OCR dan tanggal terformat Excel ('14-Nov-45')."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal terformat Excel ('14-Nov-49') dan keliru tahun."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal terformat Excel ('18-Nov-49') dan keliru."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena teks soal tercampur OCR dan format tanggal pada opsi A–E terkonversi Excel.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1621",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Sidang MPRS pada masa Orde Baru sebagai koreksi terhadap Orde Lama tanggal menghasilkan keputusan-keputusan",
+    "gambar_url": null,
+    "opsi_a": "Pengangkatan Soeharto sebagai",
+    "opsi_b": "Pencabutan Kekuasaan Pemerintindak",
+    "opsi_c": "Pembubaran PKI dan ormas-",
+    "opsi_d": "Pembentukan undang-undang antara",
+    "opsi_e": "Pembaharuan Kebijakan Landasan Bidang Pembangunan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "menjadi Kabinet Sidang MPRS pada masa Orde Baru melalui maklumat sebagai koreksi terhadap Orde Lama keputusan-keputusan antara c. Pembaharuan Kebijakan Landasan Bidang Ekonomi, Keuangan, dan Pembangunan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Sidang MPRS pada masa Orde Baru sebagai koreksi terhadap Orde Lama",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks pertanyaan dan seluruh pilihan jawaban terpotong serta bercampur OCR sehingga opsi D tidak masuk akal sebagai jawaban."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan terpotong di tengah kalimat ('Pengangkatan Soeharto sebagai')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan terpotong ('Pencabutan Kekuasaan Pemerintindak')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan terpotong ('Pembubaran PKI dan ormas-')."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal wajib diperbaiki karena soal aslinya kemungkinan soal pengecualian ('kecuali') dengan opsi A–D yang seluruhnya terpotong OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pembaharuan kebijakan landasan pembangunan merupakan salah satu ketetapan Sidang Umum MPRS IV 1966."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: kata 'kecuali' dan bagian akhir pilihan A–D terpotong akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1622",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lembaga Pemerintah Non Departemen, antaralain sebagai berikut, kecuali… dalam pendidikan",
+    "gambar_url": null,
+    "opsi_a": "Badan Kepegawaian Negara (BKN)",
+    "opsi_b": "Badan Pemeriksa Keuangan (BPK) penentuan kebijakan pendidikan",
+    "opsi_c": "Badan Urusan Logistik (BULOG)",
+    "opsi_d": "Badan Pusat Statistik (BPS) 32.",
+    "opsi_e": "Badan Intelijen Negara (BIN) nye",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ral, merupakan isi dari Kepres No. 44 Th Lembaga Pemerintah Non 1974. men, antara lain sebagai berikut:",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lembaga Pemerintah Non Departemen, antaralain sebagai berikut, kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "BPK adalah lembaga tinggi negara (eksternal pemeriksa keuangan), bukan LPND/LPNK; teks soal dan opsi B, D, E tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "BKN merupakan Lembaga Pemerintah Non-Kementerian (dahulu LPND)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "BPK adalah lembaga tinggi negara independen yang diatur UUD 1945, bukan Lembaga Pemerintah Non-Departemen/Kementerian; perlu review karena teks soal dan opsi tercampur OCR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "BULOG dahulunya berstatus LPND sebelum menjadi Perum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "BPS termasuk LPNK, dan teks opsi tercampur nomor soal lain ('32.')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "BIN termasuk LPNK, dan teks opsi tercampur fragmen OCR ('nye')."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan potongan soal lain pada teks pertanyaan dan opsi B, D, E.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1623",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Kementerian bertugas melakukan sinkronisasi dan koordinasi urusan sistem konstitusi, tidak bersifat abkementerian-kementerian yang berada solutisme dalam ruang lingkup tugasnya berjumlah ... kementerian.",
+    "gambar_url": null,
+    "opsi_a": "2",
+    "opsi_b": "3",
+    "opsi_c": "4",
+    "opsi_d": "5 nai penetapan kewarganegaraan dapat",
+    "opsi_e": "6 menyebabkan seseorang tidak memiliki kewarganegaraan atau disebut …",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kementerian bertugas melakukan sinkronisasi dan koordinasi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada Kementerian Koordinator (pada era UU Kementerian Negara lama ada 3 atau 4 Kemenko, kini 7 Kemenko pada Kabinet Merah Putih); teks soal & opsi D–E tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Jumlah 2 kementerian koordinator tidak sesuai."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV (3 kementerian koordinator pada periode terdahulu); perlu review karena teks soal dan opsi D–E tercampur OCR serta jumlah Kemenko saat ini telah berubah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pada era Kabinet Indonesia Maju (2019–2024) terdapat 4 Kemenko."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen soal kewarganegaraan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan soal apatride."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena naskah soal dan opsi D–E tercampur OCR serta jumlah Kemenko berubah mengikuti kabinet aktif.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1624",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lembaga temen bawah yagunaan Aparatur Negara dan Reformasi Birokrasi adalah ...",
+    "gambar_url": null,
+    "opsi_a": "BKKBN",
+    "opsi_b": "ANRI 2. Sumpah Pemuda sebagai hasil Kong-",
+    "opsi_c": "BKPM res Pemuda yang diselenggarakan oleh organisasi-organisasi kedaerahan yang",
+    "opsi_d": "BPNB sudah memiliki semangat nasionalisme",
+    "opsi_e": "BNP2TKI untuk mencapai Indonesia merdeka. Isi",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "MPRS/1960, MPR menetapkan pidato Presiden 17 Agustus 1959 berjudul “Penemuan Kembali Revolusi Kita” (Manifesto Politik Re- bawah koordinasi Menteri Pendayagupublik Indonesia) sebagai GBHN bersifat tetap. Birokrasi adalah ANRI (Arsip Nasional c. MPRS mengangkat Ir. Soekarno se- Republik Kepegawaian Negara). bagai Presiden seumur hidup. d. Presiden membubarkan DPR hasil",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Aparatur Negara dan Reformasi Birokrasi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "ANRI (Arsip Nasional Republik Indonesia) berada di bawah koordinasi Menteri PANRB; teks soal, opsi B–E, dan pembahasan rusak OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BKKBN menangani kependudukan dan keluarga berencana."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "ANRI (Arsip Nasional Republik Indonesia) berada di bawah koordinasi Menteri PANRB; perlu review karena teks pertanyaan dan opsi B–E tercampur soal Sumpah Pemuda akibat OCR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "BKPM menangani penanaman modal dan teksnya tercampur soal Sumpah Pemuda."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur soal Sumpah Pemuda."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "BNP2TKI (kini BP2MI) menangani pekerja migran dan teksnya tercampur OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena naskah soal dan opsi B–E tercampur soal Sumpah Pemuda akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1626",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dua aspek kekuasaan yang meme-",
+    "gambar_url": null,
+    "opsi_a": "Pulau We",
+    "opsi_b": "Pulau Nikobar",
+    "opsi_c": "Pulau Halmahera",
+    "opsi_d": "Pulau Ronde",
+    "opsi_e": "Pulau Rote",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dua aspek kekuasaan yang mempe- Pilihan jawaban di atas merupakan perngaruhi praktik tumbuh dan kembang- bedaan-perbedaan nya nasionalisme adalah aspek kekua- kemajemukan bangsa Indonesia, kecusaan fisik dan batin.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dua aspek kekuasaan yang meme-",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan terpotong tentang aspek kekuasaan nasionalisme, sementara opsi A–E berisi nama pulau terluar Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pulau We adalah nama pulau di Aceh (soal geografi wilayah terluar)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pulau Nikobar adalah gugusan pulau di Samudra Hindia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pulau Halmahera adalah pulau besar di Maluku Utara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pulau Rondo (tertulis Ronde) adalah pulau terluar paling utara/barat Indonesia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV (Pulau Rote merupakan pulau terselatan Indonesia), namun soal rusak total karena pertanyaan yang menempel tidak nyambung dengan seluruh pilihan jawaban."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan terpotong ('Dua aspek kekuasaan...') tidak cocok dengan seluruh opsi nama pulau.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1627",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Orang-orang yang mempunyai maan asal keturunan, adat, dan bahasa dan hidup dalam suatu wilayah tertentu serta memiliki nasib dan tujuan yang sama merupakan pengertian …(SOAL HOTS)",
+    "gambar_url": null,
+    "opsi_a": "Penduduk",
+    "opsi_b": "Warga negara",
+    "opsi_c": "Suku",
+    "opsi_d": "Etnis",
+    "opsi_e": "Bangsa",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "sional, pertahanan keamanan, dan Orang-orang yang mempunyai keweilayahan. maan asal keturunan, adat, dan bahasa b. Wawasan dan hidup dalam suatu wilayah tertenwasan pembangunan mempunyai tu serta memiliki nasib dan tujuan yang cakupan kesatuan politik, kesatuan sama merupakan pengertian bangsa.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "asal keturunan, adat, dan bahasa",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi 'bangsa' menurut konsep sosiologis-politis; terdapat pemotongan kata ('maan') di awal soal dan OCR di pembahasan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penduduk adalah semua orang yang bertempat tinggal/berdomisili di wilayah suatu negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Warga negara adalah orang-orang yang secara hukum menjadi anggota resmi suatu negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Suku merujuk pada kelompok kekerabatan adat yang lebih sempit daripada bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Etnis merujuk pada penggolongan sosial berdasarkan ras, budaya, atau asal-usul biologis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Bangsa adalah kelompok orang yang memiliki kesamaan asal keturunan, adat, bahasa, sejarah, serta nasib dan tujuan yang sama; perlu review ringan karena kata 'kesamaan' terpotong menjadi 'maan' dan pembahasan tercampur OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk melengkapi kata 'kesamaan' yang terpotong OCR dan membersihkan pembahasan dasar.",
+      "perlu_review_manual": true
+    }
+  }
+]

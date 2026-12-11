@@ -1,0 +1,1422 @@
+[
+  {
+    "id_soal": "TWK-0972",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pengangkatan, pemindahan, dan pember-hentian dari dan dalam jabatan eselon II pada pemerintah daerah propinsi ditetapkan oleh",
+    "gambar_url": null,
+    "opsi_a": "Presiden",
+    "opsi_b": "Menteri Dalam Negeri",
+    "opsi_c": "Gubernur",
+    "opsi_d": "Bupati dan walikota",
+    "opsi_e": "Menteri luar negeri",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban C Pengangkatan, pemindahan, dan pemberhentian dari dan dalam jabatan eselon II pada pemerintah daerah propinsi ditetapkan oleh: Gubernur",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "jabatan eselon II pada pemerintah daerah propinsi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kewenangan pembinaan kepegawaian tingkat provinsi berada di tangan kepala daerah provinsi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden menetapkan jabatan pimpinan tinggi madya/utama atau eselon I di tingkat pusat/sekda tertentu, bukan eselon II provinsi secara langsung."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Dalam Negeri membina pemerintahan daerah secara umum, bukan pejabat pembina kepegawaian eselon II provinsi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Gubernur selaku Pejabat Pembina Kepegawaian (PPK) provinsi berwenang menetapkan pengangkatan, pemindahan, dan pemberhentian eselon II provinsi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bupati dan wali kota berwenang pada lingkup pemerintah kabupaten/kota, bukan provinsi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Luar Negeri mengurusi hubungan luar negeri, tidak berkaitan dengan kepegawaian daerah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pejabat Pembina Kepegawaian (PPK) di tingkat provinsi adalah Gubernur; di tingkat kabupaten/kota adalah Bupati/Wali Kota.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0973",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Perbaikan dalam bidan politik, antara lain dengan dikeluarkannya UU No. 2 Tahun 1999 tentang...",
+    "gambar_url": null,
+    "opsi_a": "Partai politik",
+    "opsi_b": "Dwifungsi ABRI",
+    "opsi_c": "Tugas MPR",
+    "opsi_d": "Pemerintahan bebas KKN",
+    "opsi_e": "Pemilihan umum",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban A (1) UU No. 2 tahun 1999 tentang Partai Politik (2) UU No. 3 tahun 1999 tentang Pemilu (3) UU No. 4 tahun 1999 tentang Susduk DPR/MPR",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UU No. 2 Tahun 1999",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Salah satu dari tiga paket undang-undang politik awal era Reformasi tahun 1999."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "UU No. 2 Tahun 1999 mengatur tentang Partai Politik yang membuka sistem multipartai pada awal Reformasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penghapusan dwifungsi ABRI bukan materi pokok UU No. 2 Tahun 1999."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Susunan dan kedudukan MPR/DPR/DPRD diatur dalam UU No. 4 Tahun 1999."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penyelenggaraan negara yang bersih dan bebas KKN diatur dalam UU No. 28 Tahun 1999."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemilihan Umum tahun 1999 diatur dalam UU No. 3 Tahun 1999."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Paket 3 UU Politik Reformasi 1999: UU No. 2/1999 (Parpol), UU No. 3/1999 (Pemilu), UU No. 4/1999 (Susduk MPR/DPR/DPRD).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0979",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Globalisasi juga berdampak pada meningkatnya masalah bersama, yang tidak termasuk masalah bersama adalah ?",
+    "gambar_url": null,
+    "opsi_a": "Korupsi APBD",
+    "opsi_b": "Beban utang luar negeri",
+    "opsi_c": "Perubahan iklim global",
+    "opsi_d": "Terorisme",
+    "opsi_e": "Perdagangan obat terlarang internasional",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : a. Korupsi APBD",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Globalisasi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Fenomena lintas batas negara yang memunculkan isu global bersama."
+        },
+        {
+          "frasa": "yang tidak termasuk masalah bersama",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari persoalan domestik/lokal yang bukan merupakan isu lintas negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Korupsi APBD merupakan pelanggaran hukum keuangan daerah di dalam negeri, bukan masalah global lintas negara akibat globalisasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Beban utang luar negeri antarnegara/lembaga internasional termasuk persoalan ekonomi global."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perubahan iklim global adalah isu lingkungan lintas batas negara yang menjadi masalah bersama dunia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Terorisme internasional merupakan ancaman keamanan global bersama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perdagangan narkotika internasional adalah kejahatan transnasional yang menjadi masalah bersama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Masalah bersama akibat globalisasi selalu bersifat transnasional (lintas negara), seperti iklim, terorisme, narkotika, dan krisis keuangan global.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0980",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dibidang budaya, globalisai mengakibatkan kemajuan menuju keseragaman karena adanya ?",
+    "gambar_url": null,
+    "opsi_a": "Masalah bersama",
+    "opsi_b": "Perusahaan multinasional",
+    "opsi_c": "Organisasi Multilateral",
+    "opsi_d": "Media masa",
+    "opsi_e": "Kerja sama regional",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : d. Media masa",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dibidang budaya, globalisai mengakibatkan kemajuan menuju keseragaman",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Homogenisasi budaya global terjadi terutama lewat arus informasi dan hiburan massa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Masalah bersama merujuk pada isu krisis global, bukan saluran penyeragaman gaya hidup dan budaya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Perusahaan multinasional lebih berperan di sektor ekonomi/produksi, sedangkan penyeragaman budaya paling cepat terjadi lewat media."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Organisasi multilateral bergerak di ranah diplomasi dan kebijakan antarnegara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Media massa global menyebarkan tren, nilai, dan budaya populer secara serentak sehingga mendorong penyeragaman budaya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerja sama regional bersifat terbatas antarkawasan dan tidak menjelaskan keseragaman budaya global."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Saluran utama globalisasi budaya menuju keseragaman gaya hidup = media massa dan teknologi informasi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0981",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dampak dari ketergantungan negara-negara dunia Ketiga tehadap negara - negara industri, diantaranya ?",
+    "gambar_url": null,
+    "opsi_a": "Meningkatnya ekspor ke luar negeri",
+    "opsi_b": "Kemandirian dari bantuan asing",
+    "opsi_c": "Keberhasilan membangun industri unggulan dengan bahan baku lokal",
+    "opsi_d": "Produk impor membanjiri pasar",
+    "opsi_e": "Kemajuan ekonomi pesat",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : d. Produk impor membanjiri pasar",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ketergantungan negara-negara dunia Ketiga tehadap negara - negara industri",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dampak negatif dominasi produk manufaktur negara maju atas pasar negara berkembang."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Meningkatnya ekspor bernilai tambah merupakan keuntungan perdagangan, bukan dampak negatif ketergantungan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ketergantungan justru menjauhkan negara berkembang dari kemandirian bantuan asing."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keberhasilan industri lokal mandiri bertolak belakang dengan kondisi ketergantungan pada negara industri."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ketergantungan pada negara industri membuat pasar domestik negara berkembang dibanjiri produk impor berdaya saing tinggi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ketergantungan struktural tidak otomatis menghasilkan kemajuan ekonomi pesat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dampak ketergantungan negara berkembang pada negara industri: defisit neraca dagang, melemahnya industri lokal, dan membanjirnya produk impor.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0984",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pada hakikatnya, demokrasi Pancasila adalah…",
+    "gambar_url": null,
+    "opsi_a": "Asas kekeluargaan",
+    "opsi_b": "Musyawarah",
+    "opsi_c": "Pertentangan keras",
+    "opsi_d": "Individualisme",
+    "opsi_e": "Keadilan sosial",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Demokrasi di Indonesia dilandaskan pada asas kekeluargaan. (A)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pada hakikatnya, demokrasi Pancasila",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Landasan moral dan sosial demokrasi Indonesia yang bersumber dari kepribadian bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada hakikatnya, demokrasi Pancasila berlandaskan pada asas kekeluargaan dan kegotongroyongan dalam kehidupan berbangsa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Musyawarah adalah mekanisme pengambilan keputusannya, yang berakar pada jiwa/asas kekeluargaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pertentangan keras bertentangan dengan semangat harmoni dan mufakat dalam demokrasi Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Individualisme merupakan ciri demokrasi liberal Barat, bukan demokrasi Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Keadilan sosial adalah tujuan yang hendak dicapai, sedangkan asas dasarnya adalah kekeluargaan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hakikat demokrasi Pancasila selalu merujuk pada asas kekeluargaan dan musyawarah untuk mufakat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0987",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Di tengah proses pembahasan perubahan UUD 1945 terdapat kesepakatan dasar dalam melakukan perubahan dengan cara addendum yaitu perubahan dilakukan dengan …",
+    "gambar_url": null,
+    "opsi_a": "boleh merubah naskah asli diganti dengan yang baru",
+    "opsi_b": "boleh merubah naskah asli ditambah dengan naskah baru",
+    "opsi_c": "tetap mempertahankan naskah aslinya dan naskah perubahannya diletakkan melekat pada naskah asli",
+    "opsi_d": "tetap mempertahankan naskah asli dan naskah perubahannya",
+    "opsi_e": "boleh merubah naslkah asli untuk penyempurnaannya",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "C. Perubahan dengan cara adendum artinya tetap mempertahankan naskah asli UUD 1945 dan naskah perubahan UUD 1945 diletakkan melekat pada naskah asli. Sehingga sesungguhnya UUD 1945 dalam satu naskah memuat UUD 1945 sebelum diamandemen, amandemen I, amandemen II, amandemen III, dan amandemen IV.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "cara addendum",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Metode perubahan UUD 1945 tanpa menghapus naskah asli 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengganti naskah asli dengan yang baru bertentangan dengan prinsip adendum."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Naskah asli tidak diubah/dirombak, melainkan dipertahankan utuh bersama lampiran naskah perubahannya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Perubahan secara adendum berarti tetap mempertahankan naskah asli UUD 1945 dan meletakkan naskah perubahannya melekat pada naskah asli."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kurang lengkap karena tidak menjelaskan bahwa naskah perubahan diletakkan melekat pada naskah asli."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Naskah asli tidak boleh diubah dalam metode adendum."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci 'adendum' dalam amandemen UUD 1945 = naskah asli tetap dipertahankan + naskah perubahan diletakkan melekat di belakangnya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0988",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Dalam melakukan perubahan-perubahan atau amandemen terhadap UUD 1945 terdapat kesepakatan yang sangat mendasar yaitu tidak melakukan perubahan terhadap..",
+    "gambar_url": null,
+    "opsi_a": "pembukaan UUD 1945",
+    "opsi_b": "batang tubuh UUD 1945",
+    "opsi_c": "pasal yang mengatur lembaga tinggi negara",
+    "opsi_d": "aturan peralihan",
+    "opsi_e": "penjelasan UUD 1945",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "A.pembukaan uud 45 Alasan Mengapa Pembukaan UUD 1945 Tidak Dapat Diubah adalah meski telah terjadi empat kali amandemen dan akan tetapi pembukaannya tidak dirubah adalah dikarenakan perubahan terhadap UUD 1945 ini dilakukan dengan kesepakatan dasar yang sebagai berikut ini : *Tidak mengubah Pembukaan UUD 1945 *Tetap mempertahankan NKRI *Memperkuat dan mempertegas sistem pemerintahan presidensial *",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak melakukan perubahan terhadap",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Salah satu dari lima kesepakatan dasar MPR dalam mengamandemen UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kesepakatan dasar MPR dalam amandemen UUD 1945 menegaskan tidak mengubah Pembukaan UUD 1945 karena memuat dasar negara Pancasila dan cita-cita proklamasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Batang Tubuh (pasal-pasal) UUD 1945 justru merupakan bagian yang mengalami perubahan pada Amandemen I–IV."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal tentang lembaga tinggi negara (MPR, DPR, Presiden, MA, MK) banyak diubah dalam amandemen."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Aturan Peralihan turut diamandemen untuk menyesuaikan masa transisi ketatanegaraan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penjelasan UUD 1945 justru dihapus dan hal-hal normatifnya dimasukkan ke dalam pasal-pasal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "5 kesepakatan dasar amandemen UUD 1945: tidak ubah Pembukaan, pertahankan NKRI, perkuat sistem presidensial, masukkan hal normatif Penjelasan ke pasal, dan lakukan secara adendum.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0990",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Negara Kesatuan Republik Indonesia adalah Negara yang berdasarkan Pancasila. Ha ini dapat disimpulkan dari …",
+    "gambar_url": null,
+    "opsi_a": "Supersemar 11 Maret 1961",
+    "opsi_b": "Pembukaan UUD 1945 alinea 1",
+    "opsi_c": "Pembukaan UUD 1945 alinea 4",
+    "opsi_d": "Dekrit Presiden",
+    "opsi_e": "Batang Tubuh UUD 1945",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "C. Pembukaan UUD 1945 alinea 4 Di Alinea ke 4 pembukaan uud 45 terdapat isi dan rumusan dari pancasila Alinea 4 pembukaan uud 45 berbunyi Kemudian daripada itu untuk membentuk suatu Pemerintahan Negara Indonesia yang melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, dan ikut melaksanakan ketertiban dunia ya",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Negara yang berdasarkan Pancasila",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Rumusan resmi lima sila Pancasila tercantum pada alinea terakhir Pembukaan UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Supersemar terjadi pada 11 Maret 1966 (bukan 1961) dan bukan dokumen penetapan dasar negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea pertama Pembukaan UUD 1945 berisi pernyataan anti-penjajahan ('kemerdekaan adalah hak segala bangsa')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pembukaan UUD 1945 alinea keempat memuat tujuan negara, bentuk negara, serta rumusan resmi dasar negara Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dekrit Presiden 5 Juli 1959 memberlakukan kembali UUD 1945, bukan sumber asli perumusan sila Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Batang Tubuh merupakan penjabaran pasal-pasal, sedangkan rumusan dasar negara Pancasila berada di Pembukaan alinea keempat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Rumusan Pancasila berada di Pembukaan UUD 1945 Alinea ke-4.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0992",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Aturan-aturan yang timbul dan terpelihara dalam praktik penyelenggaraan Negara meskipun tidak tertulis disebut …",
+    "gambar_url": null,
+    "opsi_a": "konstitusi",
+    "opsi_b": "yurisprudensi",
+    "opsi_c": "hukum dasar",
+    "opsi_d": "konvensi",
+    "opsi_e": "Trakta",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "D. Konvensi Istilah konvensi berasal dari bahasa Inggris convention.Secara akademis seringkali istilah tersebut digabungkan dengan constitutional atau dikenal dengan constitutional convention. (H. Dahlan Thaib,dkk , Teori dan Hukum Konstitusi, PT Raja Grafindo Persada, Jakarta: 2006, hal. 129) Konvensi atau hukum kebiasaan ketatanegaraan adalah hukum yang tumbuh dalam praktik penyelenggaraan negar",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "timbul dan terpelihara dalam praktik penyelenggaraan Negara meskipun tidak tertulis",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi hukum dasar tidak tertulis atau kebiasaan ketatanegaraan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konstitusi umumnya merujuk pada keseluruhan hukum dasar (baik tertulis maupun tidak tertulis) atau secara khusus UUD tertulis."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Yurisprudensi adalah putusan hakim terdahulu yang diikuti oleh hakim berikutnya dalam perkara serupa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hukum dasar mencakup hukum dasar tertulis (UUD) dan hukum dasar tidak tertulis (konvensi)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Konvensi adalah aturan-aturan dasar tidak tertulis yang timbul dan terpelihara dalam praktik penyelenggaraan negara (contoh: pidato kenegaraan Presiden 16 Agustus)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Traktat adalah perjanjian internasional antarnegara yang bersifat tertulis."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hukum dasar tidak tertulis dalam praktik ketatanegaraan = Konvensi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0993",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Pedoman dasar dalam mengatur kehidupan penyelenggaraan ketatanegaraan Negara dalam berbagai bidang kehidupan yang meliputi politik, ekonomi, sosialbudaya dan pertahanan keamanan merupakan pengertian …",
+    "gambar_url": null,
+    "opsi_a": "Negara",
+    "opsi_b": "Dasar Negara",
+    "opsi_c": "Konstitusi",
+    "opsi_d": "Konvensi",
+    "opsi_e": "Traktat",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "B. Dasar negara Dasar negara adalah dasar untuk mengatur penyelenggaraan ketatanegaraan suatu negara dalam bidang ideologi, politik, ekonomi, sosial budaya, pertahanan, dan keamanan. Dasar negara juga merupakan perwujudan dan keinginan rakyatnya. Dasar negara adalah fundamen yang kokoh dan kuat serta bersumber dari pandangan hidup atau falsafah (cerminan dari peradaban, kebudayaan, keluhuran budi ",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pedoman dasar dalam mengatur kehidupan penyelenggaraan ketatanegaraan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Fundamen nilai dan pedoman pokok penyelenggaraan negara di segala bidang (Pancasila)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Negara adalah organisasi kekuasaan berdaulat yang memiliki wilayah, rakyat, dan pemerintah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dasar Negara merupakan pedoman fundamental yang mengatur arah dan penyelenggaraan ketatanegaraan di bidang politik, ekonomi, sosial budaya, dan pertahanan keamanan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Konstitusi adalah hukum dasar tertulis/tidak tertulis yang menjabarkan dasar negara ke dalam aturan ketatanegaraan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konvensi hanya kebiasaan ketatanegaraan tidak tertulis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Traktat adalah perjanjian internasional antarnegara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan Dasar Negara (pedoman fundamental/falsafah penyelenggaraan negara) dengan Konstitusi (hukum dasar/UUD).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0995",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Indonesia sebagai negara kesatuan mendapat pengakuan pertama kali dari Inggris pada:",
+    "gambar_url": null,
+    "opsi_a": "29 Maret 1948",
+    "opsi_b": "30 Maret 1949",
+    "opsi_c": "31 Maret 1947",
+    "opsi_d": "1 Mei 1948",
+    "opsi_e": "02-Nov-49",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "C. Inggris mengakui kedaulatan Indonesia pada tanggal 31 maret 1947",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pengakuan pertama kali dari Inggris",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pengakuan de facto oleh Inggris beberapa hari setelah penandatanganan Perjanjian Linggarjati (25 Maret 1947)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 1948 bukan tanggal pengakuan pertama Inggris atas RI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 1949 adalah tahun Konferensi Meja Bundar dan pengakuan kedaulatan oleh Belanda."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Inggris memberikan pengakuan de facto pertama kali terhadap Republik Indonesia pada tanggal 31 Maret 1947."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "1 Mei 1948 bukan tanggal pengakuan Inggris terhadap kemerdekaan RI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "2 November 1949 adalah tanggal penandatanganan persetujuan Konferensi Meja Bundar (KMB) di Den Haag."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Urutan pengakuan kedaulatan RI: Mesir (de facto 22 Maret 1946, de jure 10 Juni 1947), Inggris (de facto 31 Maret 1947).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0996",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut UU no 22 tahun 2003 Anggota MPR yang diduga melakukan perbuatan pidana, pemanggilan, permintaan keterangan, dan penyidikannya harus mendapat persetujuan tertulis dari ?",
+    "gambar_url": null,
+    "opsi_a": "Jaksa Agung",
+    "opsi_b": "Ketua DPR",
+    "opsi_c": "Ketua MPR",
+    "opsi_d": "Presiden",
+    "opsi_e": "Badan Kehormatan Dewan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "D. Presiden Hal ini dijelaskan dalam pasal 106 ayat 1 UU no 22 tahun 2003. Yang berbunyi \"Dalam hal Anggota MPR, DPR, dan DPD diduga melakukan perbuatan pidana, pemanggilan, permintaan keterangan, dan penyidikannya harus mendapat persetujuan tertulis dari Presiden.\" http://hukum.unsrat.ac.id/uu/uu_22_03.htm",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UU no 22 tahun 2003",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "UU Susduk MPR, DPR, DPD, dan DPRD Pasal 106 Ayat (1)."
+        },
+        {
+          "frasa": "persetujuan tertulis dari",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pejabat yang berwenang memberi izin penyidikan anggota MPR menurut aturan tersebut."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jaksa Agung adalah pimpinan lembaga penuntutan, bukan pemberi izin tertulis dalam UU No. 22/2003 Pasal 106."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ketua DPR tidak berwenang memberi izin penyidikan anggota MPR berdasarkan UU No. 22/2003."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ketua MPR bukan pejabat yang memberi persetujuan tertulis dalam Pasal 106 Ayat (1) UU No. 22/2003."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 106 Ayat (1) UU No. 22 Tahun 2003, pemanggilan dan penyidikan anggota MPR, DPR, dan DPD harus mendapat persetujuan tertulis dari Presiden."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Badan Kehormatan Dewan menangani pelanggaran etik internal, bukan izin penyidikan pidana."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan rujukan regulasi pada soal ('Menurut UU No. 22 Tahun 2003') karena kewenangan izin penyidikan pada aturan tersebut berada di tangan Presiden.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0997",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Sastrawan yang diberi gelar \"presiden penyair Indonesia\" adalah..",
+    "gambar_url": null,
+    "opsi_a": "Mochtar Lubis",
+    "opsi_b": "Sultan Takdir Ali Syahbana",
+    "opsi_c": "Soetardji Calzoum Bachri",
+    "opsi_d": "Chairil Anwar",
+    "opsi_e": "Taufik Ismail",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "C. Sutardji Mendapat julukan “Presiden Penyair Indonesia” merupakan salah satu bukti kuatnya pengaruh Sutardji Calzoum Bachri dalam dunia sastra puisi di Indonesia. Penyair kelahiran 24 Juni 1941 ini merupakan seorang doktor dari Jurusan Administrasi Negara, Universitas Padjajaran, Bandung. Sejak masih kuliah itu ia mulai mengirimkan karya-karyanya ke berbagai media massa seperti Kompas, Sinar Har",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "presiden penyair Indonesia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Julukan sastra bagi penyair puisi mantra kontemporer Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mochtar Lubis dikenal sebagai sastrawan novelis (Harimau! Harimau!) dan jurnalis terkemuka."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sutan Takdir Alisjahbana adalah sastrawan pelopor Angkatan Pujangga Baru (Layar Terkembang)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sutardji Calzoum Bachri dikenal luas dengan julukan 'Presiden Penyair Indonesia' berkat inovasi puisi mantra dan pembebasan kata."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Chairil Anwar adalah pelopor Angkatan '45 yang dijuluki 'Si Binatang Jalang'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Taufiq Ismail adalah penyair Angkatan '66 yang terkenal dengan puisi-puisi sosial-religiusnya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Julukan sastrawan Indonesia: Sutardji Calzoum Bachri = Presiden Penyair Indonesia; Chairil Anwar = Pelopor Angkatan '45; W.S. Rendra = Si Burung Merak.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0999",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Batas minimal pemilih pemilu adalah berumur …",
+    "gambar_url": null,
+    "opsi_a": "17 tahun",
+    "opsi_b": "22 tahun",
+    "opsi_c": "24 tahun",
+    "opsi_d": "20 tahun",
+    "opsi_e": "17 tahun atau sudah kawin",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Warga Indonesia yang telah genap berusia 17 tahun atau leih atau sudah/pernah kawin (UU No. 10 Tahun 2009, pasal 1 ayat 1 butir 22) (E)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Batas minimal pemilih pemilu",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Syarat usia hak pilih dalam UU Pemilu di Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kurang lengkap karena warga yang belum berumur 17 tahun namun sudah/pernah kawin juga memiliki hak pilih."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "22 tahun bukan batas minimal usia pemilih pemilu (21 tahun adalah batas minimal calon anggota legislatif)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "24 tahun bukan syarat batas minimal usia pemilih."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "20 tahun bukan batas minimal usia pemilih pemilu di Indonesia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan UU Pemilu, pemilih adalah WNI yang pada hari pemungutan suara sudah genap berumur 17 tahun atau lebih, atau sudah/pernah kawin."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Syarat pemilih pemilu: genap 17 tahun ATAU sudah/pernah kawin (pilih opsi yang memuat kedua syarat alternatif tersebut).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1001",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Peraturan pemerintah yang mengatur tentang keanggotaan PNS dalam Partai Politik dan Golkar adalah ....",
+    "gambar_url": null,
+    "opsi_a": "PP No. 11 tahun 1979",
+    "opsi_b": "PP No. 12 tahun 1979",
+    "opsi_c": "PP No. 13 tahun 1979",
+    "opsi_d": "PP No. 14 tahun 1979",
+    "opsi_e": "PP No. 15 tahun 1979",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : E Peraturan pemerintah yang mengatur tentang keanggotaan PNS dalam Partai Politik dan Golkar adalah : PP No. 15 tahun 1979",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "keanggotaan PNS dalam Partai Politik dan Golkar",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Regulasi era Orde Baru tahun 1979 mengenai keanggotaan PNS dalam parpol/Golkar."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PP No. 11 Tahun 1979 bukan peraturan yang mengatur keanggotaan PNS dalam partai politik dan Golkar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PP No. 12 Tahun 1979 tidak mengatur keanggotaan PNS dalam partai politik."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PP No. 13 Tahun 1979 tidak mengatur keanggotaan PNS dalam parpol dan Golkar."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PP No. 14 Tahun 1979 bukan peraturan tentang keanggotaan PNS dalam parpol dan Golkar."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "PP No. 15 Tahun 1979 merupakan perubahan aturan yang mengatur keanggotaan Pegawai Negeri Sipil dalam Partai Politik dan Golongan Karya pada masa Orde Baru."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada materi sejarah kepegawaian Orde Baru, aturan keanggotaan PNS di parpol/Golkar tahun 1979 merujuk pada PP No. 15 Tahun 1979 (diperbarui kemudian dengan netralitas ASN).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1003",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Peristiwa yang menandai dimulainya Revolusi Perancis adalah ………",
+    "gambar_url": null,
+    "opsi_a": "Adanya perang Koalisi, Australia-Rusia menyerang Perancis.",
+    "opsi_b": "Kekalahan Napoleon dalam pertempuran di Waterlo.",
+    "opsi_c": "Napoleon gagal menguasai wilayah Rusia.",
+    "opsi_d": "Penyerbuan masa rakyat ke penjara Bastile 14 Juli 1789.",
+    "opsi_e": "Napoleon mengalami kekalahan dari Eropa.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pembahasan Jawaban : D. Revolusi Perancis adalah revolusi besar yang meletus di Perancis pada tanggal 14 Juli 1789 dimulai dengan penyerbuan penjara Bastile yang merupakan lambang kesewenang-wenangan raja. Peristiwa ini dikenal dengan sebutan Revolusi Juli yairu peristiwa jatuhnya Raja Louis XVI.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dimulainya Revolusi Perancis",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Peristiwa simbolik jatuhnya kekuasaan absolut monarki Prancis pada 14 Juli 1789."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perang Koalisi terjadi setelah Revolusi Prancis berlangsung untuk membendung penyebaran revolusi dan ekspansi Prancis."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kekalahan Napoleon di Waterloo (1815) menandai akhir era Napoleon, bukan awal Revolusi Prancis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Invasi Napoleon ke Rusia terjadi pada tahun 1812, jauh setelah 1789."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penyerbuan massa rakyat ke Penjara Bastille pada 14 Juli 1789 menjadi simbol dimulainya Revolusi Prancis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kekalahan Napoleon terjadi di akhir periode Kekaisaran Prancis Pertama (1814–1815)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Awal Revolusi Prancis = Penyerbuan Penjara Bastille (14 Juli 1789).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1004",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Brigjend. Amirmachmud Tiga tokoh yang membawa Supersemar dari Istana Bogor pada malam hari 11 Maret 1966 adalah nomor…",
+    "gambar_url": null,
+    "opsi_a": "1, 2, dan 3",
+    "opsi_b": "1, 2, dan 5",
+    "opsi_c": "2, 3, dan 4",
+    "opsi_d": "2, 3, dan 5",
+    "opsi_e": "2, 4, dan 5",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pembahasan Jawaban: D Mayjend. Soeharto mengutus 3 orang perwira tinggi (AD) ke Bogor untuk menemui Presiden Soekarno di Istana Bogor, yakni Brigjend. M. Jusuf, Mayjend. Basuki Rahmat, dan Brigjend. Amirmachmud.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tiga tokoh yang membawa Supersemar dari Istana Bogor",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tiga jenderal utusan: Mayjen Basuki Rahmat, Brigjen M. Jusuf, dan Brigjen Amirmachmud, tetapi daftar nomor 1–4 hilang di CSV."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daftar nama bernomor 1, 2, dan 3 terpotong dari teks pertanyaan di CSV."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daftar nama bernomor 1 dan 2 terpotong dari teks pertanyaan di CSV."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daftar nama bernomor 2, 3, dan 4 terpotong dari teks pertanyaan di CSV."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV (merujuk pada Basuki Rahmat, M. Jusuf, dan Amirmachmud), namun soal rusak karena daftar tokoh nomor 1–4 hilang dari teks pertanyaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daftar nama bernomor 2 dan 4 terpotong dari teks pertanyaan di CSV."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal rusak/terpotong karena opsi berupa kombinasi nomor (1–5) sedangkan rincian nama pada nomor 1–4 tidak ada di teks soal.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1005",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dalam rangka meningkatkan kegiatannya, yaitu menuntut agar PKI segera dibubarkan, KAMI, KAPPI, Partai politik, dan Organisasi masa mendirikan...",
+    "gambar_url": null,
+    "opsi_a": "Front keadilan",
+    "opsi_b": "Front Keamanan",
+    "opsi_c": "Front Pancasila",
+    "opsi_d": "Fron Nasional",
+    "opsi_e": "Fron Marhaen",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pembahasan JAWABAN : C Masyarakat luas yang terdiri dari berbagai unsur seperti kalangan partai politik, organisasi massa, perorangan, pemuda, mahasiswa, pelajar, kaum wanita secara serentak membentuk satu kesatuan aksi dalam bentuk Front Pancasila untuk menghancurkan para pendukung Gerakan 30 September 1965 / PKI yang diduga didalangi oleh PKI. Mereka menuntut dilaksanakannya penyelesaian politis",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menuntut agar PKI segera dibubarkan, KAMI, KAPPI, Partai politik",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Gabungan kesatuan aksi mahasiswa, pelajar, dan parpol pada masa Tritura 1966."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Front Keadilan bukan nama kesatuan aksi gabungan penuntut pembubaran PKI tahun 1965–1966."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Front Keamanan bukan nama resmi gabungan KAMI, KAPPI, dan parpol pasca-G30S."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "KAMI, KAPPI, partai politik, dan organisasi massa membentuk Front Pancasila untuk menuntut pembubaran PKI dan penyelesaian politik G30S."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Front Nasional dibentuk pada masa Demokrasi Terpimpin oleh Presiden Soekarno, bukan gabungan penuntut pembubaran PKI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Front Marhaen berafiliasi dengan PNI/ajaran Marhaenisme, bukan nama koalisi KAMI-KAPPI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Gabungan KAMI, KAPPI, parpol, dan ormas penuntut pembubaran PKI (1966) bernama Front Pancasila.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1006",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Partai Suara Independen Rakyat Aceh Partai local Aceh yang menjadi peserta Pemilu 2014 tingkat local Aceh yaitu",
+    "gambar_url": null,
+    "opsi_a": "1, 2, dan 3",
+    "opsi_b": "1, 2 dan 4",
+    "opsi_c": "2 dan 4",
+    "opsi_d": "Hanya 4",
+    "opsi_e": "Semua Benar",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pembahasan JAWABAN : A Partai local Aceh yang menjadi peserta Pemilu 2014 tingkat local Aceh adalah (1) Partai Damai Aceh (2) Partai Nasional Aceh (3) Partai Aceh (4) Partai Suara Independen Rakyat Aceh (Pemilu 2009)",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Partai local Aceh yang menjadi peserta Pemilu 2014",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Daftar bernomor (1–3) partai lokal Aceh peserta Pemilu 2014 terpotong dari teks pertanyaan CSV."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV (PDA, PNA, dan Partai Aceh pada Pemilu 2014, sedangkan SIRA ikut Pemilu 2009), namun soal tidak lengkap karena item nomor 1–3 hilang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daftar nama partai bernomor 1 dan 2 terpotong dari teks pertanyaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daftar nama partai bernomor 2 terpotong dari teks pertanyaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Partai Suara Independen Rakyat Aceh (SIRA) justru bukan peserta Pemilu 2014 melainkan Pemilu 2009."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak semua partai lokal pada daftar asli ikut Pemilu 2014."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal rusak/terpotong karena hanya menampilkan item ke-4 ('Partai Suara Independen Rakyat Aceh') tanpa item nomor 1–3.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1007",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Salah satu kebijakan olahraga dari Presiden Joko Widodo pada tahun 2015 adalah mengadakan turnamen akbar pra-musim sepakbola yang dinamakan..",
+    "gambar_url": null,
+    "opsi_a": "Piala Kemerdekaan",
+    "opsi_b": "Piala Indonesia",
+    "opsi_c": "Piala Presiden",
+    "opsi_d": "Piala Indonesia Merdeka",
+    "opsi_e": "Piala Kepresidenan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pembahasan JAWABAN : C Salah satu kebijakan dari Presiden Joko Widodo adalah mengadakan turnamen akbar yang bernama Piala Presiden. Piala presiden merupakan turnamen pra-musim dalam sepak bola Indonesia. Piala ini pertama kali diadakan pada tahun 2015. Pada awal turnamen ini merupakan untuk mengisi kekosongan kompetisi di Indonesia. Hal ini dipengaruhi oleh pembekuan PSSI oleh FIFA. Trofi Piala Pr",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Presiden Joko Widodo pada tahun 2015",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Konteks waktu pembekuan PSSI dan penyelenggaraan turnamen pramusim nasional."
+        },
+        {
+          "frasa": "turnamen akbar pra-musim sepakbola",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Turnamen pengganti kompetisi liga yang digagas pada 2015."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Piala Kemerdekaan 2015 adalah turnamen terpisah untuk klub Divisi Utama, bukan turnamen pramusim akbar utama yang menjadi ikon tahunan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Piala Indonesia adalah turnamen resmi antarklub PSSI lintas divisi yang sudah ada sejak 2005."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Piala Presiden adalah turnamen sepak bola pramusim akbar yang pertama kali digelar pada tahun 2015 di masa pemerintahan Presiden Joko Widodo."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Piala Indonesia Merdeka bukan nama resmi turnamen sepak bola tahun 2015."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Piala Kepresidenan bukan nama resmi turnamen tersebut."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Turnamen pramusim sepak bola nasional yang dimulai tahun 2015 adalah Piala Presiden.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1008",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemimpin Gerakan Pemberontakan Republik Maluku Selatan (RMS) adalah..",
+    "gambar_url": null,
+    "opsi_a": "Dr. Christian Robert Stevenson Soumoki",
+    "opsi_b": "Kapten Raymond Westerling",
+    "opsi_c": "Kolonel Ahmad Husen",
+    "opsi_d": "D.J. Somba",
+    "opsi_e": "Kolonel Ventje Sumual",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : A RMS : Pemberontakan ini dipimpin oleh Dr. Christian Robert Stevenson Soumokil bekas jaksa agung NIT ( Negara Indonesia Timur ). Ia menyatakan berdirinya Republik Maluku Selatan dan memproklamasikannya pada 25 April 1950.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Republik Maluku Selatan (RMS)",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Gerakan separatisme di Ambon yang diproklamasikan pada 25 April 1950."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pemberontakan Republik Maluku Selatan (RMS) dipimpin oleh Dr. Christian Robert Steven Soumokil (mantan Jaksa Agung NIT)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kapten Raymond Westerling adalah pemimpin pemberontakan APRA (Angkatan Perang Ratu Adil) di Bandung."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kolonel Ahmad Husein adalah tokoh pemimpin pemberontakan PRRI di Sumatra Barat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "D.J. Somba (Mayor D.J. Somba) adalah tokoh militer yang terlibat dalam gerakan Permesta di Sulawesi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kolonel Ventje Sumual adalah pemimpin pemberontakan Permesta di Sulawesi Utara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasangkan pemberontakan dengan pemimpinnya: RMS = Soumokil; APRA = Westerling; PRRI = Ahmad Husein; Permesta = Ventje Sumual.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1009",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kitab sastra dalam bentuk prosa yang isinya menceritakan riwayat raja raja, kisah raja raja dan lain lain disebut..",
+    "gambar_url": null,
+    "opsi_a": "hikayat",
+    "opsi_b": "babad",
+    "opsi_c": "kakawin",
+    "opsi_d": "suluk",
+    "opsi_e": "primbon",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : B Babad merupakan kitab sastra dalam bentuk prosa yang isinya menceritakan riwayat raja raja, kisah raja raja dan lain lain. Tokoh yang diceritakan dalam babad ini dianggap nyata hanya saja penokohannya sangat kental dengan hal hal berbau supranatural. Oleh sebab itu beberapa sejarawan menolaknya sebagai sumber sejarah karena ahistoris. Namun beberapa sejarawan juga tetap menggunakan bab",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bentuk prosa yang isinya menceritakan riwayat raja raja",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Karya sastra sejarah tradisional Jawa/Bali berbentuk cerita riwayat raja dan kerajaan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hikayat adalah karya sastra Melayu lama berbentuk prosa yang umumnya berisi kisah kepahlawanan atau dongeng istana sentris."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Babad adalah kitab sastra sejarah berbentuk prosa (atau tembang) dalam tradisi Jawa/Bali yang menceritakan riwayat raja-raja dan asal-usul kerajaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kakawin adalah karya sastra Jawa Kuno berbentuk puisi/syair berirama metrum India (seperti Kakawin Bharatayuddha)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Suluk adalah kitab sastra berisi ajaran tasawuf/kebatinan Islam Jawa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Primbon adalah kitab ramalan, perhitungan hari baik, dan pedoman adat Jawa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jenis sastra klasik: Babad = riwayat raja/sejarah Jawa; Kakawin = syair Jawa Kuno; Suluk = ajaran tasawuf; Hikayat = prosa Melayu.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1011",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kebijakan politik dalam negeri pada era Demokrasi Terpimpin adalah....",
+    "gambar_url": null,
+    "opsi_a": "Memusuhi Malaysia sebagai kepanjangan tangan dari neokolonialis",
+    "opsi_b": "Mencetuskan ideologi Nasakom",
+    "opsi_c": "Condong ke Blok Barat",
+    "opsi_d": "Politik tidakmemihak",
+    "opsi_e": "Menganut politik bebas dan aktif",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban D Pada era Demokrasi terpimpin menganut kebijakan politik dalam negeri yang memutuskan untuk tidak memihak antara blok barat dan blok timur (non blok)",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "politik dalam negeri pada era Demokrasi Terpimpin",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Soal menanyakan politik dalam negeri (seharusnya Nasakom), tetapi kunci soal memilih politik tidak memihak (ranah luar negeri)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konfrontasi terhadap Malaysia (Dwikora) merupakan kebijakan politik luar negeri era Demokrasi Terpimpin."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara historis, pencetusan ajaran Nasakom (Nasionalis, Agama, Komunis) justru merupakan kebijakan politik dalam negeri paling khas pada era Demokrasi Terpimpin."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pada era Demokrasi Terpimpin, Indonesia justru menjauhi Blok Barat dan membentuk poros dengan Blok Timur/NEFO."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV, namun terdapat kekeliruan konsep ganda: 'politik tidak memihak' adalah politik luar negeri (bukan dalam negeri), dan secara historis Demokrasi Terpimpin justru condong ke Blok Timur/NEFO."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Politik bebas aktif merupakan prinsip politik luar negeri Indonesia, bukan kebijakan politik dalam negeri."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu perbaikan kunci/redaksi karena kebijakan politik dalam negeri Demokrasi Terpimpin adalah Nasakom, sedangkan politik luar negerinya sempat menyimpang ke poros Blok Timur.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1012",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Untuk meningkatkan kualitas Sumber Daya Manusia Indonesia, yaitu yang beriman dan bertaqwa terhadap Tuhan Yang Maha Esa, berbudi pekerti luhur, berkepribadian, berdisiplin, bekerja keras, bertanggungjawab, mandiri, cerdas, terampil serta sehat jasmani dan rohani\". Pernyataan tersebut merupakan dasar pendidikan nasional yang tertuang dalam....",
+    "gambar_url": null,
+    "opsi_a": "TAPMPRNo.l/MPR/1993",
+    "opsi_b": "TAPMPRNo.ll/MPR/1993",
+    "opsi_c": "TAPMPRNo.lll/MPR/1993",
+    "opsi_d": "TAP MPR No. IV/MPR/1993",
+    "opsi_e": "TAP MPR No. V/MPR/1993",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban B Pernyataan pada soal tertuang dalam TAP MPRNo.ll/MPR/1993",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dasar pendidikan nasional",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Rumusan tujuan pendidikan dan peningkatan kualitas SDM dalam GBHN tahun 1993."
+        },
+        {
+          "frasa": "kualitas Sumber Daya Manusia Indonesia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Frasa khas dari Ketetapan MPR tentang Garis-Garis Besar Haluan Negara (GBHN) 1993."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "TAP MPR No. I/MPR/1993 mengatur tentang Perubahan Peraturan Tata Tertib MPR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rumusan peningkatan kualitas SDM sebagai dasar pendidikan nasional tertuang dalam TAP MPR No. II/MPR/1993 tentang GBHN."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "TAP MPR No. III/MPR/1993 mengatur tentang Pertanggungjawaban Presiden RI."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "TAP MPR No. IV/MPR/1993 mengatur tentang Pengangkatan Presiden RI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "TAP MPR No. V/MPR/1993 mengatur tentang Pengangkatan Wakil Presiden RI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "GBHN tahun 1993 beserta rumusan pembangunan SDM nasional ditetapkan melalui TAP MPR No. II/MPR/1993.",
+      "perlu_review_manual": false
+    }
+  }
+]

@@ -1,0 +1,1402 @@
+[
+  {
+    "id_soal": "TWK-1559",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pasal yang menegaskan bahwa Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika adalah...",
+    "gambar_url": null,
+    "opsi_a": "Pasal 32",
+    "opsi_b": "Pasal 33",
+    "opsi_c": "Pasal 34",
+    "opsi_d": "Pasal 35",
+    "opsi_e": "Pasal 36A",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Bab XV UUD 1945 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan — Pasal 36A mengatur Lambang Negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 32 UUD 1945 mengatur tentang kebudayaan nasional Indonesia dan bahasa daerah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 33 UUD 1945 mengatur tentang perekonomian nasional dan penguasaan cabang produksi/sumber daya alam."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 34 UUD 1945 mengatur tentang fakir miskin, anak terlantar, serta sistem jaminan sosial."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 35 UUD 1945 mengatur tentang Bendera Negara Indonesia (Sang Merah Putih)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 36A UUD 1945 (hasil Amandemen Kedua) menegaskan bahwa Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bab XV UUD 1945: Pasal 35 = Bendera; Pasal 36 = Bahasa; Pasal 36A = Lambang Negara; Pasal 36B = Lagu Kebangsaan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1560",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Toleransi berasal dari kata “tollere” yang berarti kecuali..",
+    "gambar_url": null,
+    "opsi_a": "Mengangkat",
+    "opsi_b": "Sikap yang menunjukkan kesedihan tulus",
+    "opsi_c": "Memikul",
+    "opsi_d": "Menopang bersama persama perbedaan yang ada",
+    "opsi_e": "Sikap yang menunjukkan kesediaan tulus",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kata “tollere” yang berarti kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Akar kata Latin 'tollere' (tolerantia) bermakna mengangkat, memikul, menopang, atau kesediaan tulus menerima perbedaan — bukan kesedihan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Secara etimologis, kata Latin 'tollere' memang berarti mengangkat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Toleransi bukan merupakan 'kesedihan tulus' (melainkan kesediaan/kerelaan tulus untuk menghargai perbedaan), sehingga pernyataan ini merupakan pengecualian."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Secara etimologis, 'tollere' juga bermakna memikul atau menanggung."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Makna menopang bersama di tengah perbedaan sejalan dengan konsep toleransi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sikap kesediaan tulus menerima perbedaan merupakan inti makna toleransi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Etimologi 'tollere' (toleransi) = mengangkat, memikul, menopang, kesediaan tulus — jebakan kata mirip: kesediaan vs kesedihan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1561",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "NKRI merupakan “negara persatuan” dalam arti kecuali...",
+    "gambar_url": null,
+    "opsi_a": "Negara yang warga negaranya erat besatu",
+    "opsi_b": "Yang mengatasi segala paham perseorangan ataupun golongan",
+    "opsi_c": "Menjamin segala waarga negaranya bersamaan kedudukannya di hadapan hukum dan pemerintahan dengan tanpa kecuali",
+    "opsi_d": "Kepentingan kolektivitas rakyat lebih diutamakan dibanding kepentingan otonomi individu",
+    "opsi_e": "Kesamaan pemahaman mengenai keragaman budaya serta upaya-upaya yang dapat dilakukan untuk mewujudkan cita-cita pembangunan dengan keberagaman akan menunjang kemajuan bangsa",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "“negara persatuan” dalam arti kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "NKRI sebagai negara persatuan menjamin kesetaraan dan otonomi individu warga negara (bukan meniadakan hak individu atas nama kolektivitas semata)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Persatuan erat antarwarga negara merupakan ciri negara persatuan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Mengatasi segala paham perseorangan atau golongan sesuai dengan rumusan penjelasan negara persatuan dalam Pancasila dan UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Persamaan kedudukan warga negara di hadapan hukum dan pemerintahan dijamin dalam Pasal 27 Ayat (1) UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Konsepsi negara persatuan Indonesia bukanlah paham kolektivisme ekstrem yang menindas otonomi individu; hak asasi dan kebebasan individu tetap dijamin secara seimbang dalam UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Keragaman budaya merupakan kekayaan yang menunjang kemajuan bangsa dalam wadah negara persatuan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Negara persatuan NKRI != kolektivitas totalitarian; otonomi dan HAM individu tetap diakui dan dijamin UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1562",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Yang dimaksud oleh masyarakat terbuka adalah...",
+    "gambar_url": null,
+    "opsi_a": "Masyarakat yang membuka diri bagi pembaharuan dan perbaikan, berdasarkan orientasi masa lalu sebagai pengalaman",
+    "opsi_b": "Masyarakat yang membuka diri bagi pembaharuan dan perbaikan, selalu mempertimbangkan globalisasi yang membawa serta kemajuan teknologi",
+    "opsi_c": "Masyarakat yang mempertimbangkan sentralitas dan totalitarian",
+    "opsi_d": "Berpijak pada mimpi masa depan",
+    "opsi_e": "Globalisasi sebagai gerbang menuju kemajuan bersama untuk mewujudkan cita-cita bangsa",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "masyarakat terbuka adalah",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Masyarakat terbuka bersikap adaptif terhadap pembaruan, perbaikan, globalisasi, dan kemajuan teknologi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berorientasi ke masa lalu bertentangan dengan sifat dinamis dan progresif masyarakat terbuka."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Masyarakat terbuka adalah masyarakat yang membuka diri terhadap pembaruan dan perbaikan dengan mempertimbangkan arus globalisasi serta kemajuan ilmu pengetahuan dan teknologi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Sentralitas dan totalitarian justru merupakan ciri masyarakat tertutup dan otoriter."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berpijak pada mimpi masa depan bersifat utopis dan tidak menjelaskan keterbukaan terhadap perubahan nyata."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pernyataan ini hanya menyoroti globalisasi sebagai gerbang tanpa menjelaskan sikap membuka diri terhadap pembaruan dan teknologi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ciri masyarakat terbuka = adaptif terhadap pembaruan, perbaikan, globalisasi, dan kemajuan teknologi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1563",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Berikut menguraikan NKRI sebagai negara persatuan, kecuali...",
+    "gambar_url": null,
+    "opsi_a": "Mengakui keberadaan masyarakat warga negara karena kewargaannya",
+    "opsi_b": "Seluruh Bangsa Indonesia berkedudukan yang sama dalam hukum dan pemerintahan",
+    "opsi_c": "Negara persatuan sebagai konsepsi atau cita negara yang bersifat totalitarian",
+    "opsi_d": "Otonomi individu rakyat yang dijamin hak-hak dan kewajiban asasinya dalam UUD",
+    "opsi_e": "Di dalamnya terselenggara suatu mekanisme yang memungkinkan tumbuh dan berkembangnya keragaman antar daerah di seluruh tanah air",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "NKRI sebagai negara persatuan, kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Negara persatuan Indonesia bersifat demokratis dan konstitusional, bukan totalitarian."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pengakuan kesetaraan warga negara berdasarkan kewargaannya merupakan prinsip negara persatuan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Persamaan kedudukan di hadapan hukum dan pemerintahan dijamin UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Negara persatuan Indonesia tidak bersifat totalitarian karena kekuasaan dibatasi oleh konstitusi, kedaulatan rakyat, serta jaminan hak asasi manusia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Otonomi individu dan jaminan HAM merupakan bagian dari negara hukum demokratis Indonesia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tumbuh kembangnya keragaman antardaerah sejalan dengan prinsip Bhinneka Tunggal Ika dalam negara persatuan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci ekstrem 'totalitarian' selalu bertentangan dengan konsepsi negara persatuan dan demokrasi Pancasila.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1564",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Persatuan dan kesatuan bangsa tidak akan tercapai jika...",
+    "gambar_url": null,
+    "opsi_a": "Mempraktikkan pedoman Pancasila dalam kehidupan sehari-hari sehingga mewujudkan persamaan langkah dan tingkah laku yakni Bangsa Indonesia",
+    "opsi_b": "Membiasakan bersahabat dan saling membantu dengan sesama warga yang ada di lingkungan",
+    "opsi_c": "Rutin dalam mengadakan kegiatan gotong royong di lingkungan",
+    "opsi_d": "Manusia diciptakan sebagai makhluk sempurna yang masing-masing di antaranya sudah ditentukan takdirnya oleh Allah SWT seperti jodoh, rizki, dan kematiannya",
+    "opsi_e": "Bangsa Indonesia harus bersatu dalam kekuatan wilayah nasional dengan segala isi dan kekayaannya merupakan satu kesatuan wilayah",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Persatuan dan kesatuan bangsa tidak akan tercapai jika",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang tidak mendukung atau tidak relevan dengan upaya mewujudkan persatuan dan kesatuan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Mempraktikkan Pancasila dalam kehidupan sehari-hari justru memperkuat persatuan bangsa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Membiasakan bersahabat dan saling membantu antarwarga mempererat persatuan sosial."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kegiatan gotong royong di lingkungan secara rutin menumbuhkan solidaritas dan persatuan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pernyataan mengenai takdir pribadi (jodoh, rezeki, kematian) tidak menjelaskan faktor pendorong persatuan dan kesatuan bangsa sebagaimana empat pilihan lainnya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memandang wilayah nasional sebagai satu kesatuan (Wawasan Nusantara) mendukung persatuan bangsa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal negatif/pengecualian, identifikasi satu pilihan yang keluar dari topik utama (persatuan bangsa).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1565",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sikap menghormati keragaman suku bangsa dapat terlihat melalui sifat dan sikap berikut, kecuali...",
+    "gambar_url": null,
+    "opsi_a": "Ada tetangga yang saling bersaing dalam menunjukkan harta bendanya",
+    "opsi_b": "Bermusyawarah dalam menyelesaikan urusan bersama",
+    "opsi_c": "Bersemangat tolong menolong di antara warga masyarakat",
+    "opsi_d": "Bekerja sama dalam memenuhi kebutuhan hidupnya",
+    "opsi_e": "Mengutamakan kepentingan bersama di atas kepentingan pribadi",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Sikap menghormati keragaman suku bangsa",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mencari sikap positif dalam keberagaman, kecuali perilaku pamer/konsumerisme."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Bersaing memamerkan harta benda merupakan sikap individualistis dan materialistis yang justru memicu kecemburuan sosial, bukan sikap menghormati keragaman."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Musyawarah dalam urusan bersama merupakan wujud penghargaan terhadap perbedaan pendapat dan latar belakang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Semangat tolong-menolong antarwarga mencerminkan kerukunan dalam keberagaman."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kerja sama dalam memenuhi kebutuhan hidup memperkuat kohesi sosial."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Mengutamakan kepentingan bersama di atas kepentingan pribadi mencerminkan semangat persatuan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal pengecualian nilai sosial = pilih perilaku negatif/individualistis yang merusak kerukunan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1568",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Setelah gas pertanian di Porong meledak dan menewaskan serta melukai beberapa orang, pemerintah menyebut luapan lumpur sebagai disaster. A Makna kata disaster pada kalimat di atas adalah...",
+    "gambar_url": null,
+    "opsi_a": "Kecelakaan",
+    "opsi_b": "Musibah",
+    "opsi_c": "Bencana",
+    "opsi_d": "Kelalaian",
+    "opsi_e": "Kecerobohan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kata DisasNter berarti bencana. (sumber: kamus bahasa Inggris)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Makna kata disaster",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kata serapan/asing 'disaster' dalam bahasa Inggris berarti bencana (malapetaka besar)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kecelakaan berpadanan dengan kata 'accident', bukan 'disaster'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Musibah memiliki makna lebih luas/halus, sedangkan padanan leksikal langsung dari 'disaster' adalah bencana."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kata 'disaster' dalam bahasa Inggris bermakna bencana (peristiwa yang menimbulkan kerusakan, korban, dan kerugian besar)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kelalaian berpadanan dengan 'negligence'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kecerobohan berpadanan dengan 'carelessness' atau 'recklessness'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Padanan kata serapan: disaster = bencana; accident = kecelakaan; negligence = kelalaian.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1569",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pembukaan UUD 1945 dalam kaitannya antara badan-badan negara dengan HAM adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Piagam HAM Indonesia horizontal antara badan-badan Negara",
+    "opsi_b": "Sumber HAM Indonesia",
+    "opsi_c": "Pedoman pelaksanaan jaminan HAM Indonesia",
+    "opsi_d": "Penjelasan pelaksanaan daLri Dekrit Presiden 5 Juli 1959 adalah... Indonesia",
+    "opsi_e": "SemAua jawaban benar",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dengan Piagam HAM Indonesia tersebut, presiden hak-hak asasi manusia/warga Indonesia dapat terlaksana dengan baik tanpa adanya pelanggaran-pelanggaran (E) HAM.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pembukaan UUD 1945 dalam kaitannya antara badan-badan negara dengan HAM",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Terdapat kerusakan OCR pada pilihan jawaban dan ketidakcocokan antara kunci (A) dengan pembahasan (E)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV ('Piagam HAM Indonesia horizontal antara badan-badan Negara'); perlu review manual karena teks pilihan tercampur OCR dan pembahasan merujuk pada jawaban berbeda."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara substansi ketatanegaraan, Pembukaan UUD 1945 merupakan sumber nilai konstitusional HAM di Indonesia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pedoman pelaksanaan jaminan HAM umumnya diatur lebih lanjut dalam Batang Tubuh UUD 1945 dan UU HAM."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks pilihan rusak akibat OCR ('daLri Dekrit Presiden 5 Juli 1959 adalah... Indonesia')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan salah ketik OCR ('SemAua jawaban benar') dan disebut dalam pembahasan dasar."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena naskah opsi D–E rusak oleh OCR serta terdapat pertentangan antara kunci (A) dan pembahasan dasar (E).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1572",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Alasan dikeluarkannya Deklarasi Djuanda adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Mempertahankan NKRI",
+    "opsi_b": "Menciptakan kawasan damai gagasan Wawasan Nusantara",
+    "opsi_c": "Melindungi Indonesia",
+    "opsi_d": "Memberikan kenyamanan pemerintah untuk menindak pelanggaran laut",
+    "opsi_e": "Melindungi wilayah kepulauan RI",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Segala sumber kakayaan yang terdapat secarra gotong dalaAm musyawarah dan mufakat.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Alasan dikeluarkannya Deklarasi Djuanda",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Deklarasi Djuanda (13 Desember 1957) menegaskan laut di antara pulau-pulau Indonesia sebagai wilayah perairan kesatuan NKRI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mempertahankan NKRI terlalu umum dibanding tujuan spesifik Deklarasi Djuanda di bidang kewilayahan laut."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun perlu review manual karena Deklarasi Djuanda (1957) bertujuan menyatukan wilayah laut kepulauan NKRI (melawan Ordonansi 1939), sementara teks pembahasan dasar tidak nyambung dengan soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Melindungi Indonesia terlalu umum dan tidak spesifik pada konsep negara kepulauan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penindakan pelanggaran laut merupakan dampak yuridis lanjutan setelah kedaulatan laut diakui."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara historis, melindungi keutuhan wilayah kepulauan RI justru sangat dekat dengan tujuan utama Deklarasi Djuanda."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pembahasan dasar tidak sesuai topik dan opsi B dengan opsi E berpotensi ambigu.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1578",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pedoman Penghayatan dan Pengamal- 6. Perhatikan pernyataan berikut ini! an Pancasila ditetapkan pada tanggal… 1) Unsur-unsur dalam Pancasila be-",
+    "gambar_url": null,
+    "opsi_a": "4 Maret 1978 lum secara langsung dirumuskan",
+    "opsi_b": "22 Maret 1978 menjadi dasar filsafat negara",
+    "opsi_c": "12 Maret 1978 2) Nilai-nilai tersebut terkandung da-",
+    "opsi_d": "14 Maret 2978 lam pandangan hidup masyarakat",
+    "opsi_e": "2 Maret 1978 Indonesia negara",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "an pedesaan. Pedoman Penghayatan dan Pengamalan Pancasila ditetapkan pada tanggal 22 Maret 1978 dan terkandung dalam TAP MPR No. II/MPR/1978. Nilai dan norma-norma yang terkandung dalam Pedoman Penghayatan dan Pengamal- mula tidak langsung yang dapat dirinci an Pancasila (Ekaprasetya Pancakarsa) berdasarkan ketetapan tersebut jumlah 36 butir dan pada tahun 1994 lum secara langsung dirumuskan diuraikan kembali oleh BP-7 Pusat menmenjadi dasar filsafat negara jadi 45 butir.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pedoman Penghayatan dan Pengamal-",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks soal dan pilihan jawaban bercampur OCR dua kolom; tanggal penetapan P4 (TAP MPR No. II/MPR/1978) adalah 22 Maret 1978."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 4 Maret 1978 keliru dan teks tercampur potongan kalimat soal lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pedoman Penghayatan dan Pengamalan Pancasila (P4/Ekaprasetya Pancakarsa) ditetapkan pada 22 Maret 1978 melalui TAP MPR No. II/MPR/1978; perlu review karena teks opsi bercampur OCR dua kolom."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 12 Maret 1978 keliru dan teks tercampur potongan soal lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun tertulis keliru ('2978') dan teks tercampur soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 2 Maret 1978 keliru dan teks tercampur potongan soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena teks pertanyaan dan seluruh opsi tercampur hasil OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1579",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Mukadimah hukum dasar atau yang le- A. bih dikenal dengan Piagam Jakarta merupakan hasil dari sebuah sidang yang diselenggarakan oleh … (SOAL HOTS)",
+    "gambar_url": null,
+    "opsi_a": "Panitia sembilan",
+    "opsi_b": "BPUPKI",
+    "opsi_c": "PPKI",
+    "opsi_d": "Kongres Pemuda",
+    "opsi_e": "PBB sentris",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "bahwa “Pancasila sebagai sumber dari Pada tanggal 22 Juni 1945 Panitia Sem- segala bilan melakukan sidang dan mengha- peraturan perundang-undangan yang silkan Piagam Jakarta. Anggota Panitia Sembilan adalah: Ir. Sukarno, Moh. Hat- atau berpedoman dan tidak boleh berta, A.A. Maramis, K.H. Wachid Hasyim, Abdul Kahar Muzakir, Abikusno Tjokro-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Piagam Jakarta merupakan hasil dari sebuah sidang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Piagam Jakarta (22 Juni 1945) dirumuskan oleh Panitia Sembilan; terdapat artefak OCR pada teks soal dan pembahasan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Piagam Jakarta (Jakarta Charter) tanggal 22 Juni 1945 merupakan hasil sidang Panitia Sembilan; perlu review manual karena teks soal dan pembahasan mengandung artefak pemotongan OCR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BPUPKI adalah badan induk yang membentuk Panitia Sembilan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PPKI adalah panitia yang mengesahkan UUD 1945 pada 18 Agustus 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kongres Pemuda menghasilkan ikrar Sumpah Pemuda pada 28 Oktober 1928."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PBB sentris tidak berkaitan dengan perumusan Piagam Jakarta."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan artefak OCR pada teks pertanyaan dan pembahasan dasar.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1580",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sasaran pembangunan nasional adamembentuk manusia Indonesia seutuhnya. Berikut ini yang bukan termasuk maksud dari manusia Indonesia seutuhnya adalah… pembangunan",
+    "gambar_url": null,
+    "opsi_a": "C. Menjaga perdamaian dan meng-",
+    "opsi_b": "gerakkan",
+    "opsi_c": "sistem ekonomi kerakyatan",
+    "opsi_d": "D. Memelihara dan mengembangkan",
+    "opsi_e": "identitas bangsa sebagai dorongan dalam pembentukan karakter",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ra yaitu: Adapun yang dimaksud dengan manu- a. sia Indonesia seutuhnya adalah: lakukan kritik mengenai keadaan a. Berkecukupan tercukupinya kebutuhan hidupnya secara layak dan manusiawi b. Kepuasan bermakna adanya mudahan, kesinambungan, dan stabil baik dalam hal persediaan dan pelayanan kebutuhan hidup- c. nya identitas bangsa sebagai dorongc. Ketentraman bermakna tumbuh- an dalam pembentukan karakter nya rasa aman serta jaminan hukum guna kehidupan yang sesuai dengan tatanan yang ada d. Stimulasi bentuk kesempatan memungkinkan setiap masyarakat dapat mencapai kat dan kemampuannya luhur kepentingan pribadi atau golongan. waktu Hal ini sesuai dengan prinsip HAM tentang pergaulan sesama manusia dalam obyektif sa Indonesia (sejak jaman Sriwijaya dan dalam Majapahit) merupakan pengertian Panaspek casila sebagai jiwa bangsa Indonesia Menjadi standar nilai dalam mebermakna dapat bangsa Indonesia b. Mengarahkan bangsa Indonesia menuju tujuannya dan menggeke- rakkan serta membimbing bangsa Indonesia dalam melaksanakan pembangunan Memelihara dan mengembangkan bangsa berdasarkan Pancasila d. Memperkokoh persatuan bangsa karena bangsa Indonesia adalah bermakna bangsa yang majemuk yang",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "manusia Indonesia seutuhnya",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks pertanyaan, pilihan jawaban A–E, dan pembahasan rusak berat akibat penggabungan OCR dua kolom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan terpotong dan mengandung label huruf lain ('C. Menjaga perdamaian...')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan hanya berisi satu kata terpotong ('gerakkan')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan hanya frasa terpotong ('sistem ekonomi kerakyatan')."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan terpotong dan mengandung label huruf lain ('D. Memelihara...')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal dan seluruh pilihan jawaban wajib direkonstruksi ulang karena rusak parah oleh OCR dua kolom."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: teks soal dan seluruh opsi A–E terpotong dan bercampur akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1581",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila sebagai cita hukum memiliki negara merupakan bentuk persafungsi regulatif dan konstitutif. Fungsi tuan dari golongan-golongan maregulatif Pancasila memiliki makna… syarakat",
+    "gambar_url": null,
+    "opsi_a": "Fungsi yang menentukan bahwa",
+    "opsi_b": "Fungsi yang menguji apakah hukepentingan bersama kum yang dibuat adil atau tidak",
+    "opsi_c": "Negara integralistik Indonesia adatanpa dasar cinta hukum, maka lah negara yang berdasar pada kehukum yang akan dibuat akan kepribadian Indonesia dan meletakhilangan makna sebagai hukum kan kepentingan golongan di atas",
+    "opsi_d": "Negara integralistik Indonesia adabagi masyarakat lah negara yang berakar dari kebudayaan bangsa Indonesia dan bertukan apakah hukum yang dibuat satu dengan kepentingan rakyat. bersifat menyeluruh",
+    "opsi_e": "Negara integralistik Indonesia adalah negara yang menyatukan apakah hukum yang ada sesuai dekeanekaragaman dan menjadikan ngan perkembangan zaman kepentingan pemerintah sebagai kepentingan yang utama. tukan sumber hukum yang ada sesuai dengan Pancasila dan UUD 49. Pancasila sebagai Philosofische Gronds­ 1945 lag menempatkan Pancasila sebagai ...",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "sebagai menentukan bahwa tanpa dasar di sebelah sebagai paradigma pembaekonomi mengacu pada sila Pancasila yaitu Kerakyatan pada Pembangunan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "fungsi regulatif dan konstitutif",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks pertanyaan dan seluruh opsi bercampur dengan soal negara integralistik dan Philosofische Grondslag akibat OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan terpotong di tengah kalimat ('Fungsi yang menentukan bahwa')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara konsep, fungsi regulatif Pancasila sebagai cita hukum memang menguji apakah hukum positif adil atau tidak; perlu review karena teks opsi bercampur dengan soal negara integralistik."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan kalimat soal negara integralistik."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur antara definisi negara integralistik dan fungsi regulatif."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan soal nomor 49 tentang Philosofische Grondslag."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena naskah soal dan opsi A–E bercampur dengan dua soal lain akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1582",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila sebagai paradigma pemba-",
+    "gambar_url": null,
+    "opsi_a": "Sila ke-4 Pancasila",
+    "opsi_b": "Pandangan hidup bangsa Indonesia ngunan ekonomi mengacu pada…",
+    "opsi_c": "Prinsip politik bebas-aktif Indonesia",
+    "opsi_d": "Kepribadian bangsa Indonesia",
+    "opsi_e": "Perjanjian luhur bangsa Indonesia hari-hari sebagai pandangan hidup me-",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila sebagai paradigma pemba-",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat pertanyaan terpotong dan kelanjutannya masuk ke dalam teks pilihan jawaban."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal wajib diperbaiki karena kelanjutan kalimat soal ('ngunan ekonomi mengacu pada…') masuk ke dalam opsi pengecoh dan secara substansi paradigma ekonomi kerakyatan merujuk pada Sila ke-4/ke-5."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan potongan akhir kalimat pertanyaan ('ngunan ekonomi mengacu pada…')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Prinsip politik bebas-aktif berkaitan dengan hubungan luar negeri, bukan paradigma ekonomi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepribadian bangsa merujuk pada ciri khas budaya dan sikap bangsa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan fragmen kalimat soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kalimat pertanyaan terpotong dan menyatu ke dalam teks opsi B.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1583",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu bentuk percampuran unsur … Hindu-Buddha dengan unsur budaya",
+    "gambar_url": null,
+    "opsi_a": "Laksamana Maeda Islam pada bentuk bangunan masjid",
+    "opsi_b": "Perdana Menteri Kyoto kuno di Indonesia adalah…",
+    "opsi_c": "Ichikawa Taisho",
+    "opsi_d": "Marsekal Terauchi menghadap ke timur",
+    "opsi_e": "Kumakichi Harada kubah dai awal kekalahan Jepang terhadap",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Janji kemerdekaan Indonesia yang Bangunan masjid di Indonesia pada akan diberikan oleh Jepang setelah kezaman Madya mempunyai ciri khusus kalahan Jepang pada Sekutu diumumpada atapnya. Atap masjid pada zaman kan oleh Perdana Menteri Kyoto pada Madya umumnya bertingkat dengan tanggal 7 September 1944. jumlah gasal, tiga, atau lima. Atap bertingkat itu disebut atap tumpang. Atap Peristiwa bom Hiroshima yang menansemacam itu mengingatkan kita pada dai awal kekalahan Jepang terhadap bangunan meru di Bali, tempat suci sekutu terjadi pada tanggal 6 Agustus pada pura. Pada relief-relief candi Jawa 1945. Timur pun terdapat gambar-gambar atap tumpang, walaupun sampai kini, 7. JAWABAN: E bangunan atap tumpang yang dibuat Rencana awal pembacaan teks proklapada zaman Kuno belum ditemukan. masi kemerdekaan RI akan dilakukan di Mungkin bangunan dengan atap tumLapangan Ikada. pang tersebut dibuat dari kayu atau bambu yang mudah hancur. 8. JAWABAN: D Prasasti Yupa yang dikeluarkan oleh",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "percampuran unsur … Hindu-Buddha dengan unsur budaya",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan tentang akulturasi masjid kuno, tetapi pilihan jawaban berisi tokoh-tokoh Jepang dari soal lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama tokoh Jepang (Laksamana Maeda) yang berasal dari soal berbeda."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks pilihan bercampur antara Perdana Menteri Jepang dan lanjutan soal masjid kuno."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama tokoh Jepang dari soal lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks pilihan bercampur dengan frasa 'menghadap ke timur'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak total karena pertanyaan tentang akulturasi masjid kuno dipasangkan dengan opsi tokoh sejarah Jepang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan tentang arsitektur masjid kuno tidak nyambung dengan seluruh opsi (tokoh Jepang).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1584",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kongres Pemuda Jawa pada tahun",
+    "gambar_url": null,
+    "opsi_a": "Dr Wahidin Sudirohusodo",
+    "opsi_b": "Dr Soetomo 7. Rencana awal pembacaan teks prokla-",
+    "opsi_c": "6 Agustus 1945 1918 yang mengubah Tri Koro Darmo",
+    "opsi_d": "22 Juni 1944 menjadi Jong Java dipimpin oleh…",
+    "opsi_e": "01-Sep-44",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Mulawarman berbentuk tiang yang diKongres Pemuda Jawa pada tahun 1918 gunakan juga untuk mengikat hewan yang mengubah Tri Koro Darmo menjakurban untuk persembahan. di Jong Java dipimpin oleh Dr Satiman Wiryo Sutedjo. 9. JAWABAN: B Sebutan Nusantara pertama kali dipa-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kongres Pemuda Jawa pada tahun",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan terpotong dan pilihan jawaban bercampur dengan soal pengeboman Hiroshima serta pengubahan Tri Koro Darmo."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dr. Wahidin Sudirohusodo adalah penggagas Budi Oetomo, tidak terkait langsung dengan opsi tanggal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan soal nomor 7 tentang rencana awal pembacaan proklamasi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak karena teks opsi C menggabungkan tanggal bom Hiroshima (6 Agustus 1945) dengan lanjutan soal Kongres Pemuda Jawa 1918."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan lanjutan kalimat soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Format tanggal terkonversi Excel ('01-Sep-44') dari soal berbeda."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: soal terpotong dan seluruh opsi merupakan campuran 2–3 soal berbeda akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1585",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Jabatan dalam struktur pemerintahan",
+    "gambar_url": null,
+    "opsi_a": "Asisten residen",
+    "opsi_b": "Regent 8. Prasasti Yupa yang dikeluarkan oleh",
+    "opsi_c": "Lapangan Merdeka administrasi kolonial Belanda di bawah",
+    "opsi_d": "Bundaran HI ini dijabat oleh pribumi, kecuali…",
+    "opsi_e": "Lapangan Ikada",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "kai oleh seorang pujangga pada masa Jabatan dalam struktur pemerintahan kerajaan Sriwijaya. administrasi kolonial Belanda di bawah ini dijabat oleh pribumi, antara lain:",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Jabatan dalam struktur pemerintahan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan terpotong dan tercampur ke dalam opsi B–E bersama potongan soal Prasasti Yupa dan lokasi Proklamasi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asisten residen memang jabatan kolonial Belanda (bukan pribumi), tetapi kalimat soal tidak berada di bagian pertanyaan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak karena pertanyaan terpotong dan teks opsi B bercampur dengan soal nomor 8 (Prasasti Yupa)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur antara 'Lapangan Merdeka' dan lanjutan kalimat soal jabatan kolonial."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur antara 'Bundaran HI' dan potongan kata 'ini dijabat oleh pribumi, kecuali…'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Lapangan Ikada adalah pilihan untuk soal rencana lokasi pembacaan Proklamasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan dan opsi A–E bercampur dari 3 soal yang berbeda akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1587",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pengibar bendera kemerdekaan tang- 10. Budi Oetomo adalah organisasi perta- gal 17 Agustus 1945 adalah … ma di Indonesia yang diketuai oleh … A.",
+    "gambar_url": null,
+    "opsi_a": "Dr. Soetomo",
+    "opsi_b": "Dr. Wahidin Sudirohusodo",
+    "opsi_c": "H. Samanhudi",
+    "opsi_d": "Ir. Soekarno",
+    "opsi_e": "Douwes Dekker",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "yang berkebudayaan. Pengibar bendera kemerdekaan tang-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pengibar bendera kemerdekaan tang- 10. Budi Oetomo",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dua soal berbeda (pengibar bendera 17 Agustus 1945 dan ketua Budi Oetomo) bergabung menjadi satu akibat OCR dua kolom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dr. Soetomo adalah ketua pertama Budi Oetomo (soal kedua), bukan pengibar bendera 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dr. Wahidin Sudirohusodo adalah tokoh penggagas Budi Oetomo."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "H. Samanhudi adalah pendiri Sarekat Dagang Islam."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak berat: dua soal tergabung dan kunci 'Ir. Soekarno' keliru baik untuk pengibar bendera (Latief Hendraningrat, Suhud, Trimurti) maupun ketua Budi Oetomo (Dr. Soetomo)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Douwes Dekker adalah salah satu pendiri Indische Partij."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: dua pertanyaan berbeda tergabung dan kunci jawaban tidak cocok dengan kedua pertanyaan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1589",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Setelah disepakati Pancasila sebagai 18. Kebangsaan Indonesia, Peri Kemanusi- dasar Indonesia Merdeka, dibentuklah aan, Demokrasi, Kesejahteraan Sosial, panitia pada tanggal 22 Juni 1945 yang Ketuhanan yang berkebudayaan ada- diketuai oleh Ir. Sukarno. Panitia yang lah lima Dasar negara Indonesia yang merumuskan lima dasar Negara Indodicetuskan oleh Ir. Sukarno pada tang- nesia tersebut bernama … gal …",
+    "gambar_url": null,
+    "opsi_a": "Panitia Sembilan A. 1 Juni 1945",
+    "opsi_b": "PPKI B. 2 Juni 1945",
+    "opsi_c": "Komite Perancang Dasar Negara C. 29 Mei 1945",
+    "opsi_d": "KTN D. 30 Mei 1945",
+    "opsi_e": "BPUPKI E. 31 Mei 1945",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ngat mencemaskan negara-negara EroSetelah disepakati Pancasila sebagai pa Barat, terutama Inggris dan Perancis. dasar Indonesia Merdeka, dibentuklah Kecemasan ini membuat negara-negapanitia Sembilan pada tanggal 22 Juni ra Eropa Barat dan Amerika Serikat 1945 yang diketuai oleh Ir. Sukarno. Pa- mendirikan suatu pakta pertahanan nitia Sembilan bertugas untuk menam- yang dikenal dengan nama NATO (Norpung usul, pendapat, dan gagasan dari th Atlantic Treaty Organization) atau anggota-anggota BPUPKI untuk meru- Organisasi Pertahanan Atlantik Utara. muskan lima dasar Negara Indonesia. Untuk mengimbangi kekuatan NATO, Anggota panitia Sembilan adalah: pada tahun 1955 Uni Soviet mendirikan a. Ir. Sukarno suatu pakta pertahanan yang diberi b. Drs. Moh Hatta nama Pakta Warsawa. Anggota Pakta c. Mr. Ahmad Subardjo Warsawa terdiri dari negara-negara Uni d. Mr. Muh Yamin Soviet, Albania, Bulgaria, Cekoslovakia, e. Abdulkadir Muzakir Jerman Timur, Hongaria, Polandia dan f. KH. Wahid Hasyim Rumania. g. H. Agus Salim h. Mr. A.A. Maramis i. Abikusno Cokrosuyoso Pada tahun 1873, Belanda mulai melaksanakan aksi militer dengan menye-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dibentuklah panitia pada tanggal 22 Juni 1945",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan tentang Panitia Sembilan tercampur dengan soal nomor 18 tentang pidato Pancasila 1 Juni 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Panitia Sembilan memang dibentuk pada 22 Juni 1945; perlu review manual karena teks pertanyaan dan seluruh opsi A–E tercampur dengan soal lain (tanggal pidato Soekarno)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PPKI dibentuk pada 7 Agustus 1945 dan teks tercampur opsi tanggal lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bukan nama resmi panitia perumus Piagam Jakarta dan teks tercampur soal lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KTN adalah Komisi Tiga Negara (1947) dan teks tercampur soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BPUPKI adalah badan induk yang dibentuk sebelumnya dan teks tercampur soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk memisahkan dua soal yang tergabung akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1590",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Moh. Yamin adalah salah satu tokoh pemerintah Belanda diawali dengan yang ikut mengusulkan calon dasar tindakan Kapitan Patimura yang mengPancasila pada sidang BPUPKI. Moh. ajukan daftar keluhan kepada… Yamin menyampaikan usulan tersebut",
+    "gambar_url": null,
+    "opsi_a": "Van Der Capellen pada tanggal…",
+    "opsi_b": "Francois Wittert A. 1 Juni 1945",
+    "opsi_c": "J.P. Coen B. 31 Mei 1945",
+    "opsi_d": "Pieter Both C. 30 Mei 1945",
+    "opsi_e": "Van Den Bergh D. 29 Mei 1945 E. 28 Mei 1945 berpaham komunis dan tidak termasuk",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "gal 17 Agustus 1945 adalah Wikana dan Sayuti Melik. Moh. Yamin",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Moh. Yamin adalah salah satu tokoh",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Soal tentang tanggal pidato Moh. Yamin (29 Mei 1945) tercampur dengan soal Kapitan Pattimura sehingga opsi berisi nama pejabat VOC/Belanda."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama Gubernur Jenderal Hindia Belanda (Van der Capellen) yang berasal dari soal Kapitan Pattimura."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama tokoh VOC/Belanda dari soal lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama Gubernur Jenderal VOC (J.P. Coen) dari soal lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tanggal 29 Mei 1945 (yang menempel di akhir teks opsi D) memang tanggal usulan Moh. Yamin di BPUPKI; perlu review karena teks opsi D diawali nama tokoh Belanda ('Pieter Both') dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama Residen Belanda di Saparua (Van den Berg) yang tercampur dengan opsi tanggal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: dua soal sejarah (Moh. Yamin & Kapitan Pattimura) tercampur di pertanyaan dan opsi.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1591",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Budi Oetomo didirikan di Jakarta oleh sebagai anggota dalam Pakta Warsawa para mahasiswa STOVIA pada tanggal adalah… …",
+    "gambar_url": null,
+    "opsi_a": "Chekoslavia, Bulgaria A. 2 Mei 1945",
+    "opsi_b": "RRC, Kuba B. 20 Mei 1945",
+    "opsi_c": "Yugoslavia, Kuba C. 22 Juni 1945",
+    "opsi_d": "Vietnam, Bulgaria D. 1 Oktober 1945",
+    "opsi_e": "Korea Utara, Cheko E. 20 Oktober 1945",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bergh. Dalam daftar keluhan tersebut Budi Oetomo didirikan di Jakarta oleh berisi tindakan semena-mena pemerinpara mahasiswa STOVIA pada tanggal tah kolonial yang menyengsarakan rak- 20 Mei 1945. yat. Keluhan tersebut tidak ditanggapi oleh pemerintah Belanda, sehingga",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Budi Oetomo didirikan di Jakarta",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Soal Budi Oetomo tercampur dengan soal Pakta Warsawa, dan tahun pendirian Budi Oetomo di opsi B keliru tertulis 1945 (seharusnya 1908)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama negara Pakta Warsawa dan tanggal 2 Mei 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal wajib diperbaiki karena opsi B menggabungkan 'RRC, Kuba' dengan tanggal yang salah tahun ('20 Mei 1945', seharusnya 20 Mei 1908)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama negara dan tanggal 22 Juni 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama negara dan tanggal 1 Oktober 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama negara dan tanggal 20 Oktober 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: soal Budi Oetomo & Pakta Warsawa tercampur OCR, dan tahun 1945 keliru (seharusnya 20 Mei 1908).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1593",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pada masa Kerajaan Sriwijaya. Raja Ke- A. rajaan Sriwijaya pemuda untuk belajar di India (Perguruan Nalanda) adalah…",
+    "gambar_url": null,
+    "opsi_a": "Dapunta Hyang",
+    "opsi_b": "Jayashadu Warmadewa 32. Untuk menyelesaikan masalah antara",
+    "opsi_c": "Balaputra Dewa Indonesia-Belanda, Dewan",
+    "opsi_d": "Udayana an PBB membentuk suatu komisi jasa",
+    "opsi_e": "Sanggrama Wijayatunggawarman yang lebih dikenal dengan nama KTN",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Raja Balaputradewa merupakan raja yang cakap dalam memerintah berhasil menjadikan Kerajaan Sriwija- awal dari pendudukan yang dilakukan ya menjadi kerajaan yang besar. Untuk kepentingan kerajaan, Balaputradewa banyak mengirim pemuda untuk bel- kebijaksanaan resmi Negara Afrika Seajar di India (terutama di Tinggi Nalanda). Untuk menampung para pemuda Sriwijaya yang belajar di Nalanda, Raja Balaputradewa mendiri- penduduknya, kan asrama. salah di negeri itu. Akibatnya, di Afrika Selatan sering terjadi gerakan-gerakan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kerajaan Sriwijaya pemuda untuk belajar di India (Perguruan Nalanda)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Raja Sriwijaya yang mengirim pemuda ke Nalanda adalah Balaputradewa; teks soal dan opsi tercampur OCR dua kolom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dapunta Hyang Sri Jayanasa adalah pendiri Kerajaan Sriwijaya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan soal nomor 32 tentang pembentukan KTN."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Raja Balaputradewa memang membangun asrama dan mengirim pelajar Sriwijaya ke Perguruan Tinggi Nalanda di India; perlu review manual karena teks soal terpotong dan opsi lain tercampur OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Udayana adalah raja di Bali (Wangsa Warmadewa)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan potongan kalimat soal KTN."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pertanyaan terpotong dan opsi B serta E tercampur soal lain akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1597",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila merupakan sumber etika daReformasi yang didesakkan oleh berbalam bersikap dan bertingkah laku dagai komponen bangsa. Tuntutan terselam berbangsa dan bernegara. Hal ini but antara lain berikut ini, kecuali… tertuang dalam ketetapan MPR tentang",
+    "gambar_url": null,
+    "opsi_a": "Penghapusan doktrin dwifungsi etika kehidupan berbangsa dan berneABRI gara nomor…",
+    "opsi_b": "Amandemen Undang-Undang Dasar Negara Republik Indonesia Tahun 1945",
+    "opsi_c": "TAP MPR No. VI/MPR/2001",
+    "opsi_d": "TAP MPR No. VII/MPR/2002 sat dan daerah",
+    "opsi_e": "TAP MPRS No. X/MPRS/1960 mewujudkan kehidupan demokra-",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pajak yang Tidak mesempit adalah pemerintahan yang didipungut ber- miliki surat lakukan oleh Presiden, Wakil Presiden, dasarkan surat keterangan dan para menteri. Pemerintahan dalam ketetapan pajak arti sempit juga dapat disebut lembaga (Kohir) eksekutif yang bertugas melaksanakan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ketetapan MPR tentang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "TAP MPR tentang Etika Kehidupan Berbangsa adalah TAP MPR No. VI/MPR/2001; teks soal dan opsi bercampur dengan soal Tuntutan Reformasi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi potongan opsi dari soal Tuntutan Reformasi ('Penghapusan doktrin dwifungsi ABRI')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi potongan opsi dari soal Tuntutan Reformasi ('Amandemen UUD 1945')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "TAP MPR No. VI/MPR/2001 memang mengatur tentang Etika Kehidupan Berbangsa; perlu review manual karena teks soal dan pilihan lain tercampur soal Tuntutan Reformasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen kalimat lain ('sat dan daerah')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen kalimat lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena naskah soal dan opsi tercampur dua topik berbeda akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1598",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Tujuan pembangunan nasional adalah si mewujudkan suatu masyarakat adil",
+    "gambar_url": null,
+    "opsi_a": "Ketuhanan YME lusi dan nepotisme",
+    "opsi_b": "Pancasila dan UUD 1945",
+    "opsi_c": "UUD 1945",
+    "opsi_d": "Kemanusiaan yang Adil dan Berake atas, sangat mementingkan hubungdab an yang formal dan bersifat impersonal. Gambaran tersebut merupakan etos kebudayaan masyarakat…",
+    "opsi_e": "Penegakan supremasi hukum, dan makmur yang merata materiil dan penghormatan hak asasi manusia spirituil, hal ini berdasarkan… serta pemberantasan korupsi, ko-",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dipungut setaundang-undang. Sedangkan pengertihun sekali setiap terjadi an pemerintahan dalam arti luas adatransaksi",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tujuan pembangunan nasional",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan dan seluruh pilihan jawaban terpotong serta bercampur dengan soal etos kebudayaan dan penegakan supremasi hukum."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur antara 'Ketuhanan YME' dan potongan kata 'lusi dan nepotisme'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara substansi tujuan pembangunan nasional memang berlandaskan Pancasila dan UUD 1945, namun soal wajib diperbaiki karena kalimat pertanyaan terpotong dan terserak ke opsi lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hanya menyebut UUD 1945 tanpa Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur dengan soal sosiologi tentang etos kebudayaan masyarakat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur antara potongan soal Reformasi dan lanjutan kalimat pertanyaan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: kalimat soal terpecah ke beberapa opsi dan bercampur dengan soal lain akibat OCR.",
+      "perlu_review_manual": true
+    }
+  }
+]

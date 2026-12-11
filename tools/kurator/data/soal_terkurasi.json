@@ -1,0 +1,1158 @@
+[
+  {
+    "id_soal": "TWK-001",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Seorang analis kebijakan daerah melihat maraknya produk impor ilegal yang mengancam sentra tenun lokal. Ia menginisiasi program pendampingan digitalisasi pemasaran bagi pengrajin lokal sambil memprioritaskan penggunaan tenun daerah untuk seragam resmi instansi. Sikap ASN tersebut paling tepat mencerminkan nilai...",
+    "gambar_url": null,
+    "opsi_a": "Patriotisme karena rela berkorban jiwa dan raga demi mempertahankan wilayah kedaulatan negara",
+    "opsi_b": "Nasionalisme karena menunjukkan kecintaan dan keberpihakan nyata pada produk serta kemandirian ekonomi bangsa",
+    "opsi_c": "Bela Negara militer karena langsung menggantikan peran aparat penegak hukum dalam menindak penyelundupan",
+    "opsi_d": "Integritas prosedural karena semata-mata menjalankan perintah atasan tanpa mempertimbangkan dampak lokal",
+    "opsi_e": "Globalisasi inklusif karena membuka pasar seluas-luasnya bagi produk impor agar konsumen punya banyak pilihan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Nasionalisme berfokus pada kecintaan dan penguatan kemandirian/identitas bangsa, sedangkan patriotisme menekankan rela berkorban.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pendampingan digitalisasi pemasaran bagi pengrajin lokal",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tindakan pemberdayaan nyata terhadap produk dan identitas ekonomi bangsa."
+        },
+        {
+          "frasa": "memprioritaskan penggunaan tenun daerah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Bentuk cinta produk dalam negeri — ciri khas konsep Nasionalisme."
+        },
+        {
+          "frasa": "analis kebijakan daerah",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Peran sipil/ASN, bukan aparat penegak hukum atau militer."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Membenturkan Nasionalisme vs Patriotisme. Patriotisme menekankan sikap rela berkorban (jiwa/raga/harta), bukan sekadar pemberdayaan produk lokal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tepat sasaran: cinta produk dalam negeri dan penguatan kemandirian ekonomi lokal adalah manifestasi langsung Nasionalisme."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Analis kebijakan tidak memiliki kewenangan penindakan hukum penyelundupan atau bela negara militer."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Integritas penting bagi ASN, tetapi teks justru menonjolkan inisiatif keberpihakan lokal, bukan kepatuhan pasif pada perintah atasan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Justru bertolak belakang dengan konteks soal yang mengatasi ancaman produk impor ilegal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Semantic Trap TWK: Cinta produk/budaya/kemandirian = Nasionalisme; Rela berkorban/pantang menyerah = Patriotisme; Menjaga kedaulatan sesuai profesi = Bela Negara.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-002",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara & Kewenangan Lembaga",
+    "pertanyaan": "Dalam sebuah rapat evaluasi, ditemukan indikasi peraturan daerah (Perda) tentang retribusi pelayanan publik bertentangan dengan Undang-Undang di atasnya. Jika masyarakat ingin mengajukan uji materiil terhadap Perda tersebut terhadap Undang-Undang, lembaga yang berwenang memutus permohonan tersebut adalah...",
+    "gambar_url": null,
+    "opsi_a": "Mahkamah Konstitusi karena berwenang menguji semua produk hukum di Indonesia",
+    "opsi_b": "Mahkamah Agung karena berwenang menguji peraturan perundang-undangan di bawah Undang-Undang terhadap Undang-Undang",
+    "opsi_c": "Dewan Perwakilan Rakyat karena merupakan pemegang kekuasaan membentuk Undang-Undang",
+    "opsi_d": "Ombudsman RI karena mengawasi penyelenggaraan pelayanan publik di daerah",
+    "opsi_e": "Komisi Yudisial karena menjaga kehormatan dan perilaku hakim di seluruh Indonesia",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pasal 24A ayat (1) UUD 1945: Mahkamah Agung berwenang menguji peraturan perundang-undangan di bawah UU terhadap UU.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "uji materiil terhadap Perda tersebut terhadap Undang-Undang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Objek uji adalah peraturan DI BAWAH UU (Perda) terhadap UU → kewenangan Mahkamah Agung."
+        },
+        {
+          "frasa": "lembaga yang berwenang memutus",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Menuntut lembaga yudikatif yang tepat sesuai Pasal 24A UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MK hanya menguji Undang-Undang terhadap UUD 1945, bukan Perda terhadap UU."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 24A ayat (1) UUD 1945, MA berwenang menguji peraturan perundang-undangan di bawah UU terhadap UU."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR adalah lembaga legislatif pembentuk UU, bukan pemutus uji materiil yudisial."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Benar Ombudsman mengawasi pelayanan publik, tetapi tidak berwenang membatalkan Perda lewat uji materiil."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pernyataan tugas KY benar secara normatif, namun tidak berkaitan dengan pengujian Perda."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Uji Materiil UUD 1945: UU vs UUD = MK (Pasal 24C); Peraturan di bawah UU (PP/Perpres/Perda) vs UU = MA (Pasal 24A).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-003",
+    "subtes": "TWK",
+    "topik_2026": "Integritas ASN",
+    "pertanyaan": "Seorang Pejabat Pembuat Komitmen (PPK) menerima bingkisan hari raya bernilai Rp5.000.000 dari rekanan yang sedang mengikuti tender pengadaan komputer di instansinya. Meskipun rekanan menyatakan bingkisan itu murni tanda persahabatan dan tidak mempengaruhi tender, tindakan paling tepat sesuai prinsip integritas dan regulasi gratifikasi adalah...",
+    "gambar_url": null,
+    "opsi_a": "Menerima bingkisan tersebut lalu membagikannya ke seluruh staf agar tidak dinikmati sendiri",
+    "opsi_b": "Menolak secara tegas sejak awal atau melaporkannya kepada KPK/Unit Pengendalian Gratifikasi maksimal 30 hari kerja",
+    "opsi_c": "Menerima bingkisan tersebut asalkan rekanan tersebut tetap dinilai secara objektif saat evaluasi tender",
+    "opsi_d": "Menyumbangkan bingkisan tersebut ke panti asuhan terdekat tanpa perlu membuat laporan resmi",
+    "opsi_e": "Meminta rekanan mengganti bingkisan barang menjadi uang tunai agar mudah dicatat sebagai kas unit",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Gratifikasi yang berhubungan dengan jabatan dan berlawanan dengan kewajiban wajib ditolak atau dilaporkan ke KPK paling lambat 30 hari kerja.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "rekanan yang sedang mengikuti tender",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Ada konflik kepentingan langsung yang berhubungan dengan jabatan PPK."
+        },
+        {
+          "frasa": "Meskipun rekanan menyatakan bingkisan itu murni tanda persahabatan",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Klaim subjektif rekanan tidak menghapus status gratifikasi yang dilarang."
+        },
+        {
+          "frasa": "regulasi gratifikasi",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Merujuk UU Tipikor: batas lapor maksimal 30 hari kerja ke KPK/UPG."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berbagi ke staf terdengar tidak egois, tetapi penerimaan gratifikasi terkait jabatan tetap melanggar hukum."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai UU Tipikor & integritas ASN: tolak sejak awal atau laporkan ke KPK/UPG maksimal 30 hari kerja."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Asumsi tetap objektif tidak membenarkan penerimaan gratifikasi dari peserta tender aktif."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menyumbangkan tanpa melapor tetap melanggar prosedur hukum penetapan status kepemilikan gratifikasi oleh KPK."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Meminta konversi ke uang tunai justru memperberat unsur pemerasan/suap."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Integritas Gratifikasi: Setiap pemberian dari pihak berkepentingan (tender/layanan/perizinan) selalu ditolak atau dilaporkan ke KPK/UPG ≤ 30 hari kerja — abaikan dalih 'tanda persahabatan' atau 'disumbangkan'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-004",
+    "subtes": "TWK",
+    "topik_2026": "Pengamalan Pancasila",
+    "pertanyaan": "Pemerintah kabupaten berencana membangun jembatan penghubung di desa terpencil. Namun, sebagian warga khawatir proyek akan melewati lahan adat. Sebelum memutuskan jalur final, pemerintah daerah mengundang tokoh adat, perwakilan warga, dan ahli teknis untuk mencari kesepakatan bersama tanpa memaksakan kehendak. Praktik ini merupakan implementasi utama sila keempat Pancasila, kecuali alasan berikut yang TIDAK sesuai dengan semangat musyawarah mufakat adalah...",
+    "gambar_url": null,
+    "opsi_a": "Mengutamakan kepentingan bersama di atas kepentingan golongan atau pribadi",
+    "opsi_b": "Menghargai pendapat kelompok minoritas warga adat dalam forum pengambilan keputusan",
+    "opsi_c": "Menggunakan hasil pemungutan suara mayoritas secara sepihak tanpa memberi ruang dialog awal bagi warga adat",
+    "opsi_d": "Menerima dan melaksanakan hasil keputusan musyawarah dengan penuh tanggung jawab",
+    "opsi_e": "Menghadirkan data teknis secara transparan agar semua pihak dapat menilai dampak secara objektif",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Perhatikan kata pengecualian 'kecuali... TIDAK sesuai'. Voting sepihak tanpa ruang dialog bertentangan dengan semangat musyawarah mufakat sila keempat.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kecuali alasan berikut yang TIDAK sesuai",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Jebakan negasi ganda! Cari pernyataan yang BERTENTANGAN dengan sila keempat."
+        },
+        {
+          "frasa": "mencari kesepakatan bersama tanpa memaksakan kehendak",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Inti musyawarah mufakat pada sila keempat Pancasila."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pernyataan ini SESUAI dengan sila keempat, padahal soal meminta yang TIDAK sesuai (kecuali)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menghargai pendapat minoritas adalah bagian dari musyawarah, bukan pengecualian yang dicari."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Voting sepihak tanpa dialog awal melanggar prinsip musyawarah untuk mufakat (tirani mayoritas), sehingga inilah opsi yang TIDAK sesuai."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Melaksanakan hasil musyawarah dengan tanggung jawab adalah butir resmi sila keempat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Transparansi data mendukung musyawarah yang sehat dan objektif."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Negasi TWK: Saat menemukan kata KECUALI / TIDAK / BUKAN, langsung balik radar pencarian — 4 opsi adalah pernyataan benar, 1 opsi adalah pelanggaran prinsip.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-005",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia & Penalaran Teks",
+    "pertanyaan": "Bacalah kutipan berikut: 'Survei terhadap 400 ASN muda di tiga kementerian menunjukkan 78% responden merasa pelatihan berbasis simulasi kasus lebih efektif dibandingkan ceramah satu arah. Namun, peneliti menegaskan efektivitas jangka panjang tetap bergantung pada dukungan mentor di unit kerja.' Simpulan yang paling akurat dan tidak melebih-lebihkan data teks adalah...",
+    "gambar_url": null,
+    "opsi_a": "Seluruh ASN di Indonesia pasti tidak menyukai metode pelatihan ceramah satu arah",
+    "opsi_b": "Pelatihan berbasis simulasi kasus saja sudah cukup menjamin peningkatan kinerja jangka panjang tanpa mentor",
+    "opsi_c": "Mayoritas responden ASN muda pada survei tersebut menilai simulasi kasus lebih efektif daripada ceramah satu arah",
+    "opsi_d": "Kementerian yang tidak menggunakan simulasi kasus terbukti gagal mengembangkan kompetensi pegawainya",
+    "opsi_e": "Dukungan mentor di unit kerja merupakan satu-satunya faktor penentu keberhasilan pelatihan ASN",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Opsi C selaras dengan data survei (78% dari 400 responden) tanpa melakukan overgeneralisasi.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "400 ASN muda di tiga kementerian",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Cakupan sampel terbatas! Tidak boleh digeneralisasi ke 'seluruh ASN di Indonesia'."
+        },
+        {
+          "frasa": "78% responden",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "78% setara dengan 'mayoritas responden' pada survei tersebut."
+        },
+        {
+          "frasa": "tidak melebih-lebihkan data teks",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Waspadai kata mutlak (seluruh, pasti, satu-satunya, terbukti gagal)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggeneralisasi 400 responden di 3 kementerian menjadi 'Seluruh ASN di Indonesia' dengan kata mutlak 'pasti'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan kalimat kedua yang menyatakan efektivitas jangka panjang bergantung pada dukungan mentor."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Proporsional dan akurat: 78% adalah mayoritas, dan tetap dibatasi pada responden survei tersebut."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Overclaim — teks tidak pernah menyebut kementerian lain 'terbukti gagal'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Jebakan kata mutlak 'satu-satunya', padahal teks hanya menyebut faktor penting bagi efektivitas jangka panjang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Penalaran Teks TWK: Eliminasi cepat semua opsi yang mengandung kata ekstrem (seluruh, pasti, satu-satunya, terbukti gagal) jika teks sumber hanya berupa survei sampel terbatas.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-006",
+    "subtes": "TWK",
+    "topik_2026": "Bela Negara Era Digital",
+    "pertanyaan": "Menjelang pelaksanaan program layanan publik berbasis digital nasional, beredar pesan berantai berisi hoaks yang memprovokasi warga agar memboikot layanan tersebut. Sebagai ASN yang tidak bertugas di unit kehumasan, bentuk kontribusi bela negara non-fisik yang paling proporsional sesuai kewenangan adalah...",
+    "gambar_url": null,
+    "opsi_a": "Langsung meretas akun penyebar hoaks tersebut agar pesan berantai berhenti menyebar",
+    "opsi_b": "Memverifikasi informasi melalui kanal resmi instansi lalu membagikan klarifikasi resmi secara santun kepada lingkungan sekitar",
+    "opsi_c": "Membuat pernyataan pers resmi atas nama pimpinan instansi di media sosial pribadi tanpa koordinasi",
+    "opsi_d": "Membiarkan saja karena urusan klarifikasi sepenuhnya merupakan tanggung jawab Kementerian Komunikasi dan Digital",
+    "opsi_e": "Menghapus seluruh akun media sosial pribadi agar terhindar dari paparan informasi palsu",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bela negara non-fisik dilakukan secara proporsional: verifikasi kanal resmi dan edukasi santun tanpa melampaui kewenangan kehumasan/hukum.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak bertugas di unit kehumasan",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Batasan kewenangan! Tidak boleh menerbitkan pernyataan pers resmi sendiri."
+        },
+        {
+          "frasa": "bela negara non-fisik yang paling proporsional",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Cari kontribusi aktif melawan disinformasi namun tetap patuh hukum & batas peran."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Meretas akun adalah tindakan melanggar hukum (UU ITE) dan di luar kewenangan ASN."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Aktif melawan hoaks dengan sumber terverifikasi dan tetap menghormati kewenangan unit kehumasan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Melampaui kewenangan karena soal jelas menyebut Anda tidak bertugas di unit kehumasan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Benar ada lembaga khusus, tetapi bersikap pasif tidak mencerminkan kesadaran bela negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menghindari paparan secara pasif tidak membantu meredam disinformasi di masyarakat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Bela Negara Digital: Selalu pilih aksi aktif berbasis verifikasi resmi + sesuai batas kewenangan (hindari aksi main hakim sendiri / melampaui tupoksi).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-001",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Matriks 3x3",
+    "pertanyaan": "Perhatikan matriks gambar 3x3 berikut. Setiap baris mengikuti dua aturan simultan: jumlah titik di dalam bangun dan arah rotasi panah kuning searah jarum jam sebesar 90 derajat. Manakah deskripsi gambar yang paling tepat mengisi kotak tanda tanya (?) di pojok kanan bawah?",
+    "gambar_url": "/images/figural/matriks_01.svg",
+    "opsi_a": "Segitiga dengan 3 titik di dalam dan panah kuning menunjuk ke ATAS",
+    "opsi_b": "Segitiga dengan 3 titik di dalam dan panah kuning menunjuk ke KANAN",
+    "opsi_c": "Segitiga dengan 2 titik di dalam dan panah kuning menunjuk ke ATAS",
+    "opsi_d": "Persegi dengan 3 titik di dalam dan panah kuning menunjuk ke ATAS",
+    "opsi_e": "Segitiga dengan 3 titik di dalam dan panah kuning menunjuk ke BAWAH",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Baris 3 adalah Segitiga. Jumlah titik per kolom: 1, 2, 3. Arah panah baris 3: Bawah (180°), Kiri (270°), maka kolom 3 berotasi +90° menjadi Atas (0°).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dua aturan simultan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Waspadai pengecoh partial_rule_match yang hanya benar di 1 aturan saja."
+        },
+        {
+          "frasa": "searah jarum jam sebesar 90 derajat",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Urutan arah: Atas → Kanan → Bawah → Kiri → Atas."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memenuhi ketiga elemen sekaligus: Bangun baris 3 = Segitiga, titik kolom 3 = 3, dan rotasi dari Kiri +90° searah jarum jam = ATAS."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Benar bentuk (Segitiga) dan jumlah titik (3), tetapi arah panah salah (+180° bukan +90°)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Benar bentuk (Segitiga) dan arah panah (ATAS), tetapi jumlah titik salah (masih 2)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Benar jumlah titik (3) dan arah panah (ATAS), tetapi salah bentuk bangun (baris 3 harus Segitiga, bukan Persegi)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Salah arah rotasi (berbalik ke posisi kolom 1)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Analisis tiap baris: Baris 1 (Lingkaran: 1-2-3 titik; panah Atas-Kanan-Bawah), Baris 2 (Persegi: 1-2-3 titik; panah Kanan-Bawah-Kiri), Baris 3 (Segitiga: 1-2-3 titik; panah Bawah-Kiri-Atas).",
+        "trik_cepat": "Cek cukup Baris 3 saja! Bentuk = Segitiga (eliminasi D). Titik = 3 (eliminasi C). Panah dari Kiri putar 90° searah jarum jam = ATAS → langsung kunci A!",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Matriks 3×3 TIU 2026: Pecah fitur satu per satu (Bentuk → Jumlah → Rotasi) dan eliminasi opsi setiap selesai cek 1 fitur agar tidak terjebak Partial-Rule Match.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-002",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Matriks 3x3",
+    "pertanyaan": "Perhatikan matriks gambar 3x3 berikut. Pada setiap baris, kotak kolom ke-3 dibentuk dengan menggabungkan garis kolom ke-1 dan kolom ke-2, lalu MENGHILANGKAN garis yang muncul sama di kedua kotak (aturan XOR). Garis apakah yang seharusnya muncul pada kotak tanda tanya (?) di pojok kanan bawah?",
+    "gambar_url": "/images/figural/matriks_02.svg",
+    "opsi_a": "Satu garis horizontal (-) saja",
+    "opsi_b": "Satu garis vertikal (|) saja",
+    "opsi_c": "Garis horizontal (-) dan garis diagonal (\\)",
+    "opsi_d": "Satu garis diagonal (\\) saja",
+    "opsi_e": "Tanda tambah (+) lengkap",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kolom 1 punya (|, -, \\). Kolom 2 punya (|, \\). Garis yang sama (| dan \\) saling menghilangkan, tersisa hanya garis horizontal (-).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "MENGHILANGKAN garis yang muncul sama di kedua kotak",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Aturan superimposisi XOR: Sama = Hapus, Beda = Pertahankan."
+        },
+        {
+          "frasa": "pojok kanan bawah",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Fokus langsung pada Baris 3 (warna hijau)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Baris 3 Kolom 1 = {|, -, \\}, Kolom 2 = {|, \\}. Elemen sama (| dan \\) dihapus, tersisa hanya garis horizontal (-)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Salah menerapkan aturan: justru mengambil salah satu garis yang sama (irisan), bukan yang berbeda."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Lupa menghapus garis diagonal (\\) yang muncul di kedua kotak."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Garis diagonal (\\) muncul di Kolom 1 dan Kolom 2 sehingga seharusnya hilang."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Mengira aturan hanya menggabungkan (OR) tanpa menghapus garis yang sama."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Daftarkan segmen Baris 3: Kolom 1 = {vertikal, horizontal, diagonal \\}; Kolom 2 = {vertikal, diagonal \\}. Operasi XOR menyisakan elemen unik yaitu {horizontal}.",
+        "trik_cepat": "Coret visual cepat di Baris 3: Vertikal ada di dua kotak (coret), Diagonal ada di dua kotak (coret). Sisa cuma Horizontal (-)!",
+        "estimasi_detik": 18
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Matriks Superimposisi (XOR): Jangan hitung dari Baris 1 jika aturan sudah jelas; langsung lakukan coret-pasangan segmen di Baris 3.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-003",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif P-Q-R",
+    "pertanyaan": "Diketahui x adalah bilangan bulat negatif dan y adalah bilangan bulat positif. Jika P = 3x - 2y, Q = 2x - 3y, dan R = x - y, manakah pernyataan yang PASTI benar untuk semua nilai x < 0 dan y > 0?",
+    "gambar_url": null,
+    "opsi_a": "P selalu lebih besar daripada Q",
+    "opsi_b": "R selalu lebih besar daripada P dan Q",
+    "opsi_c": "P selalu sama dengan Q",
+    "opsi_d": "Q selalu lebih besar daripada R",
+    "opsi_e": "Hubungan antara P, Q, dan R tidak dapat ditentukan sama sekali",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Cek selisih: R - P = (x-y) - (3x-2y) = y - 2x > 0 karena y>0 dan -2x>0. R - Q = (x-y) - (2x-3y) = 2y - x > 0. Maka R pasti lebih besar dari P dan Q.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "x adalah bilangan bulat negatif dan y adalah bilangan bulat positif",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "x < 0 dan y > 0. Berarti nilai -x adalah positif!"
+        },
+        {
+          "frasa": "PASTI benar untuk semua nilai",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Jika ada 1 contoh uji yang mematahkan opsi, opsi itu langsung gugur."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "P - Q = x + y. Jika x = -5 dan y = 1, P - Q = -4 < 0 (P < Q). Salah karena mengira koefisien 3x lebih besar dari 2x meski x negatif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "R - P = y - 2x (pasti > 0) dan R - Q = 2y - x (pasti > 0). Jadi R selalu terbesar."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "P = Q hanya terjadi jika x = -y, bukan untuk semua nilai."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terbalik tanda saat membandingkan bilangan negatif."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Jebakan khas soal P-Q-R: meskipun P vs Q tidak pasti, hubungan R terhadap P dan Q PASTI dapat ditentukan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Hitung selisih aljabar: R - P = (x - y) - (3x - 2y) = y - 2x. Karena y > 0 dan x < 0, maka -2x > 0 sehingga y - 2x > 0 (R > P). Lalu R - Q = 2y - x > 0 (R > Q).",
+        "trik_cepat": "Substitusi cepat 2 kasus ekstrem! Kasus 1: x=-1, y=1 → P=-5, Q=-5, R=-2 (R terbesar, A & D gugur). Kasus 2: x=-10, y=1 → P=-32, Q=-23, R=-11 (R tetap terbesar, C & E gugur) → Kunci B!",
+        "estimasi_detik": 30
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Perbandingan Kuantitatif 2026: Jangan terkecoh opsi 'tidak dapat ditentukan' sebelum menguji 2 pasang bilangan ekstrem (simetris dan timpang).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-004",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Induktif & Silogisme",
+    "pertanyaan": "Semua peserta yang lolos tahap wawancara memiliki skor SKD di atas ambang batas. Sebagian peserta yang lolos tahap wawancara berasal dari jalur cumlaude. Simpulan yang PASTI sahih berdasarkan kedua premis tersebut adalah...",
+    "gambar_url": null,
+    "opsi_a": "Semua peserta jalur cumlaude pasti lolos tahap wawancara",
+    "opsi_b": "Sebagian peserta yang memiliki skor SKD di atas ambang batas berasal dari jalur cumlaude",
+    "opsi_c": "Tidak ada peserta jalur umum yang memiliki skor SKD di atas ambang batas",
+    "opsi_d": "Semua peserta yang skor SKD-nya di atas ambang batas pasti lolos tahap wawancara",
+    "opsi_e": "Sebagian peserta jalur cumlaude memiliki skor SKD di bawah ambang batas",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Karena sebagian yang lolos wawancara adalah cumlaude, dan semua yang lolos wawancara punya SKD di atas ambang batas, maka sebagian yang SKD-nya di atas ambang batas berasal dari jalur cumlaude.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua peserta yang lolos tahap wawancara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Himpunan Lolos Wawancara ⊂ Himpunan SKD > Ambang Batas."
+        },
+        {
+          "frasa": "Sebagian peserta yang lolos tahap wawancara",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Premis partikular ('Sebagian') memaksa simpulan juga harus partikular ('Sebagian')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Membalik arah kuantor dan mengubah 'sebagian' menjadi 'semua'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sahih secara logika himpunan: irisan (Lolos Wawancara ∩ Cumlaude) otomatis berada di dalam himpunan (SKD > Ambang Batas)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Premis tidak pernah menyinggung peserta jalur umum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Fallacy konversi (membalik A → B menjadi B → A)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "'Sebagian' dalam logika formal tidak otomatis berarti 'sebagian lainnya tidak'."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Premis 1: ∀x (W(x) → S(x)). Premis 2: ∃x (W(x) ∧ C(x)). Dengan silogisme partikular diperoleh ∃x (S(x) ∧ C(x)).",
+        "trik_cepat": "Aturan Emas Silogisme: Premis 'Semua' + 'Sebagian' → simpulan WAJIB 'Sebagian' (eliminasi A, C, D). Cek yang tidak mengarang negasi ('di bawah ambang batas') → langsung B!",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Silogisme Partikular: Jika ada 1 premis 'Sebagian', langsung coret semua opsi yang dimulai dengan 'Semua' atau 'Tidak ada'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-005",
+    "subtes": "TIU",
+    "topik_2026": "Aritmetika Sosial & Persentase",
+    "pertanyaan": "Sebuah toko perlengkapan kantor memberikan diskon 20% untuk sebuah printer seharga Rp2.500.000, lalu memberikan tambahan diskon 10% dari harga setelah diskon pertama khusus pembayaran non-tunai. Berapakah harga akhir yang harus dibayar?",
+    "gambar_url": null,
+    "opsi_a": "Rp1.750.000",
+    "opsi_b": "Rp1.800.000",
+    "opsi_c": "Rp1.850.000",
+    "opsi_d": "Rp1.900.000",
+    "opsi_e": "Rp2.000.000",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diskon bertingkat bukan 30%, melainkan 0,8 x 0,9 = 0,72 dari harga awal. 0,72 x Rp2.500.000 = Rp1.800.000.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "diskon 20%",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Faktor bayar tahap 1 = 80% = 0,8."
+        },
+        {
+          "frasa": "tambahan diskon 10% dari harga setelah diskon pertama",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Diskon majemuk/bertingkat! JANGAN dijumlahkan langsung jadi 30%."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hasil jebakan klasik menjumlahkan diskon 20% + 10% = 30% (70% × 2.500.000 = 1.750.000)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tepat: 80% × 2.500.000 = 2.000.000, lalu 90% × 2.000.000 = Rp1.800.000."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan nominal diskon kedua."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah mengambil persentase sisa bayar."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Baru menghitung diskon pertama (20%) dan lupa menerapkan diskon tambahan 10%."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Diskon 1 = 20% × 2.500.000 = 500.000 → Harga 1 = 2.000.000. Diskon 2 = 10% × 2.000.000 = 200.000 → Harga akhir = 1.800.000.",
+        "trik_cepat": "Langsung kalikan faktor bayar: 0,8 × 0,9 = 0,72. Atau 2,5 juta × 0,8 = 2 juta; kurangi 10%-nya (200 rb) = 1,8 juta dalam 8 detik!",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Diskon Bertingkat: Diskon a% + b% selalu bernilai lebih kecil dari (a+b)%. Harga akhir = Harga Awal × (1 - a%) × (1 - b%).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-006",
+    "subtes": "TIU",
+    "topik_2026": "Deret Pola Bertingkat",
+    "pertanyaan": "Tentukan bilangan selanjutnya pada deret berikut: 4, 7, 13, 22, 34, ...",
+    "gambar_url": null,
+    "opsi_a": "46",
+    "opsi_b": "47",
+    "opsi_c": "48",
+    "opsi_d": "49",
+    "opsi_e": "52",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Selisih antar suku: +3, +6, +9, +12. Pola selisih bertambah +3 setiap langkah, sehingga selisih berikutnya +15. 34 + 15 = 49.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "4, 7, 13, 22, 34",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Cek beda tingkat 1: +3, +6, +9, +12 (kelipatan 3)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjebak mengulang selisih terakhir (+12) sehingga 34 + 12 = 46."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah hitung penjumlahan 34 + 13."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Mengira selisih naik +2 (+14) alih-alih +3 (+15)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Selisih berikutnya adalah 12 + 3 = 15, sehingga 34 + 15 = 49."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Melompat satu langkah selisih (+18)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Beda tingkat 1: 7-4=3, 13-7=6, 22-13=9, 34-22=12. Beda tingkat 2 konstan +3. Suku ke-6 = 34 + (12 + 3) = 49.",
+        "trik_cepat": "Cek ekor satuan saja: selisih +3, +6, +9, +12, berikutnya +15. Satuan 4 + 5 = 9 → langsung pilih 49!",
+        "estimasi_detik": 12
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola Deret Naik Teratur: Selalu tulis beda tingkat 1 di atas celah angka; jika belum konstan, cek kelipatan atau beda tingkat 2.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TKP-001",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Unit kerja Anda baru mengadopsi asisten AI generatif untuk mempercepat penyusunan draf surat dinas. Seorang rekan kerja mengusulkan agar seluruh data kependudukan warga (NIK, alamat, nomor telepon) langsung diunggah ke layanan AI publik gratis agar laporan selesai dalam 10 menit. Sikap Anda yang paling tepat adalah...",
+    "gambar_url": null,
+    "opsi_a": "Menyetujui usulan tersebut karena target penyelesaian laporan cepat jauh lebih penting daripada prosedur teknis",
+    "opsi_b": "Menolak penggunaan data pribadi di AI publik, menjelaskan risiko kebocoran data sesuai UU PDP & SOP keamanan, lalu menawarkan alternatif anonimisasi data atau memakai sistem internal yang disetujui",
+    "opsi_c": "Langsung mematikan komputer rekan tersebut dan melaporkannya ke inspektorat hari itu juga agar memberi efek jera",
+    "opsi_d": "Mengucapkan terima kasih atas idenya dan mengatakan bahwa keamanan data memang sangat penting bagi instansi kita",
+    "opsi_e": "Menyerahkan sepenuhnya keputusan kepada rekan tersebut karena itu adalah bagian pekerjaannya sendiri",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": "{\"A\":1,\"B\":5,\"C\":3,\"D\":4,\"E\":2}",
+    "pembahasan_dasar": "Opsi B memenuhi indikator skor 5: kepatuhan SOP & keamanan data + edukasi kolaboratif + solusi konkret (anonimisasi/sistem internal).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "seluruh data kependudukan warga (NIK, alamat, nomor telepon)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Data pribadi spesifik yang dilindungi UU PDP — dilarang diunggah ke AI publik."
+        },
+        {
+          "frasa": "layanan AI publik gratis",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Risiko kebocoran data & pelatihan model pihak ketiga."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1: Melanggar keamanan data demi kecepatan semu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5: Menjaga kepatuhan UU PDP/SOP, mengedukasi rekan secara konstruktif, dan memberi solusi konkret (anonimisasi/sistem internal)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 3: Terlihat tegas menjaga keamanan, tetapi agresif, merusak kolaborasi, dan melampaui etika koordinasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4: Sopan dan benar secara normatif, tetapi tidak memberi solusi konkret bagaimana laporan tetap selesai aman."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2: Bersikap masa bodoh dan melempar tanggung jawab atas risiko instansi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Teknologi Informasi dan Komunikasi (Adaptasi TIK & Etika AI)",
+        "pembeda_skor_5": "Menggabungkan 3 pilar: Kepatuhan UU PDP/SOP + Komunikasi Kolaboratif + Solusi Teknis Konkret (anonimisasi / platform internal).",
+        "jebakan_umum": "Peserta sering memilih opsi D (sopan tapi tanpa solusi) atau C (heroik/represif) padahal TKP 2026 mengutamakan solusi aman yang kolaboratif."
+      },
+      "pola_prediksi": "Pola TKP Etika AI 2026: Tolak kebocoran data pribadi ke AI publik, tapi JANGAN anti-teknologi — tawarkan anonimisasi atau alat internal resmi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TKP-002",
+    "subtes": "TKP",
+    "topik_2026": "Pelayanan Publik",
+    "pertanyaan": "Antrean loket layanan administrasi membludak karena sistem verifikasi pusat mengalami gangguan selama 30 menit. Seorang pemohon lansia mulai marah karena sudah menunggu lama dan jadwal pemeriksaan kesehatannya hampir tiba. Tindakan Anda sebagai petugas loket adalah...",
+    "gambar_url": null,
+    "opsi_a": "Tetap tenang, meminta maaf secara empatik, memberikan informasi estimasi pemulihan secara transparan, serta mengoordinasikan jalur prioritas lansia dan pencatatan berkas manual sementara sesuai SOP darurat",
+    "opsi_b": "Langsung meloloskan berkas lansia tersebut tanpa verifikasi data agar beliau segera pulang dan antrean tidak ribut",
+    "opsi_c": "Menjelaskan bahwa gangguan berasal dari server pusat sehingga petugas loket tidak bisa disalahkan",
+    "opsi_d": "Menenangkan beliau dengan kata-kata sopan dan memintanya bersabar menunggu sampai sistem pusat kembali normal",
+    "opsi_e": "Meminta petugas keamanan untuk memindahkan pemohon tersebut keluar ruangan agar tidak mengganggu antrean lain",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": "{\"A\":5,\"B\":3,\"C\":2,\"D\":4,\"E\":1}",
+    "pembahasan_dasar": "Opsi A menunjukkan empati, transparansi, solusi konkret (pencatatan manual/jalur prioritas) yang tetap mematuhi SOP darurat.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pemohon lansia mulai marah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kelompok rentan (prioritas) + situasi emosi tinggi yang butuh empati dan solusi cepat."
+        },
+        {
+          "frasa": "sistem verifikasi pusat mengalami gangguan",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Butuh skema mitigasi darurat yang tetap mematuhi SOP."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5: Empatik, transparan, dan menghadirkan solusi konkret (jalur prioritas + pencatatan manual) dalam koridor SOP darurat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 3: Terlihat sangat membantu lansia, tetapi melanggar SOP verifikasi yang berisiko maladministrasi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2: Defensif dan melempar kesalahan ke server pusat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4: Sopan dan tenang, namun tidak menyelesaikan urgensi lansia yang punya jadwal medis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1: Tidak empatik dan mengabaikan hak pelayanan kelompok rentan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Pelayanan Publik",
+        "pembeda_skor_5": "Ada aksi mitigasi konkret (prioritas lansia + SOP darurat) selain sikap ramah dan transparan.",
+        "jebakan_umum": "Jebakan Heroik Melanggar SOP pada opsi B (meloloskan tanpa verifikasi) sering mengecoh peserta yang terlalu fokus pada kepuasan instan."
+      },
+      "pola_prediksi": "Pola TKP Pelayanan Publik: Rumus skor 5 = Empati + Transparansi + Solusi Konkret + Tetap Patuh SOP.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TKP-003",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme & Kepatuhan SOP",
+    "pertanyaan": "Satu jam sebelum tenggat laporan anggaran triwulan, Anda menemukan selisih pencatatan Rp12.000.000 pada data kiriman sub-bagian lain. Jika Anda memverifikasi ulang, laporan berpotensi terlambat 20 menit. Jika langsung dikirim, laporan tepat waktu tetapi berisiko salah saji. Langkah terbaik Anda adalah...",
+    "gambar_url": null,
+    "opsi_a": "Mengubah sendiri angka selisih tersebut agar neraca terlihat seimbang sehingga laporan terkirim tepat waktu",
+    "opsi_b": "Segera menghubungi penanggung jawab sub-bagian terkait untuk rekonsiliasi cepat, sekaligus melaporkan potensi keterlambatan singkat dan penyebabnya kepada atasan agar data yang dikirim tetap akurat",
+    "opsi_c": "Mengirim laporan apa adanya tepat waktu dengan catatan bahwa kesalahan berasal dari sub-bagian lain",
+    "opsi_d": "Menunda pengiriman laporan sampai besok pagi tanpa memberi kabar kepada atasan agar bisa memeriksa dengan santai",
+    "opsi_e": "Mengajak tim berdiskusi panjang tentang pentingnya ketelitian data agar kesalahan serupa tidak terulang di masa depan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": "{\"A\":1,\"B\":5,\"C\":2,\"D\":3,\"E\":4}",
+    "pembahasan_dasar": "Opsi B memadukan integritas data, koordinasi cepat untuk solusi konkret, dan komunikasi transparan ke atasan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "selisih pencatatan Rp12.000.000",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Akurasi laporan keuangan adalah integritas mutlak — tidak boleh dimanipulasi."
+        },
+        {
+          "frasa": "berpotensi terlambat 20 menit",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Keterlambatan sangat minor dibanding fatalnya salah saji anggaran."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 1: Manipulasi data anggaran adalah pelanggaran integritas berat meski demi tepat waktu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5: Proaktif melakukan rekonsiliasi cepat + komunikasi transparan ke atasan + menjaga akurasi data."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2: Melempar kesalahan ke sub-bagian lain dan membiarkan laporan salah terkirim."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3: Memeriksa data memang baik, tetapi menunda hingga besok tanpa melapor melanggar disiplin komunikasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4: Niat evaluasi baik, tetapi diskusi panjang tidak menyelesaikan selisih sebelum tenggat 1 jam."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Rekonsiliasi cepat lintas unit + eskalasi transparan ke atasan demi akurasi tanpa mengabaikan urgensi tenggat.",
+        "jebakan_umum": "Peserta kadang tergoda opsi E yang terdengar reflektif atau C demi mengejar tepat waktu."
+      },
+      "pola_prediksi": "Pola TKP Dilema Tenggat vs Akurasi: Akurasi/SOP tidak boleh dikorbankan; pilih koordinasi perbaikan cepat + lapor progres transparan ke atasan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TKP-004",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Anda ditugaskan menjadi koordinator kegiatan lintas dinas untuk percepatan digitalisasi UMKM. Pada rapat perdana, perwakilan dua dinas saling melempar tanggung jawab soal penyediaan data pelaku usaha sehingga rapat menjadi buntu. Sikap Anda adalah...",
+    "gambar_url": null,
+    "opsi_a": "Memetakan ulang tugas pokok masing-masing dinas secara objektif, memfasilitasi pembagian peran yang jelas berbasis data yang sudah tersedia, dan menyepakati jadwal tindak lanjut bersama",
+    "opsi_b": "Mengambil alih seluruh pengumpulan data seorang diri agar tidak perlu bergantung pada dinas lain yang sulit diajak bekerja sama",
+    "opsi_c": "Menutup rapat lebih awal dan meminta pimpinan daerah menegur kedua dinas tersebut",
+    "opsi_d": "Menyampaikan harapan agar semua pihak dapat menjaga semangat kolaborasi demi keberhasilan program bersama",
+    "opsi_e": "Menunggu sampai kedua dinas selesai berdebat dan mencapai kesepakatan sendiri tanpa ikut campur",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": "{\"A\":5,\"B\":3,\"C\":2,\"D\":4,\"E\":1}",
+    "pembahasan_dasar": "Opsi A proaktif memfasilitasi kolaborasi konkret dan pembagian peran berbasis objektif, bukan mengambil alih sendirian (heroik) atau sekadar normatif.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "koordinator kegiatan lintas dinas",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Peran koordinator adalah memfasilitasi sinergi, bukan kerja sendirian."
+        },
+        {
+          "frasa": "saling melempar tanggung jawab",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Akar masalah: ketidakjelasan pembagian peran & data awal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5: Menjalankan peran koordinator secara objektif dengan pemetaan peran konkret dan jadwal tindak lanjut."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 3: Jebakan heroik (one-man show) yang justru mematikan prinsip jejaring kerja lintas instansi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2: Eskalasi prematur tanpa berupaya memediasi rapat terlebih dahulu."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4: Terdengar positif dan diplomatis, tetapi tidak memecahkan kebuntuan teknis pembagian data."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1: Abai terhadap peran sebagai koordinator rapat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Jejaring Kerja",
+        "pembeda_skor_5": "Memfasilitasi solusi kolaboratif berbasis pembagian peran objektif + jadwal terukur.",
+        "jebakan_umum": "Opsi B (ambil alih sendirian) adalah jebakan heroik khas TKP Jejaring Kerja; opsi D adalah jebakan normatif klise."
+      },
+      "pola_prediksi": "Pola TKP Jejaring Kerja: Hindari 'kerjakan sendiri' (heroik) dan 'imbauan semangat kerja sama' (normatif); pilih fasilitasi pembagian peran yang terukur.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TKP-005",
+    "subtes": "TKP",
+    "topik_2026": "Sosial Budaya",
+    "pertanyaan": "Anda baru dimutasi ke kantor pelayanan di daerah dengan bahasa dan adat istiadat yang berbeda dari daerah asal Anda. Beberapa warga kesulitan memahami istilah administratif berbahasa baku yang Anda gunakan. Tindakan paling tepat yang Anda lakukan adalah...",
+    "gambar_url": null,
+    "opsi_a": "Mempelajari ungkapan dasar bahasa daerah setempat, menyusun panduan visual sederhana berbahasa mudah dipahami, dan berkolaborasi dengan pegawai lokal saat melayani warga",
+    "opsi_b": "Tetap menggunakan istilah hukum baku karena warga seharusnya menyesuaikan diri dengan standar pelayanan nasional",
+    "opsi_c": "Meminta rekan pegawai lokal menangani seluruh warga tersebut sementara Anda hanya mengerjakan tugas administrasi di belakang meja",
+    "opsi_d": "Berusaha selalu tersenyum ramah saat melayani warga agar suasana tetap nyaman meskipun terjadi salah paham",
+    "opsi_e": "Mengusulkan ke pimpinan agar Anda dipindahkan kembali ke daerah asal karena kendala komunikasi",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": "{\"A\":5,\"B\":2,\"C\":3,\"D\":4,\"E\":1}",
+    "pembahasan_dasar": "Opsi A menunjukkan adaptasi budaya aktif + solusi konkret (panduan visual) + kolaborasi dengan rekan lokal.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bahasa dan adat istiadat yang berbeda",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menguji kemampuan adaptasi sosial budaya & inklusivitas ASN."
+        },
+        {
+          "frasa": "kesulitan memahami istilah administratif",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Butuh jembatan komunikasi konkret agar pelayanan tetap aksesibel."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5: Belajar budaya lokal aktif + inovasi panduan visual + kolaborasi tim lokal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2: Kaku dan tidak sensitif terhadap keberagaman penerima layanan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3: Menghindari tantangan adaptasi dengan melempar tugas pelayanan ke rekan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4: Ramah itu baik, tetapi senyum saja tidak menghilangkan salah paham istilah administratif."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1: Menolak penempatan dan gagal beradaptasi sebagai perekat bangsa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Sosial Budaya",
+        "pembeda_skor_5": "Adaptasi aktif (belajar bahasa dasar) + solusi komunikatif konkret (panduan visual) + kolaborasi.",
+        "jebakan_umum": "Opsi D tampak sopan namun membiarkan akar masalah komunikasi tetap terjadi."
+      },
+      "pola_prediksi": "Pola TKP Sosial Budaya: Skor 5 selalu proaktif mempelajari konteks lokal dan menjembatani perbedaan tanpa memaksakan atau menghindar.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TKP-006",
+    "subtes": "TKP",
+    "topik_2026": "Anti-Radikalisme",
+    "pertanyaan": "Di grup percakapan informal pegawai unit Anda, seorang rekan membagikan artikel yang menyudutkan kelompok agama tertentu dan mengajak menolak kebijakan pemerintah yang dianggap tidak sejalan dengan pandangannya. Sebagai sesama ASN, respons Anda yang paling tepat adalah...",
+    "gambar_url": null,
+    "opsi_a": "Menegur secara objektif dan santun dengan mengingatkan kode etik netralitas ASN serta nilai kebhinekaan, sekaligus melaporkan konten bermuatan intoleransi tersebut ke admin grup/atasan sesuai prosedur pembinaan",
+    "opsi_b": "Membalas dengan perdebatan keras dan kata-kata emosional di grup agar rekan tersebut sadar akan kesalahannya",
+    "opsi_c": "Keluar dari grup percakapan diam-diam agar tidak terlibat dalam konflik berkepanjangan",
+    "opsi_d": "Mengirim stiker perdamaian di grup agar suasana mencair tanpa menyinggung isi artikel tersebut",
+    "opsi_e": "Mengabaikan pesan tersebut karena itu berada di grup informal di luar jam kerja resmi",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": "{\"A\":5,\"B\":3,\"C\":2,\"D\":4,\"E\":1}",
+    "pembahasan_dasar": "Opsi A tegas namun beretika, berbasis regulasi netralitas ASN, dan menggunakan mekanisme pembinaan resmi.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menyudutkan kelompok agama tertentu dan mengajak menolak kebijakan pemerintah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Indikasi kuat intoleransi & bibit radikalisme di lingkungan ASN."
+        },
+        {
+          "frasa": "grup percakapan informal",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Kode etik ASN tetap melekat di ruang digital informal, tidak boleh diabaikan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5: Sikap tegas anti-intoleransi, komunikasi santun berbasis kode etik ASN, plus pelaporan lewat jalur pembinaan resmi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 3: Berani menentang, tetapi respons emosional memicu polarisasi dan tidak profesional."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2: Menghindar tanpa menghentikan penyebaran konten intoleran."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4: Menjaga suasana damai, namun tidak mengoreksi pelanggaran nilai kebhinekaan dan kode etik."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1: Pembiaran terhadap konten intoleransi/radikalisme."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Anti-Radikalisme",
+        "pembeda_skor_5": "Tegas menolak intoleransi secara santun/objektif + menindaklanjuti melalui jalur pembinaan resmi.",
+        "jebakan_umum": "Opsi B (debat emosional) adalah jebakan heroik; opsi D (stiker damai) adalah jebakan normatif tanpa sikap tegas."
+      },
+      "pola_prediksi": "Pola TKP Anti-Radikalisme: Jangan diam/abai dan jangan membalas emosional; selalu pilih klarifikasi objektif santun + jalur pembinaan resmi.",
+      "perlu_review_manual": false
+    }
+  }
+]

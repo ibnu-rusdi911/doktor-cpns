@@ -1,0 +1,1407 @@
+[
+  {
+    "id_soal": "TWK-1094",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Kabinet dengan jumlah Menteri Perempuan terbanyak sepanjang sejarah Pemerintahan Indonesia adalah pada masa Presiden…..",
+    "gambar_url": null,
+    "opsi_a": "Soekarno",
+    "opsi_b": "Soeharto",
+    "opsi_c": "Megawati",
+    "opsi_d": "SBY",
+    "opsi_e": "Jokowi",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : E Kabinet Kerja versi Jokowi punya 8 Menteri Perempuan, terbanyak sepanjang sejarah. Para menteri perempuan itu adalah Menteri Kelautan dan Perikanan Susi Pudjiastuti; Menteri Luar Negeri Retno Lestari Priansari Marsudi; Menteri BUMN Rini M Soemarno; Menteri Lingkungan Hidup dan Kehutanan Siti Nurbaya; Menko Bidang Pembangunan Manusia dan Kebudayaan Puan Maharani; Menteri Kesehatan Nila ",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "jumlah Menteri Perempuan terbanyak sepanjang sejarah",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Rekor komposisi kabinet dengan 8 menteri perempuan pada Kabinet Kerja (2014–2019)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet era Presiden Soekarno belum mencapai jumlah 8 menteri perempuan dalam satu kabinet."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet Pembangunan era Presiden Soeharto memiliki jumlah menteri perempuan yang lebih sedikit."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet Gotong Royong era Presiden Megawati hanya memiliki 2 menteri perempuan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet Indonesia Bersatu era Presiden SBY memiliki 4–5 menteri perempuan, di bawah rekor Kabinet Kerja."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kabinet Kerja pada masa pemerintahan Presiden Joko Widodo mencatat rekor 8 menteri perempuan terbanyak sepanjang sejarah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Rekor 8 menteri perempuan terbanyak (saat rilis soal) = Kabinet Kerja era Presiden Joko Widodo.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1095",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Palembang Kota yang pernah menjadi Ibukota Indonesia adalah….",
+    "gambar_url": null,
+    "opsi_a": "1, 2 dan 3",
+    "opsi_b": "1, 2 dan 4",
+    "opsi_c": "1, 2 dan 5",
+    "opsi_d": "1, 3 dan 4",
+    "opsi_e": "1, 3 dan 5",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : A Belum ada negara di dunia ini, yang memiliki ibukota sampai tiga dalam kurun waktu relatif singkat. Antara 1945 dan 1948, Indonesia mempunyai 3 ibukota, yakni : Jakarta (1945-1946), Yogyakarta (1946-1948), dan Bukittinggi (1948-1949).",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kota yang pernah menjadi Ibukota Indonesia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Daftar kota bernomor (1–4) hilang dari teks soal CSV sehingga hanya tersisa 'Palembang'."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV (merujuk Jakarta, Yogyakarta, dan Bukittinggi), namun soal tidak lengkap karena daftar kota nomor 1–4 hilang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daftar nama kota bernomor 1, 2, dan 4 tidak tercantum di teks soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daftar nama kota bernomor 1 dan 2 tidak tercantum; Palembang bukan ibu kota RI."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daftar nama kota bernomor 1, 3, dan 4 tidak tercantum di teks soal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Palembang tidak pernah menjadi ibu kota negara Indonesia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal rusak/terpotong karena hanya menampilkan item ke-5 ('Palembang') tanpa item nomor 1–4; secara historis 3 ibu kota RI adalah Jakarta, Yogyakarta, dan Bukittinggi.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1096",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Yang bukan merupakan tokoh teori kenegaraan yang mengemukakan tentang Teori Perseorangan (individualistis) adalah…..",
+    "gambar_url": null,
+    "opsi_a": "Thomas Hobbes",
+    "opsi_b": "John Locke",
+    "opsi_c": "Adam Muler",
+    "opsi_d": "Jj Rousseau",
+    "opsi_e": "H.J Laski",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban : C Teori Kenegaraan 1. Teori Perseorangan (individualistic) Diajarkan oleh Thomas Hobbes dan John Locke, Jean Jackue Roussseau, Herbert Spenser dan H.J Laski. Negara adalah masyarakat hokum (legal sosayeti) yang disusun atas kontrak antara seluruh orang dalam masyarakat (Eropa Barat dan Amerika) 2. Teori Golongan Diajarkan Mark, Enggel dan Lenin. Negara dianggap sebagai alat suatu goongan",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Yang bukan merupakan",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari tokoh yang menganut teori integralistik/organik, bukan teori perseorangan."
+        },
+        {
+          "frasa": "Teori Perseorangan (individualistis)",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Teori negara berbasis kontrak sosial antarindividu (Hobbes, Locke, Rousseau, Laski)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Thomas Hobbes adalah tokoh teori kontrak sosial / perseorangan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "John Locke adalah tokoh teori perseorangan (individualistis) dan kontrak sosial."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Adam Muller adalah tokoh aliran teori integralistik/organik (bersama Spinoza dan Hegel), bukan teori perseorangan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jean-Jacques Rousseau adalah tokoh teori perjanjian masyarakat / perseorangan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Harold J. Laski termasuk tokoh yang digolongkan ke dalam teori perseorangan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Teori kenegaraan: Perseorangan (Hobbes, Locke, Rousseau, Spencer, Laski); Golongan (Marx, Engels, Lenin); Integralistik (Spinoza, Adam Muller, Hegel).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1097",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila sebagai yuridis konstitusional tercantum dalam pembukaan UUD 1945, merupakan ... merupakan konstitusi yang ...",
+    "gambar_url": null,
+    "opsi_a": "Kepribadian bangsa",
+    "opsi_b": "Cita-cita bangsa",
+    "opsi_c": "Pemersatu bangsa",
+    "opsi_d": "Ideologi terbuka",
+    "opsi_e": "Sumber dari segala sumber hukum",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila sebagai dasar negara secara yuridis konstitusional tercantum dalam seseorang harus mau Meletakan pembukaan UUD 1945, merupakan kepentingan umum diatas kepentingan Sumber dari segala sumber hukum.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila sebagai yuridis konstitusional tercantum dalam pembukaan UUD 1945",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kedudukan hukum tertinggi Pancasila, namun kalimat soal mengandung duplikasi teks OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepribadian bangsa merujuk pada fungsi sosiokultural Pancasila, bukan kedudukan yuridis konstitusional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Cita-cita bangsa merujuk pada fungsi teleologis/idealis Pancasila."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemersatu bangsa adalah fungsi integratif sosial Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ideologi terbuka merujuk pada sifat dinamis penafsiran nilai Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara yuridis konstitusional dalam Pembukaan UUD 1945, Pancasila merupakan sumber dari segala sumber hukum negara (perlu perapian redaksi soal akibat OCR)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu perbaikan redaksi kalimat karena terdapat sisa teks OCR ('merupakan ... merupakan konstitusi yang ...').",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1098",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Mengembangkan sikap gotong royong dan kekeluargaan dalam lingkup masyarakat Indonesia ialah negara kesatuan yang merupakan wujud sikap yang sesuai dengan sila ...",
+    "gambar_url": null,
+    "opsi_a": "Pertama",
+    "opsi_b": "Kedua",
+    "opsi_c": "Ketiga",
+    "opsi_d": "Keempat",
+    "opsi_e": "Kelima  Jumlah soal : 100 soal, Waktu penge rjaan : 90 menit NOMOR 1 s.d. 35",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Mengembangkan sikap gotong royong dan kekeluargaan dalam lingkup kepentingan daerah maka RUU yang bisa masyarakat merupakan wujud sikap yang diajukan adalah otonomi daerah.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Mengembangkan sikap gotong royong dan kekeluargaan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Butir pengamalan Sila Kelima, namun teks soal dan opsi E tercampur sisa OCR halaman lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama mengatur ketuhanan dan kerukunan umat beragama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kedua mengatur pengakuan derajat dan martabat kemanusiaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga berfokus pada persatuan bangsa dan cinta tanah air."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berfokus pada musyawarah mufakat dan demokrasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengembangkan perbuatan luhur yang mencerminkan sikap dan suasana kekeluargaan serta kegotongroyongan adalah butir Sila Kelima (perlu pembersihan teks OCR di soal dan opsi)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu pembersihan data OCR karena teks soal tercampur frasa 'ialah negara kesatuan' dan opsi kunci memuat teks 'Jumlah soal : 100 soal'.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1099",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut Kusnardi dan Ibrahim (1983), UUD",
+    "gambar_url": null,
+    "opsi_a": "tidak tertulis",
+    "opsi_b": "tercatat",
+    "opsi_c": "tertulis",
+    "opsi_d": "tidak tercatat",
+    "opsi_e": "mutlak",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menurut Kusnardi dan Ibrahim (1983), pelanggaran adalah karena masih UUD merupakan konstitusi yang tertulis rendahnya kesadaran hidup masyarakat (A)",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Menurut Kusnardi dan Ibrahim (1983), UUD",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat pertanyaan terpotong di tengah sehingga tidak lengkap."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konstitusi tidak tertulis disebut konvensi, bukan UUD."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "'Tercatat' bukan istilah baku dalam klasifikasi konstitusi tertulis vs tidak tertulis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut Kusnardi dan Ibrahim (1983), UUD merupakan konstitusi yang tertulis (perlu melengkapi redaksi pertanyaan yang terpotong)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bukan istilah baku klasifikasi UUD."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mutlak tidak menjelaskan dikotomi konstitusi tertulis dan tidak tertulis."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu perbaikan redaksi pertanyaan yang terpotong serta pembersihan teks pembahasan yang tercampur soal lain.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1100",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut pasal 1 ayat (1) UUD 1945; negara berbentuk ....",
+    "gambar_url": null,
+    "opsi_a": "Republik",
+    "opsi_b": "Presidensial",
+    "opsi_c": "Parlementer",
+    "opsi_d": "Demokrasi",
+    "opsi_e": "Monarki",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menurut pasal 1 ayat (1) UUD 1945; negara Indonesia ialah negara kesatuan mewujudkan lembaga peradilan dan penegak hukum yang mandiri dan bebas yang berbentuk Republik.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 1 ayat (1) UUD 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Berbunyi: 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik'."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 1 Ayat (1) UUD 1945 secara tegas menyatakan bentuk pemerintahan negara Indonesia adalah Republik."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presidensial adalah sistem pemerintahan, bukan bentuk pemerintahan dalam Pasal 1 Ayat (1)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Parlementer adalah sistem pemerintahan yang tidak dianut oleh Pasal 1 Ayat (1) UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi adalah prinsip kedaulatan rakyat (Pasal 1 Ayat 2), bukan bentuk negara/pemerintahan di Ayat (1)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Monarki adalah bentuk pemerintahan kerajaan, bukan Republik."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 1 Ayat (1) UUD 1945: bentuk negara = Kesatuan; bentuk pemerintahan = Republik.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1101",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berdirinya suatu negara dapat diakui apabila keselarasan, keserasian, dan memiliki unsur utama, yaitu ... keseimbangan yang berarti ...",
+    "gambar_url": null,
+    "opsi_a": "Tentara",
+    "opsi_b": "Rakyat",
+    "opsi_c": "Perjanjian",
+    "opsi_d": "Rekomendasi PBB",
+    "opsi_e": "Pejabat",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Unsur terbentuknya negara yakni adanya wilayah, rakyat, dan pemerintahan yang berdaulat.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "memiliki unsur utama",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Unsur konstitutif berdirinya negara (rakyat, wilayah, pemerintah berdaulat), namun teks soal tercampur OCR kolom lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tentara bukan unsur konstitutif syarat berdirinya suatu negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rakyat merupakan salah satu unsur konstitutif utama berdirinya negara (perlu pembersihan frasa sisipan OCR di pertanyaan)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perjanjian bukan unsur konstitutif mutlak berdirinya negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rekomendasi/pengakuan PBB bersifat deklaratif, bukan unsur konstitutif utama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pejabat hanyalah pelaksana administrasi, sedangkan unsur konstitutifnya adalah pemerintah yang berdaulat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu pembersihan teks pertanyaan yang tercampur kalimat lain akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1102",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Bentuk negara Indonesia sebagai NKRI diatur pada Pasal .... UUD 1945",
+    "gambar_url": null,
+    "opsi_a": "Pasal 1 ayat (1)",
+    "opsi_b": "Pasal 1 ayat (2)",
+    "opsi_c": "Pasal 1 ayat (3)",
+    "opsi_d": "Pasal 2 ayat (1)",
+    "opsi_e": "Pasal 2 ayat (2)",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pasal 1 ayat (1) UUD 1945 menjelaskan tentang Bentuk negara Indonesia adalah o kesatuan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Bentuk negara Indonesia sebagai NKRI",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ketentuan mengenai Negara Kesatuan yang berbentuk Republik dalam Pasal 1 Ayat (1)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 1 Ayat (1) UUD 1945 menyatakan 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 1 Ayat (2) mengatur bahwa kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 1 Ayat (3) mengatur bahwa Negara Indonesia adalah negara hukum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 2 Ayat (1) mengatur tentang susunan keanggotaan Majelis Permusyawaratan Rakyat (MPR)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 2 Ayat (2) mengatur ketentuan persidangan MPR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 1 UUD 1945: Ayat (1) Negara Kesatuan Republik; Ayat (2) Kedaulatan rakyat; Ayat (3) Negara hukum.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1103",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sarjana Bahasa Indonesia pertama yang menggunakan nama “Indonesia” adalah… boleh diusulkan oleh DPD yaitu RUU yang",
+    "gambar_url": null,
+    "opsi_a": "Ki Hajar Dewantara",
+    "opsi_b": "Drs. Moh Hatta",
+    "opsi_c": "Mr. Ahmad Subarjo",
+    "opsi_d": "Sukiman",
+    "opsi_e": "Ali Sastroamijoyo",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ki Hajar Dewantara merupakan orang Indonesia pertama yang menggunakan o Peraturan Pemerintah (PP) o Keputusan Presiden istilah ‘Indonesia’ saat beliau sedang dalam masa pembuangan di Belanda dan o Peraturan Daerah (PERDA) (B) menjadi Penulis Berita disana.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menggunakan nama “Indonesia”",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Merujuk pada Ki Hajar Dewantara (Soewardi Soerjaningrat) di Belanda, namun teks soal tercampur OCR kolom lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ki Hajar Dewantara adalah tokoh Indonesia pertama yang mempopulerkan penggunaan nama 'Indonesia' di Belanda (perlu pembersihan teks sisipan DPD di soal)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Moh. Hatta menggunakan istilah Indonesia dalam Perhimpunan Indonesia setelah Ki Hajar Dewantara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mr. Ahmad Soebardjo bukan orang pertama yang menggunakan istilah Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sukiman bukan tokoh pertama yang memakai nama Indonesia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ali Sastroamidjojo bukan pelopor pertama penggunaan nama Indonesia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu pembersihan data OCR pada teks pertanyaan ('boleh diusulkan oleh DPD yaitu RUU yang') dan pembahasan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1105",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Keseluruhan cara hidup masyarakat yang kependudukan dan kesehatan adalah ... perwujudannya tampak pada tingkah laku",
+    "gambar_url": null,
+    "opsi_a": "VII para anggotanya disebut dengan ...",
+    "opsi_b": "VIII A. Struktur sosial",
+    "opsi_c": "IX B. Kebahagiaan",
+    "opsi_d": "X C. Kebudayaan",
+    "opsi_e": "XI D. Kepercayaan E. Ideologi",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kebudayaan adalah Keseluruhan cara tampak pada tingkah laku para anggotanya.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Keseluruhan cara hidup masyarakat",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Teks soal dan seluruh opsi A–E rusak parah akibat percampuran OCR dua kolom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak tercampur angka Romawi dan sisa pertanyaan lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak tercampur penomoran Romawi dan label opsi lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('Kebudayaan' yang terselip di opsi ini), namun seluruh opsi rusak karena penggabungan OCR dua kolom."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak tercampur angka Romawi dan teks lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak memuat gabungan label opsi D dan E."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal dan opsi A–E rusak parah oleh OCR dua kolom sehingga wajib direkonstruksi ulang.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1106",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Hubungan antara manusia dan masyarakatnya adalah terciptanya",
+    "gambar_url": null,
+    "opsi_a": "Mengutamakan kepentingan umum dan mendahulukan kepentingan pribadi dan golongan",
+    "opsi_b": "Melepaskan diri demi kepentingan umum dan meletakkan kepentingan pribadi sebagai urutan pertama",
+    "opsi_c": "Meletakan kepentingan umum diatas kepentingan pribadi",
+    "opsi_d": "Memperlakukan dengan sama antara kepentingan umum dan kepentingan pribadi",
+    "opsi_e": "Melepaskan kepentingan umum dan mengutamakan kepentingan golongan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Untuk menjaga keselarasan, maka pribadinya.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Hubungan antara manusia dan masyarakatnya",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat pertanyaan terpotong ('adalah terciptanya') dan tidak selaras secara gramatikal dengan opsi jawaban."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengandung kontradiksi internal antara mengutamakan kepentingan umum dan mendahulukan kepentingan pribadi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Meletakkan kepentingan pribadi sebagai urutan pertama bertentangan dengan prinsip keselarasan sosial."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Meletakkan kepentingan umum di atas kepentingan pribadi dan golongan adalah prinsip keselarasan dalam Pancasila (meski teks soal terpotong)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menyamakan posisi kepentingan umum dan pribadi dalam konflik kepentingan tidak sesuai asas pengutamaan kepentingan bersama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Melepaskan kepentingan umum demi golongan bertentangan dengan persatuan nasional."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu perbaikan redaksi pertanyaan dan pembahasan yang terpotong.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1108",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Dalam pasal 5 ayat (1) UUD 1945, presiden undang kepada ...",
+    "gambar_url": null,
+    "opsi_a": "Presiden",
+    "opsi_b": "MA DPR yang membidangi urusan kehidupan bermasyarakat, berbangsa, dan bernegara sebenarnya sudah ada peraturan yang wajib ditaati, tetapi masih banyak anggota yang melanggarnya karena ... A. Masih rendahnya kesadaran hidup masyarakat B. Para tokoh masyarakat tidak memberi keteladanan",
+    "opsi_c": "Tingkat pemahaman terhadap peraturan masih rendah",
+    "opsi_d": "Tingkat pendidikan masyarakat belum memahami",
+    "opsi_e": "Belum ada undang-undang yang mengatur hukuman",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Presiden menyampaikan RUU pun harus sesuai dengan sila Kelima.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 5 ayat (1) UUD 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Soal tercampur parah dengan soal lain; Pasal 5 Ayat (1) sebenarnya mengatur hak Presiden mengajukan RUU kepada DPR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 5 Ayat (1) menyebut Presiden mengajukan RUU kepada DPR, bukan kepada Presiden."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak tercampur utuh dengan soal lain tentang kesadaran hukum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi berasal dari soal lain yang tercampur saat ekstraksi OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi berasal dari soal lain yang tercampur saat ekstraksi OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun item ini rusak total karena soal Pasal 5 Ayat (1) UUD 1945 tercampur dengan opsi soal kepatuhan hukum."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal rusak total akibat percampuran dua soal berbeda dan kunci jawaban tidak relevan dengan Pasal 5 Ayat (1) UUD 1945.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1109",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lingkungan pertama dan paling utama dalam",
+    "gambar_url": null,
+    "opsi_a": "Sekolah",
+    "opsi_b": "Keluarga …",
+    "opsi_c": "Masyarakat",
+    "opsi_d": "RT/ RW",
+    "opsi_e": "Teman sebaya C. Sunan Kudus D. Sunan Ampel",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Keluarga merupakan lingkungan pertama negara, yakni teori ketuhanan, teori hukum alam, teori perjanjian, dan teori diluar diri manusia untuk belajar tentang kekuasaan. (B) kesadaran hukum.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lingkungan pertama dan paling utama",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kalimat pertanyaan terpotong dan opsi E tercampur sisa teks soal Wali Songo."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sekolah adalah lingkungan pendidikan formal sekunder setelah keluarga."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Keluarga adalah lingkungan pertama dan paling utama dalam pembentukan kesadaran hukum serta karakter (meski teks soal terpotong)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Masyarakat adalah lingkungan sosial yang lebih luas setelah keluarga."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "RT/RW merupakan lingkungan kemasyarakatan tingkat rukun warga."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak karena tercampur sisa teks 'C. Sunan Kudus D. Sunan Ampel'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu perbaikan redaksi pertanyaan yang terpotong dan pembersihan sisa OCR pada opsi serta pembahasan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1112",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "“Nya” pada kata peranannya dalam kalimat terakhir kutipan diatas menunjuk pada ...",
+    "gambar_url": null,
+    "opsi_a": "Perkembangan penduduk",
+    "opsi_b": "Jumlah penduduk",
+    "opsi_c": "Penduduk Indonesia",
+    "opsi_d": "Penduduk wanita",
+    "opsi_e": "Potensi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Nya → menunjukkan pada wanita.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kalimat terakhir kutipan diatas",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Teks kutipan bacaan yang dirujuk tidak disertakan dalam data pertanyaan CSV."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak dapat diverifikasi langsung dari soal karena teks kutipan hilang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak dapat diverifikasi langsung dari soal karena teks kutipan hilang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak dapat diverifikasi langsung dari soal karena teks kutipan hilang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV ('Penduduk wanita'), namun soal tidak mandiri karena teks wacana rujukan hilang."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak dapat diverifikasi langsung dari soal karena teks kutipan hilang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal rujukan wacana kehilangan paragraf kutipannya sehingga wajib dilengkapi ulang sebelum ditayangkan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1113",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila bagi bangsa Indonesia merupakan:",
+    "gambar_url": null,
+    "opsi_a": "Pandangan hidup",
+    "opsi_b": "Falsafah dan dasar negara",
+    "opsi_c": "Sumber hukum",
+    "opsi_d": "Semua benar",
+    "opsi_e": "Semua salah",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila bagi bangsa Indonesia merupakan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kunci di CSV hanya memilih 'Pandangan hidup', padahal opsi 'Semua benar' mencakup falsafah, dasar negara, dan sumber hukum."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV, meskipun secara substansi Pancasila juga merupakan falsafah, dasar negara, dan sumber hukum sehingga opsi 'Semua benar' lebih tepat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pancasila memang merupakan falsafah dan dasar negara Indonesia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pancasila memang merupakan sumber dari segala sumber hukum Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara konseptual, 'Semua benar' lebih akurat karena ketiga kedudukan Pancasila di atas semuanya benar."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pernyataan bahwa semua salah keliru secara faktual."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu verifikasi kunci jawaban antara opsi tunggal 'Pandangan hidup' dengan opsi inklusif 'Semua benar'.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1114",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Tata cara mengucapkan Pancasila pada C. Pasal 18, 19, 20, 22, 25, 26, 27, 28, 30, upacara-upacara resmi ditetapkan pada : dan 37.",
+    "gambar_url": null,
+    "opsi_a": "TAP MPR RI No.II/MPR/1978 D. Pasal 18, 19, 20, 22, 25, 26, 27, 28, 30, dan 38.",
+    "opsi_b": "INPRES No.12 Tahun 1968",
+    "opsi_c": "UU No.5 Tahun 1985 dan 36.",
+    "opsi_d": "TAP MPR No.I/MPR/1983",
+    "opsi_e": "UUD 1945",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tata cara mengucapkan Pancasila",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Teks soal dan opsi tercampur OCR pasal amandemen; selain itu tata cara pengucapan Pancasila resmi diatur dalam Inpres No. 12 Tahun 1968."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "TAP MPR No. II/MPR/1978 tentang P4; opsi juga tercampur teks pasal UUD dari soal lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara historis dan yuridis, tata cara pengucapan serta rumusan Pancasila pada upacara resmi justru ditetapkan melalui Inpres No. 12 Tahun 1968."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UU No. 5 Tahun 1985 tentang Referendum; opsi tercampur sisa OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV (TAP MPR No. I/MPR/1983 tentang Tata Tertib MPR), namun keliru secara materi dan rusak oleh percampuran OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UUD 1945 tidak mengatur teknis tata cara pengucapan Pancasila pada upacara resmi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu perbaikan total: bersihkan OCR dua kolom dan koreksi kunci ke Inpres No. 12 Tahun 1968.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1115",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Hubungan sosial yang selaras, serasi, seimbang antara individu dan masyarakat A. Pasal 1, 3, 6, 11, 17, 23, dan 24. dijiwai oleh nilai-nilai Pancasila, yaitu: B. Pasal 1, 3, 6, 11, 17, 23, dan 25.",
+    "gambar_url": null,
+    "opsi_a": "Sila kedua",
+    "opsi_b": "Sila ketiga",
+    "opsi_c": "Pasal 1, 3, 6, 11, 17, 23, dan 26.",
+    "opsi_d": "Pasal 1, 3, 6, 11, 17, 23, dan 27.",
+    "opsi_e": "Pasal 1, 3, 6, 11, 17, 24, dan 25. C. Sila keempat D. Sila kelima",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Hubungan sosial yang selaras, serasi, seimbang antara individu dan masyarakat",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Teks soal dan opsi tercampur OCR daftar pasal amandemen UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV ('Sila kedua'), namun pertanyaan dan pilihan jawaban tercampur soal lain tentang pasal amandemen UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga menekankan persatuan dan kesatuan bangsa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi ini di CSV berisi daftar pasal UUD 1945 akibat kerusakan OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi ini di CSV berisi daftar pasal UUD 1945 akibat kerusakan OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak menggabungkan daftar pasal UUD dengan pilihan 'Sila keempat' dan 'Sila kelima'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal rusak oleh penggabungan OCR dua kolom sehingga opsi sila dan daftar pasal saling bertukar.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1116",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berapa kali UUD 1945 di-amandemen… B. 19 Oktober 2000",
+    "gambar_url": null,
+    "opsi_a": "1 kali",
+    "opsi_b": "2 kali",
+    "opsi_c": "19 Oktober 2001",
+    "opsi_d": "19 Oktober 1998",
+    "opsi_e": "19 Oktober 2002 C. 3 kali D. 4 kali",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Berapa kali UUD 1945 di-amandemen",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "UUD 1945 diamandemen 4 kali, tetapi opsi D di CSV berisi tanggal '19 Oktober 1998' akibat kerusakan OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "1 kali tidak sesuai fakta sejarah amandemen UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "2 kali tidak sesuai fakta sejarah amandemen UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi di CSV berisi tanggal '19 Oktober 2001' akibat percampuran OCR soal sebelah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci huruf D di CSV (yang seharusnya '4 kali', namun tergeser ke teks opsi E sehingga posisi D di CSV terisi '19 Oktober 1998')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Opsi ini justru memuat teks '19 Oktober 2002 C. 3 kali D. 4 kali' akibat pergeseran OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data opsi tergeser dan tercampur tanggal amandemen; secara faktual UUD 1945 diamandemen sebanyak 4 kali (1999, 2000, 2001, 2002).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1117",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pasal berapa saja UUD 1945 pertama kali B. 18 Agustus 2001 di-amandemen… C. 18 Agustus 2002",
+    "gambar_url": null,
+    "opsi_a": "Pasal 5, 7, 9, 13, 14, 15, 17, 20 dan 21. D. 18 Agustus 2003",
+    "opsi_b": "Pasal 5, 7, 9, 13, 14, 15, 17, 20 dan 22. E. 17 Agustus 2001",
+    "opsi_c": "Pasal 5, 7, 9, 13, 14, 15, 17, 20 dan 23.",
+    "opsi_d": "Pasal 5, 7, 9, 13, 14, 15, 17, 20 dan 24. 83. Toleransi dalam kehidupan antar umat beragama berarti………….",
+    "opsi_e": "Pasal 5, 7, 9, 13, 14, 15, 17, 21 dan 24. A. Persebaran agama dapat dilakukan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UUD 1945 pertama kali",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Perubahan pertama UUD 1945 (1999) mencakup Pasal 5, 7, 9, 13, 14, 15, 17, 20, dan 21; teks soal dan opsi tercampur OCR soal lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Daftar pasal pada Amandemen I UUD 1945 (5, 7, 9, 13, 14, 15, 17, 20, dan 21) benar, namun teks soal dan opsi tercampur sisa OCR tanggal dan soal nomor 83."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 22 tidak termasuk dalam perubahan pertama UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 23 tidak termasuk dalam perubahan pertama UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 24 bukan bagian perubahan pertama; opsi juga tercampur teks soal nomor 83."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 21 dan 24 keliru; opsi juga tercampur teks soal toleransi beragama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu pembersihan OCR karena daftar pasal Amandemen I benar tetapi teks soal dan opsi ditempeli soal lain.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1118",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pasal berapa saja UUD 1945 kedua kali kepada siapa saja dan dimana saja diamandemen… B. Setiap agama memiliki tujuan dan cara ibadah yang sama kepada Tuhan",
+    "gambar_url": null,
+    "opsi_a": "Pasal 18, 19, 20, 22, 25, 26, 27, 28, 30,",
+    "opsi_b": "Pasal 18, 19, 20, 22, 25, 26, 27, 28, 30,",
+    "opsi_c": "Tersedianya tempat beribadah bagi dan 35. semua umat beragama dan berdekatan",
+    "opsi_d": "Setiap orang boleh berganti dan dan 36. berpindah agama setiap saat, bila dikehendaki",
+    "opsi_e": "Menghargai aktivitas inter dan umat beragama serta pemerintah bawahannya dengan bijaksana yaitu …",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UUD 1945 kedua kali",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Teks pertanyaan dan seluruh opsi A–E rusak tercampur soal toleransi beragama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks opsi identik terpotong dengan opsi berikutnya tanpa kelengkapan akhir."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun isi opsi terpotong ('dan 35' terlempar ke opsi C) dan identik dengan opsi A."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi berisi teks soal toleransi beragama yang tercampur pecahan kalimat opsi sebelumnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi berisi teks soal toleransi beragama yang tercampur angka pasal 'dan 36'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi sepenuhnya berasal dari soal toleransi beragama akibat kesalahan OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal dan opsi rusak berat akibat penggabungan dua kolom OCR sehingga wajib direkonstruksi ulang.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1119",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pada saat menjelang perayaan HUT Republik Indonesia sering diadakan pawai dalam menjalankan tugas dan perlombaan untuk memeriahkannya.",
+    "gambar_url": null,
+    "opsi_a": "Memasang bendera menjalankan tugas-tugasnya",
+    "opsi_b": "Menyanyikan lagu Indonesia Raya",
+    "opsi_c": "Menikmati hari libur tanggal 17 Agustus melindungi masyarakat",
+    "opsi_d": "Menyumbang untuk kegiatan",
+    "opsi_e": "Menonton perlombaan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "perayaan HUT Republik Indonesia",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat pertanyaan dan opsi tercampur teks soal tugas kepolisian ('melindungi masyarakat')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('Memasang bendera'), namun teks opsi A dan C rusak tercampur kalimat 'menjalankan tugas-tugasnya' dan 'melindungi masyarakat'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menyanyikan lagu Indonesia Raya dilakukan saat upacara, sedangkan partisipasi umum warga menjelang HUT RI adalah memasang bendera."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks opsi rusak tercampur kata 'melindungi masyarakat' dan tidak mencerminkan partisipasi aktif."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menyumbang merupakan bentuk partisipasi sukarela, bukan tindakan paling mendasar yang diwajibkan bagi setiap rumah menjelang HUT RI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menonton perlombaan bersifat pasif."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu pembersihan teks pertanyaan dan opsi dari sisa kalimat soal lain akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1120",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Seorang pemimpin seharusnya memberikan pekerjaan kepada",
+    "gambar_url": null,
+    "opsi_a": "Selalu memberikan contoh pada setiap pekerjaan",
+    "opsi_b": "Memberikan pekerjaan sesuai dengan kodrat kemanusiannya",
+    "opsi_c": "Memilih dengan teliti pekerjaan yang",
+    "opsi_d": "Melakukan pengecekan langsung terhadap semua hasil bawahan",
+    "opsi_e": "Menasehati setiap agar melakukan pekerjaan dengan baik",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Seorang pemimpin seharusnya memberikan pekerjaan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat pertanyaan dan beberapa opsi terpotong sehingga konteks soal tidak utuh."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memberi contoh adalah sifat keteladanan pemimpin, namun kalimat soal tidak selesai menyebutkan konteks 'memberikan pekerjaan kepada...'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('Memberikan pekerjaan sesuai dengan kodrat kemanusiannya'), namun kelengkapan kalimat soal perlu diperbaiki."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks opsi C terpotong ('Memilih dengan teliti pekerjaan yang')."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Melakukan pengecekan langsung merujuk pada fungsi pengawasan, bukan pembagian pekerjaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat opsi memiliki kata yang hilang setelah 'setiap'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal dan opsi C/E terpotong di CSV sehingga perlu dilengkapi ulang.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1121",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Prinsip-prinsip dasar demokrasi telah tercermin dalam kehidupan masyarakat desa, terutama pada saat mengatasi bersama, yaitu denga cara seperti di",
+    "gambar_url": null,
+    "opsi_a": "Partisipasi",
+    "opsi_b": "Berdoa",
+    "opsi_c": "Sumbangan",
+    "opsi_d": "Gotong royong",
+    "opsi_e": "Kerja bakti institusi ABRI adalah A. Dapat menegakkan hukum lebih B. Meningkatkan profesionalisme POLRI D. Memperoleh keleluasaan dalam E. Dapat bekerja sama dengan ABRI",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Prinsip-prinsip dasar demokrasi telah tercermin dalam kehidupan masyarakat desa",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kunci di CSV adalah 'Berdoa' yang tidak sesuai konteks demokrasi desa (seharusnya gotong royong/musyawarah), ditambah opsi E rusak."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Partisipasi merupakan salah satu unsur demokrasi dalam kegiatan warga desa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV ('Berdoa'), namun secara substansi berdoa adalah aktivitas spiritual dan bukan cerminan khusus prinsip demokrasi desa seperti gotong royong."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sumbangan bukan cerminan utama prinsip demokrasi masyarakat desa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Gotong royong justru secara substantif merupakan cerminan klasik demokrasi sosial di masyarakat desa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak tercampur seluruh opsi soal lain tentang institusi ABRI/POLRI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu koreksi kunci jawaban dan pembersihan OCR karena kunci 'Berdoa' tidak selaras dengan konteks demokrasi masyarakat desa.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1122",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut undang-undang nomor 22 tahun 1999 diantara kewenangan pemerintah pada tanggal 9 April 1957 merupakan pusat yang tidak diotonomikan adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Pendidikan",
+    "opsi_b": "Agama",
+    "opsi_c": "Sosial",
+    "opsi_d": "Pertahanan",
+    "opsi_e": "Kesehatan tenaga ahli dalam bidangnya D. kabinet tanpa menteri-menteri negara",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "undang-undang nomor 22 tahun 1999",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Mengatur 5 kewenangan pusat yang tidak diotonomikan (termasuk Agama dan Pertahanan), sehingga ada dua jawaban benar dan teks tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pendidikan termasuk urusan yang diserahkan/diotonomikan kepada daerah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Agama sebenarnya juga termasuk kewenangan pemerintah pusat yang tidak diotonomikan dalam UU No. 22 Tahun 1999 Pasal 7, sehingga berbenturan dengan kunci."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bidang sosial termasuk urusan yang didesentralisasikan ke daerah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pertahanan memang kewenangan absolut pemerintah pusat menurut UU No. 22/1999, namun opsi Agama juga benar dan teks soal/opsi E rusak oleh OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kesehatan diotonomikan ke daerah; teks opsi di CSV juga rusak tercampur soal tentang Zaken Kabinet 9 April 1957."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu perbaikan ganda: bersihkan sisa OCR Kabinet Djuanda dan selesaikan konflik antara dua opsi benar (Agama dan Pertahanan).",
+      "perlu_review_manual": true
+    }
+  }
+]

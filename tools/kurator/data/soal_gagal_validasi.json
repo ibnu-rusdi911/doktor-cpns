@@ -1,0 +1,455 @@
+[
+  {
+    "id_soal": "TWK-1169",
+    "source_file": "batch20_baris_476_500.json",
+    "errors": [
+      "frasa \"anggota panitia sembilan\" tidak ditemukan di teks pertanyaan"
+    ],
+    "warnings": [],
+    "item": {
+      "id_soal": "TWK-1169",
+      "subtes": "TWK",
+      "topik_2026": "Wawasan Kebangsaan Umum",
+      "pertanyaan": "Sosok berjasa ini disebut sebagai orang Indonesia pertama yang berani mencetuskan ide kemerdekaan atau mencetuskan wacana bahwa Indonesia sudah seharusnya memiliki pemerintahan sendiri. Sosok tersebut bergabung dengan Sarekat Dagang Islam (SDI) yang kemudian berganti nama Sarekat Islam (SI). Ia juga masuk sebagai anggota Volksraad (Dewan Rakyat Hindia) dan tergabung dalam panitia sembilan yang merumuskan dasar negara. Sosok berjasa yang dimaksud adalah ....",
+      "gambar_url": null,
+      "opsi_a": "Agus Salim",
+      "opsi_b": "Oemar Said Tjokroaminoto",
+      "opsi_c": "Wahid Hasyim",
+      "opsi_d": "Supomo",
+      "opsi_e": "Muhammad Yamin",
+      "kunci_jawaban": "D",
+      "bobot_tkp_json": null,
+      "pembahasan_dasar": "H.O.S Tjokroaminoto adalah pahlawan nasional yang memiliki peranan diantara- nya adalah sebagai berikut. 1) Tergabung dalam SDI yang kemudian memimpin SI 2) Guru tokoh-tokoh ternama seperti Soekarno dan Kartosowirjo 3) Bergabung Volksraad (Dewan Rakyat Hindia) 4) Wakil ketua CSI (Central Sarekat Islam) 5) Anggota panitia Sembilan",
+      "status_kurasi": "perlu_review",
+      "xray_json": {
+        "kata_kunci": [
+          {
+            "frasa": "Sarekat Dagang Islam (SDI)",
+            "peran": "konteks_inti",
+            "catatan_singkat": "Pembahasan merujuk pada H.O.S. Tjokroaminoto, namun kunci di CSV menunjuk Supomo dan fakta anggota Panitia Sembilan sebenarnya merujuk pada H. Agus Salim."
+          },
+          {
+            "frasa": "anggota panitia sembilan",
+            "peran": "indikator_skor_tinggi",
+            "catatan_singkat": "H.O.S. Tjokroaminoto wafat tahun 1934 sehingga tidak mungkin menjadi anggota Panitia Sembilan 1945."
+          }
+        ],
+        "analisis_opsi": [
+          {
+            "opsi": "A",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "H. Agus Salim secara faktual bergabung dengan SI, menjadi anggota Volksraad, sekaligus anggota Panitia Sembilan 1945."
+          },
+          {
+            "opsi": "B",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Pembahasan pada bank soal justru menyebut Oemar Said Tjokroaminoto, meski beliau wafat pada 1934 sebelum Panitia Sembilan dibentuk."
+          },
+          {
+            "opsi": "C",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "K.H. Wahid Hasyim adalah anggota Panitia Sembilan dari kalangan NU, bukan tokoh awal SDI/Volksraad."
+          },
+          {
+            "opsi": "D",
+            "tipe_pengecoh": "kunci_terbaik",
+            "alasan": "Mengikuti kunci jawaban CSV ('Supomo'), namun kunci ini bertentangan langsung dengan pembahasan (Tjokroaminoto) maupun fakta sejarah bahwa Soepomo bukan pengurus SDI dan bukan anggota Panitia Sembilan."
+          },
+          {
+            "opsi": "E",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "Muhammad Yamin adalah anggota Panitia Sembilan, tetapi bukan tokoh Sarekat Dagang Islam."
+          }
+        ],
+        "jalur_kilat_tiu": null,
+        "kalibrasi_tkp": null,
+        "pola_prediksi": "Perlu perbaikan kunci dan fakta soal karena kunci CSV (Supomo), pembahasan (Tjokroaminoto), dan rincian peran Panitia Sembilan (Agus Salim) saling bertentangan.",
+        "perlu_review_manual": true
+      }
+    }
+  },
+  {
+    "id_soal": "TWK-1452",
+    "source_file": "batch30_baris_726_750.json",
+    "errors": [
+      "tipe_pengecoh tidak valid pada opsi C: undefined"
+    ],
+    "warnings": [],
+    "item": {
+      "id_soal": "TWK-1452",
+      "subtes": "TWK",
+      "topik_2026": "UUD 1945 & Tata Negara",
+      "pertanyaan": "Menurut Pasal 36B UUD 1945, Indonesia Raya adalah…",
+      "gambar_url": null,
+      "opsi_a": "Lagu Kebangsaan",
+      "opsi_b": "Lagu Nasional",
+      "opsi_c": "Lagu Patriotik",
+      "opsi_d": "Lagu Wajib",
+      "opsi_e": "Lagu Resmi",
+      "kunci_jawaban": "A",
+      "bobot_tkp_json": null,
+      "pembahasan_dasar": null,
+      "status_kurasi": "verified",
+      "xray_json": {
+        "kata_kunci": [
+          {
+            "frasa": "Pasal 36B UUD 1945",
+            "peran": "angka_atau_syarat",
+            "catatan_singkat": "Pasal hasil Amandemen Kedua yang menetapkan Indonesia Raya sebagai Lagu Kebangsaan."
+          }
+        ],
+        "analisis_opsi": [
+          {
+            "opsi": "A",
+            "tipe_pengecoh": "kunci_terbaik",
+            "alasan": "Pasal 36B UUD 1945 berbunyi: 'Lagu Kebangsaan ialah Indonesia Raya.'"
+          },
+          {
+            "opsi": "B",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Istilah konstitusional dalam Pasal 36B adalah 'Lagu Kebangsaan', bukan 'Lagu Nasional'."
+          },
+          {
+            "opsi": "C",
+            "tipe_coh": "semantic_trap",
+            "alasan": "Bukan istilah resmi dalam UUD 1945."
+          },
+          {
+            "opsi": "D",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Lagu wajib adalah kategori lagu perjuangan untuk pendidikan, bukan sebutan konstitusional Indonesia Raya."
+          },
+          {
+            "opsi": "E",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Istilah resmi menurut Pasal 36B UUD 1945 adalah Lagu Kebangsaan."
+          }
+        ],
+        "jalur_kilat_tiu": null,
+        "kalibrasi_tkp": null,
+        "pola_prediksi": "Pasal 36B UUD 1945 = Lagu Kebangsaan ialah Indonesia Raya.",
+        "perlu_review_manual": false
+      }
+    }
+  },
+  {
+    "id_soal": "TWK-1589",
+    "source_file": "batch34_baris_826_850.json",
+    "errors": [
+      "frasa \"dibentuklah panitia pada tanggal 22 Juni 1945\" tidak ditemukan di teks pertanyaan"
+    ],
+    "warnings": [],
+    "item": {
+      "id_soal": "TWK-1589",
+      "subtes": "TWK",
+      "topik_2026": "Pancasila & Ideologi Negara",
+      "pertanyaan": "Setelah disepakati Pancasila sebagai 18. Kebangsaan Indonesia, Peri Kemanusi- dasar Indonesia Merdeka, dibentuklah aan, Demokrasi, Kesejahteraan Sosial, panitia pada tanggal 22 Juni 1945 yang Ketuhanan yang berkebudayaan ada- diketuai oleh Ir. Sukarno. Panitia yang lah lima Dasar negara Indonesia yang merumuskan lima dasar Negara Indodicetuskan oleh Ir. Sukarno pada tang- nesia tersebut bernama … gal …",
+      "gambar_url": null,
+      "opsi_a": "Panitia Sembilan A. 1 Juni 1945",
+      "opsi_b": "PPKI B. 2 Juni 1945",
+      "opsi_c": "Komite Perancang Dasar Negara C. 29 Mei 1945",
+      "opsi_d": "KTN D. 30 Mei 1945",
+      "opsi_e": "BPUPKI E. 31 Mei 1945",
+      "kunci_jawaban": "A",
+      "bobot_tkp_json": null,
+      "pembahasan_dasar": "ngat mencemaskan negara-negara EroSetelah disepakati Pancasila sebagai pa Barat, terutama Inggris dan Perancis. dasar Indonesia Merdeka, dibentuklah Kecemasan ini membuat negara-negapanitia Sembilan pada tanggal 22 Juni ra Eropa Barat dan Amerika Serikat 1945 yang diketuai oleh Ir. Sukarno. Pa- mendirikan suatu pakta pertahanan nitia Sembilan bertugas untuk menam- yang dikenal dengan nama NATO (Norpung usul, pendapat, dan gagasan dari th Atlantic Treaty Organization) atau anggota-anggota BPUPKI untuk meru- Organisasi Pertahanan Atlantik Utara. muskan lima dasar Negara Indonesia. Untuk mengimbangi kekuatan NATO, Anggota panitia Sembilan adalah: pada tahun 1955 Uni Soviet mendirikan a. Ir. Sukarno suatu pakta pertahanan yang diberi b. Drs. Moh Hatta nama Pakta Warsawa. Anggota Pakta c. Mr. Ahmad Subardjo Warsawa terdiri dari negara-negara Uni d. Mr. Muh Yamin Soviet, Albania, Bulgaria, Cekoslovakia, e. Abdulkadir Muzakir Jerman Timur, Hongaria, Polandia dan f. KH. Wahid Hasyim Rumania. g. H. Agus Salim h. Mr. A.A. Maramis i. Abikusno Cokrosuyoso Pada tahun 1873, Belanda mulai melaksanakan aksi militer dengan menye-",
+      "status_kurasi": "perlu_review",
+      "xray_json": {
+        "kata_kunci": [
+          {
+            "frasa": "dibentuklah panitia pada tanggal 22 Juni 1945",
+            "peran": "konteks_inti",
+            "catatan_singkat": "Pertanyaan tentang Panitia Sembilan tercampur dengan soal nomor 18 tentang pidato Pancasila 1 Juni 1945."
+          }
+        ],
+        "analisis_opsi": [
+          {
+            "opsi": "A",
+            "tipe_pengecoh": "kunci_terbaik",
+            "alasan": "Panitia Sembilan memang dibentuk pada 22 Juni 1945; perlu review manual karena teks pertanyaan dan seluruh opsi A–E tercampur dengan soal lain (tanggal pidato Soekarno)."
+          },
+          {
+            "opsi": "B",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "PPKI dibentuk pada 7 Agustus 1945 dan teks tercampur opsi tanggal lain."
+          },
+          {
+            "opsi": "C",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "Bukan nama resmi panitia perumus Piagam Jakarta dan teks tercampur soal lain."
+          },
+          {
+            "opsi": "D",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "KTN adalah Komisi Tiga Negara (1947) dan teks tercampur soal lain."
+          },
+          {
+            "opsi": "E",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "BPUPKI adalah badan induk yang dibentuk sebelumnya dan teks tercampur soal lain."
+          }
+        ],
+        "jalur_kilat_tiu": null,
+        "kalibrasi_tkp": null,
+        "pola_prediksi": "Perlu review manual untuk memisahkan dua soal yang tergabung akibat OCR dua kolom.",
+        "perlu_review_manual": true
+      }
+    }
+  },
+  {
+    "id_soal": "TWK-1593",
+    "source_file": "batch34_baris_826_850.json",
+    "errors": [
+      "frasa \"Kerajaan Sriwijaya pemuda untuk belajar di India (Perguruan Nalanda)\" tidak ditemukan di teks pertanyaan"
+    ],
+    "warnings": [],
+    "item": {
+      "id_soal": "TWK-1593",
+      "subtes": "TWK",
+      "topik_2026": "Wawasan Kebangsaan Umum",
+      "pertanyaan": "Pada masa Kerajaan Sriwijaya. Raja Ke- A. rajaan Sriwijaya pemuda untuk belajar di India (Perguruan Nalanda) adalah…",
+      "gambar_url": null,
+      "opsi_a": "Dapunta Hyang",
+      "opsi_b": "Jayashadu Warmadewa 32. Untuk menyelesaikan masalah antara",
+      "opsi_c": "Balaputra Dewa Indonesia-Belanda, Dewan",
+      "opsi_d": "Udayana an PBB membentuk suatu komisi jasa",
+      "opsi_e": "Sanggrama Wijayatunggawarman yang lebih dikenal dengan nama KTN",
+      "kunci_jawaban": "C",
+      "bobot_tkp_json": null,
+      "pembahasan_dasar": "Raja Balaputradewa merupakan raja yang cakap dalam memerintah berhasil menjadikan Kerajaan Sriwija- awal dari pendudukan yang dilakukan ya menjadi kerajaan yang besar. Untuk kepentingan kerajaan, Balaputradewa banyak mengirim pemuda untuk bel- kebijaksanaan resmi Negara Afrika Seajar di India (terutama di Tinggi Nalanda). Untuk menampung para pemuda Sriwijaya yang belajar di Nalanda, Raja Balaputradewa mendiri- penduduknya, kan asrama. salah di negeri itu. Akibatnya, di Afrika Selatan sering terjadi gerakan-gerakan",
+      "status_kurasi": "perlu_review",
+      "xray_json": {
+        "kata_kunci": [
+          {
+            "frasa": "Kerajaan Sriwijaya pemuda untuk belajar di India (Perguruan Nalanda)",
+            "peran": "konteks_inti",
+            "catatan_singkat": "Raja Sriwijaya yang mengirim pemuda ke Nalanda adalah Balaputradewa; teks soal dan opsi tercampur OCR dua kolom."
+          }
+        ],
+        "analisis_opsi": [
+          {
+            "opsi": "A",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "Dapunta Hyang Sri Jayanasa adalah pendiri Kerajaan Sriwijaya."
+          },
+          {
+            "opsi": "B",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Teks pilihan tercampur dengan soal nomor 32 tentang pembentukan KTN."
+          },
+          {
+            "opsi": "C",
+            "tipe_pengecoh": "kunci_terbaik",
+            "alasan": "Raja Balaputradewa memang membangun asrama dan mengirim pelajar Sriwijaya ke Perguruan Tinggi Nalanda di India; perlu review manual karena teks soal terpotong dan opsi lain tercampur OCR."
+          },
+          {
+            "opsi": "D",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "Udayana adalah raja di Bali (Wangsa Warmadewa)."
+          },
+          {
+            "opsi": "E",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Teks pilihan tercampur dengan potongan kalimat soal KTN."
+          }
+        ],
+        "jalur_kilat_tiu": null,
+        "kalibrasi_tkp": null,
+        "pola_prediksi": "Perlu review manual karena pertanyaan terpotong dan opsi B serta E tercampur soal lain akibat OCR.",
+        "perlu_review_manual": true
+      }
+    }
+  },
+  {
+    "id_soal": "TWK-1601",
+    "source_file": "batch35_baris_851_875.json",
+    "errors": [
+      "frasa \"bukan merupakan ciriciri Hak Asasi Manusia\" tidak ditemukan di teks pertanyaan"
+    ],
+    "warnings": [],
+    "item": {
+      "id_soal": "TWK-1601",
+      "subtes": "TWK",
+      "topik_2026": "UUD 1945 & Tata Negara",
+      "pertanyaan": "Berikut ini yang bukan merupakan cirisila, sebagaimana tercantum dalam ciri Hak Asasi Manusia, yaitu… pembukaan UUD 1945 alenia IV.",
+      "gambar_url": null,
+      "opsi_a": "Mutlak",
+      "opsi_b": "Hakiki",
+      "opsi_c": "Universal",
+      "opsi_d": "Tidak dapat dicabut",
+      "opsi_e": "Tidak dapat dibagi pejabat negara, keluarga dan kroninya maupun pihak swasta/konglomerat adalah isi… Ketetapan MPR RI TAP MPR RI No. XXI/1998 Ketetapan MPR RI Pasal 1 TAP MPR RI No. VI/1998 bangsa Indonesia telah merdeka dan yang segera tersebut. Bagian pertama Proklamasi menpenegasan dan penjeC. Pernyataan bangsa Indonesia bai k kepada diri sendiri, maupun kepada dunia luar, bahwa bangsa Indonesia",
+      "kunci_jawaban": "A",
+      "bobot_tkp_json": null,
+      "pembahasan_dasar": "ada sejak lahir Universal berarti hak asasi berlaku dapat dicabut berarti hak tidak bisa diserahkan pada merupakan taorientasi pepihak swasta/konglomerat 1969-1994 merupakan ta-",
+      "status_kurasi": "perlu_review",
+      "xray_json": {
+        "kata_kunci": [
+          {
+            "frasa": "bukan merupakan ciriciri Hak Asasi Manusia",
+            "peran": "jebakan_negasi_atau_dikotomi",
+            "catatan_singkat": "Empat ciri pokok HAM adalah hakiki, universal, tidak dapat dicabut, dan tidak dapat dibagi (bukan mutlak tanpa batas); teks soal & opsi E tercampur OCR."
+          }
+        ],
+        "analisis_opsi": [
+          {
+            "opsi": "A",
+            "tipe_pengecoh": "kunci_terbaik",
+            "alasan": "HAM tidak bersifat mutlak tanpa batas karena pelaksanaannya dibatasi oleh hak orang lain dan undang-undang (Pasal 28J UUD 1945); perlu review karena teks soal dan opsi E tercampur OCR."
+          },
+          {
+            "opsi": "B",
+            "tipe_pengecoh": "true_but_irrelevant",
+            "alasan": "Hakiki merupakan ciri utama HAM karena melekat sejak manusia lahir."
+          },
+          {
+            "opsi": "C",
+            "tipe_pengecoh": "true_but_irrelevant",
+            "alasan": "Universal berarti HAM berlaku bagi semua orang tanpa memandang perbedaan."
+          },
+          {
+            "opsi": "D",
+            "tipe_pengecoh": "true_but_irrelevant",
+            "alasan": "Tidak dapat dicabut berarti HAM tidak bisa dihilangkan oleh pihak mana pun."
+          },
+          {
+            "opsi": "E",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Ciri 'tidak dapat dibagi' tercampur dengan fragmen soal TAP MPR dan Proklamasi akibat OCR."
+          }
+        ],
+        "jalur_kilat_tiu": null,
+        "kalibrasi_tkp": null,
+        "pola_prediksi": "Perlu review manual untuk membersihkan kebocoran teks OCR pada pertanyaan, opsi E, dan pembahasan.",
+        "perlu_review_manual": true
+      }
+    }
+  },
+  {
+    "id_soal": "TWK-1605",
+    "source_file": "batch35_baris_851_875.json",
+    "errors": [
+      "frasa \"melin- dungi, mempertahankan, dan memelihara keutuhan dan kedaulatan negara\" tidak ditemukan di teks pertanyaan"
+    ],
+    "warnings": [],
+    "item": {
+      "id_soal": "TWK-1605",
+      "subtes": "TWK",
+      "topik_2026": "UUD 1945 & Tata Negara",
+      "pertanyaan": "Alat negara yang bertugas untuk melin- C. dungi, mempertahankan, dan memelihara keutuhan dan kedaulatan negara adalah …",
+      "gambar_url": null,
+      "opsi_a": "ABRI 48. Negara",
+      "opsi_b": "TNI yang kalah dalam Perang Dunia I, di-",
+      "opsi_c": "POLRI letakkan",
+      "opsi_d": "Rakyat dat dari negara-negara yang menang",
+      "opsi_e": "Pemerintah perang di bawah pengawasan Dewan",
+      "kunci_jawaban": "B",
+      "bobot_tkp_json": null,
+      "pembahasan_dasar": "f. Kekuasaan yudikatif dijalankan Berdasarkan UUD 1945 Pasal 30 ayat 3 oleh Makamah Agung dan badan yang berbunyi: Tentara Nasional Indo­ peradilan dibawahnya. nesia terdiri atas Angkatan Darat, Ang­ g. Sistem pemerintahan ini juga katan Laut, dan Angkatan Udara sebagai mengambil unsur-unsur dari sisalat negara bertugas mempertahankan, tem pemerintahan parlementer melindungi, dan memelihara keutuhan dan melakukan pembaharuan undan kedaulatan negara. Jadi, alat ne- tuk menghilangkan kelemahangara yang bertugas untuk melindungi, kelemahan yang ada dalam sistem mempertahankan, dan memelihara ke- presidensial. Beberapa variasi dari utuhan dan kedaulatan negara adalah sistem pemerintahan presidensial TNI. di Indonesia adalah sebagai berikut;",
+      "status_kurasi": "perlu_review",
+      "xray_json": {
+        "kata_kunci": [
+          {
+            "frasa": "melin- dungi, mempertahankan, dan memelihara keutuhan dan kedaulatan negara",
+            "peran": "indikator_skor_tinggi",
+            "catatan_singkat": "Pasal 30 Ayat (3) UUD 1945 menetapkan TNI sebagai alat negara penjaga keutuhan dan kedaulatan; seluruh opsi tercampur soal nomor 48."
+          }
+        ],
+        "analisis_opsi": [
+          {
+            "opsi": "A",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Teks pilihan tercampur dengan awal soal nomor 48 ('48. Negara')."
+          },
+          {
+            "opsi": "B",
+            "tipe_pengecoh": "kunci_terbaik",
+            "alasan": "Berdasarkan Pasal 30 Ayat (3) UUD 1945, TNI adalah alat negara yang bertugas mempertahankan, melindungi, dan memelihara keutuhan dan kedaulatan negara; perlu review karena seluruh opsi tercampur OCR."
+          },
+          {
+            "opsi": "C",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "POLRI bertugas menjaga keamanan dan ketertiban masyarakat, dan teks opsi tercampur OCR."
+          },
+          {
+            "opsi": "D",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Teks pilihan tercampur dengan fragmen soal wilayah mandat Perang Dunia I."
+          },
+          {
+            "opsi": "E",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Teks pilihan tercampur dengan fragmen soal Liga Bangsa-Bangsa."
+          }
+        ],
+        "jalur_kilat_tiu": null,
+        "kalibrasi_tkp": null,
+        "pola_prediksi": "Perlu review manual untuk membersihkan potongan soal nomor 48 yang masuk ke dalam pertanyaan dan seluruh opsi A–E.",
+        "perlu_review_manual": true
+      }
+    }
+  },
+  {
+    "id_soal": "TWK-1629",
+    "source_file": "batch36_baris_876_900.json",
+    "errors": [
+      "frasa \"stratifikasi wawasan nusantara dalam paradigma nusantara\" tidak ditemukan di teks pertanyaan"
+    ],
+    "warnings": [],
+    "item": {
+      "id_soal": "TWK-1629",
+      "subtes": "TWK",
+      "topik_2026": "Pancasila & Ideologi Negara",
+      "pertanyaan": "Perhatikan pernyataan berikut ini! ra adalah… 1) Pancasila sebagai falsafah, ideologi",
+      "gambar_url": null,
+      "opsi_a": "Cara pandang bangsa, dan dasar negara berkemengenai diri dan Indonesia sebadudukan sebagai landasan idiil gai negara maritim dengan kera- 2) UUD 1945 sebagai landasan idegaman budaya dan agama ologi negara yang berkedudukan",
+      "opsi_b": "Cara pandang sebagai landasan dasar negara Indonesia mengenai diri dan Indo- 3) Wawasan nusantara sebagai nesia yang bervariasi dan memiliki nasional berkedudukan sebagai landasan visional dan bernegara untuk memperoleh 4) Ketahanan nasional sebagai kontujuan nasiolal sepsi nasional yang berkedudukan",
+      "opsi_c": "Cara pandang sebagai landasan konsepsional sa Indonesia 5) GBHN sebagai kebijakan nasional yang berkedudukan sebagai lanutamakan persatuan dan kesa tuan dasan visional bangsa Indonesia bangsa serta kesatuan wila yah dalam pelaksanaan pe nye lenggaraan Yang merupakan stratifikasi wawasan kehidupan nusantara dalam paradigma nusantara bangsa, adalah nomor… menggapai tujuan nasional A. 1, 2, 3 B. 2, 3, 4",
+      "opsi_d": "Wawasan C. 1, 4, 5 wasan nasional bangsa Indonesia D. 2, 4, 5 adalah",
+      "opsi_e": "1, 3, 4 benarannya Indonesia",
+      "kunci_jawaban": "E",
+      "bobot_tkp_json": null,
+      "pembahasan_dasar": "kan persatuan Dalam Paradigma Nasional, kedudukan serta kesatuan atau stratifikasi wawasan nusantara dasanaan penyelenggaraan pat anda lihat dibawah ini: masyarakat, berbangsa dan bernegara a. Pancasila sebagai falsafah, ideologi untuk menggapai tujuan nasional. bangsa, dan dasar negara berkedudukan sebagai landasan idiil b. Undang undang dasar 1945 (UUD) Beberapa sikap kritis yang harus kita sebagai landasan konstitusi negara kembangkan dalam menghadapi benberkedudukan sebagai landasan tuk-bentuk konsekuensi sosial dari makonstitusional syarakat multikultural di antaranya adac. Wawasan nusantara sebagai nasional berkedudukan sebagai landasan visional. d. Ketahanan Nasional sebagai konsepsi nasional c. Mengembangkan Sikap Nasionalbagai landasan konsepsional isme e. GBHN sebagai politik dan strategi d. Menyelesaikan Konflik secara Akonasional atau kebijakan dasar namodatif sional berkedudukan sebagai lane. Menegakkan Fungsi Hukum dasan operasional f. Mengembangkan ranan",
+      "status_kurasi": "perlu_review",
+      "xray_json": {
+        "kata_kunci": [
+          {
+            "frasa": "stratifikasi wawasan nusantara dalam paradigma nusantara",
+            "peran": "konteks_inti",
+            "catatan_singkat": "Teks soal dan seluruh pilihan jawaban bercampur parah antara definisi Wawasan Nusantara dan soal stratifikasi Paradigma Nasional."
+          }
+        ],
+        "analisis_opsi": [
+          {
+            "opsi": "A",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Teks pilihan berisi definisi Wawasan Nusantara yang tercampur butir soal stratifikasi."
+          },
+          {
+            "opsi": "B",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Teks pilihan tercampur antara definisi Wawasan Nusantara dan butir soal stratifikasi."
+          },
+          {
+            "opsi": "C",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Teks pilihan tercampur dengan kalimat soal dan opsi A–B soal stratifikasi."
+          },
+          {
+            "opsi": "D",
+            "tipe_pengecoh": "semantic_trap",
+            "alasan": "Teks pilihan tercampur dengan opsi C–D soal stratifikasi."
+          },
+          {
+            "opsi": "E",
+            "tipe_pengecoh": "kunci_terbaik",
+            "alasan": "Dalam Paradigma Nasional, landasan idiil (1), visional (3), dan konsepsional (4) adalah urutan yang benar; perlu review total karena naskah soal dan seluruh opsi tercampur OCR dua kolom."
+          }
+        ],
+        "jalur_kilat_tiu": null,
+        "kalibrasi_tkp": null,
+        "pola_prediksi": "Perlu review manual total: dua soal berbeda (definisi dan stratifikasi Wawasan Nusantara) tercampur akibat OCR dua kolom.",
+        "perlu_review_manual": true
+      }
+    }
+  }
+]

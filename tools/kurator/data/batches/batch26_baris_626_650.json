@@ -1,0 +1,1422 @@
+[
+  {
+    "id_soal": "TWK-1334",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Perancang Lambang NKRI beserta peletakan semboyan Bhinneka Tunggal Ika adalah...",
+    "gambar_url": null,
+    "opsi_a": "Ir. Soekarno",
+    "opsi_b": "Mr. Soepomo",
+    "opsi_c": "Mohammad Yamin",
+    "opsi_d": "Sultan Hamid I",
+    "opsi_e": "Sultan Hamid II",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "PEMERINTAHAN PUSAT DAN DAERAH",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Perancang Lambang NKRI",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ketua Panitia Lencana Negara yang merancang lambang Garuda Pancasila."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ir. Soekarno adalah Presiden RI pertama yang menyetujui rancangan akhir dan mengusulkan penyempurnaan kepala burung Garuda."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mr. Soepomo adalah perumus konsep negara integralistik dalam sidang BPUPKI."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mohammad Yamin merupakan tokoh perumus dasar negara dan pencetus istilah Piagam Jakarta, bukan perancang lambang Garuda Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Nama tokoh yang tepat adalah Sultan Hamid II, bukan Sultan Hamid I."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sultan Hamid II (Syarif Abdul Hamid Alkadrie) adalah perancang lambang negara Garuda Pancasila beserta peletakan semboyan Bhinneka Tunggal Ika."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perancang lambang negara Garuda Pancasila = Sultan Hamid II.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1335",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Peristiwa Presiden SBY memberikan grasi terhadap kasus narkoba Corby. Pertimbangan SBY juga disertai pertimbangan lembaga…",
+    "gambar_url": null,
+    "opsi_a": "MK",
+    "opsi_b": "MA",
+    "opsi_c": "Menteri Hukum dan HAM",
+    "opsi_d": "DPR",
+    "opsi_e": "MPR",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "memberikan grasi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Hak prerogatif Presiden Pasal 14 Ayat (1) UUD 1945 dengan pertimbangan Mahkamah Agung."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi tidak berwenang memberikan pertimbangan dalam pemberian grasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 14 Ayat (1) UUD 1945, Presiden memberikan grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung (MA)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Hukum dan HAM adalah pembantu Presiden di bidang eksekutif, bukan lembaga pemberi pertimbangan konstitusional Pasal 14."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "DPR memberikan pertimbangan untuk amnesti dan abolisi (Pasal 14 Ayat 2), bukan grasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak terlibat dalam proses pemberian grasi oleh Presiden."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Grasi & Rehabilitasi (Pasal 14 Ayat 1) -> pertimbangan MA; Amnesti & Abolisi (Pasal 14 Ayat 2) -> pertimbangan DPR.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1336",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Hak DPR untuk meminta keterangan kepada pemerintah mengenai kebijakan pemerintah yang pennting dan strategis serta berdampak luas bagi kehidupan masyarakat adalah…",
+    "gambar_url": null,
+    "opsi_a": "Hak anggaran",
+    "opsi_b": "Hak interpelasi",
+    "opsi_c": "Hak angket",
+    "opsi_d": "Hak berpendapat",
+    "opsi_e": "Hak imuinitas",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "meminta keterangan kepada pemerintah mengenai kebijakan pemerintah yang pennting dan strategis",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi Hak Interpelasi DPR dalam Pasal 20A UUD 1945 dan UU MD3."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hak anggaran bukan termasuk hak interpelasi/angket, melainkan fungsi DPR dalam membahas dan menyetujui APBN."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Hak interpelasi adalah hak DPR untuk meminta keterangan kepada pemerintah mengenai kebijakan yang penting dan strategis serta berdampak luas."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hak angket adalah hak DPR untuk melakukan penyelidikan terhadap pelaksanaan UU/kebijakan pemerintah yang diduga bertentangan dengan peraturan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hak menyatakan pendapat adalah hak DPR untuk menyatakan sikap atas kebijakan pemerintah atau kejadian luar biasa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hak imunitas adalah kekebalan hukum anggota DPR dalam menjalankan tugas dan wewenang konstitusionalnya di rapat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hak DPR: Interpelasi = meminta keterangan; Angket = menyelidiki dugaan pelanggaran; Menyatakan pendapat = sikap politik/tindak lanjut.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1337",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Faktor utama yang menyebabkan percepatan perpindahan agama Hindu-Buddha ke agama Islam adalah...",
+    "gambar_url": null,
+    "opsi_a": "Peperangan mubaligh muslim dengan kerajaan agama Hindu-Buddha",
+    "opsi_b": "Runtuhnya Kerajaan Majapahit",
+    "opsi_c": "Pendudukan Portugis di Malaka (1511)",
+    "opsi_d": "Agama Islam tidak adanya sistem kasta",
+    "opsi_e": "Keuntungan ekonomi yang besar dari pedagang Islam",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "percepatan perpindahan agama Hindu-Buddha ke agama Islam",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Daya tarik ajaran Islam yang egaliter dan tidak mengenal sistem kasta."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penyebaran Islam di Nusantara pada umumnya berlangsung secara damai melalui perdagangan, dakwah, dan perkawinan, bukan peperangan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Runtuhnya Majapahit adalah peristiwa politik lokal di Jawa, bukan faktor sosiologis utama diterimanya Islam secara luas oleh masyarakat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jatuhnya Malaka tahun 1511 menggeser jalur dagang ke Aceh dan Demak, namun bukan alasan teologis-sosial perpindahan agama masyarakat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Islam mengajarkan kesetaraan derajat manusia di hadapan Tuhan tanpa sistem kasta, sehingga sangat menarik bagi masyarakat yang sebelumnya hidup dalam pelapisan sosial kasta."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hubungan dagang mempermudah interaksi, tetapi faktor sosial utama percepatan konversi adalah sifat Islam yang egaliter tanpa kasta."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Faktor utama Islam cepat diterima di Nusantara = syarat masuk mudah, tanpa sistem kasta (egaliter), dan disebarkan secara damai.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1338",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di bawah ini yang merupakan saluran-saluran islamisasi, Kecuali...",
+    "gambar_url": null,
+    "opsi_a": "Melalui tassawuf",
+    "opsi_b": "Melalui pendidikan",
+    "opsi_c": "Melalui politik",
+    "opsi_d": "Melalui pemberitaan",
+    "opsi_e": "Melalui politik",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "saluran-saluran islamisasi, Kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Enam saluran utama Islamisasi di Indonesia: perdagangan, perkawinan, pendidikan, tasawuf, kesenian, dan politik."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tasawuf merupakan salah satu saluran resmi penyebaran Islam di Nusantara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pendidikan (pesantren) merupakan saluran utama kaderisasi dan penyebaran Islam."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Politik (konversi raja yang diikuti rakyatnya) termasuk saluran Islamisasi, dan teks pilihan ini terduplikasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pemberitaan tidak termasuk saluran baku Islamisasi dalam historiografi Indonesia, sehingga seharusnya menjadi pengecualian."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun teksnya duplikat ('Melalui politik') yang sebenarnya merupakan saluran resmi Islamisasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena terdapat duplikasi teks pilihan ('Melalui politik') dan kunci jawaban tidak menunjuk pada pilihan yang bukan saluran Islamisasi.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1340",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Hasil KTT Gerakan Non Blok X di Jakarta adalah…",
+    "gambar_url": null,
+    "opsi_a": "Kerjasama politik Selatan-Selatan",
+    "opsi_b": "Kerjasama teknologi Selatan-Selatan",
+    "opsi_c": "Kerjasama hukum Selatan-Selatan",
+    "opsi_d": "Kerjasama ekonomi Selatan-Selatan",
+    "opsi_e": "Kerjasama sosial Selatan-Selatan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "KTT Gerakan Non Blok X di Jakarta",
+          "peran": "konteks_inti",
+          "catatan_singkat": "KTT GNB ke-10 tahun 1992 di Jakarta yang menghasilkan Pesan Jakarta (Jakarta Message)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fokus utama KTT GNB X di Jakarta bergeser dari konfrontasi politik ke kerja sama pembangunan ekonomi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Alih teknologi menjadi bagian pendukung, tetapi payung utama hasilnya adalah kerja sama ekonomi Selatan-Selatan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerja sama hukum bukan agenda utama yang dihasilkan pada KTT GNB X di Jakarta."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "KTT GNB X di Jakarta (1992) menghasilkan Pesan Jakarta yang menekankan penguatan kerja sama ekonomi Selatan-Selatan serta dialog Utara-Selatan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Agenda utama Pesan Jakarta berfokus pada sektor ekonomi pembangunan negara-negara berkembang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "KTT GNB X Jakarta (1992) = Pesan Jakarta -> menghidupkan kerja sama Ekonomi Selatan-Selatan dan dialog Utara-Selatan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1341",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "KTT terakhir dilaksanakan di…",
+    "gambar_url": null,
+    "opsi_a": "Jakarta",
+    "opsi_b": "Teheran",
+    "opsi_c": "New Delhi",
+    "opsi_d": "Kuala Lumpur",
+    "opsi_e": "Kolombo",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "KTT terakhir dilaksanakan di",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan tidak menyebutkan nama organisasi (GNB) maupun tahun penyelenggaraan sehingga bersifat kedaluwarsa dan ambigu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jakarta menjadi tuan rumah KTT GNB X pada tahun 1992."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Merujuk pada KTT GNB ke-16 di Teheran (2012), namun pertanyaan tidak menyebut nama KTT/tahun sehingga sudah kedaluwarsa dibanding KTT GNB berikutnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "New Delhi menjadi tuan rumah KTT GNB VII pada tahun 1983."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kuala Lumpur menjadi tuan rumah KTT GNB XIII pada tahun 2003."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kolombo menjadi tuan rumah KTT GNB V pada tahun 1976."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena frasa 'KTT terakhir' tanpa keterangan tahun/urutan sudah kedaluwarsa dan tidak jelas merujuk KTT mana.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1342",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Negara-negara di kawasan Asia Tenggara pada dasarnya mempunyai persamaan sebagai berikut, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Persamaan berdasarkan letak geografis",
+    "opsi_b": "Persamaan dasar-dasar kebudayaan",
+    "opsi_c": "Persamaan nasib",
+    "opsi_d": "Persamaan kepentingan",
+    "opsi_e": "Persamaan suku",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "BAHASA INDONESIA",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Negara-negara di kawasan Asia Tenggara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Latar belakang persamaan yang mendorong berdirinya ASEAN pada 8 Agustus 1967."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari unsur yang bukan menjadi dasar persamaan negara-negara ASEAN."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Persamaan letak geografis di kawasan Asia Tenggara merupakan faktor utama terbentuknya ASEAN."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Persamaan dasar-dasar kebudayaan (rumpun budaya Asia Tenggara) menjadi faktor pengikat kawasan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Persamaan nasib sebagai bangsa yang pernah dijajah (kecuali Thailand) mendorong solidaritas regional."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Persamaan kepentingan ekonomi, keamanan, dan stabilitas kawasan merupakan alasan berdirinya ASEAN."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Negara-negara Asia Tenggara memiliki keragaman etnis dan suku bangsa yang sangat majemuk sehingga bukan didasarkan pada persamaan satu suku."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Faktor persamaan pendirian ASEAN: letak geografis, dasar kebudayaan, nasib sejarah, dan kepentingan kawasan (bukan persamaan suku/agama).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1343",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Cermati teks berikut! Dengan adanya fasilitas, kerja sama antara pemerintah dan masyarakat serta pelayanan kesehatan yang baik dan berkwalitas, akan sangat mendukung terciptanya kepercayaan dan rasa aman di masyarakat terhadap pelayanan kesehatan masyarakat dalam negeri. Kata yang penulisannya tidak sesuai dengan EYD adalah ….",
+    "gambar_url": null,
+    "opsi_a": "fasilitas",
+    "opsi_b": "kerja sama",
+    "opsi_c": "berkwalitas",
+    "opsi_d": "masyarakat",
+    "opsi_e": "negeri",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak sesuai dengan EYD",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Mengidentifikasi kata tidak baku atau salah eja menurut kaidah EYD/KBBI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Penulisan kata 'fasilitas' sudah baku sesuai KBBI dan EYD."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Penulisan kata majemuk 'kerja sama' sudah baku ditulis terpisah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penulisan 'berkwalitas' tidak sesuai dengan EYD/KBBI; bentuk bakunya menggunakan huruf 'u', yaitu 'berkualitas'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Penulisan kata 'masyarakat' sudah baku sesuai KBBI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Penulisan kata 'negeri' sudah baku sesuai KBBI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata serapan baku EYD/KBBI: kualitas (bukan kwalitas), kuitansi (bukan kwitansi), jadwal (bukan jadual).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1344",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "kalimat di bawah ini yang menggunakan huruf kapital sesuai dengan EYD adalah:",
+    "gambar_url": null,
+    "opsi_a": "bapaknya seorang Brigadir Jendral yang telah lama bertugas di Jayapura, Papua.",
+    "opsi_b": "Bapaknya seorang brigadir jendral yang telah lama bertugas di Jayapura, Papua.",
+    "opsi_c": "bapaknya seorang Brigadir Jendral yang telah lama bertugas di jayapura, Papua.",
+    "opsi_d": "Bapaknya seorang Brigadir Jendral yang telah lama bertugas di Jayapura, Papua.",
+    "opsi_e": "bapaknya seorang brigadir jendral yang telah lama bertugas di Jayapura, Papua.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menggunakan huruf kapital sesuai dengan EYD",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Huruf kapital pada awal kalimat, nama geografis, serta non-kapital untuk pangkat/jabatan yang tidak diikuti nama orang."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Awal kalimat ('bapaknya') tidak dikapitalisasi, sedangkan jabatan tanpa nama orang ('Brigadir Jendral') justru dikapitalisasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penulisan huruf kapital sudah sesuai EYD: awal kalimat dikapitalisasi ('Bapaknya'), pangkat tanpa nama orang ditulis huruf kecil ('brigadir jendral'), dan nama geografis dikapitalisasi ('Jayapura, Papua')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Awal kalimat dan nama kota ('jayapura') tidak dikapitalisasi, sementara pangkat tanpa nama orang dikapitalisasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pangkat 'Brigadir Jendral' tidak boleh dikapitalisasi karena tidak diikuti nama orang atau nama instansi resmi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Awal kalimat ('bapaknya') tidak menggunakan huruf kapital."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kapital EYD jabatan/pangkat: KAPITAL jika diikuti nama orang/daerah (Brigadir Jenderal Agus); huruf KECIL jika berdiri sendiri (seorang brigadir jenderal).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1345",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Kalimat di bawah ini yang penulisan gelar akademiknya sesuai dengan EYD adalah:",
+    "gambar_url": null,
+    "opsi_a": "Dosen Anda, Prof. Dr. Abdullah, S.S., M.Pd ialah paman Saya.",
+    "opsi_b": "Dosen Anda, Prof. DR. Abdullah, S.S, M.Pd ialah paman Saya.",
+    "opsi_c": "Dosen Anda, Prof. Dr. Abdullah, SS., MPd. ialah paman Saya.",
+    "opsi_d": "Dosen Anda, Prof. Dr. Abdullah, S.S., M.Pd. ialah paman Saya.",
+    "opsi_e": "Dosen Anda, Prof. DR. Abdullah, S.S., M.Pd. ialah paman Saya.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "penulisan gelar akademiknya sesuai dengan EYD",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Penulisan gelar depan dan belakang menggunakan titik yang benar serta tanda koma pemisah antara nama dan gelar belakang."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kurang tanda titik di akhir singkatan gelar 'M.Pd.'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Singkatan doktor ditulis 'DR.' (seharusnya 'Dr.') dan kurang tanda titik pada 'S.S.' serta 'M.Pd.'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Singkatan gelar 'SS.' dan 'MPd.' kurang tanda titik pemisah antarunsur singkatan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penulisan gelar 'Prof. Dr. Abdullah, S.S., M.Pd.' sudah sesuai kaidah EYD (singkatan gelar 'Dr.' tepat, koma sebelum gelar belakang, dan titik pada setiap unsur gelar)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menggunakan huruf kapital semua pada 'DR.' yang seharusnya ditulis 'Dr.' untuk gelar doktor."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Penulisan gelar EYD: Dr. (Doktor), Prof. (Profesor), koma setelah nama orang, dan titik pada tiap unsur singkatan gelar belakang (S.S., M.Pd.).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1347",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Piagam Jakarta atau Jakarta Charter dirumuskan oleh panitia sembilan pada",
+    "gambar_url": null,
+    "opsi_a": "29 Mei 1945",
+    "opsi_b": "1 Juni 1945",
+    "opsi_c": "22 Juni 1945",
+    "opsi_d": "17 Agustus 1945",
+    "opsi_e": "18 Agustus 1945",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Piagam Jakarta atau Jakarta Charter",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal penandatanganan Piagam Jakarta oleh Panitia Sembilan pada 22 Juni 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 29 Mei 1945 adalah pembukaan sidang pertama BPUPKI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 1 Juni 1945 adalah hari lahirnya istilah Pancasila dalam pidato Ir. Soekarno."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Piagam Jakarta (Jakarta Charter) dirumuskan dan disepakati oleh Panitia Sembilan pada tanggal 22 Juni 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 17 Agustus 1945 adalah Proklamasi Kemerdekaan RI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 18 Agustus 1945 adalah pengesahan UUD 1945 dan Pancasila oleh PPKI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kronologi 1945: 29 Mei (Sidang I BPUPKI) -> 1 Juni (Pidato Pancasila) -> 22 Juni (Piagam Jakarta) -> 18 Agustus (Pengesahan UUD 1945).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1348",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Tujuan dibentuknya panitia kecil yang kemudian dinamakan panitia sembilan adalah",
+    "gambar_url": null,
+    "opsi_a": "Menampung saran dan usul serta konsep dari anggota BPUPKI",
+    "opsi_b": "Mempersiapkan perumusan naskah proklamasi",
+    "opsi_c": "Menyusun strategi mengenai dasar hukum negara Indonesia",
+    "opsi_d": "Menyamakan nilai-nilai luhur yang dianut nenek moyang bangsa Indonesia dengan dasar negara yang akan disusun",
+    "opsi_e": "Mempersiapkan pembentukan PPKI",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tujuan dibentuknya panitia kecil yang kemudian dinamakan panitia sembilan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tugas awal menampung usulan anggota BPUPKI setelah sidang pertama berakhir 1 Juni 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Panitia kecil yang dibentuk pada akhir sidang pertama BPUPKI (yang berkembang menjadi Panitia Sembilan) bertujuan menampung saran, usul, serta konsep dasar negara dari para anggota BPUPKI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perumusan naskah proklamasi dilakukan pada malam 16–17 Agustus 1945 di rumah Laksamana Maeda, bukan oleh Panitia Sembilan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penyusunan batang tubuh UUD dilakukan pada masa sidang kedua BPUPKI melalui Panitia Perancang UUD."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bukan tujuan administratif pembentukan panitia kecil di masa reses BPUPKI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PPKI dibentuk oleh pemerintah militer Jepang pada 7 Agustus 1945 setelah BPUPKI dibubarkan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Panitia Kecil (reses Juni 1945) -> menampung usul dan konsep dasar negara dari anggota BPUPKI.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1349",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Kerja keras panitia sembilan yang berhasil menyusun piagam Jakarta di dalamnya antara lain berisi rumusan Pancasila diserahkan dan diterima BPUPKI pada tanggal",
+    "gambar_url": null,
+    "opsi_a": "10 Juli 1945",
+    "opsi_b": "14 Juli 1945",
+    "opsi_c": "15 Juli 1945",
+    "opsi_d": "17 Juli 1945",
+    "opsi_e": "19 Juli 1945",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "diserahkan dan diterima BPUPKI pada tanggal",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pelaporan rancangan pernyataan merdeka dan Pembukaan UUD (Piagam Jakarta) dalam sidang kedua BPUPKI pada 14 Juli 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 10 Juli 1945 adalah hari pembukaan sidang kedua BPUPKI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada 14 Juli 1945, rancangan pernyataan Indonesia merdeka dan pembukaan (yang memuat Piagam Jakarta) diserahkan oleh Panitia Perancang UUD dan diterima BPUPKI."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 15 Juli 1945 adalah pembahasan lanjutan rancangan batang tubuh UUD oleh Mr. Soepomo dan Soekarno."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 17 Juli 1945 adalah penutupan sidang kedua BPUPKI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sidang kedua BPUPKI sudah berakhir pada 17 Juli 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sidang II BPUPKI: 10 Juli (pembukaan), 14 Juli (penyerahan rancangan pembukaan/Piagam Jakarta), 16–17 Juli (persetujuan & penutupan).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1350",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Kerja keras panitia sembilan yang berhasil menyusun piagam Jakarta di dalamnya antara lain berisi rumusan Pancasila disetujui rancangannya oleh BPUPKI pada tanggal",
+    "gambar_url": null,
+    "opsi_a": "10 Juli 1945",
+    "opsi_b": "14 Juli 1945",
+    "opsi_c": "15 Juli 1945",
+    "opsi_d": "17 Juli 1945",
+    "opsi_e": "19 Juli 1945",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "disetujui rancangannya oleh BPUPKI pada tanggal",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Persetujuan akhir rancangan pada penutupan sidang kedua BPUPKI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 10 Juli 1945 adalah awal dimulainya sidang kedua BPUPKI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 14 Juli 1945 adalah tahap penyerahan/pelaporan rancangan pembukaan UUD kepada BPUPKI."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 15 Juli 1945 masih berada dalam tahap pembahasan rancangan batang tubuh UUD."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rancangan UUD beserta pembukaan yang memuat rumusan Pancasila disetujui secara final hingga penutupan sidang kedua BPUPKI pada 17 Juli 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 19 Juli 1945 berada setelah penutupan masa sidang kedua BPUPKI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Penyerahan rancangan ke BPUPKI = 14 Juli 1945; persetujuan/penutupan sidang II BPUPKI = 17 Juli 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1351",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Berdasarkan sila pertama Pancasila, Indonesia adalah Negara berkeTuhanan. Artinya Indonesia bukan merupakan Negara yang sekuler. Artinya",
+    "gambar_url": null,
+    "opsi_a": "Indonesia tidak memisahkan urusan agama dengan urusan negara",
+    "opsi_b": "Indonesia tidak memperdulikan urusan agama",
+    "opsi_c": "Urusan agama bukanlah urusan Negara",
+    "opsi_d": "Urusan agama dan Negara harus dipisahkan",
+    "opsi_e": "Urusan agama adalah urusan pribadi",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Indonesia bukan merupakan Negara yang sekuler",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Negara berketuhanan yang memberi ruang serta jaminan hukum bagi kehidupan beragama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Indonesia bukan negara sekuler maupun negara agama tunggal; negara tidak memisahkan urusan agama dari kehidupan bernegara melainkan melindungi dan menjamin kebebasan beragama (Pasal 29 UUD 1945)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Negara justru melindungi dan memfasilitasi kehidupan beragama warga negaranya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memisahkan urusan agama sepenuhnya dari negara merupakan ciri negara sekuler."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemisahan mutlak antara agama dan negara adalah definisi paham sekularisme."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menganggap agama semata urusan pribadi tanpa peran perlindungan negara mencerminkan pendekatan sekuler."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Indonesia bukan negara sekuler dan bukan negara teokrasi = negara berketuhanan yang tidak memisahkan nilai agama dari kehidupan bernegara.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1352",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pelaksanaan syariat Islam bagi para pemeluk agama Islam tersebut memiliki dasar hukum yang kuat. Yaitu :",
+    "gambar_url": null,
+    "opsi_a": "Pancasila sila pertama dan UUD 1945 pasal 27",
+    "opsi_b": "Pancasila sila kedua",
+    "opsi_c": "Pancasila sila ke lima dan UUD 1945 pasal 29",
+    "opsi_d": "Pancasila sila pertama dan UUD 1945 pasal 29",
+    "opsi_e": "UUD 1945 pasal 30",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pelaksanaan syariat Islam bagi para pemeluk agama Islam",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Jaminan kemerdekaan memeluk agama dan beribadat menurut agama masing-masing."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 27 UUD 1945 mengatur persamaan kedudukan warga negara di hukum, pekerjaan, dan bela negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kedua mengatur kemanusiaan yang adil dan beradab, bukan dasar hukum kebebasan beribadah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kelima mengatur keadilan sosial bagi seluruh rakyat Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pelaksanaan ibadah dan ajaran agama dijamin secara idiil oleh Pancasila sila pertama (Ketuhanan YME) dan secara konstitusional oleh Pasal 29 UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 30 UUD 1945 mengatur pertahanan dan keamanan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kebebasan beragama dan beribadah = Sila ke-1 Pancasila + Pasal 29 UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1353",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila memiliki fungsi dan peran sebagai pedoman dan pegangan dalam sikap, tingkah laku, perbuatan dalam kegiatan sehari – hari dalam kehidupan bermasyarakat, berbangsa, dan bernegara dimanapun mereka berada, merupakan pengertian dari makna Pancasila sebagai",
+    "gambar_url": null,
+    "opsi_a": "Ideologi Bangsa",
+    "opsi_b": "Falsafah Bangsa",
+    "opsi_c": "Dasar Negara",
+    "opsi_d": "Sumber Hukum",
+    "opsi_e": "Landasan konstitusi",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pedoman dan pegangan dalam sikap, tingkah laku, perbuatan dalam kegiatan sehari – hari",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Makna Pancasila sebagai pandangan/falsafah hidup bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Ideologi bangsa lebih merujuk pada sistem gagasan dan cita-cita politik bersama untuk mencapai tujuan nasional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sebagai falsafah bangsa (pandangan hidup), Pancasila berfungsi sebagai pedoman dan pegangan sikap, tingkah laku, serta perbuatan sehari-hari."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dasar negara merujuk pada kedudukan Pancasila sebagai fondasi penyelenggaraan ketatanegaraan dan hukum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sumber hukum berkaitan dengan kedudukan yuridis Pancasila dalam tata urutan peraturan perundang-undangan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Landasan konstitusi merujuk pada kedudukan UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pedoman sikap dan tingkah laku sehari-hari = Falsafah / Pandangan Hidup Bangsa; Dasar penyelenggaraan negara = Dasar Negara.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1354",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Perisai Garuda bergambar lima simbol yang memiliki arti masing-masing kecuali",
+    "gambar_url": null,
+    "opsi_a": "Bintang, sila ke-1 Pancasila, melambangkan Ketuhanan yang Maha Esa",
+    "opsi_b": "Rantai Baja, sila ke-2, melambangkan Kemanusiaan yang adil dan beradab",
+    "opsi_c": "Pohon Beringin, sila ke-3, melambangkan Persatuan Indonesia",
+    "opsi_d": "Kepala Singa, sila ke-4, melambangkan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dan permusyawaratan perwakilan",
+    "opsi_e": "Padi dan kapas, sila ke-5, melambangkan Keadilan sosial bagi seluruh rakyat Indonesia",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Perisai Garuda bergambar lima simbol",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Lima lambang sila Pancasila pada perisai Garuda: Bintang, Rantai, Pohon Beringin, Kepala Banteng, Padi dan Kapas."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari simbol perisai yang tidak sesuai dengan lambang resmi Garuda Pancasila."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Bintang memang melambangkan sila ke-1 Pancasila."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Rantai memang melambangkan sila ke-2 Pancasila."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pohon Beringin memang melambangkan sila ke-3 Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sila ke-4 Pancasila dilambangkan oleh Kepala Banteng, bukan Kepala Singa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Padi dan Kapas memang melambangkan sila ke-5 Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Simbol Perisai Garuda: 1 Bintang, 2 Rantai, 3 Pohon Beringin, 4 Kepala Banteng (bukan singa), 5 Padi & Kapas.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1355",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Manakah dibawah ini yang merupakan cirri-ciri UUD…",
+    "gambar_url": null,
+    "opsi_a": "Organisasi negara yang terlihat pada pembagian kekuasaan antara eksekitif-legislatif- yudikatif sebagai penyelenggara negara",
+    "opsi_b": "Hak asasi manusia dan warga negara",
+    "opsi_c": "Prosedur mengubah UUD dan larangan untuk mengubah hal-hal tertentu dari UUD",
+    "opsi_d": "Memuat cita-cita rakyat dan asas ideologi negara",
+    "opsi_e": "Semua jawaban benar",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "cirri-ciri UUD",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Unsur materi muatan konstitusi menurut teori hukum tata negara (Steenbeek & Sri Soemantri)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Organisasi negara dan pembagian kekuasaan merupakan salah satu unsur pokok UUD menurut Steenbeek."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jaminan hak asasi manusia dan warga negara merupakan unsur pokok UUD menurut Steenbeek."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Prosedur mengubah UUD memang ciri pokok konstitusi, namun pilihan 'Semua jawaban benar' juga tersedia sehingga penunjukan kunci tunggal ini rancu."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memuat cita-cita rakyat dan asas ideologi negara juga merupakan ciri UUD menurut Sri Soemantri."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Karena seluruh pernyataan lain benar secara teori konstitusi, pilihan 'Semua jawaban benar' seharusnya lebih tepat dibanding memilih satu unsur saja."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena seluruh unsur pada pilihan lain merupakan ciri/isi UUD sehingga kunci jawaban tunggal bertentangan dengan opsi 'Semua jawaban benar'.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1356",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut UUD 1945 pasal 34, fasilitas layanan kesehatan dan fasilitas pelayanan umum yang layak harus disediakan oleh…",
+    "gambar_url": null,
+    "opsi_a": "Pemerintah",
+    "opsi_b": "Mentri kesehatan",
+    "opsi_c": "Negara",
+    "opsi_d": "Mentri pekerjaan umum",
+    "opsi_e": "Menkokesra",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 34",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pasal 34 Ayat (3) UUD 1945 tentang tanggung jawab penyediaan layanan kesehatan dan fasilitas umum."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Meskipun dalam praktik dijalankan pemerintah, bunyi eksplisit Pasal 34 Ayat (3) UUD 1945 menyebut 'Negara'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Kesehatan adalah pejabat sektoral pelaksana, bukan subjek konstitusional dalam teks Pasal 34."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 34 Ayat (3) UUD 1945 secara tegas menyatakan bahwa 'Negara bertanggung jawab atas penyediaan fasilitas pelayanan kesehatan dan fasilitas pelayanan umum yang layak.'"
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Pekerjaan Umum bukan subjek yang disebut dalam teks Pasal 34 UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menkokesra adalah jabatan kementerian koordinator, bukan subjek hukum konstitusional dalam Pasal 34."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 34 UUD 1945: Ayat 1 (fakir miskin dipelihara negara), Ayat 2 (negara kembangkan jaminan sosial), Ayat 3 (negara sediakan faskes & fasilitas umum).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1357",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Penghapusan Dewan Pertimbangan Agung adalah berdasarkan amandemen tahun…",
+    "gambar_url": null,
+    "opsi_a": "1999",
+    "opsi_b": "2000",
+    "opsi_c": "2001",
+    "opsi_d": "2002",
+    "opsi_e": "2003",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Penghapusan Dewan Pertimbangan Agung",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Penghapusan Bab IV tentang DPA dilakukan pada Perubahan Keempat UUD 1945 tahun 2002."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen tahun 1999 (Kesatu) belum menghapus keberadaan DPA."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen tahun 2000 (Kedua) tidak menghapus Bab IV tentang DPA."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen tahun 2001 (Ketiga) membentuk DPD, MK, dan KY, belum menghapus DPA."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penghapusan Dewan Pertimbangan Agung (DPA) ditetapkan dalam Amandemen Keempat UUD 1945 pada tahun 2002 (10 Agustus 2002)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada amandemen UUD 1945 pada tahun 2003."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Penghapusan DPA = Amandemen Keempat UUD 1945 (2002).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1358",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Kedudukan UUD 1945 adalah sebagaimana yang dijelaskan dibawah ini, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Hukum dasar tertulis yang berlaku di Indonesia",
+    "opsi_b": "Sumber hukum tertinggi yang berlaku di Indonesia",
+    "opsi_c": "Konstitusi yang berlaku di Indonesia sejak 5 juli 1945",
+    "opsi_d": "Satu-satunya dasar hukum yang berlaku di Indonesia",
+    "opsi_e": "Sebagian hukum dasar yang berlaku di Indonesia",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kedudukan UUD 1945",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sifat UUD 1945 sebagai hukum dasar tertulis yang berlaku sejak 18 Agustus 1945 (dan kembali berlaku via Dekrit 5 Juli 1959)."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang keliru mengenai kedudukan UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "UUD 1945 memang merupakan hukum dasar tertulis yang berlaku di Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "UUD 1945 merupakan hukum dasar tertinggi dalam hierarki perundang-undangan Indonesia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pernyataan 'sejak 5 juli 1945' jelas keliru karena UUD 1945 disahkan pada 18 Agustus 1945 dan diberlakukan kembali melalui Dekrit Presiden 5 Juli 1959."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menyebut UUD 1945 sebagai 'satu-satunya dasar hukum' juga kurang tepat karena masih ada hukum dasar tidak tertulis (konvensi ketatanegaraan)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "UUD 1945 adalah sebagian dari hukum dasar negara (yakni hukum dasar yang tertulis, di samping konvensi)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena selain kekeliruan tanggal '5 juli 1945', terdapat pernyataan lain ('satu-satunya dasar hukum') yang juga tidak tepat menurut teori konstitusi.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1359",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Gubernur , Bupati, dan Walikota dipilih secara…",
+    "gambar_url": null,
+    "opsi_a": "Terbuka",
+    "opsi_b": "Langsung",
+    "opsi_c": "Demokratis",
+    "opsi_d": "Voting",
+    "opsi_e": "Kekeluargaan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Gubernur , Bupati, dan Walikota dipilih secara",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Rumusan eksplisit Pasal 18 Ayat (4) UUD 1945 hasil Amandemen Kedua."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Terbuka bukanlah istilah konstitusional yang tercantum dalam teks Pasal 18 Ayat (4) UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Meski pilkada kini dilaksanakan langsung, teks asli Pasal 18 Ayat (4) UUD 1945 berbunyi 'dipilih secara demokratis' (sehingga membolehkan mekanisme langsung maupun melalui DPRD menurut UU)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 18 Ayat (4) UUD 1945, Gubernur, Bupati, dan Wali Kota masing-masing sebagai kepala pemerintah daerah dipilih secara demokratis."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Voting hanyalah salah satu teknik pemungutan suara, bukan bunyi pasal UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kekeluargaan adalah asas perekonomian nasional dalam Pasal 33, bukan mekanisme pemilihan kepala daerah pada Pasal 18."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jebakan klasik UUD 1945: Presiden/Wapres, DPR, DPD, DPRD dipilih 'langsung' (Pasal 6A & 22E); Kepala Daerah (Pasal 18 Ayat 4) dipilih 'secara demokratis'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1360",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Rancangan undang-undang anggaran pendapatan dan belanja negara diajukan oleh Presiden untuk dibahas bersama Dewan Perwakilan Rakyat dengan memperhatikan pertimbangan…",
+    "gambar_url": null,
+    "opsi_a": "Rakyat",
+    "opsi_b": "MPR",
+    "opsi_c": "DPD",
+    "opsi_d": "Politik",
+    "opsi_e": "BPK",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Rancangan undang-undang anggaran pendapatan dan belanja negara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mekanisme pembahasan RUU APBN dalam Pasal 23 Ayat (2) UUD 1945."
+        },
+        {
+          "frasa": "dengan memperhatikan pertimbangan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Peran konstitusional Dewan Perwakilan Daerah (DPD) dalam pembahasan RUU APBN."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rakyat tidak memberikan pertimbangan formal langsung dalam pembahasan RUU APBN di parlemen."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak berwenang membahas atau memberi pertimbangan atas RUU APBN."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 23 Ayat (2) UUD 1945, RUU APBN diajukan oleh Presiden untuk dibahas bersama DPR dengan memperhatikan pertimbangan Dewan Perwakilan Daerah (DPD)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Politik bukan nama lembaga negara pemberi pertimbangan konstitusional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "BPK bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara (Pasal 23E), bukan memberi pertimbangan RUU APBN."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 23 Ayat (2) UUD 1945: RUU APBN diajukan Presiden -> dibahas bersama DPR -> memperhatikan pertimbangan DPD.",
+      "perlu_review_manual": false
+    }
+  }
+]

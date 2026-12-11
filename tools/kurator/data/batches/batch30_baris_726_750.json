@@ -1,0 +1,1407 @@
+[
+  {
+    "id_soal": "TWK-1448",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Bangsa Indonesia melakukan hubungan dan kerjasama yang baik dengan negara lain di dunia. Hal ini merupakan cerminan",
+    "gambar_url": null,
+    "opsi_a": "Sila Pertama",
+    "opsi_b": "Sila Kedua",
+    "opsi_c": "Sila Ketiga",
+    "opsi_d": "Sila Keempat",
+    "opsi_e": "Sila Kelima",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "hubungan dan kerjasama yang baik dengan negara lain di dunia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Butir pengamalan sila kedua Pancasila: menghormati dan bekerja sama dengan bangsa lain sebagai sesama umat manusia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama berfokus pada ketuhanan dan kerukunan antarumat beragama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengembangkan sikap hormat-menghormati dan bekerja sama dengan bangsa lain merupakan butir pengamalan sila kedua Pancasila (Kemanusiaan yang Adil dan Beradab)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sila ketiga berfokus pada persatuan nasional dan ketertiban dunia dari sudut pandang kepentingan nasional, sedangkan kerja sama antarbangsa sebagai bagian umat manusia ada di sila kedua."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berfokus pada musyawarah mufakat dan kedaulatan rakyat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kelima berfokus pada keadilan sosial dan pemerataan kesejahteraan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci Sila ke-2 = menjalin hubungan, menghormati, dan bekerja sama dengan bangsa lain (bagian dari seluruh umat manusia).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1449",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Bergaya hidup mewah tanpa rasa peduli di Negara berkembang seperti Indonesia sedangkan di sekitar masih banyak rakrat miskin, adalah bertolak belakang dengan pengamalan pancasila",
+    "gambar_url": null,
+    "opsi_a": "Sila Pertama",
+    "opsi_b": "Sila Kedua",
+    "opsi_c": "Sila Ketiga",
+    "opsi_d": "Sila Keempat",
+    "opsi_e": "Sila Kelima",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Bergaya hidup mewah tanpa rasa peduli",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pelanggaran butir sila kelima Pancasila tentang larangan pemborosan dan gaya hidup mewah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama berfokus pada ketuhanan dan kebebasan beribadah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Meskipun menyinggung empati sosial, butir larangan pemborosan dan gaya hidup mewah secara eksplisit berada pada sila kelima."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga berfokus pada persatuan bangsa dan cinta tanah air."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berfokus pada musyawarah mufakat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Butir pengamalan sila kelima secara tegas melarang penggunaan hak milik untuk hal-hal yang bersifat pemborosan dan gaya hidup mewah di tengah kesenjangan sosial."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci Sila ke-5 = anti-pemborosan, tidak bergaya hidup mewah, adil, dan peduli kesejahteraan sosial.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1450",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Hubungan sosial yang selaras, serasi, seimbang antara individu dan masyarakat dijiwai oleh nilai- nilai Pancasila, yaitu",
+    "gambar_url": null,
+    "opsi_a": "Sila Pertama",
+    "opsi_b": "Sila Kedua",
+    "opsi_c": "Sila Ketiga",
+    "opsi_d": "Sila Keempat",
+    "opsi_e": "Sila Kelima",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "selaras, serasi, seimbang antara individu dan masyarakat",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Keseimbangan antara hak dan kewajiban sosial dalam sila kelima Pancasila."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama berfokus pada hubungan manusia dengan Tuhan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sila kedua menekankan persamaan derajat dan kemanusiaan, sedangkan keseimbangan hak dan kewajiban individu-masyarakat merupakan inti sila kelima."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga berfokus pada persatuan dan kesatuan bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berfokus pada musyawarah mufakat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mewujudkan keseimbangan antara hak dan kewajiban serta keselarasan hidup antara individu dan masyarakat merupakan nilai inti sila kelima (Keadilan Sosial)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Keseimbangan hak-kewajiban & keselarasan individu-masyarakat = Sila ke-5 (Keadilan Sosial).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1451",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila sebagai ideologi terbuka, senantiasa mampu menyesuaikan dengan..............",
+    "gambar_url": null,
+    "opsi_a": "Perbedaan pendapat antar parpol",
+    "opsi_b": "Rezim pemerintahan yang berkuasa",
+    "opsi_c": "Kemajuan zaman, IPTEK, dan dinamika masyarakat",
+    "opsi_d": "Budaya bangsa dan budaya manca Negara",
+    "opsi_e": "Perkembangan generasi muda sebagai generasi penerus",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila sebagai ideologi terbuka",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sifat ideologi terbuka yang dinamis mengikuti perkembangan zaman, iptek, dan aspirasi masyarakat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pancasila tidak berubah mengikuti kepentingan atau perbedaan pendapat antarpartai politik."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pancasila tidak menyesuaikan diri dengan selera rezim pemerintahan yang berkuasa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Secara teori PPKn, ideologi terbuka justru ditandai oleh kemampuannya menyesuaikan diri dengan kemajuan zaman, iptek, dan dinamika masyarakat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun kurang tepat karena penyesuaian utama ideologi terbuka adalah terhadap dinamika zaman, iptek, dan masyarakat, bukan sekadar budaya mancanegara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Perkembangan generasi muda merupakan bagian dari dinamika masyarakat, tetapi rumusan paling lengkap tetap kemajuan zaman, iptek, dan dinamika masyarakat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal kurang selaras dengan rumusan baku ideologi terbuka (kemajuan zaman, iptek, dan dinamika masyarakat).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1452",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut Pasal 36B UUD 1945, Indonesia Raya adalah…",
+    "gambar_url": null,
+    "opsi_a": "Lagu Kebangsaan",
+    "opsi_b": "Lagu Nasional",
+    "opsi_c": "Lagu Patriotik",
+    "opsi_d": "Lagu Wajib",
+    "opsi_e": "Lagu Resmi",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pasal 36B UUD 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pasal hasil Amandemen Kedua yang menetapkan Indonesia Raya sebagai Lagu Kebangsaan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 36B UUD 1945 berbunyi: 'Lagu Kebangsaan ialah Indonesia Raya.'"
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah konstitusional dalam Pasal 36B adalah 'Lagu Kebangsaan', bukan 'Lagu Nasional'."
+        },
+        {
+          "opsi": "C",
+          "tipe_coh": "semantic_trap",
+          "alasan": "Bukan istilah resmi dalam UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Lagu wajib adalah kategori lagu perjuangan untuk pendidikan, bukan sebutan konstitusional Indonesia Raya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah resmi menurut Pasal 36B UUD 1945 adalah Lagu Kebangsaan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 36B UUD 1945 = Lagu Kebangsaan ialah Indonesia Raya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1453",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Amandemen UUD, dapat pula diartikan dengan..",
+    "gambar_url": null,
+    "opsi_a": "Mengubah UUD",
+    "opsi_b": "Merumuskan UUD",
+    "opsi_c": "Mengembalikan UUD kepada semangat asalnya",
+    "opsi_d": "Mengganti UUD",
+    "opsi_e": "Mengkritisi UUD",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Amandemen UUD",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Perubahan atau penyempurnaan sebagian pasal UUD tanpa mengganti keseluruhan konstitusi maupun Pembukaannya."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Amandemen UUD berarti mengubah, menambah, atau menyempurnakan pasal-pasal UUD dengan tetap mempertahankan kerangka dasar dan Pembukaannya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merumuskan UUD adalah penyusunan konstitusi baru dari awal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengembalikan UUD kepada naskah asli bukanlah arti dari amandemen."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mengganti UUD berarti mencabut seluruh konstitusi lama dan menggantinya dengan konstitusi baru (seperti UUD 1945 ke Konstitusi RIS), bukan amandemen."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengkritisi UUD hanyalah kajian akademik atau pendapat, bukan tindakan perubahan hukum konstitusi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Amandemen = Mengubah/menyempurnakan sebagian pasal UUD (bukan mengganti seluruh UUD).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1454",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut konstitusi RI, kapankah Mahkamah Konstitusi selambat-lambatnya dibentuk?",
+    "gambar_url": null,
+    "opsi_a": "17 Agustus 2000",
+    "opsi_b": "17 Agustus 2001",
+    "opsi_c": "17 Agustus 2002",
+    "opsi_d": "17 Agustus 2003",
+    "opsi_e": "17 Agustus 2004",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Mahkamah Konstitusi selambat-lambatnya dibentuk",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Batas waktu pembentukan MK dalam Pasal III Aturan Peralihan UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 2000 merupakan tahun Amandemen Kedua sebelum MK dibentuk pada Amandemen Ketiga (2001)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen Ketiga yang melahirkan gagasan MK baru disahkan pada November 2001."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pada 10 Agustus 2002 disahkan Amandemen Keempat yang menetapkan tenggat pembentukan MK pada tahun 2003."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal III Aturan Peralihan UUD 1945, Mahkamah Konstitusi dibentuk selambat-lambatnya pada tanggal 17 Agustus 2003."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 2004 sudah melewati tenggat konstitusional pembentukan MK (MK resmi berdiri 13 Agustus 2003)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal III Aturan Peralihan UUD 1945: MK dibentuk selambat-lambatnya 17 Agustus 2003 (sebelumnya wewenang dijalankan MA).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1455",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Setelah Amandemen, UUD 1945 terdiri dari … pasal",
+    "gambar_url": null,
+    "opsi_a": "190",
+    "opsi_b": "191",
+    "opsi_c": "192",
+    "opsi_d": "193",
+    "opsi_e": "194",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Setelah Amandemen, UUD 1945 terdiri dari",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Setelah amandemen, UUD 1945 terdiri dari 73 pasal (atau 37 nomor pasal + aturan peralihan/tambahan), bukan 194 pasal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Angka 190 tidak merujuk pada jumlah pasal UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Angka 191 tidak merujuk pada jumlah pasal UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Angka 192 tidak merujuk pada jumlah pasal UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Angka 193 tidak merujuk pada jumlah pasal UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun angka 194 merupakan jumlah ayat (dalam sejumlah penghitungan), sedangkan jumlah pasal UUD 1945 pasca-amandemen adalah 73 pasal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pertanyaan menanyakan jumlah 'pasal' padahal angka kunci 194 merujuk pada jumlah 'ayat' (pasal pasca-amandemen berjumlah 73 pasal).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1456",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Batang tubuh UUD 1945 setelah amandemen, terbagi atas berapa bab?",
+    "gambar_url": null,
+    "opsi_a": "20",
+    "opsi_b": "21",
+    "opsi_c": "22",
+    "opsi_d": "23",
+    "opsi_e": "24",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Batang tubuh UUD 1945 setelah amandemen, terbagi atas berapa bab",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "16 bab awal dikurangi 1 bab dihapus (Bab IV DPA) ditambah 5 bab sisipan (VIIA, VIIB, VIIIA, IXA, XA) = 20 bab."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Setelah 4 kali amandemen, batang tubuh UUD 1945 terdiri atas 20 bab aktif (16 bab awal dikurangi Bab IV tentang DPA yang dihapus, ditambah 5 bab baru: VIIA, VIIB, VIIIA, IXA, dan XA)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Angka 21 muncul jika masih menghitung Bab IV (DPA) yang sebenarnya telah dihapus."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jumlah bab UUD 1945 pasca-amandemen bukan 22 bab."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jumlah bab UUD 1945 pasca-amandemen bukan 23 bab."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jumlah bab UUD 1945 pasca-amandemen bukan 24 bab."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Struktur UUD 1945 setelah Amandemen: 20 Bab aktif (16 - 1 Bab IV + 5 Bab sisipan), 73 Pasal.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1457",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Usul perubahan pasal-pasal UUD dapat diagendakan dalam sidang MPR, apabila diajukan oleh…",
+    "gambar_url": null,
+    "opsi_a": "Sekurang-kurangnya 1/3 anggota DPR",
+    "opsi_b": "Sekurang-kurangnya 1/3 anggota MPR",
+    "opsi_c": "Sekurang-kurangnya 1/2 anggota DPR",
+    "opsi_d": "Sekurang-kurangnya 1/2 anggota MPR",
+    "opsi_e": "Sekurang-kurangnya 1/2 anggota DPR dan 1/3 anggota MPR",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Usul perubahan pasal-pasal UUD",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Syarat pengajuan usul amandemen UUD 1945 dalam Pasal 37 Ayat (1): minimal 1/3 dari jumlah anggota MPR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengajuan usul perubahan UUD dilakukan oleh anggota MPR, bukan hanya anggota DPR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 37 Ayat (1) UUD 1945, usul perubahan pasal-pasal UUD dapat diagendakan dalam sidang MPR apabila diajukan oleh sekurang-kurangnya 1/3 dari jumlah anggota MPR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bukan 1/2 anggota DPR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Syarat 1/2 dari jumlah anggota MPR (atau +1) merupakan syarat persetujuan putusan perubahan UUD (Ayat 4), bukan syarat pengajuan usul (Ayat 1)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 37 Ayat (1) hanya mensyaratkan pengajuan oleh minimal 1/3 anggota MPR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 37 UUD 1945: Usul = min. 1/3 anggota MPR; Kuorum sidang = min. 2/3 anggota MPR; Putusan = min. 50%+1 seluruh anggota MPR.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1458",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Tujuan NKRI terdapat pada pembukaan UUD 1945 alinea ke…",
+    "gambar_url": null,
+    "opsi_a": "I",
+    "opsi_b": "II",
+    "opsi_c": "III",
+    "opsi_d": "IV",
+    "opsi_e": "V",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tujuan NKRI terdapat pada pembukaan UUD 1945 alinea ke",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Empat tujuan negara RI (melindungi segenap bangsa, memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, ikut melaksanakan ketertiban dunia) ada di Alinea IV."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea I berisi dalil objektif dan subjektif penolakan terhadap segala bentuk penjajahan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea II berisi penghargaan atas perjuangan kemerdekaan menuju Indonesia merdeka, bersatu, berdaulat, adil, dan makmur."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea III berisi pernyataan kemerdekaan atas berkat rahmat Allah Yang Maha Kuasa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tujuan NKRI, bentuk negara republik berkedaulatan rakyat, dan dasar negara Pancasila seluruhnya tercantum pada Alinea IV Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembukaan UUD 1945 hanya terdiri dari 4 alinea (tidak ada alinea V)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tujuan NKRI + Pancasila + Bentuk Negara = Alinea IV Pembukaan UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1459",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "BPUPKI menerima dan menyetujui dan menjadikannya Rancangan Undang-Undang Dasar pada tanggal...",
+    "gambar_url": null,
+    "opsi_a": "1 Juni 1945",
+    "opsi_b": "13 Juli 1945",
+    "opsi_c": "17 Juli 1945",
+    "opsi_d": "18 Agustus 1945",
+    "opsi_e": "27 Desember 1945",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "BPUPKI menerima dan menyetujui dan menjadikannya Rancangan Undang-Undang Dasar pada tanggal",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Penutupan Sidang II BPUPKI pada 17 Juli 1945 setelah menerima hasil rancangan UUD."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 1 Juni 1945 adalah akhir sidang pertama BPUPKI (pidato Pancasila Ir. Soekarno)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 13 Juli 1945 adalah pembahasan rancangan UUD oleh Panitia Kecil Perancang UUD pimpinan Soepomo."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rancangan UUD diterima dan disetujui BPUPKI hingga penutupan sidang kedua pada tanggal 17 Juli 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 18 Agustus 1945 adalah pengesahan resmi UUD 1945 oleh PPKI (bukan BPUPKI)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BPUPKI sudah dibubarkan pada 7 Agustus 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "BPUPKI setujui rancangan UUD = 16–17 Juli 1945; PPKI sahkan UUD 1945 = 18 Agustus 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1461",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Bhinneka Tunggal Ika mengungkapkan bahwa,kecuali...",
+    "gambar_url": null,
+    "opsi_a": "Semboyan persatuan dan kesatuan yang berasal dari keanekaragaman",
+    "opsi_b": "Walaupun terdiri atas berbagai suku yang beranekaragam budaya daerah, tetap satu bangsa Indonesia",
+    "opsi_c": "Memiliki bahasa dan tanah air yang sama, yaitu Bahasa Indonesia dan tanah air Indonesia",
+    "opsi_d": "Bendera kebangsaan merah putih sebagai lambang identitas bangsa dan bersatu padu di bawah falsafah serta dasar negara Pancasila",
+    "opsi_e": "Indonesia beranekaragam budaya, geografis, agama, dan lainnya, maka pedoman masing- masing di antaranya harus dipegang teguh secara sungguh-sungguh dan dipraktikkan dalam kehidupan sehari-hari",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Bhinneka Tunggal Ika mengungkapkan bahwa,kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang tidak sesuai atau menyempitkan makna persatuan Bhinneka Tunggal Ika."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Bhinneka Tunggal Ika memang semboyan persatuan dan kesatuan yang lahir dari keanekaragaman bangsa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Meski terdiri dari beragam suku dan budaya daerah, tetap satu bangsa Indonesia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Persamaan bahasa persatuan (Bahasa Indonesia) dan tanah air (Indonesia) merupakan wujud persatuan bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Bendera Merah Putih dan dasar negara Pancasila merupakan pengikat identitas nasional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menekankan pemegangan teguh pedoman masing-masing secara terpisah tanpa orientasi persatuan nasional bukanlah makna pemersatu yang diungkapkan Bhinneka Tunggal Ika."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bhinneka Tunggal Ika = berbeda-beda (suku, budaya, agama) tetapi tetap satu jua dalam NKRI di bawah Pancasila.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1462",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemilihan Gubernur dan Wakil Gubernur diselenggarakan oleh…",
+    "gambar_url": null,
+    "opsi_a": "KPU",
+    "opsi_b": "KPUD",
+    "opsi_c": "KPPS",
+    "opsi_d": "MPR",
+    "opsi_e": "DPR",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemilihan Gubernur dan Wakil Gubernur",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Penyelenggara pemilihan kepala daerah tingkat provinsi adalah KPU Provinsi / KPUD."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "KPU RI menyelenggarakan pemilu nasional (Pilpres dan Pileg), sedangkan penyelenggara teknis pilkada di daerah adalah KPU Daerah/Provinsi (KPUD)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pemilihan Gubernur dan Wakil Gubernur diselenggarakan oleh Komisi Pemilihan Umum Daerah (KPUD/KPU Provinsi)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KPPS adalah kelompok penyelenggara pemungutan suara di tingkat TPS."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR adalah lembaga legislatif/perwakilan tingkat pusat, bukan penyelenggara pilkada."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR adalah lembaga legislatif pusat, bukan penyelenggara pemilihan kepala daerah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pemilihan Gubernur/Bupati/Wali Kota diselenggarakan oleh KPUD (KPU Provinsi/Kabupaten/Kota).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1463",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lembaga tinggi negara yang memiliki tugas memeriksa pengelolaan dan tanggung jawab terhadap uang negara adalah…",
+    "gambar_url": null,
+    "opsi_a": "DPD",
+    "opsi_b": "KY",
+    "opsi_c": "BPD",
+    "opsi_d": "MK",
+    "opsi_e": "BPK",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "memeriksa pengelolaan dan tanggung jawab terhadap uang negara",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tugas konstitusional BPK dalam Pasal 23E Ayat (1) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPD adalah lembaga perwakilan daerah di tingkat pusat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KY adalah lembaga pengawas etik hakim dan pengusul calon hakim agung."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "BPD (Bank Pembangunan Daerah / Badan Permusyawaratan Desa) merupakan singkatan yang sengaja mengecoh kemiripan huruf dengan BPK."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MK adalah lembaga pengawal konstitusi di bidang yudikatif."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 23E Ayat (1) UUD 1945, Badan Pemeriksa Keuangan (BPK) bertugas memeriksa pengelolaan dan tanggung jawab tentang keuangan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pemeriksa pengelolaan dan tanggung jawab keuangan negara (Pasal 23E) = BPK.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1464",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menyusun undang-undang adalah fungsi DPR…",
+    "gambar_url": null,
+    "opsi_a": "Interpelasi",
+    "opsi_b": "Anggaran",
+    "opsi_c": "Pengawasan",
+    "opsi_d": "Amandemen",
+    "opsi_e": "Legislasi",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Menyusun undang-undang",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Fungsi legislasi DPR dalam Pasal 20 dan 20A Ayat (1) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Interpelasi adalah hak DPR untuk meminta keterangan pemerintah, bukan fungsi penyusunan undang-undang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fungsi anggaran berkaitan dengan pembahasan dan persetujuan APBN."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fungsi pengawasan berkaitan dengan pengawasan pelaksanaan undang-undang dan kebijakan pemerintah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen UUD merupakan kewenangan MPR, bukan fungsi utama DPR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menyusun dan membentuk undang-undang bersama Presiden merupakan perwujudan fungsi legislasi DPR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "3 Fungsi DPR (Pasal 20A Ayat 1): Legislasi = menyusun UU; Anggaran = APBN; Pengawasan = mengawasi pemerintah.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1465",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Hak yang dimiliki anggota DPR salah satunya adalah menetapkan anggaran belanja negara. Hak tersebut merupakan pengertian dari hak…",
+    "gambar_url": null,
+    "opsi_a": "Petisi",
+    "opsi_b": "Angket",
+    "opsi_c": "Budget",
+    "opsi_d": "Interpelasi",
+    "opsi_e": "Amandemen",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menetapkan anggaran belanja negara",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Istilah klasik hak DPR di bidang APBN (Hak Budget)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hak petisi adalah hak menyampaikan usul/permohonan kepada lembaga berwenang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hak angket adalah hak menyelidiki dugaan penyimpangan kebijakan pemerintah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Hak DPR untuk membahas dan menetapkan anggaran pendapatan dan belanja negara disebut hak budget (hak anggaran)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hak interpelasi adalah hak meminta keterangan kepada pemerintah mengenai kebijakan penting."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hak amandemen dalam teori parlemen adalah hak mengajukan perubahan atas rancangan undang-undang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hak Budget (Anggaran) = hak DPR menetapkan/menyetujui APBN; Hak Inisiatif = mengusulkan RUU; Hak Amandemen = mengubah RUU.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1466",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Boedi Oetomo didirikan oleh...",
+    "gambar_url": null,
+    "opsi_a": "Dr. Soetomo",
+    "opsi_b": "Dr. Soetomo dan dr. Wahidin Sudiro Husodo",
+    "opsi_c": "Dr. Soetomo dan kawan-kawan",
+    "opsi_d": "Dr. Wahidin",
+    "opsi_e": "Panglima Polim",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Boedi Oetomo didirikan oleh",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Organisasi modern pertama di Indonesia (20 Mei 1908) oleh Dr. Soetomo dan rekan-rekan mahasiswa STOVIA."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dr. Soetomo tidak mendirikannya seorang diri, melainkan bersama rekan-rekan mahasiswa STOVIA."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "dr. Wahidin Sudirohusodo adalah penggagas/inspirator dana pelajar (Studiefonds), sedangkan pendiri formal Boedi Oetomo adalah Dr. Soetomo dan mahasiswa STOVIA."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Boedi Oetomo didirikan pada tanggal 20 Mei 1908 di Jakarta oleh Dr. Soetomo bersama kawan-kawannya sesama mahasiswa STOVIA (seperti Goenawan Mangoenkoesoemo dan Soeradji)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "dr. Wahidin Sudirohusodo berperan sebagai pendorong gagasan, bukan pendiri tunggal Boedi Oetomo."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Panglima Polim adalah tokoh pejuang Perang Aceh."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Boedi Oetomo (20 Mei 1908): Penggagas = dr. Wahidin Sudirohusodo; Pendiri = Dr. Soetomo dan kawan-kawan (mahasiswa STOVIA).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1467",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Indische Partij didirikan oleh...",
+    "gambar_url": null,
+    "opsi_a": "Dr. Tjipto Mangunkusumo, Suwardi Suryaningrat, dan HOS Tjokroaminoto",
+    "opsi_b": "Suwardi Suryaningrat, HOS Tjokroaminoto, dan Douwes Deker",
+    "opsi_c": "Dr. Tjipto Mangunkusumo, Ki Hajar Dewantara, dan HOS Tjokroaminoto",
+    "opsi_d": "Dr. Tjipto Mangunkusumo, Suwardi Suryaningrat, dan Douwes Deker",
+    "opsi_e": "Dr. Soetomo, Ki Hajar Dewantara, dan dr. Wahidin Sudiro Husodo",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Indische Partij didirikan oleh",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Partai politik pertama di Hindia Belanda (25 Desember 1912) oleh Tiga Serangkai."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "H.O.S. Tjokroaminoto adalah pemimpin Sarekat Islam, bukan pendiri Indische Partij."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mencantumkan H.O.S. Tjokroaminoto dan menghilangkan dr. Cipto Mangunkusumo."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menyebutkan Ki Hajar Dewantara dan dr. Cipto, tetapi memasukkan H.O.S. Tjokroaminoto menggantikan Douwes Dekker."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Indische Partij didirikan di Bandung pada 25 Desember 1912 oleh Tiga Serangkai: dr. Cipto Mangunkusumo, Suwardi Suryaningrat (Ki Hajar Dewantara), dan E.F.E. Douwes Dekker (Danudirja Setiabudi)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dr. Soetomo dan dr. Wahidin Sudirohusodo adalah tokoh Boedi Oetomo."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Indische Partij (1912) = Tiga Serangkai: Douwes Dekker (Setiabudi) + Cipto Mangunkusumo + Suwardi Suryaningrat (Ki Hajar Dewantara).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1468",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lahirnya Sumpah Pemuda pada tanggal...",
+    "gambar_url": null,
+    "opsi_a": "27 Agustus 1928",
+    "opsi_b": "28 Agustus 1928",
+    "opsi_c": "27-Sep-28",
+    "opsi_d": "28-Sep-28",
+    "opsi_e": "28 Oktober 1928",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lahirnya Sumpah Pemuda",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Penutupan Kongres Pemuda II tanggal 28 Oktober 1928."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bulan Agustus bukan waktu penyelenggaraan Kongres Pemuda II."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bulan Agustus bukan tanggal ikrar Sumpah Pemuda."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bulan September bukan waktu Kongres Pemuda II."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bulan September bukan tanggal lahirnya Sumpah Pemuda."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sumpah Pemuda diikrarkan pada penutupan Kongres Pemuda II di Jakarta pada tanggal 28 Oktober 1928."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kongres Pemuda II & Sumpah Pemuda = 27–28 Oktober 1928 (diperingati 28 Oktober).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1469",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pencetus Sumpah Pemuda adalah...",
+    "gambar_url": null,
+    "opsi_a": "Pemuda Kaum Betawi, Jong Ambon, dan Jong Java",
+    "opsi_b": "Jong Celebes, Jong Batak, dan Pemuda Indonesia",
+    "opsi_c": "Organisasi PPPI, Jong Sumatranen, dan Pemuda Indonesia",
+    "opsi_d": "Jong Islamiten Bond, Jong Java, dan Partai Nasional Indonesia",
+    "opsi_e": "Perhimpunan Indonesia Nederland, Partai Nasional Indonesia, dan Pemuda Indonesia",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pencetus Sumpah Pemuda",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kongres Pemuda II diprakarsai oleh PPPI bersama organisasi-organisasi kepemudaan daerah seperti Jong Java, Jong Sumatranen Bond, dan Pemuda Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pemuda Kaum Betawi, Jong Ambon, dan Jong Java merupakan bagian dari organisasi pemuda peserta Kongres Pemuda II."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jong Celebes, Jong Batak, dan Pemuda Indonesia termasuk peserta aktif Kongres Pemuda II."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "PPPI merupakan pemrakarsa utama Kongres Pemuda II bersama Jong Sumatranen Bond dan Pemuda Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Partai Nasional Indonesia adalah partai politik, bukan organisasi pemuda dalam Kongres Pemuda II."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun mencantumkan PNI (partai politik) dan Perhimpunan Indonesia di Belanda alih-alih PPPI sebagai pemrakarsa Kongres Pemuda II."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal memasukkan partai politik (PNI) alih-alih PPPI sebagai pemrakarsa Kongres Pemuda II.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1470",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu unsur utama geopolitik adalah konsepsi frontier atau konsepsi batas imajiner dari dua negara. Konsepsi ini terjadi karena ...",
+    "gambar_url": null,
+    "opsi_a": "Pengaruh dari negara diluar boundary (batas resmi dua negara). Pengaruh asing tersebut berawal dari budaya, ekonomi, social, agama dan ras.",
+    "opsi_b": "penguasaan ruang secara de facto dan de jure akan memberikan legitimasi kekuasaan politik",
+    "opsi_c": "semangat kesatuan dan persatuan menjadi salah satu kekuatan untuk menghambat datangnya ancaman dari luar",
+    "opsi_d": "kebutuhan hubungan politik di seluruh penjuru dunia tanpa batas",
+    "opsi_e": "perkembangan teknologi menuntut hungan manusia dari segala aspek kehidupan yang berbeda untuk bekerja sama",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "konsepsi frontier atau konsepsi batas imajiner",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pengaruh sosial, budaya, dan ekonomi dari luar batas resmi negara (boundary) yang membentuk zona peralihan imajiner."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam geopolitik, frontier adalah batas imajiner akibat interaksi dan pengaruh budaya, ekonomi, sosial, agama, maupun ras dari negara di luar batas resmi (boundary)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penguasaan ruang secara de facto dan de jure merujuk pada konsep kedaulatan wilayah (sovereignty), bukan frontier."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penghambatan ancaman dari luar lebih berkaitan dengan konsep ketahanan nasional."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hubungan politik tanpa batas bertentangan dengan sifat teritorial negara berdaulat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kerja sama teknologi tidak menjelaskan definisi batas imajiner geopolitik (frontier)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Geopolitik: Boundary = batas resmi/yuridis negara; Frontier = batas imajiner akibat pengaruh budaya/ekonomi/sosial lintas batas.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1471",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Mesopotamia merupakan daerah diantara dua sungai besar Eufrat & Tigris yang kini menjadi Republik Islam Irak. Kerajaan pertama yang ada di mesopotamia adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Persia",
+    "opsi_b": "Neo-Babylonia",
+    "opsi_c": "Assyra",
+    "opsi_d": "Akkadia",
+    "opsi_e": "Sumeria",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kerajaan pertama yang ada di mesopotamia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Peradaban dan kerajaan tertua di lembah Sungai Eufrat–Tigris (Sumeria, ca. 3500 SM)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Persia (Akhemeniyah) muncul jauh lebih kemudian pada abad ke-6 SM."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Neo-Babylonia berkuasa pada abad ke-7 hingga ke-6 SM (masa Nebukadnezar II)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asyria (Assyria) berkembang jauh setelah era Sumeria dan Akkadia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Akkadia (Sargon Agung) adalah kekaisaran setelah periode negara-kota Sumeria awal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Bangsa Sumeria membangun peradaban dan kerajaan tertua pertama di Mesopotamia (sekitar 3500 SM), termasuk penciptaan tulisan paku (cuneiform)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Urutan peradaban Mesopotamia: Sumeria (tertua) -> Akkadia -> Babylonia Lama -> Asyria -> Babylonia Baru -> Persia.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1473",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu perbedaan negara yang berbentuk kerajaan dan republik terletak pada hal-hal dibawah ini, kecuali ...",
+    "gambar_url": null,
+    "opsi_a": "Kepala negara kerajaan dipimpin Raja dan republik dipimpin Presiden",
+    "opsi_b": "Pemilihan raja dilakukan turun-temurun dan pemilihan Presiden dilakukan rakyat",
+    "opsi_c": "Masa jabatan presiden dibatasi sedangkan raja tidak dibatasi",
+    "opsi_d": "Perintah raja harus dipatuhi seluruh rakyatnya meski bertetangan dengan parlemen",
+    "opsi_e": "Raja tidak terikat aturan hukum sedangkan presiden bisa dijatuhkan hukuman bila melanggar hukum",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "perbedaan negara yang berbentuk kerajaan dan republik",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Perbedaan bentuk pemerintahan monarki (turun-temurun, tanpa batas masa jabatan) dan republik (dipilih, masa jabatan terbatas)."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang tidak akurat tentang monarki modern."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Benar bahwa kepala negara kerajaan dipimpin Raja/Ratu, sedangkan republik dipimpin Presiden."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Benar bahwa suksesi raja bersifat turun-temurun sedangkan presiden dipilih rakyat/parlemen."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Benar bahwa masa jabatan presiden dibatasi periodenya sedangkan raja umumnya seumur hidup."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam sistem monarki konstitusional modern, raja justru dibatasi oleh konstitusi dan tidak dapat memaksakan perintah yang bertentangan dengan parlemen."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Dalam konsep monarki tradisional (the king can do no wrong), raja memiliki imunitas hukum, sedangkan presiden dapat dimakzulkan atau diadili bila melanggar hukum."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Monarki vs Republik: Kepala negara (Raja >< Presiden), Suksesi (Turun-temurun >< Pemilu), Masa jabatan (Seumur hidup >< Terbatas).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1474",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Piagam Jakarta atau Jakarta Charter dirancang oleh panitia Sembilan pada …",
+    "gambar_url": null,
+    "opsi_a": "29 Mei 1945",
+    "opsi_b": "1 Juni 1945",
+    "opsi_c": "22 Juni 1945",
+    "opsi_d": "17 Agustus 1945",
+    "opsi_e": "18 Agustus 1945",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Piagam Jakarta atau Jakarta Charter dirancang oleh panitia Sembilan pada",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal dirumuskannya Piagam Jakarta pada 22 Juni 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 29 Mei 1945 adalah dimulainya sidang pertama BPUPKI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 1 Juni 1945 adalah hari pidato Ir. Soekarno tentang Pancasila."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Piagam Jakarta (Jakarta Charter) dirumuskan dan disepakati oleh Panitia Sembilan pada tanggal 22 Juni 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 17 Agustus 1945 adalah Proklamasi Kemerdekaan RI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 18 Agustus 1945 adalah pengesahan UUD 1945 oleh PPKI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Piagam Jakarta oleh Panitia Sembilan = 22 Juni 1945.",
+      "perlu_review_manual": false
+    }
+  }
+]

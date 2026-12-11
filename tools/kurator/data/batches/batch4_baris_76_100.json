@@ -1,0 +1,1427 @@
+[
+  {
+    "id_soal": "TWK-0183",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Suatu batas laut yang ditarik dari sebuah garis dasar dengan jarak 12 mil ke arah laut disebut batas ...",
+    "gambar_url": null,
+    "opsi_a": "Landas kontinen",
+    "opsi_b": "Zona Ekonomi Ekslusif",
+    "opsi_c": "Laut Teritorial",
+    "opsi_d": "Daerah Pabean",
+    "opsi_e": "Batas kedaulatan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Batas Laut Teritorial → batas laut yang ditarik dari sebuah garis dasar dengan jarak 12 mil ke arah laut.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "jarak 12 mil ke arah laut",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Ukuran baku lebar Laut Teritorial dari garis pangkal menurut UNCLOS 1982."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Landas kontinen adalah dasar laut dan tanah di bawahnya hingga jarak 200 mil laut."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Zona Ekonomi Eksklusif (ZEE) berjarak 200 mil laut dari garis dasar."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Laut Teritorial adalah jalur laut selebar 12 mil laut dari garis pangkal kepulauan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Daerah pabean/zona tambahan berjarak hingga 24 mil laut dari garis pangkal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bukan istilah hukum laut resmi untuk zona 12 mil tersebut."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Angka batas wilayah laut: 12 mil = Laut Teritorial; 24 mil = Zona Tambahan; 200 mil = ZEE.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0184",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pasal yang menggambarkan keanekaragam-an Agama di Indonesia adalah ..",
+    "gambar_url": null,
+    "opsi_a": "Pasal 28 ayat 1",
+    "opsi_b": "Pasal 29 ayat 2",
+    "opsi_c": "Pasal 30 ayat 2",
+    "opsi_d": "Pasal 28A ayat 1",
+    "opsi_e": "Pasal 28A ayat 2",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pasal 29 ayat 2 → keanekaragaman agama di Indonesia.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "keanekaragam-an Agama di Indonesia",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada jaminan konstitusional kebebasan memeluk agama masing-masing."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 28 ayat (1) versi pra-amandemen/HAM mengatur kemerdekaan berserikat dan berkumpul."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 29 ayat (2) UUD 1945 menjamin kemerdekaan tiap penduduk memeluk agamanya masing-masing."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 30 ayat (2) mengatur sistem pertahanan dan keamanan rakyat semesta."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 28A mengatur hak untuk hidup dan mempertahankan kehidupan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pasal 28A hanya terdiri dari satu ayat, bukan ayat 2."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Topik agama dan kepercayaan dalam UUD 1945 selalu bermuara pada Pasal 29 ayat (1) dan ayat (2).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0185",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Orang yang mengusulkan perStama kali agar Bhinneka Tunggal ika dijadikan semboyan Bangsa adalah…",
+    "gambar_url": null,
+    "opsi_a": "Ir Soekarno",
+    "opsi_b": "Moh Hatta",
+    "opsi_c": "Muh Yamin",
+    "opsi_d": "Mpu Tantular",
+    "opsi_e": "H.O.S. Tjokroaminoto",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Muh. Yamin adalah orang yang pertama mengusulkan kepaka bung Karno Bhinneka Tunggal ikNa dijadikan semboyan Bangsa.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengusulkan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menanyakan tokoh yang pertama kali mengusulkan semboyan negara, bukan pengarang kitabnya."
+        },
+        {
+          "frasa": "Bhinneka Tunggal ika dijadikan semboyan Bangsa",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Usulan Moh. Yamin kepada Soekarno pada masa awal kemerdekaan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ir. Soekarno menerima usulan dan menetapkan semboyan tersebut pada lambang negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Moh. Hatta terlibat dalam perumusan dasar negara dan proklamasi, bukan pengusul pertama semboyan ini."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Muhammad Yamin adalah tokoh yang pertama kali mengusulkan frasa Bhinneka Tunggal Ika sebagai semboyan bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mpu Tantular adalah penulis Kitab Sutasoma, bukan tokoh yang mengusulkannya sebagai semboyan RI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "H.O.S. Tjokroaminoto adalah tokoh pergerakan Sarekat Islam pada era awal kebangkitan nasional."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan pengarang frasa (Mpu Tantular) dengan pengusul pertama sebagai semboyan RI (Moh. Yamin).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0186",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pasal 18, PNasal 18A, dan Pasal 18 B dalam perubahan UUD 1945 berisi tentang …",
+    "gambar_url": null,
+    "opsi_a": "Hak Asasi Manusia",
+    "opsi_b": "Kebebasan Beragama",
+    "opsi_c": "PAemerintah daerah",
+    "opsi_d": "Demokrasi",
+    "opsi_e": "Kedaulatan Wilayah RI",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pasal 18, 18A, dan 18B membahas tentang adanya wewenang pemerintah daerah terkait otonomi daerah.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pasal 18, PNasal 18A, dan Pasal 18 B",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Bab VI UUD 1945 hasil amandemen kedua."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hak Asasi Manusia diatur pada Bab XA (Pasal 28A–28J) UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kebebasan beragama diatur pada Pasal 28E dan Pasal 29 UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 18, 18A, dan 18B UUD 1945 mengatur tentang Pemerintahan Daerah dan otonomi daerah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi merupakan prinsip umum yang tersebar pada Pasal 1 dan pasal pemilu."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Wilayah Negara Kesatuan RI diatur dalam Bab IXA (Pasal 25A)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bab VI UUD 1945 (Pasal 18, 18A, 18B) = Pemerintahan Daerah.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0187",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Sistem pemerintahan presidensial disebut juga sebagai fixed executive karena ...",
+    "gambar_url": null,
+    "opsi_a": "Masa jabatan para menteri tidak ditentukan oleh kepercayaan parlemen",
+    "opsi_b": "Kabinet dapat dijatuhkan oleh parlemen melalui mosi tidak percaya",
+    "opsi_c": "Para menteri tidak betanggung jawab kepada parlemen",
+    "opsi_d": "Para menteri bertanggung jawab kepada presiden",
+    "opsi_e": "Presiden sewaktu-waktu dapat membubarkan kabinet",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sistem pemerintahan presidensial disebut juga sebagai fixed executive karena masa jabatan para menteri tidak ditentukan oleh kepercayaan parlemen. (A) 19H. Kekuasaan eksekutif (pelaksana undang-undang) → Presiden.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "fixed executive",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Eksekutif yang masa jabatannya tetap dan tidak bergantung pada mosi parlemen."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Masa jabatan eksekutif tetap karena tidak ditentukan oleh mosi kepercayaan parlemen."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet yang dapat dijatuhkan parlemen adalah ciri sistem parlementer."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Benar bahwa menteri tidak bertanggung jawab ke parlemen, tetapi kata 'fixed' secara langsung merujuk pada kepastian masa jabatan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menjelaskan garis pertanggungjawaban menteri, bukan alasan istilah masa jabatan tetap (fixed)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kewenangan pembubaran kabinet/parlemen bukan makna dari fixed executive."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata 'fixed' dalam fixed executive selalu berkaitan dengan masa jabatan yang pasti/tidak dijatuhkan parlemen.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0188",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berdasarkan UUD 1945, yang memegang kekuasaan eksekutif adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Presiden",
+    "opsi_b": "MA",
+    "opsi_c": "Presiden dan para menteri (kabinet)",
+    "opsi_d": "DPR",
+    "opsi_e": "MPR",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kekuasaan eksekutif (pelaksana undang-undang) dipegang oleh Presiden.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "memegang kekuasaan eksekutif",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mengacu pada Pasal 4 ayat (1) UUD 1945 tentang kekuasaan pemerintahan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 4 ayat (1) UUD 1945 menegaskan bahwa Presiden Republik Indonesia memegang kekuasaan pemerintahan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Agung (MA) memegang kekuasaan yudikatif (kehakiman)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menteri hanyalah pembantu Presiden (Pasal 17), sedangkan pemegang kekuasaan pemerintahan konstitusional adalah Presiden."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR memegang kekuasaan legislatif (membentuk undang-undang)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR berwenang mengubah/menetapkan UUD dan melantik Presiden/Wapres, bukan pemegang kekuasaan eksekutif."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Trias Politica UUD 1945: Eksekutif = Presiden (dibantu menteri); Legislatif = DPR; Yudikatif = MA & MK.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0189",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Gubernur, bupati, dan walikota, masing-masing sebagai kepala pemerintah daerah provinsi, kabupaten, kota dipilih melalui ...",
+    "gambar_url": null,
+    "opsi_a": "Mekanisme demokratis",
+    "opsi_b": "Pemilihan langsung",
+    "opsi_c": "Pemilihan oleh parpol mayoritas",
+    "opsi_d": "Pemilihan oleh kalangan menengah atas",
+    "opsi_e": "Semua jawaban salah.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Gubernur, Bupati dan Wali Kota masing-masing sebagai Kepala Pemerintah Daerah Provinsi, Daerah Kabupaten dan Daerah Kota dipilih secara demokratis. Pemerintah daerah menjalankan otonomi seluas-luasnya, kecuali urusan pe-merintahan yang oleh Iundang-undang ditentukan sebagai urusan Pemerintah Pusat.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kepala pemerintah daerah provinsi, kabupaten, kota dipilih",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk langsung pada redaksi Pasal 18 ayat (4) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 18 ayat (4) UUD 1945 menyatakan Gubernur, Bupati, dan Wali Kota masing-masing dipilih secara demokratis."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pilkada langsung diatur dalam UU, sedangkan redaksi UUD 1945 secara eksplisit menyebut 'secara demokratis'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pemilihan kepala daerah bukan monopoli partai mayoritas."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan asas kesetaraan warga negara dalam demokrasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Opsi mekanisme demokratis sudah tepat sesuai konstitusi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Waspadai jebakan redaksi UUD 1945: untuk Presiden disebut 'dipilih secara langsung', sedangkan untuk Kepala Daerah disebut 'dipilih secara demokratis'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0190",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Otonomi Daerah diatur dalam Undang-Undang (UU) nomor …",
+    "gambar_url": null,
+    "opsi_a": "25 tahun 1992",
+    "opsi_b": "25 tahun 1999",
+    "opsi_c": "8 tahun 2001",
+    "opsi_d": "23 tahun 2004",
+    "opsi_e": "32 tahun 2004",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "UU No. 25 tahun 1999 tentang perimbangan antara keuangan pusat dan daerah. Otonomi daerah adalah hak, wewenang, dan kewajiban daerah otonom untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai I dengan peraturan perundang-undangan dan diatur oleh UU No. 32 tahun 2004.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Otonomi Daerah diatur dalam Undang-Undang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada UU Pemerintahan Daerah dalam opsi soal (UU No. 32 Tahun 2004)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UU No. 25 Tahun 1992 mengatur tentang Perkoperasian."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UU No. 25 Tahun 1999 mengatur Perimbangan Keuangan antara Pemerintah Pusat dan Daerah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bukan undang-undang pokok tentang pemerintahan dan otonomi daerah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Angka tahun sama (2004), tetapi nomor UU-nya tertukar dengan UU No. 32 Tahun 2004."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "UU No. 32 Tahun 2004 adalah undang-undang tentang Pemerintahan Daerah (sebelum diperbarui UU No. 23 Tahun 2014)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kenali pasangan UU Otda era 1999–2004: UU 22/1999 -> UU 32/2004 (Pemda) dan UU 25/1999 -> UU 33/2004 (Perimbangan Keuangan).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0191",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sumber hukum yang berasal dari keyakinan kesadaran individu dan pendapat umum disebut sumber hukum ...",
+    "gambar_url": null,
+    "opsi_a": "Formal",
+    "opsi_b": "Materiel",
+    "opsi_c": "Yurisprudensi",
+    "opsi_d": "Traktat",
+    "opsi_e": "Konvensi",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sumber hukum konvensi adalah sumber hukum yang berasal dari keyakinan kesadaran individu dan pendapat umum.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "keyakinan kesadaran individu dan pendapat umum",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ciri kebiasaan ketatanegaraan tidak tertulis yang disebut konvensi menurut pembahasan soal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sumber hukum formal adalah tempat ditemukannya aturan hukum yang berlaku (UU, kebiasaan, traktat, yurisprudensi, doktrin)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sumber hukum materiel menentukan isi hukum dari faktor sosial/ekonomi/kebutuhan masyarakat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Yurisprudensi adalah putusan hakim terdahulu yang diikuti hakim berikutnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Traktat adalah perjanjian internasional antarnegara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci jawaban dan pembahasan soal, sumber hukum dari keyakinan kesadaran individu dan pendapat umum disebut konvensi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pahami jenis sumber hukum: undang-undang, kebiasaan/konvensi, yurisprudensi (putusan hakim), traktat (perjanjian), doktrin (ahli).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0192",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "Upaya pemerintah dalam pemberantasan tindakan pidana korupsi diatur dalam ...",
+    "gambar_url": null,
+    "opsi_a": "UU No. 20 Tahun 1971 jo UU No. 22 Tahun 1999",
+    "opsi_b": "UU No. 31 Tahun 1999 jo UU No. 20 Tahun 2001",
+    "opsi_c": "UU No. 3 Tahun 1971 jo UU No. 2 Tahun 2000",
+    "opsi_d": "UU No. 4 Tahun 1967 jo UU No. 1 Tahun 2001",
+    "opsi_e": "UU No. 4 Tahun 1967 jo UU No. 2 Tahun 2001",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "UU No. 31 Tahun 1999 jo UU No. 20 Tahun 2001 → Upaya pemerintah dalam pemberantasan tindakan pidana korupsi.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pemberantasan tindakan pidana korupsi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada UU Tipikor (UU No. 31 Tahun 1999 jo. UU No. 20 Tahun 2001)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "UU No. 22 Tahun 1999 adalah UU Pemerintahan Daerah, bukan pemberantasan korupsi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "UU No. 31 Tahun 1999 sebagaimana diubah dengan UU No. 20 Tahun 2001 adalah payung hukum Pemberantasan Tindak Pidana Korupsi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UU No. 3 Tahun 1971 merupakan UU Tipikor lama yang sudah dicabut oleh UU No. 31 Tahun 1999."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kombinasi nomor dan tahun undang-undang tidak sesuai dengan UU Tipikor."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kombinasi nomor dan tahun undang-undang tidak tepat untuk UU Tipikor."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Regulasi inti antikorupsi: UU No. 31/1999 jo. UU No. 20/2001 (Tipikor) dan UU No. 30/2002 jo. UU No. 19/2019 (KPK).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0193",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berdasarkan paham yang dianut, demokrasi diklasifikasikan menjadi tiga bagian, yaitu …",
+    "gambar_url": null,
+    "opsi_a": "Demokrasi langsung, tidak langsung, dan demokrasi terpimpin",
+    "opsi_b": "Demokrasi Liberal, komunis, dan gabungan",
+    "opsi_c": "Demokrasi terpimin, pancasila, dan parlementer",
+    "opsi_d": "Demokrasi langsung, pancasila dan parlementer",
+    "opsi_e": "Demokrasi referendum, dengan pemisahan kekuasaan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Berdasarkan paham yang dianut, demokrasi → Demokrasi Liberal, komunis, dan gAabungan .",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Berdasarkan paham yang dianut",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Klasifikasi demokrasi menurut ideologi/paham politik (liberal, rakyat/komunis, gabungan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi langsung dan tidak langsung adalah klasifikasi berdasarkan cara penyaluran kehendak rakyat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan paham/ideologi yang dianut, demokrasi dikelompokkan menjadi demokrasi liberal, komunis/rakyat, dan gabungan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mencampuradukkan praktik demokrasi Indonesia dengan sistem pemerintahan parlementer."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mencampuradukkan cara penyaluran kehendak rakyat dengan sistem pemerintahan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Referendum dan pemisahan kekuasaan merujuk pada mekanisme penyaluran kehendak dan hubungan antarlembaga."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Klasifikasi demokrasi: cara penyaluran kehendak (langsung/tidak langsung) vs paham/ideologi (liberal, komunis, gabungan).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0195",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pergantian sistem pemerintahan yang berlaku di Indonesia pada tahun 1945 didasarkan pada ...",
+    "gambar_url": null,
+    "opsi_a": "Maklumat Wakil Presiden Nomor IX Tanggal 16 Oktober 1945",
+    "opsi_b": "Maklumat Wakil Presiden Nomor XI Tanggal 16 Oktober 1945",
+    "opsi_c": "Maklumat Wakil Presiden Nomor XII Tanggal 16 Oktober 1945",
+    "opsi_d": "Maklumat Pemerintah Tanggal 3 November 1945",
+    "opsi_e": "Maklumat Pemerintah Tanggal 14 November 1945",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pergantian sistem pemerintahan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Peralihan dari sistem presidensial menjadi sistem parlementer pada awal kemerdekaan."
+        },
+        {
+          "frasa": "tahun 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Merujuk pada Maklumat Pemerintah 14 November 1945 (pembentukan Kabinet Sjahrir I)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Nomor maklumat tidak tepat; maklumat 16 Oktober 1945 bernomor X (mengubah KNIP menjadi badan legislatif)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Nomor maklumat tidak sesuai dengan catatan ketatanegaraan 16 Oktober 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Nomor maklumat tidak sesuai dengan catatan sejarah Maklumat X."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Maklumat Pemerintah 3 November 1945 berisi anjuran pembentukan partai-partai politik (sistem multipartai)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Maklumat Pemerintah 14 November 1945 mengubah pertanggungjawaban menteri kepada KNIP (sistem parlementer)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tiga maklumat krusial akhir 1945: 16 Okt (Maklumat X - KNIP legislatif), 3 Nov (multipartai), 14 Nov (sistem parlementer).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0196",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Yang bukan merupakan Raja Kerajaan Singasari adalah...",
+    "gambar_url": null,
+    "opsi_a": "Ken Arok",
+    "opsi_b": "Anusapati",
+    "opsi_c": "Tohjaya",
+    "opsi_d": "Raden Wijaya",
+    "opsi_e": "Kertanegara",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Raden Wijaya adalah Raja Kerajaan Majapahit.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Yang bukan",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari tokoh yang tidak pernah menjadi raja Kerajaan Singasari."
+        },
+        {
+          "frasa": "Raja Kerajaan Singasari",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dinasti Rajasa di Tumapel/Singasari (1222–1292 M)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Ken Arok adalah pendiri sekaligus raja pertama Kerajaan Singasari."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Anusapati adalah raja kedua Kerajaan Singasari."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tohjaya adalah raja ketiga Kerajaan Singasari."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Raden Wijaya adalah pendiri dan raja pertama Kerajaan Majapahit, bukan Raja Singasari."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kertanegara adalah raja terakhir sekaligus raja terbesar Kerajaan Singasari."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Urutan raja Singasari: Ken Arok -> Anusapati -> Tohjaya -> Ranggawuni -> Kertanegara. Raden Wijaya mendirikan Majapahit.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0197",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di bawah ini salah satu nama Raja Samudra Pasai adalah...",
+    "gambar_url": null,
+    "opsi_a": "Sultan Malik as-Saleh",
+    "opsi_b": "Sultan Ibrahim",
+    "opsi_c": "Sultan Iskandar Muda",
+    "opsi_d": "Raden Patah",
+    "opsi_e": "Sultan Trenggono",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Raja Samudra Pasai Sultan Malik asO-Saleh, Sultan Muhammad, danMalik Az Zahir.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Raja Samudra Pasai",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kesultanan Islam pertama di Nusantara (Aceh)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sultan Malik as-Saleh (Marah Silu) adalah pendiri dan raja pertama Kesultanan Samudra Pasai."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sultan Ali Mughayat Syah/Ibrahim merupakan tokoh pendiri Kesultanan Aceh Darussalam."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sultan Iskandar Muda adalah raja terkenal Kesultanan Aceh Darussalam."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Raden Patah adalah pendiri Kesultanan Demak di Jawa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sultan Trenggono adalah raja ketiga Kesultanan Demak."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Raja pendiri kesultanan Islam Nusantara: Samudra Pasai = Malik as-Saleh; Aceh = Ali Mughayat Syah; Demak = Raden Patah.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0201",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Di Yayasan galuh, jumlah pasien usia remaja justru mendominasi, mulai dari remaja putus sekolah, remaja yang masih sekolah, remaja yang tidak diurusi keluarga, hingga remaja yang memiliki obsesi tinggi, tetapi tidak kesampaian. Kalimat inti dari kalimat luas tersebut adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Jumlah pasien usia remaja mendominasi.",
+    "opsi_b": "Pasien usia remaja memiliki obsesi tinggi.",
+    "opsi_c": "Obsesi remaja tidak kesampaian.",
+    "opsi_d": "Yayasan Galuh didominasikan oleh berbagai masalah remaja.",
+    "opsi_e": "Mulai remaja putus sekolah sampai remaja obsesi tinggi ada di Yayasan Galuh.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kalimat inti = S + P + (O) Di Yayasan Galuh / jumlah pasien remaja / justru mendominasi / mulai ... P N K",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kalimat inti",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menyaring unsur pokok S-P dari kalimat luas dengan menghilangkan keterangan dan rincian."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "'Jumlah pasien usia remaja' adalah Subjek dan 'mendominasi' adalah Predikat utama kalimat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berasal dari bagian rincian keterangan di akhir kalimat, bukan klausa inti."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merupakan bagian perincian keterangan, bukan subjek dan predikat utama."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "'Di Yayasan Galuh' adalah keterangan tempat, bukan subjek kalimat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berupa rangkaian keterangan perincian dan tempat, bukan inti S-P."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Frasa berpreposisi di awal kalimat ('Di Yayasan Galuh...') adalah keterangan tempat, bukan subjek kalimat inti.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0202",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Otak manusia ibarat sebuah pisau. Otak manusia yang cardas tidak akan berprestasi tinggi bila tidak belajar dan berlatih. Otak manusia yang IQ-nya sedang-sedang saja akan mendapat prestasi gemilang bila belajar terus-menerus. Demikian pula dengan pisau, sebilah pisau yang tajam akan menjadi tumpul bila tidak diasah. Sebaliknya, sebilah pisau yang tumpul akan tajam bila diasah terus-menerus. Dengan demikian, bila kita ingin berprestasi, hendaknya seperti pisau yang diasah terus. Hal yang dianalogikan dalam paragraf di atas adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Prestasi dan pisau.",
+    "opsi_b": "Otak manusia dengan pisau.",
+    "opsi_c": "Berlatih dengan diasah.",
+    "opsi_d": "Manusia dengan pisau.",
+    "opsi_e": "Kepandaian dengan ketajaman.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Analogi yaitu membandingkan dua sifat paragraf tersebut, antara otak manusia dan pisau.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Otak manusia ibarat sebuah pisau",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kalimat pembuka yang secara eksplisit menyatakan dua objek yang diperbandingkan."
+        },
+        {
+          "frasa": "dianalogikan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mencari dua hal utama yang dipersamakan sifatnya dalam paragraf."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Prestasi adalah hasil belajar, bukan objek utama yang disamakan sifatnya dengan pisau."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Paragraf secara langsung menganalogikan otak manusia (perlu belajar) dengan pisau (perlu diasah)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berlatih dan diasah adalah proses/aktivitas analoginya, bukan dua benda/hal pokok yang dianalogikan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Terlalu luas menyebut 'manusia', padahal teks secara spesifik menyebut 'otak manusia'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kepandaian dan ketajaman adalah sifat pembandingnya, bukan objek utama analogi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dalam paragraf analogi, kata penghubung seperti 'ibarat', 'bagaikan', atau 'seperti' di kalimat awal langsung menunjuk dua objek analogi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0203",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Penulisan nama dan jabatan yang tepat terdapat pada kalimat ...",
+    "gambar_url": null,
+    "opsi_a": "Ayahnya adalah seorang GuSbernur.",
+    "opsi_b": "Siapa Bupati yang baru dilantik itu?",
+    "opsi_c": "Seminggu yang lalu Kolon el Haryono meninggal dunia.",
+    "opsi_d": "Brigjen Sumadi baruA dilantik menjadi Mayor Jenderal.",
+    "opsi_e": "Presiden baru saja melantik beberapa menteri.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "PenuAlisan nama dan jabatan yang tepat terdapat pada kalimat “Seminggu yang lalu Kolonel Haryono meninggal dunia”. Nama orang harus menggunakan huruf besar.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Penulisan nama dan jabatan yang tepat",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menguji kaidah huruf kapital untuk gelar/jabatan yang diikuti nama orang (EYD/PUEBI)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Jabatan 'gubernur' tidak diikuti nama orang sehingga tidak ditulis dengan huruf kapital."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Jabatan 'bupati' tidak diikuti nama orang atau daerah sehingga seharusnya menggunakan huruf kecil."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penulisan jabatan/pangkat 'Kolonel' diikuti nama diri 'Haryono' tepat menggunakan huruf kapital pada awal kata."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Jabatan 'mayor jenderal' di akhir kalimat tidak diikuti nama orang sehingga seharusnya huruf kecil."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Meskipun 'Presiden' di awal kalimat dan 'menteri' huruf kecil, soal secara khusus menguji pasangan jabatan+nama orang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kaidah huruf kapital jabatan: kapital jika diikuti nama orang/instansi/wilayah (Kolonel Haryono); huruf kecil jika berdiri sendiri.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0204",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Bank Indonesia menilai bahw agejolak harga minyak internasional yang terjadi saat ini tidak akan berpengaruh yang signifikan terhadap nilai tukar rupiah. Alasannya, bahwa kebutuhan dollar AS untuk impor minyak goreng cenderung menurun. Kata signifikan pada kalimat tersebut mengandung makna yang sama dengan kata ...",
+    "gambar_url": null,
+    "opsi_a": "Secara berlebihan",
+    "opsi_b": "SAecara bermakna",
+    "opsi_c": "Besar",
+    "opsi_d": "Secara kuat",
+    "opsi_e": "Secara merata",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kata signifikan bermakna penting. Berarti kata signifikan jika dipakai dalam kalimat “... tidak akan berpengaruh yang signifikan terhadap nilai tukar rupiah.” Dapat diganti dengan kata yang mendekati, yaitu besar.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kata signifikan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mencari sinonim kontekstual dari 'berpengaruh signifikan' terhadap nilai tukar."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berlebihan bermakna melampaui batas wajar, tidak sepadan dengan signifikan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara tata bahasa dan kolokasi, frasa 'berpengaruh yang secara bermakna' tidak baku."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kata 'signifikan' (penting/berarti) dalam konteks 'berpengaruh yang ...' paling tepat dipadankan dengan kata 'besar'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Adverbia 'secara kuat' tidak tepat menggantikan adjektiva 'signifikan' setelah kata 'yang'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Merata bermakna tersebar sama, bukan berarti penting atau besar."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Uji substitusi kata: masukkan kata pengganti langsung ke dalam kalimat ('berpengaruh yang ...') untuk mengecek kesesuaian kelas kata.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0234",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Negara adalah alat masyarakat untuk mengatur hubungan antara manusia dalam masyarakat tersebut. Pernyataan ini merupakan pengertian negara ditinjau dari segi negara sebagai:",
+    "gambar_url": null,
+    "opsi_a": "Organisasi politik.",
+    "opsi_b": "Organisasi kesusilaan.",
+    "opsi_c": "Organisasi integralistik.",
+    "opsi_d": "Organisasi kekuasaan.",
+    "opsi_e": "Organisasi kemasyarakatan.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Negara adalah suatu organisasi yang di dalamnya terdapat rakyat, wilayah yang permanen, dan pemerintahan yang sah. Dalam arti luas negara merupakan sosial (masyarakat) yang diatur secara konstitusional (berdasarkan undang–undang) untuk mewujudkan kepentingan bersama. Adapun Pengertian negara dapat ditinjau dari empat sudut yaitu: 1. Negara sebagai organisasi kekuasaan Negara adalah alat masyarakat",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "alat masyarakat untuk mengatur hubungan antara manusia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi negara sebagai organisasi kekuasaan menurut Logemann/ilmu negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sebagai organisasi politik, negara dipandang sebagai integrasi dari kekuasaan politik/alat mencapai tujuan bersama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sebagai organisasi kesusilaan, negara dipandang sebagai penjelmaan tujuan moral dan kesusilaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Organisasi integralistik menekankan persatuan menyeluruh antara negara dan seluruh golongan rakyat (Soepomo)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sebagai organisasi kekuasaan, negara merupakan alat masyarakat yang memiliki kewenangan mengatur hubungan antarmanusia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Organisasi kemasyarakatan adalah wadah sosial warga, bukan definisi kekuasaan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Empat tinjauan negara: alat mengatur hubungan (kekuasaan), integrasi tujuan bersama (politik), moral (kesusilaan), kesatuan rakyat (integralistik).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0235",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Unsur-unsur berdirinya negara secara konstitutif adalah ?...",
+    "gambar_url": null,
+    "opsi_a": "rakyat, penduduk, dan wilayah.",
+    "opsi_b": "wilayah, pemerintah dan pengakuan secara de facto.",
+    "opsi_c": "rakyat, pemerintah dan pengakuan secara de facto.",
+    "opsi_d": "rakyat, wilayah dan pemerintah yang berdaulat.",
+    "opsi_e": "rakyat, warga negara dan pemerintah yang berdaulat.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kata negara sendiri berasal dari bahasa Inggris (STATE), Bahasa belanda (STAAT), Bahasa Perancis (ETAT) yang sebenarnya kesemua kata itu berasal dari Bahasa Latin (STATUS atau STATUM) yang berarti keadaan yang tegak dan tetap atau sesuatu yang memiliki sifatsifat yang tegak dan tetap. Dimana makna luas dari kata tersebut juga bisa diartikan sebagai kedudukan persekutuan hidup manusia. CPNSONLINE I",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "secara konstitutif",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Unsur mutlak/primer berdirinya negara (rakyat, wilayah, pemerintah berdaulat)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak mencantumkan pemerintah yang berdaulat (dan rakyat/penduduk bersifat tumpang tindih)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengakuan secara de facto merupakan unsur deklaratif, bukan unsur konstitutif."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kurang unsur wilayah dan memasukkan pengakuan de facto yang bersifat deklaratif."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Unsur konstitutif berdirinya negara terdiri atas rakyat, wilayah, dan pemerintah yang berdaulat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak mencantumkan unsur wilayah sebagai syarat mutlak berdirinya negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan unsur negara: Konstitutif (mutlak ada: rakyat, wilayah, pemerintah berdaulat) vs Deklaratif (tambahan: pengakuan negara lain).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0236",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Wilayah yang dianggap sebagai ekstrateritorial adalah ...",
+    "gambar_url": null,
+    "opsi_a": "wilayah lautan suatu negara.",
+    "opsi_b": "lautan bebas yang ada pemiliknya.",
+    "opsi_c": "tempat tinggal suatu masyarakat.",
+    "opsi_d": "lautan milik bersama masyarakat dunia.",
+    "opsi_e": "tempat bekerja perwakilan suatu negara.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ekstrateritorial",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Wilayah suatu negara yang berada di luar batas geografisnya berdasarkan hukum internasional."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Wilayah lautan suatu negara termasuk wilayah teritorial/yurisdiksi langsung, bukan ekstrateritorial."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Lautan bebas (mare liberum) tidak dimiliki oleh negara mana pun."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tempat tinggal masyarakat merupakan wilayah daratan/teritorial biasa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Lautan milik bersama adalah laut lepas/zona internasional, bukan wilayah ekstrateritorial negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Wilayah ekstrateritorial mencakup tempat kerja perwakilan diplomatik (kedutaan besar) dan kapal berbendera negara di laut bebas."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Contoh klasik wilayah ekstrateritorial dalam hukum internasional adalah kantor kedutaan besar dan kapal berbendera resmi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0237",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Perbedaan bentuk negara kesatuan dengan negara serikat terletak pada ...",
+    "gambar_url": null,
+    "opsi_a": "jabatan kepala negara.",
+    "opsi_b": "sistem pemerintahannya. CPNSONLINE INDONESIA WWW.CPNSONLINE.COM 4 Bidang Tata Negara",
+    "opsi_c": "jumlah UUD yang dimiliki.",
+    "opsi_d": "hak untuk mengatur daerahnya (ke dalam).",
+    "opsi_e": "kedaulatan keluar dipegang oleh pemerintah pusat.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Negara Kesatuan adalah negara bersusunan tunggal, yakni kekuasaan untuk mengatur seluruh daerahnya ada di tangan pemerintah pusat. Pemerintah pusat memegang kedaulatan sepenuhnya, baik ke dalam maupun ke luar. Hubungan antara pemerintah pusat dengan rakyat dan daerahnya dapat dijalankan secara langsung. Dalam negara kesatuan hanya ada satu konstitusi, satu kepala negara, satu dewan menteri (kabine",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Perbedaan bentuk negara kesatuan dengan negara serikat",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Membandingkan letak kedaulatan ke dalam pada negara bersusunan tunggal vs negara bagian."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Baik negara kesatuan maupun serikat sama-sama dapat memiliki jabatan kepala negara (presiden/raja)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sistem pemerintahan (presidensial/parlementer) dapat diterapkan di negara kesatuan maupun serikat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jumlah UUD adalah konsekuensi hukum, sedangkan inti perbedaannya terletak pada kewenangan mengatur daerah ke dalam."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada negara kesatuan kedaulatan ke dalam dipegang pemerintah pusat, sedangkan di negara serikat negara bagian berwenang mengatur urusan dalamnya sendiri."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kedaulatan ke luar dipegang pemerintah pusat pada kedua bentuk negara (kesatuan maupun federal/serikat)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kesatuan vs Serikat: keduanya punya kedaulatan ke luar di pusat, tetapi berbeda pada pemegang kewenangan mengatur ke dalam.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0238",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Menurut Aristoteles pengertian politik adalah ...",
+    "gambar_url": null,
+    "opsi_a": "upaya untuk memperoleh sesuatu yang dikehendaki.",
+    "opsi_b": "pembuatan kebijaksanaan umum untuk masyarakat.",
+    "opsi_c": "kemahiran dalam bidang kenegaraan.",
+    "opsi_d": "pengambilan keputusan.",
+    "opsi_e": "meliputi seni dan ilmu. CPNSONLINE INDONESIA WWW.CPNSONLINE.COM 6 Bidang Tata Negara",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Menurut Aristoteles pengertian politik",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Konsep polis/politik klasik Aristoteles sebagai upaya warga negara mewujudkan kebaikan bersama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Upaya memperoleh sesuatu yang dikehendaki lebih merujuk pada perebutan kekuasaan secara pragmatis."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut Aristoteles, politik adalah usaha yang ditempuh warga negara untuk mewujudkan kebaikan bersama/kebijaksanaan umum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kemahiran kenegaraan hanya menekankan keterampilan teknis pemerintahan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengambilan keputusan adalah salah satu aspek definisi politik menurut pendekatan kebijakan modern (Joyce Mitchell)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Definisi politik sebagai seni dan ilmu merupakan pandangan umum (misalnya Otto von Bismarck), bukan rumusan khas Aristoteles."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Definisi klasik Aristoteles tentang politik (zoon politikon/polis) selalu berkaitan dengan kebaikan dan kebijaksanaan umum masyarakat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0239",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Alasan pemerintah pusat memberi kekuasaan kepada daerah dengan asas tugas pembantuan adalah ...",
+    "gambar_url": null,
+    "opsi_a": "agar daerah turut serta membantu tugas pemerintah pusat.",
+    "opsi_b": "pemerintah pusat tidak dapat menyelesaikan semua urusan daerah.",
+    "opsi_c": "pemerintah daerah lebih berhasil melaksanakan pembangunan daerahnya.",
+    "opsi_d": "pemerintah pusat kurang dapat bertanggung jawab atas daerahnya.",
+    "opsi_e": "pemerintah daerah lebih bertanggung jawab atas daerahnya.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "B. Pemerintah pusat tidak dapat menyelesaikan semua urusannya di daerah. Tugas pembantuan diberikan pemerintah pusat kepada pemerintah daerah karena pemerintah pusat memiliki keterbatasan dalam menyelesaikan urusan-urusannya di daerah.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "asas tugas pembantuan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Medebewind: penugasan dari pemerintah pusat kepada daerah untuk melaksanakan urusan tertentu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hanya mengulang istilah 'membantu', tidak menjelaskan alasan rasional pelimpahannya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Asas tugas pembantuan diberikan karena keterbatasan pemerintah pusat menjangkau dan menyelesaikan seluruh urusan di daerah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak selalu berarti daerah lebih berhasil; tujuan utamanya adalah efektivitas pelaksanaan urusan pusat di daerah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tugas pembantuan tetap disertai pertanggungjawaban daerah kepada pemerintah yang menugaskan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggung jawab penuh urusan rumah tangga daerah merupakan prinsip desentralisasi, bukan tugas pembantuan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tiga asas penyelenggaraan pemerintahan daerah: Desentralisasi (otonomi penuh), Dekonsentrasi (pelimpahan ke gubernur/wakil pusat), Tugas Pembantuan (keterbatasan pusat).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0240",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "hukum Tata Negara Dari jenis-jenis hukum di atas, yang termasuk hukum perdata adalah nomor....",
+    "gambar_url": null,
+    "opsi_a": "1, 3 dan 5",
+    "opsi_b": "1, 4 dan 5",
+    "opsi_c": "2, 4 dan 5 CPNSONLINE INDONESIA WWW.CPNSONLINE.COM 7 Bidang Tata Negara",
+    "opsi_d": "2, 3 dan 6",
+    "opsi_e": "3, 5 dan 6",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "hukum Tata Negara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sisa potongan daftar jenis hukum yang kehilangan nomor butir 1–6 di CSV."
+        },
+        {
+          "frasa": "termasuk hukum perdata",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Hukum privat yang mengatur kepentingan perorangan (keluarga, waris, dagang, perikatan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kombinasi nomor tidak dapat diverifikasi karena daftar jenis hukum nomor 1–6 terpotong pada teks pertanyaan CSV."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kombinasi nomor tidak dapat diverifikasi karena daftar jenis hukum pada stimulus soal tidak lengkap."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci_jawaban CSV ('C'), namun teks daftar jenis hukum nomor 1–6 hilang dari pertanyaan sehingga wajib direview."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kombinasi nomor tidak dapat diverifikasi karena daftar jenis hukum pada pertanyaan terpotong."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kombinasi nomor tidak dapat diverifikasi karena daftar jenis hukum pada pertanyaan terpotong."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pembagian hukum klasik: Hukum Publik (Tata Negara, Administrasi, Pidana) vs Hukum Privat/Perdata (Perdata, Dagang).",
+      "perlu_review_manual": true
+    }
+  }
+]

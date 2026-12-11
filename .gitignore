@@ -1,0 +1,10 @@
+node_modules/
+.svelte-kit/
+.wrangler/
+.env
+.dev.vars
+.DS_Store
+tools/kurator/inbox/*
+!tools/kurator/inbox/.gitkeep
+tools/kurator/out/*
+!tools/kurator/out/.gitkeep

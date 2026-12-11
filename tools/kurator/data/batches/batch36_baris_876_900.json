@@ -1,0 +1,1436 @@
+[
+  {
+    "id_soal": "TWK-1628",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lagu Ati Raja merupakan lagu khas daerah … kesadaran untuk meng-",
+    "gambar_url": null,
+    "opsi_a": "Sulawesi Utara kepentingan bersama",
+    "opsi_b": "Sulawesi Barat",
+    "opsi_c": "Sulawesi Selatan",
+    "opsi_d": "Sulawesi Timur",
+    "opsi_e": "Sulawesi Tengah semangat tolong meno-",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "mi, dan kesatuan pertahanan dan keamanan. Lagu Ati Raja merupakan lagu khas dac. Wawasan erah Sulawesi Selatan. wasan pertahanan dan keamanan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lagu Ati Raja merupakan lagu khas daerah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Lagu daerah Ati Raja berasal dari Sulawesi Selatan; teks pertanyaan dan opsi A, E tercampur OCR dua kolom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sulawesi Utara bukan asal lagu Ati Raja, dan teks tercampur potongan kalimat lain ('kepentingan bersama')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sulawesi Barat bukan asal lagu Ati Raja."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Lagu Ati Raja merupakan lagu daerah khas Sulawesi Selatan (Bugis-Makassar); perlu review karena teks soal dan opsi lain mengandung kebocoran OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada provinsi bernama Sulawesi Timur."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sulawesi Tengah bukan asal lagu Ati Raja, dan teks tercampur OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan kebocoran teks OCR pada pertanyaan serta opsi A dan E.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1629",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Perhatikan pernyataan berikut ini! ra adalah… 1) Pancasila sebagai falsafah, ideologi",
+    "gambar_url": null,
+    "opsi_a": "Cara pandang bangsa, dan dasar negara berkemengenai diri dan Indonesia sebadudukan sebagai landasan idiil gai negara maritim dengan kera- 2) UUD 1945 sebagai landasan idegaman budaya dan agama ologi negara yang berkedudukan",
+    "opsi_b": "Cara pandang sebagai landasan dasar negara Indonesia mengenai diri dan Indo- 3) Wawasan nusantara sebagai nesia yang bervariasi dan memiliki nasional berkedudukan sebagai landasan visional dan bernegara untuk memperoleh 4) Ketahanan nasional sebagai kontujuan nasiolal sepsi nasional yang berkedudukan",
+    "opsi_c": "Cara pandang sebagai landasan konsepsional sa Indonesia 5) GBHN sebagai kebijakan nasional yang berkedudukan sebagai lanutamakan persatuan dan kesa tuan dasan visional bangsa Indonesia bangsa serta kesatuan wila yah dalam pelaksanaan pe nye lenggaraan Yang merupakan stratifikasi wawasan kehidupan nusantara dalam paradigma nusantara bangsa, adalah nomor… menggapai tujuan nasional A. 1, 2, 3 B. 2, 3, 4",
+    "opsi_d": "Wawasan C. 1, 4, 5 wasan nasional bangsa Indonesia D. 2, 4, 5 adalah",
+    "opsi_e": "1, 3, 4 benarannya Indonesia",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "kan persatuan Dalam Paradigma Nasional, kedudukan serta kesatuan atau stratifikasi wawasan nusantara dasanaan penyelenggaraan pat anda lihat dibawah ini: masyarakat, berbangsa dan bernegara a. Pancasila sebagai falsafah, ideologi untuk menggapai tujuan nasional. bangsa, dan dasar negara berkedudukan sebagai landasan idiil b. Undang undang dasar 1945 (UUD) Beberapa sikap kritis yang harus kita sebagai landasan konstitusi negara kembangkan dalam menghadapi benberkedudukan sebagai landasan tuk-bentuk konsekuensi sosial dari makonstitusional syarakat multikultural di antaranya adac. Wawasan nusantara sebagai nasional berkedudukan sebagai landasan visional. d. Ketahanan Nasional sebagai konsepsi nasional c. Mengembangkan Sikap Nasionalbagai landasan konsepsional isme e. GBHN sebagai politik dan strategi d. Menyelesaikan Konflik secara Akonasional atau kebijakan dasar namodatif sional berkedudukan sebagai lane. Menegakkan Fungsi Hukum dasan operasional f. Mengembangkan ranan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "stratifikasi wawasan nusantara dalam paradigma nusantara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks soal dan seluruh pilihan jawaban bercampur parah antara definisi Wawasan Nusantara dan soal stratifikasi Paradigma Nasional."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan berisi definisi Wawasan Nusantara yang tercampur butir soal stratifikasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur antara definisi Wawasan Nusantara dan butir soal stratifikasi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan kalimat soal dan opsi A–B soal stratifikasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan opsi C–D soal stratifikasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam Paradigma Nasional, landasan idiil (1), visional (3), dan konsepsional (4) adalah urutan yang benar; perlu review total karena naskah soal dan seluruh opsi tercampur OCR dua kolom."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: dua soal berbeda (definisi dan stratifikasi Wawasan Nusantara) tercampur akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1630",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Fungsi dari wawasan nusantara dalam penentuan segala kebijakan, tindakan, perbuatan, dan keputusan bagi penye- E. lenggara negara di pusat dan daerah ketentuan-ketentuan maupun bagi seluruh rakyat Indonesia dah dasar yang harus diciptakan, dalam kehidupan bermasyarakat, berdipatuhi, bangsa, dan bernegara adalah sebagai agar setiap komponen pembentuk berikut, kecuali…(SOAL HOTS) bangsa Indonesia terhadap kese-",
+    "gambar_url": null,
+    "opsi_a": "Pedoman pakatan bersama",
+    "opsi_b": "Dorongan 28. Perhatikan pernyataan berikut ini!",
+    "opsi_c": "Motivasi 1) Mengembangkan",
+    "opsi_d": "Semangat terhadap nilai-nilai dan norma so-",
+    "opsi_e": "Rambu-rambu",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Wawasan nusantara berfungsi sebagai pedoman, dorongan, motivasi, rambu-rambu dalam penentuan sega- secara sosiohistoris terdiri atas berbala kebijaksanaan (kebijakan), tindakan, perbuatan dan keputusan bagi penye- oleh keterbukaan budaya luar dan milenggara negara di tingkat pusat dan daerah maupun bagi seluruh rakyat Indonesia dalam kehidupan bermasyarakat, berbangsa dan bernegara. Implementasi Wawasan Nusantara dalam kehidupan politik Indonesia, antara lain:",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Fungsi dari wawasan nusantara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Empat fungsi Wawasan Nusantara adalah pedoman, motivasi, dorongan, dan rambu-rambu (kecuali semangat); teks soal & opsi tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pedoman termasuk fungsi Wawasan Nusantara, dan teks tercampur OCR ('pakatan bersama')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dorongan termasuk fungsi Wawasan Nusantara, dan teks tercampur soal nomor 28."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Motivasi termasuk fungsi Wawasan Nusantara, dan teks tercampur butir soal lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Semangat bukan termasuk empat fungsi formal Wawasan Nusantara (pedoman, motivasi, dorongan, rambu-rambu); perlu review karena teks soal dan opsi tercampur OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Rambu-rambu termasuk fungsi Wawasan Nusantara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan potongan soal nomor 28 yang masuk ke pertanyaan dan opsi A–D.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1631",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Pengertian wawasan nusantara berdabangsa Indonesia dan sikap bangsa visi nilai bermasyarakat, berbangsa, dan sikap bangterhadap diri dan lingkungannya dengan mengber masyarakat, berdan ber negara untuk nusantara sebagai waajaran yang diyakini keoleh seluruh rakyat agar tidak terjadi penyimpangan dalam perjuangan menggapai tujuan nasional Wawasan nusantara merupakan atau kaidipelihara, dan ditaati sikap toleransi sial yang berbeda-beda dari seti- A. ap anggota kelompok masyarakat yang ada antara masyarakat yang berbeda, 2) Menegakkan supremasi hukum dari segi budaya, status sosial, ma- 3) Mengembangkan sikap chauvimisme melalui penghayatan wawasan berbangsa dan bernegara 4) Menyelesaikan semua konflik yang ada dengan cara kekerasan dan voting 5) Meninggalkan sikap primordialis- pluralisme dalam mempersatukan me yang berlebihan suku, agama, dan bahasa, sehingYang merupakan sikap ga terciptanya dan menumbuhkan harus dikembangkan untuk rasa toleransi. persatuan dan kesatuan",
+    "gambar_url": null,
+    "opsi_a": "1, 2, 3 upaya penjagaan wilayah Indone-",
+    "opsi_b": "1, 3, 5",
+    "opsi_c": "2, 4, 5 pulau kosong. D. 3, 4, 5",
+    "opsi_d": "Meningkatkan peran Indonesia damasyarakat multikultural lam dunia internasional dan memnomor…",
+    "opsi_e": "1 dan 5 UU partai politik, pemilihan umum,",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "wawasan nusanadalah cara pandang dan sikap terhadap diri dan dengan mengutamadan kesatuan bangsa wilayah dalam pelakkehidupan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pengertian wawasan nusantara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks soal dan opsi A–E bercampur parah dari tiga soal berbeda akibat OCR dua kolom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan kalimat soal implementasi Wawasan Nusantara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi kombinasi angka dari soal pernyataan sikap persatuan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak parah karena pertanyaan pengertian Wawasan Nusantara tercampur dengan soal pernyataan sikap (1–5) dan opsi kombinasi angka."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi kalimat utuh soal implementasi hubungan internasional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen soal UU partai politik."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: teks soal dan opsi A–E merupakan campuran beberapa soal berbeda akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1632",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut ini merupakan perwujudan wa-",
+    "gambar_url": null,
+    "opsi_a": "Perwujudan kedaulatan nusantara sebagai satu kesatuan bangsa 1951 yang menjelaskan tentang sem-",
+    "opsi_b": "Perwujudan kedaulatan nusantara bo yan Bhinneka Tunggal Ika terdapat sebagai satu kesatuan politik dalam pasal…",
+    "opsi_c": "Perwujudan kedaulatan nusantara sebagai satu kesatuan sosial budaya",
+    "opsi_d": "Perwujudan kedaulatan nusantara sebagai satu kesatuan ekonomi E. 6 sebagai satu kesatuan pertahanan 36. Berikut ini yang bukan merupakan bentuk implementasi Bhineka Tunggal Ika",
+    "opsi_e": "Kebebasan melakukan penyemwasan Nusantara dalam pembangunan bahan dan membentuk aliran baru nasional, kecuali… keagamaan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "manya masing-masing dan beribadah Perwujudan wawasan Nusantara dalam menurut agama dan kepercayaannya. pembangunan nasional antara lain: Dalam hal ini, kebebasan beragama a. Perwujudan kedaulatan nusantara diartikan sebagai kebebasan yang bersebagai satu kesatuan wilayah",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "perwujudan wa-",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks pertanyaan terpotong dan seluruh opsi tercampur dengan soal PP tentang Bhinneka Tunggal Ika (1951) serta soal nomor 36."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak karena pertanyaan tidak memuat kata 'kecuali', sementara perwujudan Wawasan Nusantara meliputi politik, ekonomi, sosial budaya, dan hankam (bukan satu kesatuan bangsa secara terpisah), plus tercampur OCR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen soal Bhinneka Tunggal Ika."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Perwujudan kesatuan sosial budaya termasuk cakupan Wawasan Nusantara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan fragmen soal nomor 36."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan kalimat tentang aliran keagamaan dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan terpotong dan opsi A–E bercampur dengan dua soal lain akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1633",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pengaruh kemajemukan masyarakat dalam kehidupan sehari-hari adalah… terhadap kehidupan sosial menghasil-",
+    "gambar_url": null,
+    "opsi_a": "Berperilaku secara inklusif dalam kan dua proses, yaitu… kehidupan bermasyarakat",
+    "opsi_b": "Mengakomodasi sifat prulalistik ke dalam kehidupan berbangsa dan",
+    "opsi_c": "Interseksi dan konsolidasi bernegara",
+    "opsi_d": "Asimilasi dan akomodasi",
+    "opsi_e": "Konflik dan persatuan badi di atas kepentingan kelom-",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "c. Mengembangkan sikap HAM dan Konflik dan Integrasi merupakan dua pluralisme dalam mempersatukan proses sosial yang senantiasa terjadi dan mempertahankan berbagai dalam kehidupan masyarakat. Konflik suku, agama, dan bahasa, sehingyang terjadi dalam masyarakat majega terciptanya dan menumbuhkan muk bukan berarti pertentangan yang rasa toleransi. mengarah pada perpecahan, melaind. Memperkuat komitmen politik dakan perbedaan-perbedaan yang munlam partai politik dan pada lembacul sebagai akibat ikatan primordial ga pemerintahan untuk meningkemudian di cari titik temu diantara katkan kebangsaan, persatuan dan perbedaan perbedaan tersebut agar kesatuan. dapat mencapai suatu integrasi. Intee. Meningkatkan peran indonesia dagrasi sebagai lawan dari konflik merulam dunia internasional dan mempakan ikatan berdasarkan norma-norperkuat korps diplomatik dalam ma yang berlaku, dimulai dari norma upaya penjagaan wilayah Indonekelompok sebagai unsur yang mengasia khususnya pulau terluar dan tur atau tuntunan tingkah laku. Sehingpulau kosong. ga integrasi nasional dapat tercapai",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pengaruh kemajemukan masyarakat",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Soal sosiologi tentang pengaruh kemajemukan (interseksi & konsolidasi / konflik & integrasi) tercampur dengan soal perilaku inklusif dan pluralistik."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berperilaku inklusif berasal dari soal implementasi sikap multikultural, bukan proses sosial kemajemukan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak karena teks opsi B berasal dari soal implementasi multikultural ('Mengakomodasi sifat pluralistik...'), sedangkan soal aslinya menanyakan dua proses akibat kemajemukan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Interseksi dan konsolidasi secara sosiologis adalah dua proses akibat struktur sosial majemuk, namun tercampur fragmen OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asimilasi dan akomodasi merupakan bentuk proses sosial asosiatif."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Konflik dan persatuan tercampur dengan fragmen kalimat lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan tentang proses sosial kemajemukan tercampur dengan opsi soal lain dan tidak cocok dengan kunci B.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1634",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Impementasi wawasan nusantara melira dalam berbagai bahasa daerah, puti hal-hal berikut ini, kecuali… memeluk dan meyakini berbagai",
+    "gambar_url": null,
+    "opsi_a": "Penerapan atau implementasi waagama dan kepercayaan terhadap wasan nusantara dalam kehidupan Tuhan Yang Maha Esa harus merupolitik pakan satu kesatuan bangsa yang penyelenggara negara yang sehat bulat dalam arti seluas-luasnya",
+    "opsi_b": "Implementasi atau penerapan wacita bangsa wasan nusantara dalam kehidupan",
+    "opsi_c": "Bahwa secara psikologis, Indonesia harus merasa satu, seaspiratif, dan terpercaya yang dinasib, sepenanggungan, sebangsa bangun sebagai penjelmaan kedadan setanah air, serta mempunyai ulatan rakyat satu tekad dalam mencapai cita-",
+    "opsi_d": "Bahwa Pancasila adalah salah satu falsafah dan ideologi bangsa dan tanan ekonomi yang benar-benar negara selain UUD 1945 yang melandasi, membimbing, dan mengningkatan kesejahteraan dan kearahkan bangsa menuju tujuannya makmuran rakyat secara adil dan",
+    "opsi_e": "Bahwa seluruh kepulauan nusanmerata tara merupakan satu kesatuan huC. Penerapan kum dalam arti bahwa hanya ada dalam segi kehidupan sosial. Hal satu hukum nasional yang mengtersebut akan menciptakan sikap abdi pada kepentingan nasional lahiriah dan batiniah yang meng-",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "senantiasa berorientasi wasan nusantara dalam kehiduppenyelenggara negara yang sehat pemerintahan yang b. Implementasi atau penerapan wa- b. wasan nusantara dalam kehidupan ekonomi akan menciptakan ta- c. tanan ekonomi yang benar benar menjamin",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Impementasi wawasan nusantara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks soal dan pilihan jawaban A–E bercampur parah antarbutir implementasi Wawasan Nusantara akibat OCR dua kolom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur antarbutir implementasi politik."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan terpotong dan bercampur ('Implementasi atau penerapan wa- wasan...')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur antara konsep kesatuan bangsa dan kalimat ekonomi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun seluruh naskah soal dan opsi A–E rusak tercampur OCR dua kolom sehingga wajib direkonstruksi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan bercampur antara kesatuan hukum dan implementasi kehidupan sosial."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: teks soal salah ketik ('Impementasi') dan seluruh opsi A–E bercampur teks OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1635",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Wawasan Nusantara sebagai tasan negara, agar tidak terjadi sengke- B. ta dengan negara tetangga merupakan fungsi wawasan Nusantara sebagai wa- C. wasan …",
+    "gambar_url": null,
+    "opsi_a": "pertahanan",
+    "opsi_b": "keamanan",
+    "opsi_c": "kewilayahan",
+    "opsi_d": "pembangunan",
+    "opsi_e": "politik",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ningkatan kesejahteraan dan keWawasan nusantara sebagai wawasan makmuran rakyat secara adil dan kewilayahan, merata. Disamping itu, penerapan wawasan nusantara mencermin- lam pembatasan negara, agar tidak terkan tanggungjawab pengelolaan sumber daya alam yang memper-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "fungsi wawasan Nusantara sebagai wa-",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks pertanyaan terpotong ('pembatasan negara') dan pembahasan justru menyebut 'wawasan kewilayahan' (C) sementara kunci CSV adalah 'keamanan' (B)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Wawasan pertahanan berfokus pada penangkalan ancaman militer terhadap kedaulatan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV ('keamanan'), namun perlu review manual karena teks soal terpotong OCR dan pembahasan dasar justru menyatakan jawaban yang tepat adalah 'wawasan kewilayahan'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Wawasan kewilayahan adalah jawaban yang tercantum dalam teks pembahasan dasar terkait pembatasan negara agar tidak terjadi sengketa perbatasan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Wawasan pembangunan berkaitan dengan peningkatan kesejahteraan nasional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Wawasan politik berkaitan dengan penyelenggaraan kekuasaan dan demokrasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pertanyaan terpotong OCR dan kunci jawaban (B) bertentangan dengan pembahasan dasar (kewilayahan).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1636",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Tari Cakalele merupakan tarian khas Ika mulai dari daerah …",
+    "gambar_url": null,
+    "opsi_a": "Nusa Tenggara Timur",
+    "opsi_b": "Nusa Tenggara Barat",
+    "opsi_c": "Flores",
+    "opsi_d": "Maluku",
+    "opsi_e": "Sulawesi Utara",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pandangan geopolitik Indonesia didaTari Cakalele adalah tarian daerah Malu- sarkan pada nilai-nilai Ketuhanan dan ku yang masuk dalam kategori tari tra- Kemanusiaan yang luhur dengan jelas disional berupa tari perang. Tari Cake- dan tegas tertuang dalam pembukaan lel adalah tarian tradisional yang pada umumnya ditarikan oleh sejumlah pria, namun ada juga beberapa penari wani- onal. ta sebagai pendukung. sar adalah persatuan dan kesatuan na-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tari Cakalele merupakan tarian khas",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tari Cakalele adalah tarian perang tradisional dari Maluku; terdapat sisa kata OCR ('Ika mulai') pada teks soal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nusa Tenggara Timur memiliki tarian khas seperti Tari Caci atau Tari Likurai."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nusa Tenggara Barat memiliki tarian khas seperti Tari Gandrung Lombok atau Tari Mpaa Lenggogo."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Flores (bagian dari NTT) bukan asal utama Tari Cakalele."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tari Cakalele merupakan tarian perang tradisional khas Maluku (dan Maluku Utara); perlu review ringan untuk menghapus sisa teks OCR ('Ika mulai') pada soal dan pembahasan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sulawesi Utara memiliki tarian khas seperti Tari Maengket atau Tari Kabasaran."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan fragmen OCR ('Ika mulai') pada pertanyaan dan pembahasan dasar.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1637",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "DPD tidak dapat memberikan pertimWawasan Nusantara sebagai wadah? bangan kepada DPR yang berkaitan (SOAL HOTS) dengan…",
+    "gambar_url": null,
+    "opsi_a": "Wujud wilayah, bahasa nasional, dan bentuk negara",
+    "opsi_b": "Agama",
+    "opsi_c": "Pajak inti organisasi, dan bentuk negara",
+    "opsi_d": "Pendidikan",
+    "opsi_e": "APBN ideologi negara",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ekonomi, sosial budaya, dan pertaDPD hanya hanan dan keamanan. bangan kepada b. Tata inti organisasi yang didasarkan pada UUD 1945 (termasuk di dalamnya kedaulatan negara, kekuasaan pemerintahan,",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "DPD tidak dapat memberikan pertim",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Pertanyaan tentang wewenang pertimbangan DPD (Pasal 22D Ayat 2 UUD 1945) tercampur dengan soal Wawasan Nusantara sebagai wadah, dan kunci E (APBN) keliru karena DPD justru memberi pertimbangan atas APBN/pajak/pendidikan/agama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi potongan jawaban dari soal Wawasan Nusantara sebagai wadah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Agama termasuk bidang yang mendapat pertimbangan DPD sesuai Pasal 22D Ayat (2) UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pajak juga termasuk pertimbangan DPD, dan teksnya tercampur soal Wawasan Nusantara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pendidikan termasuk bidang pertimbangan DPD sesuai Pasal 22D Ayat (2) UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak karena bercampur OCR dan secara konstitusional (Pasal 22D Ayat 2 UUD 1945) DPD justru berwenang memberi pertimbangan atas RUU APBN, pajak, pendidikan, dan agama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: naskah tercampur OCR dua soal dan materi wewenang DPD tidak sesuai Pasal 22D Ayat (2) UUD 1945.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1638",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "DPD dapat melakukan pengawasan dan tata kelengkapan organisasi yang berkaitan dengan hal-hal berikut",
+    "gambar_url": null,
+    "opsi_a": "Pelaksanaan undang-undang otonomi daerah",
+    "opsi_b": "Hubungan pusat dengan daerah hanan nasional Indonesia terdiri atas tri",
+    "opsi_c": "Pembentukan dan pemekaran sergatra dan panca gatra. Berikut ini yang ta penggabungan daerah merupakan aspek tri gatra adalah …",
+    "opsi_d": "Pengelolaan sumber daya alam dan sumber daya ekonomi lainnya nasional daerah rintahan",
+    "opsi_e": "Ideologi negara, bentuk negara, ini, kecuali… dan kedaulatan negara",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "pemerintahan, dan sistem perwaDPD dapat kilan). yang berkaitan dengan hal-hal berikut c. Tata kelengkapan organisasi yang ini sesuai dengan bunyi UUD 1945 padiwujudkan dengan adanya kesasal 22D ayat 4, yaitu: daran politik dan kesadaran bernea. pelaksanaan undang-undang otogara yang harus dimiliki oleh selunomi daerah ruh rakyat Indonesia. b. hubungan pusat dengan daerah",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "DPD dapat melakukan pengawasan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks pertanyaan dan opsi C–E tercampur dengan soal Tri Gatra ketahanan nasional; sesuai Pasal 22D Ayat (3), poin A–D adalah objek pengawasan DPD (kunci C seharusnya bukan kunci)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pelaksanaan UU otonomi daerah memang diawasi DPD menurut Pasal 22D Ayat (3) UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hubungan pusat dengan daerah memang diawasi DPD."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun keliru secara konstitusional dan rusak OCR karena pembentukan/pemekaran/penggabungan daerah juga merupakan objek pengawasan DPD (Pasal 22D Ayat 3), sedangkan teks soal Tri Gatra menempel di opsi C–E."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengelolaan SDA dan sumber daya ekonomi diawasi DPD, dan teks tercampur OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Ideologi, bentuk, dan kedaulatan negara bukan objek pengawasan DPD (berasal dari soal lain) dan tercampur OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: teks soal dan opsi tercampur OCR dua soal, serta kunci C keliru menurut Pasal 22D Ayat (3) UUD 1945.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1639",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Undang-undang pemerintahan daerah",
+    "gambar_url": null,
+    "opsi_a": "UUU No. 31 tahun 2002",
+    "opsi_b": "UU No. 32 tahun 2004 kapan organisasi",
+    "opsi_c": "UU No. 30 tahun 2004 adalah …",
+    "opsi_d": "Geografi, kekayaan alam, dan pendiatur dalam… duduk",
+    "opsi_e": "Penduduk, wilayah, dan keleng-",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pelaksanaan otonomi daerah dengan Undang-undang yang mengatur tang pemerintahan daerah diatur da- merupakan pengertian dari asas kepaslam UU No. 32 Th 2004.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Undang-undang pemerintahan daerah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan terpotong, opsi B–E tercampur soal Tri Gatra, dan UU No. 32 Tahun 2004 telah digantikan UU No. 23 Tahun 2014."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nomor UU keliru dan terdapat salah ketik ('UUU')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "UU No. 32 Tahun 2004 pernah mengatur Pemerintahan Daerah (sebelum diganti UU No. 23 Tahun 2014); perlu review karena teks terpotong, opsi B–E tercampur soal Tri Gatra, dan regulasi sudah diperbarui."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Nomor UU keliru dan teks tercampur potongan kalimat lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi komponen Tri Gatra (geografi, kekayaan alam, penduduk) dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi potongan teks dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: teks soal & opsi tercampur OCR dua soal dan UU Pemerintahan Daerah kini mengacu pada UU No. 23 Tahun 2014.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1640",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berdasarkan konsep Lemhamnas, keta-",
+    "gambar_url": null,
+    "opsi_a": "Politik, ekonomi, dan ketahanan",
+    "opsi_b": "Politik, ekonomi, dan sosial budaya",
+    "opsi_c": "Geografi, ekonomi, dan tata peme-",
+    "opsi_d": "UU No. 22 tahun 1999",
+    "opsi_e": "Perimbangan keuangan pusat dan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "sai hajat hidup orang banyak dikuasai oleh negara. d. Warganegara memiliki kebebas- dasar pelaksanaan otonomi daerah mean dalam memilih pekerjaan yang dikehendaki serta mempunyai hak an administratif meliputi akan pekerjaan dan penghidupan a. Pembagian urusan pemerintahan, yang layak. sumber keuangan, penguatan, dan e. Hak milik perorangan diakui dan pembaharuan manajemen pemepemanfaatannya tidak boleh berrintahan tentangan dengan kepentingan masyarakat. f. Potensi, inisiatif, dan daya kreasi se- nusia (SDM) aparatur pemerintah tiap warga negara dikembangkan sepenuhnya dalam yang tidak merugikan kepenting-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Berdasarkan konsep Lemhamnas",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan terpotong dan seluruh opsi bercampur antara aspek Panca Gatra dan UU Pemerintahan Daerah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi potongan aspek sosial ketahanan nasional yang terpotong."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun pertanyaan terpotong ('keta-') dan opsi D–E berisi UU Pemerintahan Daerah/perimbangan keuangan dari soal lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mencampuradukkan aspek Tri Gatra (geografi) dengan Panca Gatra."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nama UU No. 22 Tahun 1999 dari soal otonomi daerah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi frasa perimbangan keuangan pusat-daerah dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan terpotong dan opsi A–E merupakan gabungan dua soal berbeda akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1641",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Desentralisasi yang bertujuan agar daenomor… rah dapat lebih menggali sumber dana",
+    "gambar_url": null,
+    "opsi_a": "1 dan 2 dari daerah tersebut dinamakan …",
+    "opsi_b": "2 dan 3",
+    "opsi_c": "3 dan 4",
+    "opsi_d": "2 dan 4",
+    "opsi_e": "1 dan 3 dapatan asli daerah dalam rangka me-",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "16. JAWABAN: E Pemberian kewenangan kepada dae- Berdasarkan pasal 79 Undang-Undang rah untuk menggali sumber-sumber Nomor 22 tahun 1999 dicantumkan pendapatan, hak untuk menerima sumber-sumber pendapatan daerah transfer dari pemerintahan yang lebih terdiri atas : tinggi, dan menentukan belanja rutin a. Pendapatan asli daerah, yang terdan investasi disebut dengan desentra- diri atas: Hasil pajak daerah, hasil lisasi fiskal/otonomi daerah. retribusi daerah, hasil perusahaan milik daerah, hasil pengelolaan ke-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Desentralisasi yang bertujuan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan tentang desentralisasi fiskal tercampur OCR, dan pilihan jawaban berisi kombinasi angka ('1 dan 2', dll.) dari soal lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak total karena pertanyaan desentralisasi fiskal dipasangkan dengan pilihan kombinasi nomor dari soal lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kombinasi nomor dari soal lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kombinasi nomor dari soal lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kombinasi nomor dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi kombinasi nomor yang tercampur potongan kalimat PAD."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan tentang desentralisasi fiskal tidak memiliki opsi jawaban yang sesuai akibat OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1642",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Syarat-syarat agar pembangunan ternunjang pelaksanaan otonomi daerah, arah dan bermanfaat bagi masyarakat kecuali… antara lain berikut ini, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Retribusi",
+    "opsi_b": "Pajak daerah",
+    "opsi_c": "Laba BUMD dan hasil pengelolaan dilan sosial kekayaan lainnya",
+    "opsi_d": "Lain-lain PAD yang sah",
+    "opsi_e": "Dana perimbangan orangan masyarakat oleh Pemerintah kepala daerah otonom untuk mengatur dan mengurus urusan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "kayaan daerah, dan lain-lain penSyarat-syarat agar pembangunan terdapatan daerah yang sah. arah dan bermanfaat bagi masyarakat b. Dana Perimbangan antara lain berikut ini, yaitu: demokrac. Pinjaman daerah tis, menciptakan taraf minimum keadild. Lain-lain pendapatan daerah yang an sosial, menghormati HAM, arahnya sah ditentukan oleh seluruh masyarakat.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Syarat-syarat agar pembangunan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan tercampur dua kalimat pengecualian ('kecuali… antara lain berikut ini, kecuali…') dan opsi A–E berisi sumber pendapatan daerah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Retribusi merupakan bagian dari Pendapatan Asli Daerah (PAD)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pajak daerah merupakan bagian dari PAD."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Laba BUMD termasuk PAD, dan teks tercampur potongan kalimat keadilan sosial."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal rusak total karena pertanyaan tentang syarat pembangunan dipasangkan dengan opsi sumber pendapatan daerah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dana perimbangan termasuk pendapatan daerah, dan teks tercampur fragmen OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: pertanyaan syarat pembangunan dan opsi sumber pendapatan daerah berasal dari dua soal berbeda.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1644",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Hubungan antara pemerintah pusat dan daerah dapat dijalankan secara menurut dasarkan Undang-Undang tersebut",
+    "gambar_url": null,
+    "opsi_a": "Pertahanan, keamanan, ideologi, politik LN, wawasan nusantara,",
+    "opsi_b": "Pertahanan, keamanan, kebuda-",
+    "opsi_c": "Pertahanan, keamanan, moneter, politik bebas-aktif, pendidikan,",
+    "opsi_d": "Pertahanan, keamanan, moneter, Indonesia politik LN, dan pendidikan agama",
+    "opsi_e": "Pertahanan, keamanan, moneter,",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ras dan adil g. Prinsip hubungan wewenang an- Hubungan antara pemerintah pusat tara pemerintah pusat dan daerah dan daerah dapat dijalankan secara harus memperhatikan kekhususan langsung dan telah diatur dalam Undan keragaman daerah dang-undang No. 32 Tahun 2004. Berh. Prinsip hubungan keuangan, pela- dasarkan Undang-Undang tersebut yanan umum, pemanfaatan sum- Pemerintah pusat memiliki wewenang ber daya alam, dan sumber daya sepenuhnya dalam hal: politik luar nelainnya antara pemerintah pusat geri, pertahanan keamanan, yustisi, dan daerah dilaksanakan secara moneter dan fiskal nasional, dan agaadil dan selaras berdasarkan un- ma. Selain itu juga meliputi kebijakan dang-undang tentang perencanaan nasional dan i. Prinsip pengakuan dan penghor- pengendalian pembangunan nasional matan negara terhadap satuan- secara makro, pendayagunaan sumber satuan pemerintahan daerah yang daya alam serta teknologi tinggi stratebersifat khusus dan istimewa gis, konservasi dan standardisasi nasional.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Hubungan antara pemerintah pusat dan daerah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Urusan pemerintahan absolut pusat meliputi politik luar negeri, pertahanan, keamanan, yustisi, moneter/fiskal, dan agama; teks opsi A–E terpotong/tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ideologi dan wawasan nusantara bukan bagian dari enam urusan pemerintahan absolut dalam UU Pemda."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan terpotong di tengah kata ('kebuda-')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pendidikan bukan urusan pemerintahan absolut pusat (melainkan urusan konkuren)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pendidikan agama tidak tepat sebagai rincian enam urusan absolut dan teks tercampur kata 'Indonesia'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV, namun soal wajib diperbaiki karena pertanyaan tercampur OCR dan teks opsi E terpotong sebelum menyebut politik luar negeri, yustisi, dan agama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: teks pertanyaan dan opsi A–E terpotong serta bercampur akibat OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1645",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemberian hak kepada golongan tertentu untuk mengurus se- 3) golongan kepentingan tertentu dalam masyarakat baik terikat maupun tidak pada suatu daerah tertentu merupakan pengertian dari ... Pernyataan",
+    "gambar_url": null,
+    "opsi_a": "Desentralisasi politik pelaksanaan asas desentralisasi ditun-",
+    "opsi_b": "Desentralisasi khusus jukkan oleh nomor…",
+    "opsi_c": "Desentralisasi terpadu A. 1 & 2",
+    "opsi_d": "Desentralisasi fungsional B. 2 & 3",
+    "opsi_e": "Desentralisasi kebudayaan C. 3 & 4",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "gian. a. Desentralisasi Politik, yakni pelimatur dan mengurus kepentingan seluas-luasotonomi b. Desentralisasi Fungsional, yaitu golongantertentu untuk mengurus segolongan kepentingan tertentu dalam masyarakatbaik seperti menguKebudayaan, yakni daerah dimana rakat untuk menyelenggarakan yang",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengurus se- 3) golongan kepentingan tertentu",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi desentralisasi fungsional; teks pertanyaan dan opsi A–E tercampur dengan soal pernyataan desentralisasi bernomor."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Desentralisasi politik adalah pelimpahan wewenang politik kepada daerah, dan teks opsi tercampur OCR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan potongan soal lain ('jukkan oleh nomor…')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur dengan opsi kombinasi angka ('A. 1 & 2')."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Desentralisasi fungsional merupakan pemberian hak kepada golongan tertentu untuk mengurus kepentingan tertentu; perlu review karena teks soal dan opsi lain tercampur OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Desentralisasi kebudayaan terkait urusan budaya masyarakat tertentu, dan teks opsi tercampur OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan potongan soal pernyataan bernomor yang masuk ke pertanyaan dan opsi A–E.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1646",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut UU No. 12 Tahun 2003 pasal 49, anggota DPRD Provinsi berjumlah sekurang-kurangnya … orang.",
+    "gambar_url": null,
+    "opsi_a": "25",
+    "opsi_b": "35",
+    "opsi_c": "45",
+    "opsi_d": "50",
+    "opsi_e": "75 maupun tidak hormat",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "DPRD Provinsi berjumberjumlah 100 rumah tangganya sendiri. Secara Demokrasi, diharapkan akan menciptakan demokrasi melalui partisipasi masyarakat lokal. b. Pemerataan, diharapkan akan tercapainya pemerataan pembangunan, terutama di c. Efisiensi, dapat meningkat karena jarak antara pemerintah lokal dengan masyarakat menjadi lebih dekat, penggunaan sumber daya digunakan saat dibutuhkan, masalah di identifikasi oleh masya- ⇒ rakat lokal. gas secara berkelanjutan atau berhalangan tetap secara ber-",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UU No. 12 Tahun 2003 pasal 49, anggota DPRD Provinsi",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Menurut UU No. 12/2003 Pasal 49 jumlah minimal anggota DPRD Provinsi adalah 35 orang (diperbarui di UU No. 7/2017); opsi E dan pembahasan tercampur OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Jumlah 25 orang tidak sesuai ketentuan Pasal 49 UU No. 12 Tahun 2003 (untuk DPRD Kab/Kota minimal 20)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut Pasal 49 UU No. 12 Tahun 2003 (dan tetap 35–120 pada UU No. 7 Tahun 2017), jumlah anggota DPRD Provinsi sekurang-kurangnya 35 orang; perlu review karena opsi E dan pembahasan rusak OCR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Jumlah 45 orang bukan batas minimal keanggotaan DPRD Provinsi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Jumlah 50 orang bukan batas minimal keanggotaan DPRD Provinsi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur fragmen OCR ('maupun tidak hormat')."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk membersihkan kebocoran teks OCR pada opsi E dan pembahasan dasar serta memperbarui rujukan ke UU No. 7/2017.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1647",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berdasarkan Pasal 31 ayat 1945, Negara memprioritaskan sektor unggulan di tiap wilayah garan Pendidikan … dari Pendapatan dan Belanja Negara serta dari Anggaran Pendapatan dan Belanja fungsi Anggaran Pendapatan dan BeDaerah untuk memenuhi lanja Daerah adalah… penyelenggaraan pendidikan Nasional.",
+    "gambar_url": null,
+    "opsi_a": "Fungsi stabilitasi A. 5 %",
+    "opsi_b": "Fungsi otorisasi B. 10 %",
+    "opsi_c": "Fungsi alokasi C. 15 %",
+    "opsi_d": "Fungsi distribusi D. 20 %",
+    "opsi_e": "Fungsi regulator E. 25 %",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "e. Mendorong pengembangan wilayah laut dan sektor-sektor kelautBerdasarkan Pasal 31 ayat 4 UUD 1945, an. Negara memprioritaskan Anggaran Pendidikan sekurang-kurangnya 20% dari Anggaran Pendapatan dan Belanja Fungsi Anggaran Pendapatan dan BeNegara serta dari Anggaran Pendapatlanja Daerah antara lain: an dan Belanja Daerah untuk memenua. Fungsi otorisasi hi kebutuhan penyelenggaraan pendib. Fungsi distribusi dikan Nasional. c. Fungsi alokasi",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pasal 31 ayat",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dua soal berbeda (anggaran pendidikan 20% Pasal 31 Ayat 4 dan fungsi APBN) tercampur parah di pertanyaan dan seluruh opsi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mencampur fungsi stabilitasi APBN dengan opsi A (5%) dari soal anggaran pendidikan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mencampur fungsi otorisasi APBN dengan opsi B (10%) dari soal anggaran pendidikan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mencampur fungsi alokasi APBN dengan opsi C (15%) dari soal anggaran pendidikan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Persentase 20% untuk anggaran pendidikan sesuai Pasal 31 Ayat (4) UUD 1945; perlu review total karena seluruh teks soal dan opsi tercampur dengan soal fungsi APBN akibat OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mencampur fungsi regulator dengan opsi E (25%) dari soal anggaran pendidikan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual total: dua soal (anggaran pendidikan 20% dan fungsi APBN) tercampur menjadi satu di stem dan seluruh opsi.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0104",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "ULTIMA > < ___Y___",
+    "gambar_url": null,
+    "opsi_a": "Final",
+    "opsi_b": "Kesan",
+    "opsi_c": "Biasa",
+    "opsi_d": "Awal",
+    "opsi_e": "Pesan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ultima = (bagian) akhir; final. Jadi, lawannya adalah awal.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ULTIMA > <",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Simbol '> <' menandakan pencarian antonim (lawan kata) dari kata 'ultima' (akhir/penghabisan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Final merupakan sinonim (persamaan makna) dari ultima, padahal simbol '> <' meminta antonim."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Kesan tidak memiliki hubungan makna dengan kata ultima."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Biasa bukan lawan kata dari ultima."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ultima berarti bagian akhir atau final (KBBI), sehingga lawan kata (antonim) yang tepat adalah awal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pesan tidak memiliki pertentangan makna dengan ultima."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Identifikasi makna leksikal kata 'ultima' dalam KBBI, yaitu bagian akhir atau final, lalu tentukan lawan katanya.",
+        "trik_cepat": "Ingat kata serumpun 'ultimate' = paling akhir/puncak, dan simbol '> <' = lawan kata -> kebalikan dari akhir adalah awal.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal antonim ('> <') sering menjebak dengan meletakkan sinonimnya ('Final') di pilihan awal.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0105",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "NAAS > < _____",
+    "gambar_url": null,
+    "opsi_a": "Untung",
+    "opsi_b": "Celaka",
+    "opsi_c": "Rugi",
+    "opsi_d": "Baik",
+    "opsi_e": "Bangkrut",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Naas = sial, nasib (menimpanya dalam suatu kecelakaan). Jadi, lawannya adalah untung.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "NAAS > <",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Simbol '> <' menandakan pencarian antonim dari kata 'naas' (sial, celaka, malang)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Naas bermakna sial atau kurang beruntung, sehingga antonim yang paling tepat adalah untung (beruntung)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Celaka merupakan sinonim dari naas, bukan lawan katanya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Rugi berlawanan dengan laba/untung secara finansial, namun merupakan makna yang sejalan (negatif) dengan naas."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Baik merupakan lawan kata dari buruk/jahat, bukan pasangan antonim spesifik dari naas (sial)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bangkrut bermakna jatuh miskin/pailit, bukan lawan kata naas."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Tentukan arti kata 'naas' dalam KBBI (sial, celaka, tidak beruntung), lalu cari antonim langsungnya.",
+        "trik_cepat": "Naas = sial (bernasib buruk) >< untung (bernasib baik).",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Waspadai sinonim ('Celaka') yang sengaja diselipkan sebagai pengecoh pada soal antonim.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0106",
+    "subtes": "TIU",
+    "topik_2026": "Kemampuan Numerik & Berhitung",
+    "pertanyaan": "CHAOS > < ______",
+    "gambar_url": null,
+    "opsi_a": "Hancur",
+    "opsi_b": "Labil",
+    "opsi_c": "Normal",
+    "opsi_d": "Kacau",
+    "opsi_e": "Berantakan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Chaos = abnormal, jadi lawannya adalah normal.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "CHAOS > <",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Simbol '> <' menandakan pencarian antonim dari kata 'chaos' (kacau balau, tidak normal/tidak teratur)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hancur berasosiasi searah (sinonim kontekstual) dengan kondisi chaos."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Labil bermakna tidak stabil, searah dengan sifat chaos."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Chaos berarti keadaan kacau balau atau abnormal, sehingga lawan katanya adalah kondisi yang teratur dan normal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Kacau merupakan sinonim langsung dari chaos, bukan antonimnya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Berantakan merupakan sinonim dari chaos."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Pahami arti kata 'chaos' (kekacauan/keadaan tidak teratur atau abnormal), lalu pilih kata yang menunjukkan keadaan teratur atau normal.",
+        "trik_cepat": "Empat pilihan lain bermakna negatif/kacau (hancur, labil, kacau, berantakan); satu-satunya yang bermakna positif/teratur adalah normal.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Trik eliminasi antonim: jika 4 opsi bernuansa sejalan dengan kata soal (negatif), maka 1 opsi yang bernuansa berlawanan (positif) adalah jawabannya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0111",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Dion membeli 20Y kg beras jenis A seharga Rp 6.000,00/kg dan 30 kg beras jenis B dengan harga Rp. 4.000,00/kg. Kedua jenis beras tesebut kemudian dicampur. Agar Dion mendapat untung 4%, maka beras terebut dijual seharga ... /kg.",
+    "gambar_url": null,
+    "opsi_a": "Rp 4.99N2,00",
+    "opsi_b": "Rp 5.720,00",
+    "opsi_c": "Rp 5.992,00",
+    "opsi_d": "Rp 6.720,00",
+    "opsi_e": "Rp 6.992,00",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Harga impas = [(20 ᵡ 6000) + (30 ᵡ 4.000)] : [20 + 30] = [120.000 + 120.000] : 50 = Rp 4.800/kg Harga jual dengan laba 4% = 4.800 ᵡ (104/100) = Rp 4.992,00",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "membeli 20Y kg beras jenis A seharga Rp 6.000,00/kg",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Terdapat artefak huruf OCR ('20Y kg' dan 'Rp 4.99N2,00') yang mengganggu angka soal dan pilihan kunci."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara hitungan (20x6.000 + 30x4.000)/50 = Rp4.800 lalu +4% = Rp4.992,00; perlu review manual karena terdapat huruf OCR 'Y' pada '20Y kg' dan 'N' pada 'Rp 4.99N2,00'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika keliru menghitung rata-rata aritmetika harga per kg ((6.000+4.000)/2 = 5.000) atau salah persentase laba."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah penjumlahan digit ribuan (5.992 alih-alih 4.992)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah perhitungan harga pokok campuran dan persentase keuntungan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah digit ribuan (6.992 alih-alih 4.992)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Hitung harga beli rata-rata campuran: [(20 × 6.000) + (30 × 4.000)] / (20 + 30) = (120.000 + 120.000) / 50 = Rp4.800/kg. Harga jual untung 4% = 4.800 × 104/100 = Rp4.992,00/kg.",
+        "trik_cepat": "Rasio berat 2:3 -> modal total 2(6.000)+3(4.000) = 24.000 untuk 5 bagian -> modal/kg = 4.800. Tambah 4% (4 × 48 = 192) -> 4.800 + 192 = 4.992.",
+        "estimasi_detik": 35
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual untuk menghapus karakter OCR 'Y' pada '20Y kg' dan 'N' pada 'Rp 4.99N2,00'.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TIU-0112",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme & Penalaran Logis",
+    "pertanyaan": "Pada tahun 2010 sebuah pabrik gula memproduksi gula pasir sebanyak ¾ ton. Jika kebijakan produksi untuk tahun 2011 dan 2012 ditetapkan kenaikannya sebesar 125% dari produksi tahun 2010, berapa ton jumlah produksi gula pasir pabrik terebut dalam tiga tahun terakhir ini?",
+    "gambar_url": null,
+    "opsi_a": "Tak dapat ditentukan",
+    "opsi_b": "196,48",
+    "opsi_c": "282,94",
+    "opsi_d": "479,42",
+    "opsi_e": "480,57",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Besarnya produksi dalam 3 tahun terakhir tidak dapat ditentukan karena produksi gula pada tahun 2012 tidak diketahui.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dalam tiga tahun terakhir ini",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Frasa 'tiga tahun terakhir ini' tidak merujuk pada tahun acuan sekarang yang jelas, sehingga data produksi tidak dapat ditentukan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Jumlah produksi dalam 'tiga tahun terakhir ini' tidak dapat ditentukan karena tidak diketahui tahun berapa posisi 'saat ini' berada (apakah 2012 atau tahun setelahnya), serta apakah kenaikan 125% berlanjut setelah 2012."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Nilai 196,48 ton jauh melampaui skala produksi tahunan awal yang hanya 0,75 ton."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Nilai 282,94 ton tidak memiliki dasar perhitungan dari data 0,75 ton."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Nilai 479,42 ton tidak dapat diturunkan dari informasi soal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Nilai 480,57 ton tidak dapat diturunkan dari informasi soal."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Periksa kecukupan data: produksi 2010 = 0,75 ton; jika 2011 dan 2012 naik 125% dari 2010 (menjadi 1,6875 ton), tetap tidak diketahui tahun apa yang dimaksud sebagai 'tiga tahun terakhir ini' (dan hasil 2010–2012 sebesar 4,125 ton pun tidak ada di pilihan angka).",
+        "trik_cepat": "Cek skala angka: modal awal cuma 0,75 ton dengan kenaikan 125%, mustahil total 3 tahun mencapai ratusan ton (196–480 ton) -> langsung pilih 'Tak dapat ditentukan'.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika terdapat opsi 'Tak dapat ditentukan' dan opsi angka lainnya berbeda orde ratusan kali lipat dari data awal, cek kecukupan premis waktu terlebih dahulu.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TIU-0114",
+    "subtes": "TIU",
+    "topik_2026": "Perbandingan Kuantitatif & Soal Cerita",
+    "pertanyaan": "Sebuah mesin dapat memotong sejenis kayu dalam 6 menit dan seorang tukang kayu dengan menggunakan gergaji tangan dapat melakukan pekerjaan tersebut dalam 18 menit. Setelah 4 menit, listrik padam dan kayu terebut harus dipotong dengan gergaji tangan. Berapa menit yang diperlukan tukang kayu untuk menyelesaikan pemotongan kayu tersebut?",
+    "gambar_url": null,
+    "opsi_a": "2 menit",
+    "opsi_b": "6 menit",
+    "opsi_c": "12 menit",
+    "opsi_d": "14 menit",
+    "opsi_e": "15 menit",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kayu yang telah terpotong menggunakan menggunakan mesin selama 4 menit = = 6 3 bagian. 2 1 Kayu yang belum terpotong 1− = bagian. 3 3 Jadi, waktu yang dibutuhkan untuk memotAong ⅓ bagian kayu dengan menggunakan gergaji ⅓ tangan = ᵡ 18 menit = 6 menit.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dalam 6 menit",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Laju kerja mesin = 1/6 bagian per menit."
+        },
+        {
+          "frasa": "dalam 18 menit",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Laju kerja tukang kayu = 1/18 bagian per menit."
+        },
+        {
+          "frasa": "Setelah 4 menit, listrik padam",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Mesin sudah menyelesaikan 4/6 = 2/3 bagian; sisa pekerjaan = 1/3 bagian."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "2 menit adalah sisa waktu jika pekerjaan dilanjutkan oleh mesin, bukan dengan gergaji tangan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam 4 menit mesin memotong 4/6 = 2/3 bagian kayu, sehingga tersisa 1/3 bagian. Dengan kecepatan tukang kayu 1/18 bagian/menit, sisa waktu yang dibutuhkan adalah (1/3) × 18 = 6 menit."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "12 menit diperoleh jika keliru menghitung bagian yang sudah dikerjakan (2/3 × 18) alih-alih sisa bagian (1/3 × 18)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "14 menit diperoleh dari pengurangan langsung 18 - 4 tanpa menghitung rasio kecepatan kerja."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "15 menit tidak sesuai dengan rasio sisa pekerjaan 1/3 dari 18 menit."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Bagian selesai oleh mesin = 4/6 = 2/3 bagian. Sisa bagian = 1 - 2/3 = 1/3 bagian. Waktu tukang kayu = sisa bagian × waktu penuh tukang kayu = (1/3) × 18 menit = 6 menit.",
+        "trik_cepat": "Mesin kurang 2 menit dari 6 menit (1/3 pekerjaan); karena tukang kayu 3 kali lebih lambat (18 vs 6), maka 2 menit × 3 = 6 menit.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal kerja bergantian: hitung sisa rasio waktu mesin lalu kalikan dengan faktor perbandingan kecepatan pekerja berikutnya.",
+      "perlu_review_manual": false
+    }
+  }
+]

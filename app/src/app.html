@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id" class="scroll-smooth">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="theme-color" content="#0d9488" />
+		<meta
+			name="description"
+			content="Doktor CPNS — Diagnosa Pola SKD CPNS 2026 dengan Mode X-Ray, Jalur Kilat TIU, Kalibrasi TKP 1–5, dan Analitik Kelemahan Psikometri."
+		/>
+		<link rel="manifest" href="/manifest.webmanifest" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+			rel="stylesheet"
+		/>
+		<script>
+			(function () {
+				try {
+					var stored = localStorage.getItem('doktor_cpns_theme');
+					var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+					var isDark = stored === 'dark' || (!stored && prefersDark);
+					document.documentElement.classList.toggle('dark', isDark);
+					document.documentElement.style.colorScheme = isDark ? 'dark' : 'light';
+				} catch (e) {}
+			})();
+		</script>
+		%sveltekit.head%
+	</head>
+	<body
+		data-sveltekit-preload-data="hover"
+		class="bg-[#F8F9FA] font-sans text-slate-900 antialiased selection:bg-teal-600/20 selection:text-teal-900 dark:bg-[#0B0F14] dark:text-slate-100 dark:selection:bg-teal-400/25 dark:selection:text-teal-100"
+	>
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

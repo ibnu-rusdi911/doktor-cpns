@@ -1,0 +1,1452 @@
+[
+  {
+    "id_soal": "TWK-1159",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lembaga Pengadilan HAM Ad Hoc dibentuk untuk menegakkan HAM. Pengadilan ini dibentuk atas usul …",
+    "gambar_url": null,
+    "opsi_a": "MPR",
+    "opsi_b": "DPR",
+    "opsi_c": "DPD",
+    "opsi_d": "Menteri Hukum dan HAM",
+    "opsi_e": "Presiden",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pengadilan HAM ad hoc hanya menangani kasus yang terjadi sebelum lahirnya UU Nomor 39 tahun 1999 tentang hak asasi manusia. Pengadilan HAM ad hoc dibentuk atas usul DPR berdasarkan peristiwa tertentu dengan keputusan presiden.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pengadilan HAM Ad Hoc",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pengadilan khusus pelanggaran HAM berat yang terjadi sebelum berlakunya UU No. 26 Tahun 2000."
+        },
+        {
+          "frasa": "dibentuk atas usul",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Lembaga pengusul pembentukan Pengadilan HAM Ad Hoc kepada Presiden."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR berwenang mengubah UUD dan melantik/memberhentikan presiden, bukan mengusulkan Pengadilan HAM Ad Hoc."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 43 Ayat (2) UU No. 26 Tahun 2000, Pengadilan HAM Ad Hoc dibentuk atas usul DPR RI berdasarkan peristiwa tertentu dengan Keputusan Presiden."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPD mengurusi legislasi dan pengawasan terkait otonomi daerah, bukan usulan Pengadilan HAM Ad Hoc."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Hukum dan HAM adalah pembantu presiden di bidang hukum, bukan lembaga pengusul dalam UU Pengadilan HAM."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Presiden adalah pihak yang menetapkan pembentukannya melalui Keppres, tetapi inisiatif/usul pembentukannya berasal dari DPR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pengadilan HAM Ad Hoc: diusulkan oleh DPR, ditetapkan dengan Keputusan Presiden (UU No. 26 Tahun 2000 Pasal 43).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1160",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pada era globalisasi seperti sekarang ini ada sebagian warga masyarakat yang terpengaruh dengan budaya asing. Anak muda meniru sikap hidup individualis, menggunakan pakaian ketat di depan umum dan hidup glamour. Tindakan yang sebaiknya dilakukan oleh anak muda penerus bangsa adalah …",
+    "gambar_url": null,
+    "opsi_a": "Langsung menerima budaya asing karena sesuai perkembangan zaman",
+    "opsi_b": "Menolak mentah-mentah masuknya budaya asing",
+    "opsi_c": "Menerima budaya asing yang sesuai kepribadian bangsa",
+    "opsi_d": "Mempelajari dan mengembangkan budaya asing dalam kehidupan sehari-hari",
+    "opsi_e": "Menerima budaya asing yang lebih menguntungkan pribadi dan menolak yang merugikan diri",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Budaya yang mereka tiru di perkotaan merupakan salah satu indikasi betapa kuatnya budaya asing mengubah budaya Indonesia dalam kehidupan sehari-hari lewat arus besar globalisasi. Sebagian warga masyarakat kita tidak lagi bangga dengan kekayaan budaya yang dimilikinya. Seolah-olah segala sesuatu yang datangnya dari luar merupakan sesuatu yang paling baik. Memang, kita tidak dapat menutup diri denga",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "terpengaruh dengan budaya asing",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dampak arus globalisasi budaya terhadap gaya hidup generasi muda."
+        },
+        {
+          "frasa": "Tindakan yang sebaiknya dilakukan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Sikap selektif terhadap budaya global dengan menyaringnya memakai nilai Pancasila."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menerima budaya asing tanpa penyaringan berisiko menggerus jati diri dan nilai luhur bangsa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menolak mentah-mentah seluruh budaya asing bersifat tertutup dan menghambat kemajuan ilmu serta teknologi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sikap yang bijak terhadap globalisasi adalah bersikap selektif dengan menerima budaya asing yang positif dan sesuai kepribadian bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mempelajari budaya asing tanpa batasan penyaringan nilai bangsa tetap berisiko menimbulkan westernisasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menilai budaya semata dari keuntungan pribadi mencerminkan sikap individualistis, bukan kepentingan bangsa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sikap terhadap globalisasi budaya: tidak menolak mentah-mentah dan tidak menerima begitu saja, melainkan menyaring sesuai kepribadian bangsa/Pancasila.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1161",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Indonesia pernah memberlakukan demokrasi liberal. Pelaksanaan demokrasi liberal tidak sesuai dengan nilai-nilai luhur Pancasila karena …",
+    "gambar_url": null,
+    "opsi_a": "Terlalu menuntut hak",
+    "opsi_b": "Lebih mengutamakan kewajiban",
+    "opsi_c": "Mengekang kebebasan masyarakat",
+    "opsi_d": "Mengutamakan kebebasan individual",
+    "opsi_e": "Memadukan kebebasan dengan kewajiban",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Demokrasi liberal adalah kondisi politik yang melindungi secara konstitusional hak- hak individu dari kekuasaan pemerintah. Dalam demokrasi liberal, kebebasan individu lebih diutamakan atau lebih ditonjolkan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "demokrasi liberal tidak sesuai dengan nilai-nilai luhur Pancasila",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Perbedaan mendasar demokrasi liberal Barat (individualisme) dengan demokrasi Pancasila (kekeluargaan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menuntut hak hanyalah gejala turunan, bukan ciri ideologis utama demokrasi liberal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi liberal justru lebih menonjolkan hak kebebasan individu daripada kewajiban kolektif."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi liberal tidak mengekang kebebasan masyarakat, melainkan justru memberi kebebasan seluas-luasnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Demokrasi liberal bertumpu pada paham individualisme yang mengutamakan kebebasan individu di atas kepentingan bersama/musyawarah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memadukan kebebasan dengan kewajiban sosial merupakan prinsip demokrasi Pancasila, bukan ciri penyimpangan demokrasi liberal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ketidaksesuaian demokrasi liberal dengan Pancasila = mengutamakan kebebasan individu (individualisme) dan dominasi suara mayoritas (voting mutlak).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1162",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Amanda menguasai tari Saman. Oleh karena itu, ia mengajari anak-anak Sekolah Dasar di desanya tarian Saman. Tindakan Amanda sesuai dengan ketentuan dalam UUD 1945 terutama …",
+    "gambar_url": null,
+    "opsi_a": "Pasal 28",
+    "opsi_b": "Pasal 30",
+    "opsi_c": "Pasal 31",
+    "opsi_d": "Pasal 32",
+    "opsi_e": "Pasal 34",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ketentuan dalam pasal 32 UUD 1945 mengatur bahwa setiap warga negara berhak dalam memelihara dan mengembangkan nilai-nilai budaya bangsa. Melestarikan seni tari Saman merupakan salah satu bentuk peran serta dalam memelihara budaya bangsa budaya.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengajari anak-anak Sekolah Dasar di desanya tarian Saman",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Upaya memelihara dan mengembangkan seni budaya daerah sebagai bagian kebudayaan nasional."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 28 UUD 1945 mengatur kebebasan berserikat, berkumpul, dan HAM (28A–28J)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 30 UUD 1945 mengatur tentang pertahanan dan keamanan negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pasal 31 mengatur hak atas pendidikan umum, sedangkan pelestarian nilai dan seni budaya daerah diatur khusus pada Pasal 32."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 32 Ayat (1) UUD 1945 menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya, seperti melestarikan tari Saman."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 34 UUD 1945 mengatur fakir miskin, anak telantar, dan jaminan sosial."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pelestarian tarian daerah, adat, dan bahasa daerah = Pasal 32 UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1163",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Perjalanan Jenderal Sudirman sangat heroik. Ia telah menempuh perjalanan 1000 km dan menempuh waktu gerilya selama 6 bulan dengan penuh derita. Sekali pun dalam keadaan sakit, Jenderal Sudirman tetap berperang dan memberi semangat ke anak buahnya untuk berjuang melawan kegigihan Belanda. Sikap bela negara yang patut diteladani dari kejadian tersebut adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Jiwa dan raga dikorbankan untuk kedaulatan bangsa dan negara",
+    "opsi_b": "Memiliki sikap berapi-api dalam memimpin peperangan",
+    "opsi_c": "Mulai berperang untuk negara sejak usia muda",
+    "opsi_d": "Memiliki kecerdasan intelektual memimpin perang melawan Belanda",
+    "opsi_e": "Hidup sederhana tanpa menuntut imbalan dari presiden",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jenderal Sudirman yang sedang sakit, hanya dengan satu paru-paru tetap teguh memimpin perang gerilya. Hingga Jenderal Sudirman harus dipapah dalam memimpin peperangan. Maka sikap yang patut kita teladani adalah jiwa dan raga rela dikorbankan untuk kedaulatan bangsa dan negara.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dalam keadaan sakit, Jenderal Sudirman tetap berperang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pengorbanan fisik dan nyawa meski menderita sakit paru-paru berat selama perang gerilya."
+        },
+        {
+          "frasa": "Sikap bela negara yang patut diteladani",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Nilai rela berkorban jiwa dan raga demi kedaulatan NKRI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Keteguhan Jenderal Soedirman bergerilya meski sakit berat meneladankan sikap rela berkorban jiwa dan raga demi kedaulatan bangsa dan negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Semangat berapi-api terlalu dangkal dan tidak menangkap dimensi pengorbanan fisik saat sakit."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Usia muda bukan inti keteladanan yang disorot dari kisah gerilya 6 bulan dalam kondisi sakit."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kecerdasan strategi memang dimiliki, namun fokus kisah pada soal adalah pengorbanan jiwa dan raga meski sakit."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak relevan dengan narasi perjuangan fisik perang gerilya pada teks."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kisah kepahlawanan fisik Jenderal Soedirman saat bergerilya dalam keadaan sakit = teladan rela berkorban jiwa dan raga untuk kedaulatan negara.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1164",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pembagian urusan pemerintahan berdasarkan UU No 23 Tahun 2014 tentang pemerintahan daerah dibagi menjadi tiga yaitu …",
+    "gambar_url": null,
+    "opsi_a": "Urusan pemerintahan absolut, khusus, dan pemerintahan umum",
+    "opsi_b": "Urusan pemerintahan absolut, konkuren, dan pemerintahan umum",
+    "opsi_c": "Urusan pemerintahan absolut, khusus dan konkuren",
+    "opsi_d": "Urusan pemerintahan khusus, konkuren, pemerintahan umum",
+    "opsi_e": "Urusan pemerintahan politik luar negeri, yustisi dan agama",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Urusan pemerintahan berdasarkan UU No 23 Tahun 2014 tentang pemerintahan daerah terdiri atas urusan pemerintahan absolut, konkuren, dan pemerintahan umum. Urusan pemerintahan absolut dilaksanakan oleh pemerintahan pusat dan tidak dapat dilimpahkan kepada daerah.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UU No 23 Tahun 2014",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pasal 9 UU No. 23 Tahun 2014 tentang Pemerintahan Daerah mengklasifikasikan 3 jenis urusan pemerintahan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tidak ada kategori 'urusan pemerintahan khusus' dalam Pasal 9 UU No. 23 Tahun 2014."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 9 UU No. 23 Tahun 2014 membagi urusan pemerintahan menjadi tiga: urusan pemerintahan absolut, konkuren, dan pemerintahan umum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mengganti pemerintahan umum dengan 'khusus' tidak sesuai ketentuan UU Pemda."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menghilangkan urusan pemerintahan absolut dan menyisipkan 'khusus'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Politik luar negeri, yustisi, dan agama hanyalah contoh rincian dari urusan absolut, bukan pembagian tiga kategori utama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "3 jenis urusan pemerintahan (UU No. 23/2014 Pasal 9): Absolut, Konkuren, dan Pemerintahan Umum.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1165",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "Tindakan yang sepatutnya dilakukan ketika mendengar atau melihat suatu kelompok yang berupaya untuk melepaskan diri dari negara kesatuan adalah …",
+    "gambar_url": null,
+    "opsi_a": "Menjauhi karena takut masuk ke dalam anggota",
+    "opsi_b": "Membiarkan karena bukan termasuk urusan pribadi",
+    "opsi_c": "Bersikap masa bodoh terhadap upaya yang dilakukan kelompok tersebut",
+    "opsi_d": "Segera melaporkan ke pihak berwajib dengan menunjukkan bukti-bukti",
+    "opsi_e": "Acuh terhadap aksi yang ingin dilakukan karena sudah ada lembaga yang berwenang",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tindakan yang harus dilakukan ketika melihat atau mendengar kelompok yang ingin melepaskan diri dari NKRI adalah melaporkan kepada pihak yang berwajib dengan menunjukkan bukti-bukti.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "berupaya untuk melepaskan diri dari negara kesatuan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Indikasi gerakan makar/separatisme yang mengancam keutuhan NKRI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sekadar menjauhi karena takut adalah sikap pasif yang tidak mencegah ancaman terhadap keutuhan negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Membiarkan ancaman separatisme bertentangan dengan kewajiban bela negara warga negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bersikap masa bodoh merupakan bentuk ketidakpedulian terhadap keutuhan NKRI."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Segera melaporkan kepada pihak berwajib disertai bukti-bukti adalah tindakan warga negara yang bertanggung jawab, taat hukum, dan menjaga keutuhan NKRI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bersikap acuh melemahkan deteksi dini masyarakat terhadap ancaman disintegrasi bangsa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Menghadapi ancaman separatisme/makar sebagai warga sipil = tidak main hakim sendiri dan tidak acuh, melainkan melapor ke aparat berwajib dengan bukti.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1166",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berbeda dengan Malaysia yang menerapkan sistem pemerintahan parlementer, Indonesia menerapkan sistem pemerintahan presidensil. Presiden merupakan simbol resmi negara Indonesia yang memegang kekuasaan eksekutif untuk melaksanakan tugas-tugas pemerintahan. Kedudukan presiden dalam pengertian tersebut sebagai ....",
+    "gambar_url": null,
+    "opsi_a": "Kepala negara",
+    "opsi_b": "Kepala pemerintahan",
+    "opsi_c": "Kepala negara dan kepala pemerintahan",
+    "opsi_d": "Pemimpin kekuasaan eksekutif",
+    "opsi_e": "Mandataris MPR",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sebagai kepala negara, presiden adalah simbol resmi negara Indonesia. Sebagai kepala pemerintahan, presiden dibantu oleh wakil dan menteri-menteri dalam kabinet untuk melaksanakan tugas sehari-hari. Maka kedudukan presiden sebagai kepala negara dan juga sebagai kepala pemerintahan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sistem pemerintahan presidensil",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dalam sistem presidensial, presiden memegang fungsi ganda secara langsung."
+        },
+        {
+          "frasa": "simbol resmi negara Indonesia yang memegang kekuasaan eksekutif",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menggabungkan peran simbolik (kepala negara) dan peran eksekutif sehari-hari (kepala pemerintahan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hanya mencakup peran sebagai simbol resmi negara, mengabaikan peran pelaksana kekuasaan eksekutif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hanya mencakup peran pelaksana pemerintahan, mengabaikan peran sebagai simbol resmi negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam sistem presidensial Indonesia, Presiden berkedudukan sekaligus sebagai Kepala Negara (simbol negara) dan Kepala Pemerintahan (pemegang kekuasaan eksekutif)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Istilah pemimpin kekuasaan eksekutif kurang lengkap dibanding rumusan baku tata negara: kepala negara dan kepala pemerintahan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kedudukan Presiden sebagai mandataris MPR sudah dihapus sejak amandemen UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Presidensial (RI) = Presiden adalah Kepala Negara sekaligus Kepala Pemerintahan; Parlementer (Malaysia/Inggris) = dipisah antara Raja/Presiden dan Perdana Menteri.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1168",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Semenjak Pak Ali menempati posisi bagus di perusahaan itu, beliau sering lupa daratan. Ungkapan lupa daratan dalam kalimat di atas, semakna dengan ungkapan yang terdapat dalam kalimat …",
+    "gambar_url": null,
+    "opsi_a": "Gadis yang sudah merasakan asam garam itu dipersunting oleh anak seorang pengusaha",
+    "opsi_b": "Semenjak Rani menikah dengan anak pengusaha garmen itu, kini ia hidup di awang-awang",
+    "opsi_c": "Lagu yang dilantunkan Krisdayanti mengayun perasaan para undangan yang hadir",
+    "opsi_d": "Herman sering lupa diri semenjak mendapat predikat juara umum di sekolahnya",
+    "opsi_e": "Ia berbicara sepotong-potong sehingga susah dimengerti",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penggunaan ungkapan lupa daratan semakna dengan ungkapan lupa diri, yang artinya bertingkah dengan semena-mena (misalnya menjadi sombong, pemboros, dan sebagainya).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "lupa daratan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Idiom yang berarti bersikap sombong, angkuh, atau bertindak melampaui batas karena keberhasilan/kekayaan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Asam garam' bermakna pengalaman hidup (suka duka), bukan bersikap sombong."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "'Hidup di awang-awang' bermakna berkhayal/melambung tinggi tidak membumi, kurang tepat dengan makna sombong dari lupa daratan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Mengayun perasaan' bermakna menyentuh atau membuai emosi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "'Lupa diri' memiliki makna yang sama persis dengan 'lupa daratan', yakni menjadi sombong atau angkuh setelah meraih kedudukan/keberhasilan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Sepotong-sepotong' bermakna tidak utuh atau terputus-putus."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Padanan ungkapan bahasa Indonesia: lupa daratan = lupa diri (sombong/angkuh saat berjaya).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1169",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sosok berjasa ini disebut sebagai orang Indonesia pertama yang berani mencetuskan ide kemerdekaan atau mencetuskan wacana bahwa Indonesia sudah seharusnya memiliki pemerintahan sendiri. Sosok tersebut bergabung dengan Sarekat Dagang Islam (SDI) yang kemudian berganti nama Sarekat Islam (SI). Ia juga masuk sebagai anggota Volksraad (Dewan Rakyat Hindia) dan tergabung dalam panitia sembilan yang merumuskan dasar negara. Sosok berjasa yang dimaksud adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Agus Salim",
+    "opsi_b": "Oemar Said Tjokroaminoto",
+    "opsi_c": "Wahid Hasyim",
+    "opsi_d": "Supomo",
+    "opsi_e": "Muhammad Yamin",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "H.O.S Tjokroaminoto adalah pahlawan nasional yang memiliki peranan diantara- nya adalah sebagai berikut. 1) Tergabung dalam SDI yang kemudian memimpin SI 2) Guru tokoh-tokoh ternama seperti Soekarno dan Kartosowirjo 3) Bergabung Volksraad (Dewan Rakyat Hindia) 4) Wakil ketua CSI (Central Sarekat Islam) 5) Anggota panitia Sembilan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Sarekat Dagang Islam (SDI)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pembahasan merujuk pada H.O.S. Tjokroaminoto, namun kunci di CSV menunjuk Supomo dan fakta anggota Panitia Sembilan sebenarnya merujuk pada H. Agus Salim."
+        },
+        {
+          "frasa": "anggota panitia sembilan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "H.O.S. Tjokroaminoto wafat tahun 1934 sehingga tidak mungkin menjadi anggota Panitia Sembilan 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "H. Agus Salim secara faktual bergabung dengan SI, menjadi anggota Volksraad, sekaligus anggota Panitia Sembilan 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pembahasan pada bank soal justru menyebut Oemar Said Tjokroaminoto, meski beliau wafat pada 1934 sebelum Panitia Sembilan dibentuk."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "K.H. Wahid Hasyim adalah anggota Panitia Sembilan dari kalangan NU, bukan tokoh awal SDI/Volksraad."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV ('Supomo'), namun kunci ini bertentangan langsung dengan pembahasan (Tjokroaminoto) maupun fakta sejarah bahwa Soepomo bukan pengurus SDI dan bukan anggota Panitia Sembilan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Muhammad Yamin adalah anggota Panitia Sembilan, tetapi bukan tokoh Sarekat Dagang Islam."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu perbaikan kunci dan fakta soal karena kunci CSV (Supomo), pembahasan (Tjokroaminoto), dan rincian peran Panitia Sembilan (Agus Salim) saling bertentangan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1170",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut UUD 1945 negara Indonesia adalah negara hukum. Hal ini dijelaskan pada pasal...",
+    "gambar_url": null,
+    "opsi_a": "28",
+    "opsi_b": "35",
+    "opsi_c": "36",
+    "opsi_d": "1 ayat 3",
+    "opsi_e": "1 ayat 1",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pasal yang menjelaskan bahwa Indonesia merupakan negara hukum terdapat pada UUD 1945 Pasal 1 Ayat 3",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "negara Indonesia adalah negara hukum",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Penegasan prinsip rechtsstaat dalam Perubahan Ketiga UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 28 mengatur kemerdekaan berserikat, berkumpul, dan mengeluarkan pikiran serta HAM (28A–28J)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 35 mengatur tentang bendera negara Sang Merah Putih."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 36 mengatur tentang bahasa negara yaitu Bahasa Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 1 Ayat (3) UUD 1945 berbunyi 'Negara Indonesia adalah negara hukum'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 1 Ayat (1) mengatur bentuk negara kesatuan yang berbentuk republik."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Negara Indonesia adalah negara hukum = Pasal 1 Ayat (3) UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1171",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Andi adalah peserta tes ASN 2021 yang telah melakukan pendaftaran di website SSC ASN. Karena akan mengikuti seleksi yang lokasinya di luar kota, maka keesokan harinya Andi segera mendatangi posko vaksinasi untuk disuntik vaksin covid 19. Andi beranggapan bahwa kesediaan untuk segera di vaksin dapat menciptakan kekebalan kelompok sebagai upaya perlindungan tidak langsung terhadap virus covid 19. Maka dari itu sedikitnya 182 juta penduduk Indonesia harus sudah disuntik vaksin covid 19. Pola pikir dan tindakan Andi di atas sesuai dengan pengamalan Pancasila sila ke....",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "2",
+    "opsi_c": "3",
+    "opsi_d": "4",
+    "opsi_e": "5",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Butir Pancasila sila ke 2 Kemanusiaan Yang Adil dan Beradab sebagai berikut: a) Mengakui dan memperlakukan manusia sesuai dengan harkat dan martabatnya sebagai makhluk Tuhan Yang Maha Esa. b) Mengakui persamaan derajat, persamaan hak dan kewajiban asasi setiap manusia, tanpa membeda-bedakan suku, keturunan, agama, kepercayaan, jenis kelamin, kedudukan sosial, warna kulit dan sebagainya. c) Mengemb",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menciptakan kekebalan kelompok sebagai upaya perlindungan tidak langsung",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kepedulian terhadap keselamatan dan kesehatan sesama manusia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-1 berkaitan dengan nilai ketuhanan dan kehidupan beragama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berpartisipasi dalam vaksinasi demi melindungi sesama manusia dari penularan penyakit mencerminkan kepedulian kemanusiaan sesuai Sila ke-2."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Meski berskala nasional, teks menekankan motif perlindungan terhadap sesama manusia sehingga dikategorikan pada Sila ke-2."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-4 berfokus pada musyawarah mufakat dan demokrasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-5 berfokus pada pemerataan kesejahteraan dan keadilan sosial."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tindakan sukarela menjaga keselamatan kesehatan orang lain dan kemanusiaan = Sila ke-2 Pancasila.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1172",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pemerintah indonesia memberikan aturan mengenai PPKM yang dimulai sejak bulan Juli 2021 sampai dengan waktu yang tidak diketahui. Jono sehari-hari hanya di rumah saja dan memesan makanan melalui ojek online. Selain itu dia juga bekerja dari rumah untuk mengikuti aturan dari pemerintah. Hal yang dilakukan jono merupakan pengamalan sila ke…",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "2",
+    "opsi_c": "3",
+    "opsi_d": "4",
+    "opsi_e": "5",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Butir Pancasila sila ke 4 kerakyatan yang dipimpin oleh hikmah kebijaksanaan dalam permusyawaratan perwakilan sebagai berikut: 1. Sebagai warga negara dan warga masyarakat, setiap manusia Indonesia mempunyai kedudukan, hak, dan kewajiban yang sama. 2. Tidak boleh memaksakan kehendak kepada orang lain. 3. Mengutamakan musyawarah dalam mengambil keputusan untuk kepentingan bersama. 4. Musyawarah unt",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengikuti aturan dari pemerintah",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kepatuhan warga negara terhadap keputusan resmi yang dibuat demi kepentingan bersama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-1 mengatur ketuhanan dan toleransi beragama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sila ke-2 memang terkait kepedulian kesehatan, tetapi konteks yang disorot soal ini adalah kepatuhan warga menjalankan keputusan pemerintah demi kepentingan bersama."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-3 lebih berfokus pada persatuan bangsa dan cinta tanah air."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menaati dan melaksanakan aturan pemerintah (PPKM) dengan itikad baik demi kepentingan bersama sesuai dengan butir Sila ke-4 (menghormati dan menjunjung tinggi setiap keputusan yang dicapai untuk kepentingan bersama)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-5 berfokus pada keadilan sosial dan keseimbangan hak-kewajiban."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kepatuhan warga terhadap kebijakan/keputusan pemerintah demi kepentingan bersama dalam modul TWK diarahkan ke butir Sila ke-4.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1173",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Sejatinya pendidikan menjadi aspek fundamental bagi setiap orang. Piagam HAM pun telah meratifikasi pendidikan menjadi hak dasar yang berhak dimiliki. semua komponen warga negara harus mendukung terciptanya pendidikan yang merata. sesuai dengan amanat pembukaan UUD 1945 alinea ke 4 adanya program pendidikan wajib belajar 9 tahun dari kota sampai ke pelosok kampung, hal ini sesuai dengan sila ke . . .",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "2",
+    "opsi_c": "3",
+    "opsi_d": "4",
+    "opsi_e": "5",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Butir Pancasila sila ke 5 keadilan sosial bagi seluruh rakyat Indonesia yaitu sebagai berikut: 1. Mengembangkan perbuatan yang luhur, yang mencerminkan sikap dan suasana kekeluargaan dan kegotongroyongan. 2. Mengembangkan sikap adil terhadap sesama. 3. Menjaga keseimbangan antara hak dan kewajiban. 4. Menghormati hak orang lain. 5. Suka memberi pertolongan kepada orang lain agar dapat berdiri send",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pendidikan yang merata",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pemerataan akses pendidikan bagi seluruh lapisan masyarakat."
+        },
+        {
+          "frasa": "wajib belajar 9 tahun dari kota sampai ke pelosok kampung",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Wujud pemerataan hak dasar dan keadilan sosial bagi seluruh rakyat Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-1 mengatur ketuhanan dan kebebasan beragama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pendidikan memang hak asasi manusia (Sila ke-2), namun kata kunci 'merata dari kota sampai ke pelosok kampung' menekankan keadilan sosial (Sila ke-5)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-3 berfokus pada persatuan dan kesatuan bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-4 berfokus pada permusyawaratan dan demokrasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pemerataan layanan pendidikan wajib belajar 9 tahun hingga ke pelosok mencerminkan keadilan sosial bagi seluruh rakyat Indonesia (Sila ke-5)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci 'merata', 'dari kota sampai pelosok', dan program kesejahteraan publik = Sila ke-5 (Keadilan Sosial).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1175",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Kedaulatan akan diserahkan selambat-lambatnja pada tanggal 30 Desember 1949 Berdasarkan hasil keputusan di atas, Belanda mengakui kemerdekaan Indonesia dengan bentuk serikat. 3. Amandemen UUD 1945 sudah dilakukan sebanyak empat kali. Amandemen itu berbentuk pengubahan dan penambahan pasal. Penambahan pasal terjadi pada Amandemen ke …",
+    "gambar_url": null,
+    "opsi_a": "1,2,3",
+    "opsi_b": "1,2,4",
+    "opsi_c": "2,3,4",
+    "opsi_d": "1 dan 2",
+    "opsi_e": "2 dan 3",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada tabel di atas dapat kita simpulkan yang terdapat penambahan pasal itu ketika amandemen kedua, ketiga, dan keempat. Pasal penambahan itu contohnya pasal 18A, 18B, 22C, dan sebagainya (terdiri dari angka dan huruf). 17 21 31 17 21 18",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Penambahan pasal terjadi pada Amandemen ke",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pasal bernomor huruf (seperti 18A, 22C, 28A–J) ditambahkan pada Amandemen II, III, dan IV, tetapi teks pertanyaan ditempeli kalimat KMB dari soal lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen ke-1 hanya mengubah 9 pasal yang sudah ada tanpa menambah pasal baru berhuruf."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen ke-1 tidak memuat penambahan pasal baru."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penambahan pasal baru (seperti 18A–18B, 22C–22E, 28A–28J) terjadi pada Amandemen ke-2, ke-3, dan ke-4 (perlu penghapusan teks KMB yang menempel di awal soal)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keliru memasukkan Amandemen ke-1 dan melewatkan ke-3 serta ke-4."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kurang lengkap karena Amandemen ke-4 juga menambah pasal baru (misalnya Pasal 23B–23D dan Pasal 6A ayat lanjutannya)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu pembersihan teks pertanyaan karena bagian awal tertempel kutipan Konferensi Meja Bundar (30 Desember 1949) dari soal lain.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1176",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pemegang kekuasan untuk mengubah dan menetapkan Undang-Undang Dasar di Indonesia adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Majelis Permusyawaratan Rakyat (MPR)",
+    "opsi_b": "Mahkamah Agung",
+    "opsi_c": "Mahkamah Konstitusi",
+    "opsi_d": "Dewan Perwakilan Rakyat (DPR)",
+    "opsi_e": "Komisi Yudisial",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "MPR mempunyai tugas dan wewenang, yaitu : 1. Mengubah dan menetapkan undang-undang dasar; 2. Melantik presiden dan wakil presiden berdasarkan hasil pemilihan umum dalam sidang paripurna MPR; 3. Memutuskan usul DPR berdasarkan putusan Mahkamah Konstitusi untuk memberhentikan presiden dan/atau wakil presiden dalam masa jabatannya setelah presiden dan atau wakil presiden diberi kesempatan untuk menya",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengubah dan menetapkan Undang-Undang Dasar",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kewenangan konstitutif eksklusif MPR sesuai Pasal 3 Ayat (1) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 3 Ayat (1) UUD 1945, Majelis Permusyawaratan Rakyat (MPR) berwenang mengubah dan menetapkan Undang-Undang Dasar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Agung berwenang mengadili kasasi dan menguji peraturan di bawah undang-undang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD, bukan mengubah UUD."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR berwenang membentuk undang-undang bersama Presiden, bukan mengubah UUD."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Komisi Yudisial berwenang mengusulkan calon hakim agung dan menjaga kehormatan hakim."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Mengubah dan menetapkan UUD = kewenangan MPR (Pasal 3 Ayat 1 UUD 1945).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1177",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berikut ini merupakan kekuasaan presiden berdasarkan Konstitusi RIS, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Kekuasaan di bidang legislasi yaitu peraturan-peraturan dalam menjalankan Undang-Undang ditetapkan oleh pemerintah yang disebut Peraturan Pemerintah",
+    "opsi_b": "Kekuasaan di bidang yudisial yaitu Presiden mempunyai hak memberi ampun dan keringanan hukuman atas hukuman yang dijatuhkan vonis pengadilan. Jika vonis pengadilan berupa hukuman mati, maka keputusan Presiden harus menurut aturan yang ditetapkan Undang-Undang Federal",
+    "opsi_c": "Kekuasaan mengangkat atau menetapkan pejabat tinggi negara yaitu setiap pengambilan keputusan pemerintahan Presiden harus bergantung dengan kabinet. namun secara formal Presiden adalah kepala pemerintahan, sehingga segala keputusan pemerintahan sama dengan keputusan Presiden.",
+    "opsi_d": "Kekuasaan di bidang militer yaitu kekuasaan atas angkatan bersenjata (militer)",
+    "opsi_e": "Presiden mempunyai wewenang mengangkat dan memberhentikan menteri- menteri.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Adapun kekuasaan presiden era Republik Indonesia Serikat (RIS) adalah: 1. Kekuasaan mengangkat atau menetapkan pejabat tinggi negara yaitu setiap pengambilan keputusan pemerintahan Presiden harus bergantung dengan kabinet. namun secara formal Presiden adalah kepala pemerintahan, sehingga segala keputusan pemerintahan sama dengan keputusan Presiden. 2. Kekuasaan di bidang legislasi yaitu peraturan-",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kekuasaan presiden berdasarkan Konstitusi RIS",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dalam sistem parlementer Konstitusi RIS 1949, Presiden hanya kepala negara sedangkan kabinet dipimpin Perdana Menteri."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari kewenangan yang tidak dimiliki Presiden secara sepihak dalam sistem parlementer RIS."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kekuasaan menerbitkan Peraturan Pemerintah oleh pemerintah/Presiden termasuk dalam ketentuan Konstitusi RIS."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hak memberi ampun (grasi) oleh Presiden tercantum dalam Konstitusi RIS."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Secara formal Presiden menetapkan pejabat tinggi dengan persetujuan/tanggung jawab kabinet."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden memegang kekuasaan tertinggi atas angkatan perang menurut Konstitusi RIS."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam sistem parlementer Konstitusi RIS, pembentukan kabinet dilakukan melalui formatur dan menteri bertanggung jawab kepada DPR, bukan diangkat/diberhentikan sepihak seperti sistem presidensial."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada masa Konstitusi RIS (parlementer), Presiden bukan pemegang hak prerogatif penuh mengangkat-memberhentikan menteri.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1178",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Maksud dari Pancasila itu lahir bersamaan dengan adanya bangsa Indonesia menunjukkan bahwa kedudukan Pancasila sebagai …",
+    "gambar_url": null,
+    "opsi_a": "Falsafah Hidup",
+    "opsi_b": "Paradigma pembangunan",
+    "opsi_c": "Perjanjian luhur",
+    "opsi_d": "Jiwa Bangsa",
+    "opsi_e": "Pedoman hidup",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila sebagai jiwa bangsa lahir bersamaan dengan adanya bangsa Indonesia yaitu pada zaman Sriwijaya dan Majapahit. Pancasila itu sendiri ada sejak adanya Bangsa Indonesia. 410−48−60",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "lahir bersamaan dengan adanya bangsa Indonesia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Konsep Volksgeist: nilai-nilai Pancasila sudah hidup sejak Nusantara ada sebelum Indonesia merdeka."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Falsafah hidup lebih merujuk pada sistem pemikiran filosofis mendalam tentang hakikat kehidupan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Paradigma pembangunan adalah peran Pancasila sebagai kerangka acuan pembangunan nasional."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perjanjian luhur merujuk pada kesepakatan pendiri bangsa saat pengesahan Pancasila pada 18 Agustus 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kedudukan Pancasila sebagai Jiwa Bangsa (Volksgeist) berarti nilai-nilainya lahir dan tumbuh bersamaan dengan adanya bangsa Indonesia sendiri."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pedoman/pandangan hidup berfokus pada fungsi tuntunan perilaku warga negara sehari-hari."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Padanan kedudukan Pancasila: lahir bersamaan dengan bangsa = Jiwa Bangsa; kesepakatan 18 Agustus 1945 = Perjanjian Luhur; penuntun sikap = Pandangan Hidup.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1179",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "Sofi adalah WNI dan merupakan mahasiswa di Universitas Melbourne, Australia. Richard, teman sekelas nya yang merupakan warga negara Australia baru saja pulang berlibur di Lombok, Indonesia. Richard menceritakan pengalamannya kepada teman-teman yang lain bahwa betapa indah pulau tersebut. Ketika mendengar pembicaraan tersebut Sofi terlihat senang. Hal ini menunjukkan bahwa Sofi memiliki sikap…",
+    "gambar_url": null,
+    "opsi_a": "Etnosentrisme",
+    "opsi_b": "Chauvinisme",
+    "opsi_c": "Patriotisme",
+    "opsi_d": "Bela Negara",
+    "opsi_e": "Nasionalisme",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Berdasarkan cerita di atas, Sofi terlihat senang ketika pariwisata Indonesia sedang dipuji oleh warga negara asing. Hal ini menunjukkan Sofi memiliki rasa nasionalisme. Nasionalisme adalah paham keanggotaan dalam suatu bangsa yang secara potensial bersama-sama mencapai, mempertahankan, dan mengabadikan Identitas, Integritas, dan Kemakmuran.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "betapa indah pulau tersebut",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Apresiasi terhadap kekayaan alam Indonesia (Lombok) oleh warga negara asing."
+        },
+        {
+          "frasa": "Sofi terlihat senang",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Rasa bangga dan cinta tanah air terhadap identitas serta reputasi bangsa Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Etnosentrisme adalah sikap menganggap suku/budaya sendiri paling unggul dan merendahkan budaya lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Chauvinisme adalah rasa cinta tanah air berlebihan disertai sikap merendahkan bangsa lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Patriotisme lebih menekankan sikap kepahlawanan dan kerelaan berkorban membela negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bela negara merujuk pada sikap dan perilaku mempertahankan kedaulatan dari ancaman."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rasa bangga dan senang ketika tanah air Indonesia diapresiasi oleh orang asing merupakan wujud sikap nasionalisme."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bangga terhadap keindahan, budaya, dan prestasi Indonesia di luar negeri = Nasionalisme.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1180",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Ucok melihat berita di Youtube tentang rendahnya kualitas hidup di negara-negara Afrika. Ucok beranggapan bahwa hal itu terjadi karena mengganggap kualitas dan potensi manusia Afrika lebih rendah daripada manusia Asia. Hal ini mencerminkan Ucok memiliki sikap…",
+    "gambar_url": null,
+    "opsi_a": "Etnosentrisme",
+    "opsi_b": "Chauvinisme",
+    "opsi_c": "Patriotisme",
+    "opsi_d": "Bela Negara",
+    "opsi_e": "Nasionalisme",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Chauvanisme adalah Mencintai bangsa sendiri yang sangat berlebihan dan merendahkan bangsa lain. Orang yang menganut paham ini akan berusaha memajukan bangsanya dengan menindas bangsa lain.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kualitas dan potensi manusia Afrika lebih rendah daripada manusia Asia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Mengagungkan bangsa/ras sendiri secara berlebihan sambil merendahkan bangsa lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Etnosentrisme berfokus pada penilaian kebudayaan suku/etnis sendiri sebagai tolok ukur yang paling baik, sedangkan konteks soal merujuk pada superioritas antarbangsa/kawasan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sikap mengagungkan kelompok/bangsa sendiri secara berlebihan dan memandang rendah bangsa lain dalam soal TWK diklasifikasikan sebagai chauvinisme."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Patriotisme adalah cinta tanah air yang positif tanpa merendahkan bangsa lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bela negara adalah tekad menjaga eksistensi dan kedaulatan negara sendiri."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nasionalisme sehat menghargai martabat bangsa sendiri sekaligus menghormati bangsa lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Merasa bangsa sendiri lebih tinggi dan merendahkan bangsa lain = Chauvinisme.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1181",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Yosi melihat berita di story Instagram tentang semakin ganasnya kegiatan Organisasi Papua Merdeka (OPM) dalam gerakan separatisme nya dengan menembaki prajurit TNI yang sedang bertugas. Setelah melihat berita ini Yosi segera merepost berita dengan caption “ayo kita doakan TNI kita yang sedang bertugas menumpas OPM diberikan kekuatan dan keselamatan oleh Tuhan”. Sikap Yosi menunjukkan sikap…",
+    "gambar_url": null,
+    "opsi_a": "Etnosentrisme",
+    "opsi_b": "Chauvinisme",
+    "opsi_c": "Patriotisme",
+    "opsi_d": "Bela Negara",
+    "opsi_e": "Nasionalisme",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bela negara adalah sikap dan perilaku warga negara yang dijiwai oleh kecintaannya kepada Negara Kesatuan Republik Indonesia yang berdasarkan Pancasila dan UUD 1945 dalam menjamin kelangsungan hidup berbangsa dan bernegara terhindar dari ancaman militer maupun non militer. Yosi mengambil sikap sebagai komponen pendukung dalam sistem pertahanan negara dengan memberikan doa dan dukungan kepada TNI.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Organisasi Papua Merdeka (OPM) dalam gerakan separatisme",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Ancaman nyata terhadap kedaulatan dan keutuhan wilayah NKRI."
+        },
+        {
+          "frasa": "ayo kita doakan TNI kita yang sedang bertugas",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dukungan moral warga negara sebagai komponen pendukung terhadap TNI yang menjaga keutuhan negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Etnosentrisme adalah sikap fanatisme budaya kesukuan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Chauvinisme adalah cinta tanah air berlebihan yang merendahkan bangsa lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Patriotisme bersifat umum, sedangkan dukungan langsung warga terhadap operasi TNI menghadapi ancaman separatisme dalam pembelaan negara adalah wujud bela negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memberikan dukungan moral kepada prajurit TNI dalam menumpas ancaman separatisme merupakan wujud kesadaran bela negara warga sipil."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Nasionalisme adalah rasa kebangsaan secara umum, sedangkan konteks ancaman bersenjata separatisme mengarah spesifik pada Bela Negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dukungan warga sipil terhadap TNI dalam menghadapi ancaman separatisme/kedaulatan NKRI = Bela Negara.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1182",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pada tanggal 9 November 2001 ada beberapa pasal yang diamandemen. Beberapa pasal yang diamandemen pada tanggal tersebut adalah …",
+    "gambar_url": null,
+    "opsi_a": "5, 7, dan 13",
+    "opsi_b": "23D, 24 dan 31",
+    "opsi_c": "26, 27 dan 30",
+    "opsi_d": "17, 20 dan 21",
+    "opsi_e": "1, 3 dan 6",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada amandemen ketiga tanggal 1-9 November 2001 pasal-pasal yang mengalami perubahan diantaranya pasal 1, 3,6, 6A, 7A, &B, &C, 8, 11, 17, 22C, 22D,22E,23, 23A, 23C, 23E, 23F,23G, 24, 24A, 24B, 24C.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "9 November 2001",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal pengesahan Perubahan Ketiga UUD 1945 (Pasal 1, 3, 6, 6A, 7A–7C, 8, 11, 17, 22C–22E, 23, 24, dll.)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 5, 7, dan 13 diubah pada Amandemen Pertama (19 Oktober 1999)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 23D dan 31 diubah pada Amandemen Keempat (10 Agustus 2002)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 26, 27, dan 30 diubah pada Amandemen Kedua (18 Agustus 2000)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 17, 20, dan 21 termasuk dalam Amandemen Pertama (1999)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 1, Pasal 3, dan Pasal 6 UUD 1945 merupakan bagian dari pasal yang diamandemen pada Perubahan Ketiga tanggal 9 November 2001."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Amandemen III (Nov 2001) mengubah prinsip dasar kedaulatan rakyat, MPR, serta syarat & pemilihan Presiden (Pasal 1, 3, 6).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1183",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pada saat UUDS berlaku, ada lembaga yang bernama konstituante. Tugas konstituante adalah …",
+    "gambar_url": null,
+    "opsi_a": "Menjalankan konstitusi",
+    "opsi_b": "Membantu kinerja presiden",
+    "opsi_c": "Membuat konstitusi",
+    "opsi_d": "Mengawasi kinerja para menteri",
+    "opsi_e": "Menjalankan fungsi DPR",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Konstituante bertugas membuat konstitusi karena pada saat itu UUDS hanya bersifat sementara sehingga oleh para Indonesia membutuhkan konstitusi yang tetap. Anggota Konstituante dipilih melalui pemilu. tokoh dinilai bahwa",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tugas konstituante",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Badan pembuat undang-undang dasar tetap hasil Pemilu 1955 untuk menggantikan UUDS 1950."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menjalankan konstitusi adalah tugas lembaga pemerintahan/eksekutif dan lembaga negara sehari-hari."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Membantu kinerja presiden adalah tugas para menteri/kabinet."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Konstituante dibentuk melalui Pemilu 1955 dengan tugas khusus menyusun dan membuat konstitusi (UUD) baru yang tetap sebagai pengganti UUDS 1950."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengawasi kinerja kabinet/menteri pada masa UUDS 1950 adalah tugas DPR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fungsi legislasi harian dijalankan oleh DPR hasil Pemilu 1955, bukan oleh Konstituante."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Konstituante (Pemilu 1955) = badan khusus pembuat UUD baru pengganti UUDS 1950 (dibubarkan lewat Dekrit Presiden 5 Juli 1959).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1184",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Sebagai dasar negara Pancasila dijadikan pedoman hidup bangsa Indonesia. Namun masih banyak kasus penyimpangan-penyimpangan terhadap nilai-nilai Pancasila, salah satunya yaitu penyimpangan terhadap sila ke-3. Di bawah ini kasus penyimpangan terhadap sila ke-3 yang pernah terjadi di Indonesia adalah…",
+    "gambar_url": null,
+    "opsi_a": "Kerusuhan di Tolikara Papua",
+    "opsi_b": "Kasus perbudakan buruh",
+    "opsi_c": "Kasus pelecehan seksual di sekolah",
+    "opsi_d": "Kasus penyerangan Mapolres",
+    "opsi_e": "KKN Dinasti",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penyimpangan terhadap sila ke-3 (persatuan Indonesia), yang pernah terjadi adalah kerusuhan di Tolikara, Papua. kerusuhan yang terjadi pada awal April 2016 ini merupakan konflik antara dua distrik, yaitu Gika dan Panaga, yang masih dalam satu kesatuan daerah. Kerusuhan ini menimbulkan korban jiwa dan materi.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "penyimpangan terhadap sila ke-3",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Konflik horizontal antarwarga/antardistrik yang mengancam persatuan dan kesatuan bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kerusuhan di Tolikara, Papua (termasuk konflik horizontal antardistrik/kelompok masyarakat) mencederai persatuan dan kesatuan sehingga menyimpang dari Sila ke-3."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perbudakan buruh merupakan pelanggaran harkat kemanusiaan dan keadilan kerja (Sila ke-2 dan ke-5)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pelecehan seksual merupakan pelanggaran moral dan martabat manusia (Sila ke-2)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Penyerangan Mapolres adalah tindak pidana/kekerasan terhadap aparat penegak hukum, bukan fokus konflik komunal antarwarga seperti Tolikara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KKN dinasti bertentangan dengan nilai keadilan, integritas pemerintahan, dan demokrasi (Sila ke-4 dan ke-5)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Konflik horizontal antarkelompok masyarakat di suatu daerah (kerusuhan sosial/SARA) = penyimpangan Sila ke-3 (Persatuan Indonesia).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1185",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Berikut ini adalah kewajiban moral yang didasari pada sila pertama, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Menjalin kerjasama antar umat beragama",
+    "opsi_b": "Toleransi dan saling menghormati",
+    "opsi_c": "Menimbulkan kesadaran bahwa semua manusia adalah ciptaan Tuhan",
+    "opsi_d": "Memelihara kerukunan",
+    "opsi_e": "Merayakan hari raya semua agama bersama-sama",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sila pertama mengajar bahwa setiap agama itu memiliki Tuhan dan menjadi standar utama dalam kehidupan setiap bangsa. Sila pertama menjadi salah satu dasar negara tentu saja disebabkan oleh universalitasnya bukan parsialitasnya. Oleh karena itu sila pertama mengkehendaki bahwa setiap orang yang beragama di Indonesia harus bisa logis dalam memandang keberagaman dalam keragaman. Sikap yang jelas, adi",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kewajiban moral yang didasari pada sila pertama",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Toleransi beragama yang tetap menghormati batasan keyakinan dan ibadah masing-masing agama."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari tindakan yang mencampuradukkan ritual/perayaan ibadah lintas agama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menjalin kerja sama sosial antarumat beragama adalah butir pengamalan Sila Pertama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Toleransi dan saling menghormati antarumat beragama adalah kewajiban moral Sila Pertama."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kesadaran bahwa semua manusia adalah ciptaan Tuhan sesuai dengan prinsip Ketuhanan Yang Maha Esa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memelihara kerukunan hidup antarumat beragama adalah pengamalan langsung Sila Pertama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Toleransi dalam Sila Pertama tidak berarti harus ikut merayakan hari raya keagamaan semua agama bersama-sama, melainkan menghormati pelaksanaan ibadah masing-masing."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Batas toleransi Sila Pertama: wajib rukun, bekerja sama secara sosial, dan saling menghormati, tanpa mencampuri atau ikut merayakan ritual ibadah agama lain.",
+      "perlu_review_manual": false
+    }
+  }
+]

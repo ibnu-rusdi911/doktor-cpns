@@ -1,0 +1,1432 @@
+[
+  {
+    "id_soal": "TWK-0154",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Monarki absolut merupakan suatu pemerintahan yang dipegang oleh seorang raja atau ratu yang sewenang-wenang. Salah satu penguasa diktator yang dikenal dengan semboyan L’etat C’est Moi atau negara adalah saya sendiri, yaitu ...",
+    "gambar_url": null,
+    "opsi_a": "Adolf Hitler di Jerman",
+    "opsi_b": "Kaisar Hirohito di Jepang",
+    "opsi_c": "Louis XIV di Perancis",
+    "opsi_d": "Ratu Elizabeth di Inggris",
+    "opsi_e": "Barack Obama di Amerika Serikat",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu penguasa diktator yang dikenal dengan semboyan L’etat C’est Moi atau negara adalah saya sendiri, yaitu Louis XIV di Perancis.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Monarki absolut",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Bentuk pemerintahan kerajaan dengan kekuasaan raja tanpa batas."
+        },
+        {
+          "frasa": "L’etat C’est Moi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Semboyan terkenal Raja Louis XIV dari Perancis ('negara adalah saya')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Adolf Hitler adalah diktator fasis Jerman (Führer), bukan penguasa monarki absolut."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kaisar Hirohito adalah Kaisar Jepang pada era Perang Dunia II, bukan pencetus semboyan Perancis tersebut."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Raja Louis XIV dari Perancis dikenal luas dengan semboyan monarki absolut L'état, c'est moi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ratu Elizabeth di Inggris memerintah dalam sistem monarki konstitusional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Barack Obama adalah Presiden Amerika Serikat dalam sistem demokrasi presidensial."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Semboyan politik sejarah: L'état c'est moi = Louis XIV (Perancis, monarki absolut).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0155",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pernyataan berikut yang merupakan kelebihan sistem pemerintahan parlementer adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Kedudukan eksekutif stabil sebab tidak bertanggung jawab pada legislatif dan parlemen",
+    "opsi_b": "Masa jabatan eksekutif jelas",
+    "opsi_c": "Penyusunan program kabinet mudah karena disesuaikan dengan masa jabatan",
+    "opsi_d": "Adanya pengawasan yang kuat dari parlemen terha dap kabinet sehingga kabinet berhatihati dalam menjalankan pemerintahan",
+    "opsi_e": "Legislatif bukan tempat kaderisasi eksekutif sebab anggota parlemen tidak boleh dirangkap pejabat eksekutif",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu kelebihan sistem pemerintahan parlementer adalah Adanya pengawasan yang kuat dari parlemen terhadap kabinet sehingga kabinet berhati-hati dalam menjalankan pemerintaha.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kelebihan sistem pemerintahan parlementer",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menuntut identifikasi ciri positif dari mekanisme pertanggungjawaban kabinet kepada parlemen."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Eksekutif tidak bertanggung jawab kepada legislatif adalah ciri sistem presidensial, bukan parlementer."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Masa jabatan eksekutif yang pasti (fixed term) merupakan ciri sistem presidensial."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dalam parlementer, kabinet dapat jatuh sewaktu-waktu melalui mosi tidak percaya sehingga masa jabatannya tidak tetap."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pengawasan kuat parlemen membuat kabinet berhati-hati karena dapat dijatuhkan melalui mosi tidak percaya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Larangan rangkap jabatan legislatif-eksekutif justru ciri sistem presidensial."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan parlementer (kabinet diawasi/bertanggung jawab ke parlemen) vs presidensial (masa jabatan tetap, pemisahan kekuasaan).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0156",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Program yang digulirkan pemerintah melalui PMPN Mandiri bertujuan untuk …",
+    "gambar_url": null,
+    "opsi_a": "Mengembangkan usaha kecil masyarakat",
+    "opsi_b": "Meningkatkan pelayanan kesehatan masyarakat",
+    "opsi_c": "Mengembangkan desa yang tertinggal",
+    "opsi_d": "Mendirikan fasilitas umum yang belum terdapat di daerah",
+    "opsi_e": "Menanggulangi kemiskina n dengan memberdayakan masyarakat",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Untuk meningkatkan efektivitas penanggulangan kemiskian dan penciptaan lapangan kerja, pemerintah meluncurkan Program Nasional Pemberdayaan Masyarakat (PNPM) Mandiri Imulai tahun 2007. Melalui PNPM Mandiri dirumuskan kembali mekanisme agar Npenanggulangan kemiskinan yang melibatkan unsur masyarakat, mulai dari tahap perencanaan, pelaksanaan, hingga pemantauan dan evaluasi.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "PMPN Mandiri",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada Program Nasional Pemberdayaan Masyarakat (PNPM) Mandiri."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pengembangan usaha kecil hanya salah satu bagian, bukan tujuan utama program secara keseluruhan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pelayanan kesehatan merupakan bagian sektor pendukung, bukan tujuan inti PNPM Mandiri."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pengembangan desa tertinggal merupakan cakupan wilayah, belum merumuskan pendekatan pemberdayaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci_jawaban CSV ('D'), namun pembahasan_dasar secara eksplisit menyebut penanggulangan kemiskinan melalui pemberdayaan masyarakat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara substansi dan pembahasan_dasar, menanggulangi kemiskinan dengan memberdayakan masyarakat adalah tujuan utama PNPM Mandiri (perlu koreksi kunci CSV)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Nama program 'Pemberdayaan Masyarakat Mandiri' secara langsung mengarah pada tujuan penanggulangan kemiskinan berbasis pemberdayaan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0157",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pemerintah berdasar atas sistim konstitusi (hukum dasar), tidak bersifat absolutisme, yang dimaksud absolutisme adalah …",
+    "gambar_url": null,
+    "opsi_a": "Kekuasaan terbatas",
+    "opsi_b": "kekuasaan yang tidak terbatas",
+    "opsi_c": "pemerintahan kaku",
+    "opsi_d": "bersifat mutlak",
+    "opsi_e": "bersifat fleksibel",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Absolutisme berarti kekuasaan yang tidak terbatas.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak bersifat absolutisme",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Lawan dari sistem konstitusional dalam tujuh kunci pokok pemerintahan UUD 1945."
+        },
+        {
+          "frasa": "dimaksud absolutisme",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan definisi langsung dari kekuasaan absolut."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kekuasaan terbatas justru merupakan ciri sistem konstitusional, kebalikan dari absolutisme."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Absolutisme berarti kekuasaan yang tidak terbatas (mutlak tanpa pembatasan konstitusi)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pemerintahan kaku berkaitan dengan sifat regulasi/birokrasi, bukan definisi kekuasaan absolut."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kata 'bersifat mutlak' terlalu umum tanpa menyebut subjek kekuasaannya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bersifat fleksibel bukan makna dari absolutisme."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Konstitusionalisme = kekuasaan terbatas oleh hukum dasar; Absolutisme = kekuasaan tidak terbatas.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0158",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Tata urutan perundang-undangan yang memegang urutan paling rendah adalah …",
+    "gambar_url": null,
+    "opsi_a": "Peraturan daerah",
+    "opsi_b": "Peraturan Pemerintah",
+    "opsi_c": "Keppres",
+    "opsi_d": "UU",
+    "opsi_e": "Perpu",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Berdasarkan TAP MPR No. III/MPR/2000 tentang Sumber Hukum dan Tata Urutan Peraturan Perundang-Undangan, tata urutan Peraturan Perundang-Undangan Republik Indonesia adalah: 1) UUD 1945 2) Ketetapan MPR RI 3) Undang-Undang 4) Peraturan Pemerintah Pengganti Undang-Undang (Perpu) 5) Peraturan Pemerintah 6) Keputusan Presiden 7) Peraturan Daerah",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tata urutan perundang-undangan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Hierarki peraturan perundang-undangan menurut Tap MPR No. III/MPR/2000 (serta UU PPP)."
+        },
+        {
+          "frasa": "paling rendah",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menunjuk pada tingkatan terbawah dalam hierarki regulasi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Peraturan Daerah (Perda) menempati urutan paling bawah dalam hierarki perundang-undangan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Peraturan Pemerintah berada di atas Perda dan di bawah UU/Perpu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keputusan Presiden (Keppres) berada satu tingkat di atas Peraturan Daerah dalam Tap MPR III/2000."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Undang-Undang berada di tingkat atas setelah UUD 1945 dan Tap MPR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perpu setingkat dengan Undang-Undang, jauh di atas Peraturan Daerah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hierarki perundang-undangan selalu menempatkan UUD 1945 di puncak dan Peraturan Daerah (Perda) di urutan terbawah.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0159",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Konsep dasar demokrasi adalah …",
+    "gambar_url": null,
+    "opsi_a": "Pemimpin Berkuasa",
+    "opsi_b": "Presiden Berkusa",
+    "opsi_c": "Rakyat Berkuasa",
+    "opsi_d": "Ulama berkuasa",
+    "opsi_e": "Media Berkuasa",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Konsep dasar demokrasi adalah kekuasaan di tangan rakyat atau rakyat yang berkuasa.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Konsep dasar demokrasi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Berasal dari kata Yunani demos (rakyat) dan kratos (kekuasaan/pemerintahan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemimpin berkuasa penuh mengarah pada otoritarianisme/autokrasi, bukan demokrasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden adalah pelaksana pemerintahan, bukan pemegang kedaulatan utama dalam konsep demokrasi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Demokrasi bermakna pemerintahan dari, oleh, dan untuk rakyat (rakyat berkuasa)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemerintahan oleh pemuka agama merupakan ciri teokrasi, bukan demokrasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Media berperan sebagai pilar informasi/pengawas, bukan pemegang kedaulatan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Etimologi dasar tata negara: demos + kratos = rakyat berkuasa.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0160",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Salah satu faktor yang turut menentukan tercapainya keadilan sosial adalah Ademokrasi ekonomi seperti tercantum di dalam UUD 1945, yaitu seperti di bawah ini kecuali ....",
+    "gambar_url": null,
+    "opsi_a": "Perekonomian disusun sebagai usaha bersama berdasarkan atas asas kekeluargaan.",
+    "opsi_b": "Negara beserta aparatur ekonomi negara bersifat dominan dan etatisme.",
+    "opsi_c": "Cabang-cabang produksi yang penting dikuasai oleh negara.",
+    "opsi_d": "Sumber kekayaan negara digunakan atas mufakat lembaga perwakilan rakyat.",
+    "opsi_e": "Perekonomian daerah dan pusat dikembangkan secara serasi dan seIimbang.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Etatisme adalah suatu paham dalam pemikiran politik yang menjadikan negara sebagai pusat segala kekuasaan. Negara adalah sumbu yang menggerakkan seluruh elemen politik dalam suatu jalinan rasional, yang dikontrol secara ketat deAngan menggunakan instrumen kekuasaan. Hal tersebut akan menghambat tercapainya keadilan sosial.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "demokrasi ekonomi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sistem ekonomi Pancasila berdasarkan Pasal 33 UUD 1945."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Membalik pencarian menjadi ciri negatif yang dilarang/dihindari dalam demokrasi ekonomi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sesuai bunyi Pasal 33 ayat (1) UUD 1945 tentang asas kekeluargaan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sistem etatisme (negara mendominasi penuh dan mematikan potensi swasta/masyarakat) bertentangan dengan demokrasi ekonomi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sesuai bunyi Pasal 33 ayat (2) UUD 1945 tentang penguasaan cabang produksi penting oleh negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pengelolaan kekayaan negara melalui persetujuan DPR/lembaga perwakilan sejalan dengan demokrasi ekonomi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Keserasian ekonomi pusat dan daerah merupakan prinsip demokrasi ekonomi nasional."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Penjelasan Pasal 33 UUD 1945 menghindari tiga ciri negatif: free fight liberalism, etatisme, dan monopoli yang merugikan masyarakat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0161",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu indikator kuatnya sebuah sistem politik demokrasi adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Peran sipil lebih dominan",
+    "opsi_b": "Adanya komunikasi politik yang baik",
+    "opsi_c": "Mempunyai tujuan yang jelas",
+    "opsi_d": "Bersumber kepada kehendak penguasa",
+    "opsi_e": "Pemimpinnya bukan dari militer",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu indikator kuatnya sebuah sistem politik demokrasi adalah Adanya komunikasi politik yang baik.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "indikator kuatnya sebuah sistem politik demokrasi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menilai kualitas proses demokratis yang sehat antara rakyat dan negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Supremasi sipil penting, namun belum cukup menggambarkan bekerjanya mekanisme demokrasi secara utuh."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Komunikasi politik yang baik dan terbuka antara warga, partai, dan pemerintah menjadi indikator demokrasi yang sehat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Negara nondemokratis pun dapat memiliki tujuan yang jelas."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Sistem yang bersumber pada kehendak penguasa merupakan ciri otoriter, bukan demokrasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Latar belakang pemimpin bukan ukuran tunggal kuatnya sistem politik demokrasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal sistem politik demokrasi menekankan partisipasi, transparansi, dan komunikasi politik dua arah.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0162",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Agama dan kebudayaan Islam masuk ke Indonesia melalui para pedagang yang berasal dari ...",
+    "gambar_url": null,
+    "opsi_a": "Arab, Cina, Gujarat (India), dan Eropa",
+    "opsi_b": "Arab, Persia, Gujarat (India), dan Cina",
+    "opsi_c": "Persia, Arab, Eropa, dan Jepang",
+    "opsi_d": "Arab, Persia, Gujarat (India), dan Eropa",
+    "opsi_e": "Arab, Persia, Cina, dan Eropa",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Agama dan kebudayaan Islam masuk ke Indonesia melalui para pedagang yang berasal dari Arab, Persia, Gujarat (India), dan Cina.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Agama dan kebudayaan Islam masuk ke Indonesia",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada teori-teori jalur masuknya Islam ke Nusantara (Mekkah/Arab, Persia, Gujarat, Cina)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pedagang Eropa membawa misi kolonialisme dan agama Kristen/Katolik, bukan Islam."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Keempat asal pedagang (Arab, Persia, Gujarat, dan Cina) sesuai dengan empat teori utama masuknya Islam ke Nusantara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Eropa dan Jepang tidak termasuk jalur penyebaran awal Islam di Nusantara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memasukkan Eropa sebagai pembawa kebudayaan Islam ke Nusantara tidak tepat secara historis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memasukkan Eropa tidak sesuai dengan teori penyebaran Islam di Indonesia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Empat teori masuknya Islam ke Nusantara: Arab/Mekkah, Persia, Gujarat (India), dan Cina.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0163",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut yang merupakan prasasSti peninggalan kerajaan Mataram Lama adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Prasasti Kebun Kopi",
+    "opsi_b": "Prasasti Kalasan",
+    "opsi_c": "Prasasti Tugu",
+    "opsi_d": "Prasasti Jambu",
+    "opsi_e": "Prasasti Pasir Awi",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Prasasti peninggalan kerajaan Mataram Lama yaitu Prasasti Kalasan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kerajaan Mataram Lama",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kerajaan Mataram Kuno di Jawa Tengah (Wangsa Sanjaya dan Syailendra)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Prasasti Kebon Kopi adalah peninggalan Kerajaan Tarumanegara di Jawa Barat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Prasasti Kalasan (778 M) merupakan peninggalan Kerajaan Mataram Kuno/Lama pada masa Wangsa Syailendra."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Prasasti Tugu adalah peninggalan Kerajaan Tarumanegara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Prasasti Jambu adalah peninggalan Kerajaan Tarumanegara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Prasasti Pasir Awi adalah peninggalan Kerajaan Tarumanegara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Prasasti Tarumanegara (Tugu, Kebon Kopi, Jambu, Pasir Awi, Ciaruteun) sering dijadikan pengecoh untuk soal Mataram Kuno (Kalasan, Canggal, Mantyasih).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0167",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Silang pendapat yang terjadi antara departemen kesehatan dan Badan pengawasan Obat dan Makanan (POM) dalam pananganan kasus formalin, secara tidak langsung menggeser isu pokok yang berpihak pada kepentingan konsumen, yaitu mendapatkan produk makanan yang aman bagi kesehatan. Kalimat inti dari kalimat luas di atas adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Silang pendapat terjadi.",
+    "opsi_b": "Silang pendapat menggeser isu pokok.",
+    "opsi_c": "Kasus formalin berpihak pada kepentingan konsumen.",
+    "opsi_d": "Silang pendapat berpihak pada kepentingan konsumen.",
+    "opsi_e": "Kepentingan konsumen, yaitu mendapatkan produk makanan.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Silang pendapat ... / secara tidak S / P Langsung menggeser / isu pokok yang berpihak ... / O Kalimat inti harus positif, maka kalimat intinya adalah: Silang pendapat menggeser isu pokok S Y P",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kalimat inti",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mencari unsur subjek (S), predikat (P), dan objek (O) utama tanpa perluasan keterangan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kata 'yang terjadi' adalah perluasan subjek (klausa relatif), bukan predikat utama kalimat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Inti kalimatnya terdiri atas Subjek 'Silang pendapat', Predikat 'menggeser', dan Objek 'isu pokok'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Kasus formalin' berada dalam frasa keterangan, bukan subjek utama kalimat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Berpihak pada kepentingan konsumen' merupakan perluasan penjelas dari 'isu pokok', bukan predikat utama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bukan merupakan struktur S-P utama dari kalimat luas tersebut."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Cara cepat mencari kalimat inti: buang semua keterangan tempat/cara dan anak kalimat perluasan berkonjungsi 'yang', lalu ambil S-P-(O) utama.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0168",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Kalimat di bawah ini yang merupakan kalimat mejemuk campuran adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Dia sudah melamar pekerjaan ke mana-mana, tetapi belum juga berhasil mendapatkan pekerjaan.",
+    "opsi_b": "Selang beberapa waktu masuklah mereka.",
+    "opsi_c": "Saya menjaga rumah, sedangkan ibu pergi ke pasar.",
+    "opsi_d": "Adik mendapat nilai buruk, padahal dia sudah belajar giat.",
+    "opsi_e": "Ketika ayah datang, adik bermain bola dan kakak membeca buku.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kalimat maNjemuk campuran adalah gabungan kalimat majemuk setara dan kalimat mejemuk bertingkat. Biasanya ditandai adanya konjungsi yang dipakai dalam kalimat majemuk bertingkat dan konjungsi yang dipakai dalam kalimat majemuk setara. Kalimat “Ketika ayah datang, adik bermain bola dan kakak membaca buku” merupakan kalimat majemuk campuran karena adanya penggunaan konjungsi ketika yang menunjukkan kalimat majemuk bertingkat dan yang menunjukkan kalimat majemuk setara.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kalimat mejemuk campuran",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Gabungan kalimat majemuk bertingkat dan kalimat majemuk setara (minimal tiga klausa)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hanya terdiri atas 2 klausa dengan konjungsi 'tetapi' (kalimat majemuk setara perlawanan)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merupakan kalimat tunggal yang diawali keterangan waktu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hanya terdiri atas 2 klausa dengan konjungsi 'sedangkan' (kalimat majemuk setara)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hanya memiliki konjungsi 'padahal' dengan dua klausa (bukan gabungan setara dan bertingkat)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memiliki konjungsi bertingkat ('ketika') dan konjungsi setara ('dan') yang menghubungkan tiga klausa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kalimat majemuk campuran minimal memiliki 3 klausa dan memadukan konjungsi bertingkat (ketika/karena/jika) + setara (dan/atau/tetapi).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0169",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Karena pengaruh globalisasi dan tuntutan kehidupan, masyarakat akan mengalami pergeseran apresiasi dan cara pandang terhadap berbagai aspek kehidupan. Frase verba dalam pernyataan di atas adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Pengaruh globalisasi",
+    "opsi_b": "Akan mengalami",
+    "opsi_c": "Tuntutan kehiYdupan",
+    "opsi_d": "Pergeseran apresiasi",
+    "opsi_e": "Aspek kehidupan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Frase “akan mengalami” mempunyai inti mengalami (berjenis kata kerja).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Frase verba",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kelompok kata yang berintikan kata kerja (verba)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Pengaruh globalisasi' berintikan kata benda (nomina), sehingga merupakan frasa nomina."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "'Akan mengalami' berintikan kata kerja 'mengalami' yang didahului modalitas 'akan', sehingga merupakan frasa verba."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Tuntutan kehidupan' berintikan kata benda (nomina)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Pergeseran apresiasi' berintikan kata benda (nomina)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Aspek kehidupan' berintikan kata benda (nomina)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ciri frasa verba dalam kalimat Bahasa Indonesia sering ditandai kata bantu (akan, sedang, telah, sudah) + kata kerja.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0171",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Paham yang menetapkan agama sebagai hukum politik dalam dunia modern, merupakan jenis ideologi ...",
+    "gambar_url": null,
+    "opsi_a": "Liberalisme",
+    "opsi_b": "Fundamentalisme",
+    "opsi_c": "Monarkisme",
+    "opsi_d": "Kapitalisme",
+    "opsi_e": "Sosialisme",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Fundamentalisme adalah paham yang menetapkan agama sebagai hukum politik dalam dunia modern.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "agama sebagai hukum politik",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ciri khas ideologi fundamentalisme keagamaan dalam ranah politik modern."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Liberalisme menekankan kebebasan individu dan pemisahan agama dari politik negara (sekularisme)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Fundamentalisme menjadikan doktrin/ajaran agama sebagai dasar hukum politik secara langsung."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Monarkisme berfokus pada kepemimpinan turun-temurun oleh raja/ratu."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kapitalisme merupakan sistem ekonomi berbasis modal dan pasar bebas."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sosialisme berfokus pada pemerataan ekonomi dan kepemilikan kolektif."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Identifikasi ideologi: agama menjadi hukum politik -> fundamentalisme; kebebasan individu -> liberalisme.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0172",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Kemampuan ideologi dalam mempengaruhi dan sekaligus menyesuaikan diri dengan pertumbuhan atau perkembangan masyarakatnya disebuLt dimensi ...",
+    "gambar_url": null,
+    "opsi_a": "Realita",
+    "opsi_b": "Idealisme",
+    "opsi_c": "Fleksibelitas",
+    "opsi_d": "Kerohanian",
+    "opsi_e": "Dinamis",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dimensi dinamis merupakan Kemampuan ideologi dalam mempengaruhi dan sekaligus menyesuaikan diri dengan pertumbuhan atau perkembangan masyarakatnya.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menyesuaikan diri dengan pertumbuhan atau perkembangan masyarakatnya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menggambarkan sifat keluwesan/dinamisnya suatu ideologi terbuka."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dimensi realita berarti nilai ideologi berakar pada kenyataan hidup masyarakat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dimensi idealisme berarti ideologi mampu memberi harapan dan cita-cita masa depan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dalam kajian Pancasila dikenal dimensi fleksibilitas/pengembangan, namun kunci soal ini menggunakan istilah 'Dinamis'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerohanian bukan merupakan salah satu dari tiga dimensi utama ideologi terbuka."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci jawaban dan pembahasan soal, kemampuan menyesuaikan diri dengan perkembangan masyarakat disebut dimensi dinamis."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tiga dimensi ideologi terbuka (Alfian): Realita (kenyataan), Idealisme (cita-cita), dan Fleksibilitas/Dinamis (penyesuaian zaman).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0173",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila adalah sumber nilai. Adapun nilai dalam pancasila yang sifatnya abstrak dan umum sehingga memerlukan penafsOiran ulang sesuai keadaan bangsa dan perkembangan zaman disebut nilai ...",
+    "gambar_url": null,
+    "opsi_a": "Dasar",
+    "opsi_b": "Instrumental",
+    "opsi_c": "Praksis",
+    "opsi_d": "Dominan",
+    "opsi_e": "Yang mendarah dagAing",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Nilai praksis adalah perlunya penafsiran ulang sesuai keadaan bangsa dan perkembangan zaman.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "memerlukan penafsOiran ulang sesuai keadaan bangsa dan perkembangan zaman",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Penjabaran operasional nilai dalam praktik kehidupan menurut pembahasan soal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nilai dasar bersifat tetap dan tidak berubah (termuat dalam Pembukaan UUD 1945)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nilai instrumental merupakan penjabaran nilai dasar ke dalam pasal UUD, UU, dan kebijakan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci jawaban dan pembahasan soal, penyesuaian operasional sesuai perkembangan zaman disebut nilai praksis."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bukan merupakan klasifikasi tiga tingkatan nilai Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bukan istilah baku dalam hierarki nilai Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tingkatan nilai Pancasila: Nilai Dasar (tetap/abstrak), Nilai Instrumental (aturan/UU), Nilai Praksis (implementasi aktual).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0174",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Berikut ini merupakan nilai yang terkandung dalam pancasila sila pertama adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Mewujudkan keadilan secara merata",
+    "opsi_b": "Mengembangkan jiwa kemanusiaan",
+    "opsi_c": "MenghoNrmati pemeluk agama lain saat beribadah",
+    "opsi_d": "Mewujudkan persatuan dan kesatuan bangsa",
+    "opsi_e": "Mewujudkan kehidupan masyarakat yang demokratis",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menghormati pemeluk agama lain saat beribadah merupakan perilaku cerminan sila pertama.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pancasila sila pertama",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menuntut contoh perilaku yang sesuai dengan nilai Ketuhanan Yang Maha Esa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mewujudkan keadilan secara merata merupakan nilai sila kelima."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengembangkan jiwa kemanusiaan merupakan nilai sila kedua."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menghormati pemeluk agama lain saat beribadah adalah bentuk toleransi beragama (sila pertama)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mewujudkan persatuan dan kesatuan bangsa merupakan nilai sila ketiga."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mewujudkan kehidupan demokratis merupakan nilai sila keempat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pemetaan pengamalan sila: toleransi ibadah = sila 1; kemanusiaan = sila 2; persatuan = sila 3; demokrasi = sila 4; keadilan = sila 5.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0175",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pem A bukaan UUD 1945 tercantum dalam Piagam Jakarta yang disahkan pada tanggal …",
+    "gambar_url": null,
+    "opsi_a": "29 Mei 1945",
+    "opsi_b": "1 Juni 1955",
+    "opsi_c": "22 Juni 1945",
+    "opsi_d": "14 Juni 1945",
+    "opsi_e": "17 Agustus 1945",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Piagam Jakarta (Jakarta Charter) ditandatangani sekaligus dAisahkan oleh Panitia Sembilan pada tanggal 22 Juni 1945. Piagam Jakarta ini awalnya akan dijadikan teks kemerdekaan, tetapi kemudian dijadikan sebagai pembukaan UUD 1945.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Piagam Jakarta",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Naskah rancangan Pembukaan UUD yang dirumuskan Panitia Sembilan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "29 Mei 1945 adalah awal sidang pertama BPUPKI (pidato Moh. Yamin)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "1 Juni adalah Hari Lahir Pancasila (tahun 1945, bukan 1955)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Piagam Jakarta ditandatangani dan disepakati oleh Panitia Sembilan pada 22 Juni 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "14 Juni 1945 bukan tanggal penetapan Piagam Jakarta."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "17 Agustus 1945 adalah tanggal Proklamasi Kemerdekaan RI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tanggal kunci perumusan dasar negara 1945: 29 Mei (sidang BPUPKI I), 1 Juni (pidato Soekarno), 22 Juni (Piagam Jakarta).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0176",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pasal 29 UUD 1945 ayat (2) menyatakan negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan beribadat menurut agama dan kepercayaannya itu. Oleh karena itu, kebebasan beragama diartikan sebagai ...",
+    "gambar_url": null,
+    "opsi_a": "Kebebasan yang bersumber pada martabat manusia sebagai makhluk ciptaan Tuhan",
+    "opsi_b": "Kebebasan untuk menentukan dan memilih agama yang dianut serta berpindah-pindah.",
+    "opsi_c": "Kebebasan dalam menjalankan ibadah kapan saja dan dimana saja.",
+    "opsi_d": "Kebebasan melakukan penyembahan dan membentuk aliran baru keagamaan",
+    "opsi_e": "Kebebasan untuk memeluk atau tidak memeluk salah satu agama resmi",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila sebagai dasar filsafat negara. Lihat pada pembukaan UUD 1945, alenia 4.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pasal 29 UUD 1945 ayat (2)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Jaminan kemerdekaan penduduk memeluk agama dan beribadat menurut kepercayaannya."
+        },
+        {
+          "frasa": "kebebasan beragama",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ruang lingkup hak asasi beragama dalam konstitusi Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menjelaskan landasan filosofis HAM beragama, namun pembahasan_dasar di CSV tidak relevan dengan topik Pasal 29 ayat (2)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci_jawaban CSV ('B'), namun pembahasan_dasar merujuk pada hal lain sehingga perlu review."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pelaksanaan ibadah tetap memperhatikan ketertiban umum dan aturan tempat ibadah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pembentukan aliran baru tidak dapat diartikan secara bebas tanpa batas hukum yang berlaku."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Indonesia berdasar Ketuhanan Yang Maha Esa sehingga tidak menganut kebebasan untuk tidak beragama (ateisme)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 29 ayat (2) UUD 1945 menjamin kebebasan memeluk agama dan beribadat dalam bingkai negara berketuhanan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0177",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berikut ini ketentuan yang tidak tercantum dalam UUD 1945, yaitu ...",
+    "gambar_url": null,
+    "opsi_a": "Pembagian kekuasaan",
+    "opsi_b": "Bentuk negara",
+    "opsi_c": "Tunjangan pejabat negara",
+    "opsi_d": "Sistem pemerintahan",
+    "opsi_e": "UUD 1945 merupakan hukum dasar",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tunjangan pejabat negara tidak tercantum dalam UUD 1945.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak tercantum dalam UUD 1945",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari materi teknis yang tidak diatur di tingkat konstitusi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pembagian kekuasaan antarlembaga negara diatur secara rinci dalam UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Bentuk negara kesatuan yang berbentuk republik tercantum pada Pasal 1 ayat (1) UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Besaran tunjangan pejabat negara adalah hal teknis yang diatur di peraturan perundang-undangan di bawah UUD."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sistem pemerintahan presidensial diatur dalam ketentuan-ketentuan UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kedudukan UUD 1945 sebagai hukum dasar merupakan prinsip konstitusi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Konstitusi (UUD) hanya memuat aturan pokok negara, bukan rincian teknis administratif seperti gaji atau tunjangan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0178",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berikut ini yang bukan termasuk pokok sistem pemerintahan dalam UUD 1945 adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Indonesia adalah negara hukum",
+    "opsi_b": "Sistem konstitusional",
+    "opsi_c": "Sistem parlementer",
+    "opsi_d": "Kekuasaan kepala negara tidak tak terbatas",
+    "opsi_e": "Presiden tidak betanggung jawab kepada DPR",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Karena negara Indonesia tidak menganut sistem p emerintahan parlementer sejak awal dibentuknya UUD 1945 sampai saat ini.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "yang bukan termasuk pokok sistem pemerintahan dalam UUD 1945",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mengidentifikasi sistem yang tidak dianut dalam tujuh kunci pokok pemerintahan UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Indonesia ialah negara yang berdasar atas hukum (rechtsstaat) merupakan kunci pokok pertama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sistem konstitusional merupakan kunci pokok kedua dalam Penjelasan UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "UUD 1945 menganut sistem pemerintahan presidensial, bukan sistem parlementer."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kekuasaan kepala negara tidak tak terbatas termasuk tujuh kunci pokok pemerintahan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Presiden tidak bertanggung jawab kepada DPR merupakan salah satu kunci pokok dalam Penjelasan UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hafalkan 7 kunci pokok sistem pemerintahan Penjelasan UUD 1945; sistem parlementer jelas bukan bagiannya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0179",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berikut ini yang bukan merupakan tujuan konstitusi adalah …",
+    "gambar_url": null,
+    "opsi_a": "Sebagai hukum dari segala sumber hukum",
+    "opsi_b": "Membatasi kekuasaan penguasa agar tidak sewenang-wenang.",
+    "opsi_c": "Melindungi HAM.",
+    "opsi_d": "Sebagai pedoman penyelenggaraan negara.",
+    "opsi_e": "Menjadi media pengendali kekuasaan yang tak terbatas",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tujuan konstitusi: sebagai hukum dari segala sumber hukum, membatasi kekuasaan penguasa agar tidak sewenang-wenanAg, melindungi HAM, dan sebagai pedoman penyelenggaraan negara.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "yang bukan merupakan tujuan konstitusi",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang bertentangan dengan fungsi pembatasan kekuasaan oleh konstitusi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Konstitusi berfungsi sebagai hukum tertinggi dan sumber bagi peraturan di bawahnya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Membatasi kekuasaan penguasa agar tidak sewenang-wenang adalah tujuan utama konstitusi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Melindungi hak asasi manusia merupakan tujuan fundamental konstitusionalisme."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menjadi pedoman penyelenggaraan negara adalah fungsi pokok konstitusi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci jawaban dan pembahasan soal, konstitusi bukan pengendali bagi 'kekuasaan yang tak terbatas' karena kekuasaan negara justru dibatasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Konstitusi selalu bertujuan membatasi kekuasaan dan melindungi HAM, bukan membiarkan kekuasaan tak terbatas.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0180",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Asas dalam negara hukum yanSg mengutamakan landasan peraturan perundang-undangan, kepatuhan, dan keadilan dalam setiap kebijakan penyelenggaraan negara disebut asas ...",
+    "gambar_url": null,
+    "opsi_a": "Akuntabilitas",
+    "opsi_b": "Profesionalitas",
+    "opsi_c": "Proporsionalitas",
+    "opsi_d": "Kepastian hukum",
+    "opsi_e": "Tertib penyelenggaraan negara",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Asas Kepastian Hukum adalah Asas yang mengutamakan landasan peraturan perundangundangan, kepatuhan, dan keadilan dalam setiap kebijakan penyelenggaraan negara dalam negara hukum.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "landasan peraturan perundang-undangan, kepatuhan, dan keadilan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi resmi Asas Kepastian Hukum dalam asas-asas umum pemerintahan yang baik (AUPB)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asas akuntabilitas berkaitan dengan pertanggungjawaban hasil akhir kegiatan kepada masyarakat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asas profesionalitas mengutamakan keahlian yang berlandaskan kode etik dan peraturan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asas proporsionalitas mengutamakan keseimbangan antara hak dan kewajiban penyelenggara negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Asas kepastian hukum mengutamakan landasan peraturan perundang-undangan, kepatuhan, dan keadilan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asas tertib penyelenggaraan negara mengutamakan keteraturan, keserasian, dan keseimbangan pengendalian."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Asas pemerintahan (UU No. 28/1999 & UU No. 30/2014): 'landasan peraturan perundang-undangan' = Kepastian Hukum.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0181",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di bawah iNni adalah contoh negara yang terbentuk dari occupatie, yaitu..",
+    "gambar_url": null,
+    "opsi_a": "Jerman",
+    "opsi_b": "India",
+    "opsi_c": "KAongo",
+    "opsi_d": "Liberia",
+    "opsi_e": "Yugoslavia",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penaklukan/ occupatie merupakan ter-bentuknya negara pada daerah atau wilayah kosong yang dikuasai. Hal ini terjadi pada Liberia yang diambil ali oleh para bekas budak negro orang Amerika yang selanjutnya Liberia dimerdekakan pada tahun 1847.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "terbentuk dari occupatie",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pendudukan atas wilayah kosong/belum bertuan yang kemudian menjadi negara berdaulat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jerman (1990) merupakan contoh penggabungan kembali (fusi) Jerman Barat dan Jerman Timur."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "India terbentuk melalui kemerdekaan dari penjajahan Inggris dan pemisahan dengan Pakistan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kongo terbentuk melalui proses dekolonisasi dari penjajahan Belgia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Liberia merupakan contoh klasik terbentuknya negara secara occupatie (pendudukan oleh bekas budak Amerika)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Yugoslavia merupakan contoh negara yang mengalami pemecahan (separasi/disintegrasi)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Asal mula negara secara faktual: Occupatie = Liberia; Fusi = Jerman; Separasi/Pemecahan = Yugoslavia/Uni Soviet.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0182",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pada tanggal 22 juni 1945, BPUPKI membentuk panitia kecil yang beranggotakan sembilan orang. Berikut ini termasuk anggota panitia sembilan, kecuali ...",
+    "gambar_url": null,
+    "opsi_a": "Muh. Yamin",
+    "opsi_b": "Ahmad subardjo",
+    "opsi_c": "A.A. Maramis",
+    "opsi_d": "Supomo",
+    "opsi_e": "Abikusno Cokrosuyoso",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Supomo bukan merupakan anggota panitia sembilan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "anggota panitia sembilan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tim perumus Piagam Jakarta yang diketuai Ir. Soekarno."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari tokoh BPUPKI yang tidak masuk dalam keanggotaan Panitia Sembilan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Moh. Yamin merupakan salah satu anggota Panitia Sembilan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Ahmad Subardjo termasuk anggota Panitia Sembilan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "A.A. Maramis merupakan anggota Panitia Sembilan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Prof. Dr. Soepomo bukan anggota Panitia Sembilan (beliau berperan penting dalam Panitia Perancang UUD)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Abikusno Tjokrosujoso termasuk anggota Panitia Sembilan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tokoh BPUPKI seperti Soepomo dan Radjiman Wedyodiningrat sering menjadi pengecoh dalam soal daftar anggota Panitia Sembilan.",
+      "perlu_review_manual": false
+    }
+  }
+]

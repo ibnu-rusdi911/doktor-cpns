@@ -1,0 +1,1427 @@
+[
+  {
+    "id_soal": "TWK-1123",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu hasil yang paling menonjol",
+    "gambar_url": null,
+    "opsi_a": "pembangunan industri",
+    "opsi_b": "penyelenggaraan KB",
+    "opsi_c": "pelaksanaan transmigrasi",
+    "opsi_d": "swasembada pangan mengatasi masalah ekonomi yang dihadapi",
+    "opsi_e": "pemberantasan buta huruf bangsa Indonesia saat ini adalah: A. Pembinaan kesadaran warga negara",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "hasil yang paling menonjol",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kalimat pertanyaan terpotong tidak lengkap dan opsi D–E tercampur soal lain akibat OCR dua kolom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV ('pembangunan industri'), namun konteks program/era yang ditanyakan hilang karena teks pertanyaan terpotong."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Program KB tidak dapat dinilai kesesuaiannya karena objek pertanyaan terpotong."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pelaksanaan transmigrasi tidak memiliki konteks pertanyaan yang utuh."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak tercampur potongan kalimat soal lain tentang masalah ekonomi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak tercampur utuh dengan soal lain tentang pembinaan kesadaran warga negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal rusak berat karena kalimat pertanyaan terpotong dan pilihan jawaban tercampur teks soal lain.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1125",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kebijakan pemerintah sehubungan dengan",
+    "gambar_url": null,
+    "opsi_a": "Mewujudkan efi siensi birokrasi",
+    "opsi_b": "Kepala Derah, DPRD dan Eksekutif Derah",
+    "opsi_c": "Kepala Derah dan dinas-dinas dipahami bahwa tujuan utamanya adalah:",
+    "opsi_d": "Kepala Deerah dan Tripida/Muspida",
+    "opsi_e": "Kepala Daerah dan Wakilnya B. Mencapai peningkatan produksi C. Mengatasi kelemahan manajemen",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kebijakan pemerintah sehubungan dengan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan terpotong dan opsi jawaban berasal dari dua soal yang berbeda (pemerintahan daerah vs efisiensi birokrasi)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV ('Mewujudkan efisiensi birokrasi'), namun isi pertanyaan dan opsi lain tidak sinkron karena kesalahan OCR dua kolom."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi ini berasal dari soal lain tentang unsur pemerintahan daerah (Kepala Daerah, DPRD)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak tercampur teks soal lain ('dipahami bahwa tujuan utamanya adalah:')."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi ini berasal dari soal lain tentang unsur pimpinan daerah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi rusak menggabungkan dua jawaban berbeda dari dua soal terpisah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal rusak parah akibat percampuran OCR dua kolom dan pemotongan kalimat tanya.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1126",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut ini adalah unsur-unsur utama dari program stabilisasi dan reformasi RI ekonomi nasional yang mendesak dan",
+    "gambar_url": null,
+    "opsi_a": "Pembangunan lembaga keuangan Mereka pada umumnya berupa pasangan",
+    "opsi_b": "Penyelesaian utang dunia usaha muda, pengantin baru, keluarga dengan anak",
+    "opsi_c": "Mewujudkan efi siensi ekonomi usia di bawah lima tahun, dan dari kelas ekonomi menengah ke atas. Beban fi nansial",
+    "opsi_d": "Meningkatkan keterbukaan",
+    "opsi_e": "Menegakkan hukum dengan adil mereka dapat menyisihkan biaya berlibur. Orang Indonesia yang gemar melancong ke luar negeri mungkin lebih kenal Singapura atau adalah … Eropa daripada daerah dan budaya negeri sendiri. Penelitian Departemen Kebudayaan A. tujuan orang berlibur ke luar negeri dan Pariwisata tahun 2008 mengungkapkan B. daya tarik wisata ke mancanegara bahwa mereka yang bepergian ke mancanegara rata-rata baru pernah mengunjungi tiga dari 33 negeri provinsi di Tanah Air. D. berkunjung ke negara tetangga Selain wisataan asing, turis lokal E. pelancong ke mancanegara sebetulnya dapat menjadi pasar pariwisata. Persoalannya adalah bahwa faktor yang",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "program stabilisasi dan reformasi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Teks soal terpotong dan seluruh opsi A–E ditempeli paragraf bacaan pariwisata dari soal lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV ('Pembangunan lembaga keuangan'), namun seluruh opsi ditempeli teks wacana pariwisata dari soal sebelah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi tercampur potongan paragraf wacana wisata ke luar negeri."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi tercampur potongan paragraf tentang beban finansial."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak relevan dan konteks pertanyaan tidak lengkap."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Opsi berisi hampir seluruh teks wacana dan opsi soal berikutnya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Data soal rusak akibat percampuran OCR antara soal ekonomi dengan wacana pariwisata soal berikutnya.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1127",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Topik yang tepat untuk bacaan di atas",
+    "gambar_url": null,
+    "opsi_a": "Tempat wisata di Bali lebih terawat",
+    "opsi_b": "Umumnya orang lebih suka negeri sebelum mengunjungi tempat",
+    "opsi_c": "Bagian terbesar orang Indonesia yang berlibur ke luar negeri adalah kelompok usia produktif.",
+    "opsi_d": "Jumlah orang Indonesia yang berlibur tahun.",
+    "opsi_e": "Pada tahun 2008 jumlah orang Indonesia yang berkunjung ke luar negeri mengalami kenaikan sebesar",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Topik yang tepat untuk bacaan di atas",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Teks bacaan yang dirujuk hilang dari pertanyaan (terselip ke soal sebelumnya akibat OCR), dan opsi B serta D terpotong."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak dapat diverifikasi langsung dari soal karena teks bacaan tidak ada pada kolom pertanyaan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat opsi terpotong tidak lengkap."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban CSV, namun soal tidak dapat dikerjakan secara mandiri karena bacaan rujukannya hilang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat opsi terpotong tidak lengkap."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat opsi terpotong di bagian akhir angka."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal pemahaman bacaan kehilangan paragraf wacananya dan memiliki beberapa opsi yang terpotong.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1128",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Pelayanan kesehatan di berbagai tempat mengakibatkan resistansi dalam tubuh pasien. Kuman penyakit dalam tubuh menjadi kebal. Oleh karena itu, ... Kalimat yang tepat untuk melengkapi paragraf di atas adalah",
+    "gambar_url": null,
+    "opsi_a": "Pasien harus selalu mematuhi semua instruksi dari dokter.",
+    "opsi_b": "Pasien harus pasrah pada layanan kesehatan yang diterima.",
+    "opsi_c": "Perlu ditumbuhkan sikap kritis masyarakat terhadap layanan kesehatan.",
+    "opsi_d": "Pasien harus diberi antibiotik di atas kebutuhan supaya daya tahan tubuh lebih tinggi.",
+    "opsi_e": "Setiap penyakit harus diobati dengan antibiotik.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengakibatkan resistansi dalam tubuh pasien",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Masalah utama yang ditimbulkan oleh layanan kesehatan yang kurang tepat."
+        },
+        {
+          "frasa": "Oleh karena itu",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Konjungsi antarkalimat penyimpul yang menuntut solusi rasional atas masalah resistansi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kepatuhan buta tanpa sikap kritis justru tidak mencegah risiko pemberian layanan/obat yang memicu resistansi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bersikap pasrah bertentangan dengan upaya perlindungan keselamatan pasien."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menumbuhkan sikap kritis masyarakat terhadap layanan kesehatan adalah simpulan logis untuk mencegah terjadinya resistansi obat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pemberian antibiotik di atas kebutuhan justru memperparah resistansi kuman, bukan mengatasinya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak semua penyakit disebabkan bakteri sehingga penggunaan antibiotik sembarangan memicu resistansi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Untuk melengkapi paragraf berkonjungsi 'Oleh karena itu', pilih kalimat solusi yang langsung menjawab sebab masalah di kalimat sebelumnya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1129",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Faktor lain sebagai upaya peningkatan pemahaman terhadap generasi muda adalah dengan melakukan pendekatan edukatif. Berikut ini cerminan dari pendekatan edukatif adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Memberikan ruang terbuka untuk menyalurkan ide dan kreativitas",
+    "opsi_b": "Mewajibkan dalam kegiatan sekolah untuk ikut dalam kesenian",
+    "opsi_c": "Patuh terhadap hukum dan tata peraturan",
+    "opsi_d": "Menonton pertunjukan wayang kulit",
+    "opsi_e": "Membuat keputusan bersama dalam sebuah musyawarah anggota OSIS",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu pendekatan edukatif yang bisa menjadi faktor pendorong pelestarian pilar kebangsaan dengan memberikan ruang kreativitas dan ide agar segala bentuk kemampuan bisa tersalurkan dengan baik sesuai dengan nilai-nilai dan falsafah bangsa.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pendekatan edukatif",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pendekatan pembinaan generasi muda yang bersifat membimbing, mendidik, dan memberi ruang ekspresi positif."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memberikan ruang terbuka bagi generasi muda untuk menyalurkan ide dan kreativitas secara konstruktif merupakan wujud pendekatan edukatif yang tepat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mewajibkan secara paksa tanpa ruang aspirasi kurang mencerminkan pendekatan edukatif yang partisipatif."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepatuhan terhadap hukum dan peraturan lebih mencerminkan pendekatan yuridis/normatif."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menonton pertunjukan budaya adalah aktivitas apresiasi seni pasif, bukan strategi pendekatan edukatif yang menyeluruh."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Musyawarah OSIS lebih spesifik pada praktik demokrasi prosedural di sekolah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pendekatan edukatif bagi generasi muda dalam pilar kebangsaan menekankan fasilitasi ruang ide, kreativitas, dan literasi nilai bangsa.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1130",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Tindakan bullying saat ini menjadi momok yang menakutkan bagi generasi muda. Bahkan bullying bisa dilakukan dimana saja karena arus perkembangan teknologi informasi dan komunikasi yang begitu cepat. Penyebab utama kasus cyber bullying pada era milenial saat ini ditinjau dari pendekatan pilar kebangsaan disebabkan oleh ….",
+    "gambar_url": null,
+    "opsi_a": "Kurangnya kesadaran terhadap hukum",
+    "opsi_b": "Lemahnya pendidikan dasar",
+    "opsi_c": "Minimnya pengawasan yang dilakukan oleh sekolah",
+    "opsi_d": "Kurangnya bimbingan konseling pada peserta didik",
+    "opsi_e": "Lunturnya pemahaman terhadap nilai-nilai Pancasila",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Generasi milenial saat ini mengalami penurunan pemahaman terhadap nilai-nilai Pancasila. Akibatnya perilaku-perilaku yang tidak pantas sering terjadi termasuk cyber bullying.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ditinjau dari pendekatan pilar kebangsaan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Membatasi sudut pandang penyebab masalah ke salah satu dari 4 pilar kebangsaan (Pancasila, UUD 1945, NKRI, Bhinneka Tunggal Ika)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kesadaran hukum berkaitan dengan penegakan aturan, bukan akar nilai dalam pendekatan empat pilar kebangsaan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pendidikan dasar termasuk faktor pedagogis, bukan aspek spesifik pilar kebangsaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengawasan sekolah merupakan faktor teknis kelembagaan, bukan pilar kebangsaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bimbingan konseling adalah layanan psikopedagogis sekolah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam perspektif pilar kebangsaan, maraknya cyber bullying disebabkan lunturnya pemahaman dan pengamalan nilai-nilai Pancasila (khususnya kemanusiaan dan adab)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika soal TWK menyertakan frasa 'ditinjau dari pendekatan pilar kebangsaan', pilih opsi yang menyebut langsung salah satu pilar (Pancasila, UUD 1945, NKRI, atau Bhinneka Tunggal Ika).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1131",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Menghargai hak hidup orang lain adalah salah satu contoh pengamalan Pancasila sila ke - …",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "2",
+    "opsi_c": "3",
+    "opsi_d": "4",
+    "opsi_e": "5",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menghargai hak hidup orang lain adalah wujud pengamalan sila kedua Pancasila dimana kita menjunjung tinggi nilai keadilan dan saling menghormati.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Menghargai hak hidup orang lain",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Penghormatan terhadap hak asasi manusia paling dasar (hak hidup) sebagai sesama manusia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-1 mengatur ketuhanan dan kebebasan beragama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menghargai hak hidup dan martabat sesama manusia adalah inti pengamalan Sila ke-2 (Kemanusiaan yang Adil dan Beradab)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-3 berfokus pada persatuan bangsa dan cinta tanah air."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-4 mengatur demokrasi dan musyawarah mufakat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ke-5 berfokus pada keadilan sosial dan kesejahteraan bersama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hak hidup, HAM, dan martabat manusia selalu masuk dalam pengamalan Sila ke-2 Pancasila.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1132",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Demokrasi yang digunakan di Indonesia adalah demokrasi Pancasila. Salah satu prinsip demokrasi Pancasila adalah berkedaulatan rakyat, maksudnya adalah…",
+    "gambar_url": null,
+    "opsi_a": "Negara harus menghargai hak asasi setiap warga negaranya",
+    "opsi_b": "Lembaga negara mempunyai fungsi dan tugasnya masing-masing",
+    "opsi_c": "Negara harus mengutamakan kepentingan rakyatnya daripada kepentingan golongan",
+    "opsi_d": "Adanya demokrasi Pancasila untuk mencapai kesejahteraan bersama",
+    "opsi_e": "Tujuan yang hendak dicapai dengan adanya demokrasi Pancasila yaitu keadilan sosial bagi seluruh rakyat",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Demokrasi Pancasila yang berdasarkan kedaulatan rakyat maksudnya adalah harus mengutamakan kepentingan rakyat karena para wakil rakyat dipilih oleh rakyat untuk dapat mengaspirasikan suara rakyat oleh karenanya kepentingan rakyat harus didahulukan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "prinsip demokrasi Pancasila adalah berkedaulatan rakyat",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kekuasaan tertinggi berada di tangan rakyat sehingga kebijakan harus mendahulukan kepentingan rakyat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menghargai HAM merujuk pada prinsip demokrasi yang menghormati hak asasi manusia, bukan definisi langsung kedaulatan rakyat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembagian fungsi lembaga negara merujuk pada prinsip pemisahan/pembagian kekuasaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Demokrasi Pancasila yang berkedaulatan rakyat berarti penyelenggaraan negara wajib mengutamakan kepentingan rakyat di atas kepentingan pribadi atau golongan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mencapai kesejahteraan bersama adalah prinsip demokrasi untuk kemakmuran rakyat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keadilan sosial adalah prinsip demokrasi yang berkeadilan sosial."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Prinsip berkedaulatan rakyat dalam 10 pilar demokrasi Pancasila = kekuasaan berasal dari rakyat dan mengutamakan kepentingan rakyat di atas golongan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1133",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Peraturan mengenai perundangan masih akan tetap berlaku selama belum ada penggantinya diatur pada…",
+    "gambar_url": null,
+    "opsi_a": "Pasal 37",
+    "opsi_b": "Pasal 36",
+    "opsi_c": "Aturan peralihan pasal 1",
+    "opsi_d": "Aturan peralihan pasal 2",
+    "opsi_e": "Aturan tambahan pasal 1",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Aturan peralihan pasal 1 menjelaskan bahwa segala peraturan perundangan masih akan ada selama belum ada yang baru.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "masih akan tetap berlaku selama belum ada penggantinya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ketentuan transisi untuk mencegah kekosongan hukum (rechtsvacuum) dalam UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 37 UUD 1945 mengatur tata cara perubahan Undang-Undang Dasar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 36 UUD 1945 mengatur tentang bahasa negara serta lambang dan lagu kebangsaan (36A–36C)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Aturan Peralihan Pasal I UUD 1945 hasil amandemen menyatakan segala peraturan perundang-undangan yang ada masih tetap berlaku selama belum diadakan yang baru menurut UUD ini."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Aturan Peralihan Pasal II menyatakan semua lembaga negara yang ada masih tetap berfungsi sepanjang melaksanakan ketentuan UUD."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Aturan Tambahan Pasal I menugaskan MPR melakukan peninjauan materi/status hukum TAP MPRS dan TAP MPR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Aturan Peralihan UUD 1945 (Amandemen): Pasal I = peraturan perundang-undangan tetap berlaku; Pasal II = lembaga negara tetap berfungsi; Pasal III = pembentukan MK.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1144",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "Sumbangsih W.R. Soepratman yang paling vokal terlihat ketika menciptakan lagu Indonesia raya yang dijadikan lagu kebangsaan Indonesia hingga saat ini. Perjuangan dan jasa-jasanya mencerminkan pribadi dengan integritas yang tinggi. Adapun lagu kebangsaan Indonesia Raya pertama kali diperdengarkan pada ....",
+    "gambar_url": null,
+    "opsi_a": "Kongres Pemuda I tahun 1926",
+    "opsi_b": "Kongres Perempuan Indonesia pada tahun 1928",
+    "opsi_c": "Kongres Pemuda II tahun 1928",
+    "opsi_d": "Proklamasi Kemerdekaan pada tahun 1945",
+    "opsi_e": "Rapat Besar Budi Utomo pada tahun 1908",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Lagu Indonesia Raya ciptaan W.R. Supratman dinyanyikan pertama kali pada Kongres Pemuda II tahun 1928. Setiap kegiatan penting kenegaraan atau sejenisnya kerap dinyanyikan lagu tersebut sebelum dimulainya acara.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "lagu kebangsaan Indonesia Raya pertama kali diperdengarkan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dimainkan secara instrumental dengan biola oleh W.R. Soepratman saat penutupan Kongres Pemuda II."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kongres Pemuda I tahun 1926 belum memperdengarkan lagu Indonesia Raya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kongres Perempuan Indonesia I berlangsung pada Desember 1928 di Yogyakarta setelah Kongres Pemuda II."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Lagu Indonesia Raya ciptaan W.R. Soepratman pertama kali diperdengarkan pada Kongres Pemuda II tanggal 28 Oktober 1928."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pada Proklamasi 17 Agustus 1945, lagu Indonesia Raya sudah dikenal dan dikumandangkan sebagai lagu kebangsaan, bukan pertama kali diperdengarkan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 1908 adalah berdirinya Budi Utomo, jauh sebelum lagu Indonesia Raya diciptakan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Lagu Indonesia Raya pertama kali diperdengarkan pada Kongres Pemuda II (28 Oktober 1928).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1145",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pertempuran Ambarawa di Jawa Tengah merupakan pertempuran antara tentara Indonesia melawan …",
+    "gambar_url": null,
+    "opsi_a": "Sekutu",
+    "opsi_b": "Jepang",
+    "opsi_c": "Belanda",
+    "opsi_d": "Inggris",
+    "opsi_e": "Amerika",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pertempuran Ambarawa merupakan pertempuran antara rakyat Indonesia dengan tentara sekutu.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pertempuran Ambarawa",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pertempuran November–Desember 1945 yang dimenangkan TKR pimpinan Kolonel Soedirman (cikal bakal Hari Juang Kartika)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pertempuran Ambarawa terjadi antara pasukan TKR/rakyat Indonesia melawan tentara Sekutu (yang diboncengi NICA)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pada akhir 1945 di Ambarawa, Jepang sudah menyerah dan bukan pihak utama yang dihadapi dalam pertempuran Ambarawa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pasukan NICA memang membonceng, namun secara komando militer resmi di akhir 1945 pasukan yang dihadapi di Ambarawa adalah tentara Sekutu (AFNEI)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Inggris adalah bagian dari pasukan Sekutu, namun istilah yang paling menyeluruh dan baku dalam buku teks sejarah adalah Sekutu."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasukan Amerika Serikat tidak bertugas di sektor Ambarawa pada 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pertempuran besar akhir 1945 (Surabaya, Ambarawa, Medan Area) melibatkan rakyat/TKR melawan pasukan Sekutu (AFNEI) yang diboncengi NICA.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1146",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pembangunan bagi suatu negara membawa dampak untuk negara tersebut. Tujuan utama adanya pembangunan nasional adalah …",
+    "gambar_url": null,
+    "opsi_a": "Bersaing dengan negara lain",
+    "opsi_b": "Mengangkat harkat dan martabat manusia dan bangsa itu sendiri",
+    "opsi_c": "Menjadikannya sebagai penopang hidup orang-orang",
+    "opsi_d": "Menaikkan gengsi di mata internasional",
+    "opsi_e": "Melaksanakan hasil musyawarah",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tujuan utama pembangunan adalah mengangkat harkat dan martabat bangsa sehingga tidak diremehkan bangsa lain serta menunjukkan kepada dunia bahwa negara dapat berkembang terus.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tujuan utama adanya pembangunan nasional",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Peningkatan kualitas hidup, kesejahteraan, serta harkat dan martabat manusia dan bangsa Indonesia seutuhnya."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Daya saing antarnegara adalah konsekuensi pendukung, bukan tujuan hakiki pembangunan nasional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tujuan utama pembangunan nasional adalah membangun manusia dan masyarakat Indonesia seutuhnya untuk mengangkat harkat serta martabat bangsa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Makna penopang hidup terlalu sempit karena hanya menyentuh aspek pemenuhan nafkah material."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembangunan nasional tidak bertujuan mencari gengsi semata di mata internasional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Melaksanakan hasil musyawarah adalah mekanisme tata kelola, bukan tujuan utama pembangunan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tujuan pembangunan nasional selalu berorientasi pada peningkatan kesejahteraan serta harkat dan martabat manusia/bangsa seutuhnya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1147",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Hak-hak yang secara inheren melekat dalam diri manusia dan tanpa hak itu manusia tidak dapat hidup sebagai manusia merupakan definisi hak asasi manusia yang dikemukakan oleh …",
+    "gambar_url": null,
+    "opsi_a": "Miriam Budiardjo",
+    "opsi_b": "Jan Materson",
+    "opsi_c": "Leon Duguit",
+    "opsi_d": "Plato",
+    "opsi_e": "R. Soeroso SH",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menurut Jan Materson, seorang anggota Komisi Hak Asasi Manusia (HAM) Perserikatan Bangsa-Bangsa menyatakan bahwa HAM adalah hak-hak yang secara inheren melekat dalam diri manusia dan tanpa hak itu manusia tidak dapat hidup sebagai manusia.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "inheren melekat dalam diri manusia dan tanpa hak itu manusia tidak dapat hidup sebagai manusia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi klasik Hak Asasi Manusia dari pakar/anggota Komisi HAM PBB."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Miriam Budiardjo mendefinisikan HAM sebagai hak yang dimiliki manusia yang telah diperoleh dan dibawanya bersamaan dengan kelahirannya di masyarakat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Jan Materson (anggota Komisi HAM PBB) mendefinisikan HAM sebagai hak-hak yang secara inheren melekat dalam diri manusia sehingga tanpa hak itu manusia tidak dapat hidup sebagai manusia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Leon Duguit adalah ahli hukum Prancis yang terkenal dengan konsep fungsi sosial hukum dan solidaritas sosial."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Plato adalah filsuf Yunani Kuno yang tidak merumuskan definisi modern HAM tersebut."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "R. Soeroso adalah pakar pengantar ilmu hukum Indonesia, bukan pencetus definisi HAM PBB tersebut."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci definisi HAM 'inheren melekat' + 'tidak dapat hidup sebagai manusia' = Jan Materson.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1148",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "Nilai kejujuran, toleransi, dan kepedulian adalah beberapa nilai yang terkandung dalam masyarakat. Nilai-nilai tersebut ditinjau dari sisi ....",
+    "gambar_url": null,
+    "opsi_a": "Kemanusiaan",
+    "opsi_b": "Sosial budaya",
+    "opsi_c": "Agama",
+    "opsi_d": "Personal",
+    "opsi_e": "Adat istiadat",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Nilai kejujuran, toleransi, dan kepedulian merupakan nilai yang terkandung dalam masyarakat dari sisi sosial budaya karena sejatinya masyarakat merupakan manusia dengan karakter kemanusiaan yang saling membutuhkan satu sama lain untuk bersosial sehingga memerlukan nilai kejujuran, toleransi, dan kepedulian.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kejujuran, toleransi, dan kepedulian",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Nilai moral yang tumbuh dalam interaksi antarmanusia di masyarakat."
+        },
+        {
+          "frasa": "ditinjau dari sisi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Mengklasifikasikan nilai-nilai interaksi kemasyarakatan dalam perspektif sosial budaya."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kemanusiaan adalah sifat dasarnya, sedangkan konteks sistem nilai yang hidup di masyarakat ditinjau dari sisi sosial budaya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kejujuran, toleransi, dan kepedulian merupakan nilai-nilai sosial budaya yang mengatur keharmonisan hidup bermasyarakat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Agama memang mengajarkan nilai tersebut, tetapi konteks soal menyoroti nilai yang terkandung dalam kehidupan masyarakat secara sosiologis."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Personal merujuk pada karakter individu semata, padahal toleransi dan kepedulian membutuhkan relasi sosial."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Adat istiadat lebih sempit karena merujuk pada tradisi turun-temurun lokal tertentu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Nilai integritas yang hidup dalam interaksi masyarakat luas (kejujuran, toleransi, kepedulian) dikaji dari dimensi sosial budaya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1149",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Jika peraturan pemerintah pengganti undang-undang tidak mendapat persetujuan DPR dalam persidangan berikut maka …",
+    "gambar_url": null,
+    "opsi_a": "Harus dicabut",
+    "opsi_b": "Langsung sah",
+    "opsi_c": "Wajib diundangkan",
+    "opsi_d": "Ditulis dalam lembaran negara",
+    "opsi_e": "Diajukan lagi pada masa selanjutnya",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Perpu yang tidak mendapat persetujuan DPR harus dicabut karena dalam merumuskan suatu UU Presiden dan DPR harus bersama-sama tidak hanya bersifat fakultatif. Perpu dibuat oleh presiden dalam keadaan memaksa sehingga jika di persidangan berikutnya DPR tidak menyetujuinya maka harus dicabut dan tidak digunakan Kembali.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "peraturan pemerintah pengganti undang-undang tidak mendapat persetujuan DPR",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ketentuan konstitusional Pasal 22 Ayat (3) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 22 Ayat (3) UUD 1945, jika Perppu tidak mendapat persetujuan DPR dalam persidangan berikut, maka Perppu itu harus dicabut."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perppu hanya sah menjadi undang-undang apabila disetujui oleh DPR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perppu yang ditolak DPR tidak boleh diundangkan sebagai undang-undang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pencabutan Perppu dilakukan dengan UU pencabutan, bukan langsung mengesahkannya lewat Lembaran Negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UUD 1945 tidak mengatur pengajuan ulang otomatis; Perppu yang ditolak wajib dicabut."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 22 UUD 1945 tentang Perppu: disetujui DPR -> menjadi UU; tidak disetujui DPR -> harus dicabut.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1150",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Setelah amandemen UUD 1945, MPR berkedudukan …",
+    "gambar_url": null,
+    "opsi_a": "Di atas UUD 1945",
+    "opsi_b": "Di atas lembaga negara lainnya",
+    "opsi_c": "Lebih tinggi dari DPR",
+    "opsi_d": "Sejajar dengan lainnya",
+    "opsi_e": "Di tengah-tengah lembaga negara",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sebelum amandemen UUD 1945, MPR dalam susunan ketatanegaraan Indonesia berada dalam kedudukan tertinggi diantara lembaga negara lainnya akan tetapi setelah amandemen UUD 1945 posisi MPR sejajar dengan lembaga negara lainnya.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Setelah amandemen UUD 1945, MPR berkedudukan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pergeseran sistem ketatanegaraan dari supremasi MPR menjadi kesetaraan antarlembaga tinggi negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tunduk pada UUD 1945 sebagai hukum dasar tertinggi, tidak pernah berada di atas UUD."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kedudukan sebagai lembaga tertinggi di atas lembaga negara lain adalah posisi MPR sebelum amandemen UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Setelah amandemen, MPR tidak lagi berada di atas DPR, Presiden, atau MA/MK."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasca-amandemen UUD 1945 (khususnya Pasal 1 Ayat 2), tidak ada lagi lembaga tertinggi negara; MPR berkedudukan sejajar dengan lembaga tinggi negara lainnya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah 'di tengah-tengah' tidak dikenal dalam struktur ketatanegaraan Indonesia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sebelum amandemen: MPR lembaga tertinggi negara; setelah amandemen: MPR sejajar dengan Presiden, DPR, DPD, BPK, MA, dan MK.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1151",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Upaya bela negara adalah sesuatu yang harus dilaksanakan oleh setiap warga negara Indonesia baik itu warga negara Indonesia asli maupun campuran yang sudah memiliki status sebagai warga negara Indonesia. Pengertian dari upaya pembelaan negara adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Pengetahuan warga negara yang dijiwai kecintaannya kepada NKRI",
+    "opsi_b": "Pemahaman warga negara yang dijiwai kecintaannya kepada NKRI",
+    "opsi_c": "Sikap dan hasrat warga negara yang dijiwai kecintaannya kepada NKRI",
+    "opsi_d": "Segala perilaku warga negara yang dijiwai kecintaannya kepada NKRI",
+    "opsi_e": "Sikap dan perilaku warga negara yang dijiwai kecintaannya kepada NKRI",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sikap dan perilaku adalah aktualisasi dan landasan utama warga negara Indonesia. Bukan hanya keinginan dari dalam diri untuk membela negara, namun juga harus dicerminkan dalam perbuatan sehari-hari.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pengertian dari upaya pembelaan negara",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi normatif sesuai Penjelasan Pasal 9 Ayat (1) UU No. 3 Tahun 2002 tentang Pertahanan Negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "'Pengetahuan' saja bersifat kognitif dan belum mencakup tindakan nyata pembelaan negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "'Pemahaman' saja belum mencerminkan aksi bela negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "'Sikap dan hasrat' masih berhenti pada niat batin, bukan perilaku nyata."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "'Segala perilaku' menghilangkan unsur 'sikap' batiniah yang disebut dalam definisi undang-undang."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai UU Pertahanan Negara, upaya bela negara adalah sikap dan perilaku warga negara yang dijiwai oleh kecintaannya kepada NKRI yang berdasarkan Pancasila dan UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Definisi baku upaya bela negara selalu diawali frasa 'Sikap dan perilaku warga negara yang dijiwai kecintaannya kepada NKRI'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1152",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Perhatikan cerita berikut! A sebagai seorang hakim menerima laporan permohonan praperadilan tiga hari yang lalu. Oleh karena itu, A segera menentukan jadwal sidang. Ketentuan tersebut menunjukkan salah satu asas peradilan nasional yaitu …",
+    "gambar_url": null,
+    "opsi_a": "Biaya ringan",
+    "opsi_b": "Sederhana",
+    "opsi_c": "Cepat",
+    "opsi_d": "Jujur",
+    "opsi_e": "Adil",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tenggat waktu yang diberlakukan pada proses beracara pidana merupakan implementasi dari asas cepat dalam peradilan nasional. Tenggat waktu tersebut ditetapkan agar proses peradilan tidak ditunda-tunda dan berlarut-larut. Asas peradilan nasional lainnya mencakup asas sederhana dan biaya ringan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tiga hari yang lalu",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Respons tenggat waktu yang sigap dalam pemeriksaan permohonan praperadilan."
+        },
+        {
+          "frasa": "segera menentukan jadwal sidang",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menunjukkan kecepatan proses beracara agar perkara tidak berlarut-larut."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asas biaya ringan berkaitan dengan keterjangkauan ongkos perkara bagi pencari keadilan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asas sederhana berarti pemeriksaan dan penyelesaian perkara dilakukan secara jelas, mudah dipahami, dan tidak berbelit-belit."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tindakan hakim yang segera menetapkan jadwal sidang praperadilan dalam hitungan hari mencerminkan asas peradilan cepat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jujur bukan merupakan nama dari trilogi asas peradilan nasional (sederhana, cepat, dan biaya ringan)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Adil adalah tujuan peradilan, bukan asas spesifik yang ditunjukkan oleh ketepatan waktu penjadwalan sidang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Trilogi asas peradilan (UU Kekuasaan Kehakiman): Sederhana (tidak berbelit), Cepat (segera/tenggat waktu), Biaya Ringan (terjangkau).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1153",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Perhatikan cerita berikut! tangga. Kegiatan Pemerintah Kabupaten X mengadakan pelatihan menjahit gratis untuk ibu-ibu ini bertujuan untuk meningkatkan keterampilan rumah perempuan. Diharapkan pelatihan ini akan menambah penghasilan keluarga. Kegiatan yang diselenggarakan pemerintah sesuai ketentuan UUD 1945 terutama …",
+    "gambar_url": null,
+    "opsi_a": "Pasal 30 ayat 1",
+    "opsi_b": "Pasal 31 Ayat 1",
+    "opsi_c": "Pasal 32 ayat 1",
+    "opsi_d": "Pasal 33 ayat 2",
+    "opsi_e": "Pasal 34 ayat 2",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemerintah mengadakan kegiatan berupa pelatihan keterampilan bagi remaja putus sekolah di sebuah panti sosial merupakan bentuk usaha kesejahteraan sosial yang dilakukan pemerintah melalui kegiatan pemberdayaan bagi masyarakat yang kurang mampu. “negara mengembangkan sistem jaminan sosial bagi seluruh rakyat dan memberdayakan masyarakat yang lemah dan tidak mampu sesuai martabat kemanusiaan” merupa",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pelatihan menjahit gratis",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Program pemberdayaan keterampilan untuk meningkatkan taraf ekonomi keluarga kurang mampu."
+        },
+        {
+          "frasa": "menambah penghasilan keluarga",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Merujuk pada kewajiban negara memberdayakan masyarakat lemah dan tidak mampu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 30 Ayat (1) mengatur hak dan kewajiban warga negara dalam usaha pertahanan dan keamanan negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 31 Ayat (1) mengatur hak setiap warga negara untuk mendapat pendidikan formal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 32 Ayat (1) mengatur pemajuan kebudayaan nasional Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 33 Ayat (2) mengatur cabang produksi penting yang menguasai hajat hidup orang banyak."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 34 Ayat (2) UUD 1945 mengamanatkan negara mengembangkan sistem jaminan sosial dan memberdayakan masyarakat yang lemah dan tidak mampu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pelatihan keterampilan gratis atau pemberdayaan ekonomi masyarakat lemah/tidak mampu = Pasal 34 Ayat (2) UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1154",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "April 2020, Ketua Komisi Pemberantasan Korupsi (KPK) Firli Bahuri mengatakan jika ciri khas KPK saat ini adalah bekerja senyap tanpa berkoar-koar pada media massa. Indonesia Corruption Watch (ICW) mengkritik pernyataan Ketua KPK tersebut yang tidak memberikan penjelasan kepada media terkait penanganan sebuah perkara. Sikap tersebut dinilai bertentangan dengan salah satu asas KPK yaitu ....",
+    "gambar_url": null,
+    "opsi_a": "Kepastian hukum",
+    "opsi_b": "Keterbukaan",
+    "opsi_c": "Akuntabilitas",
+    "opsi_d": "Kepentingan umum",
+    "opsi_e": "Proporsionalitas",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Asas keterbukaan merupakan asas yang membuka diri terhadap hak masyarakat untuk memperoleh informasi yang benar, jujur, dan tidak diskriminatif mengenai penyelenggaraan negara. hal tersebut tetap memperhatikan perlindungan atas hak asasi pribadi, golongan, dan rahasia negara.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bekerja senyap tanpa berkoar-koar pada media massa",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menahan informasi publik tentang penanganan perkara."
+        },
+        {
+          "frasa": "tidak memberikan penjelasan kepada media",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Berbenturan langsung dengan hak publik memperoleh informasi yang benar dan jujur (asas keterbukaan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepastian hukum menekankan landasan peraturan perundang-undangan dalam setiap tindakan KPK."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menutup akses penjelasan kepada publik/media atas penanganan perkara bertentangan dengan asas keterbukaan dalam UU KPK."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Akuntabilitas lebih berfokus pada pertanggungjawaban kinerja dan hasil akhir, sedangkan hak publik mendapat penjelasan informasi adalah asas keterbukaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepentingan umum berarti mendahulukan kesejahteraan umum dengan cara yang aspiratif."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Proporsionalitas mengutamakan keseimbangan tugas, wewenang, dan tanggung jawab."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Asas KPK terkait akses informasi dan penjelasan kepada publik/media = Asas Keterbukaan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1155",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Perasaan berlebihan terhadap bangsanya sendiri dan memandang rendah bangsa lain dikenal …",
+    "gambar_url": null,
+    "opsi_a": "Komunisme",
+    "opsi_b": "Sosialisme",
+    "opsi_c": "Chauvinisme",
+    "opsi_d": "Patriotisme",
+    "opsi_e": "Kapitalisme",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Chauvinisme adalah bentuk dari rasa cinta tanah air, fanatisme, bangga, dan loyalitas yang tinggi serta memandang rendah bangsa lain.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Perasaan berlebihan terhadap bangsanya sendiri dan memandang rendah bangsa lain",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi nasionalisme sempit yang fanatik dan merendahkan bangsa lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Komunisme adalah ideologi politik-ekonomi yang menuntut penghapusan kepemilikan pribadi atas alat produksi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sosialisme adalah paham yang mengutamakan kepemilikan bersama dan pemerataan sosial."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Chauvinisme adalah rasa cinta tanah air secara berlebihan hingga memandang rendah bangsa lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Patriotisme adalah sikap cinta tanah air dan rela berkorban secara positif tanpa merendahkan bangsa lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kapitalisme adalah sistem ekonomi berbasis modal pribadi dan mekanisme pasar bebas."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Cinta tanah air sehat = Patriotisme; cinta tanah air berlebihan + merendahkan bangsa lain = Chauvinisme.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1156",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Bentuk pengamalan sila keempat Pancasila dapat terlihat dari …",
+    "gambar_url": null,
+    "opsi_a": "Kegiatan Umar mengikuti perayaan hari Proklamasi 17 Agustus 1945 di Lapangan Merdeka",
+    "opsi_b": "Siswa kelas 12 membagikan makanan kepada anak-anak Panti Asuhan",
+    "opsi_c": "Masyarakat desa Makmur bermusyawarah di balai desa",
+    "opsi_d": "Gubernur meresmikan pembangunan Monumen Perjuangan",
+    "opsi_e": "Gino memberi bantuan kepada korban bencana alam",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sila keempat Pancasila merupakan demokrasi dengan sistem musyawarah mufakat. Berdasarkan pilihan di atas, pilihan yang paling benar karena mengandung isi sila keempat Pancasila adalah pilihan C. Pada pilihan C menerangkan bahwa masyarakat melakukan musyawarah.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pengamalan sila keempat Pancasila",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Berpusat pada nilai musyawarah untuk mufakat dalam mengambil keputusan bersama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengikuti perayaan kemerdekaan mencerminkan cinta tanah air (Sila Ketiga)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Membagikan makanan ke panti asuhan mencerminkan nilai kemanusiaan dan kepedulian sosial (Sila Kedua)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Bermusyawarah di balai desa merupakan bentuk nyata pengamalan Sila Keempat Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Meresmikan monumen perjuangan berkaitan dengan penghargaan nilai sejarah dan persatuan (Sila Ketiga)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Membantu korban bencana alam mencerminkan Sila Kedua (Kemanusiaan yang Adil dan Beradab)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci Sila Keempat = musyawarah, mufakat, pemilu, menghormati pendapat, dan tidak memaksakan kehendak.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1157",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "Integritas seharusnya dimulai dari pejabat negara sehingga bisa memberikan contoh bagi warga negara. Salah satu tindakan pejabat negara yang tidak mendukung integritas negara adalah praktek korupsi. Komisi Pemberantasan Korupsi (KPK) merupakan lembaga negara yang dibentuk untuk menyelidiki kasus kejahatan korupsi, kolusi, dan nepotisme (KKN). Berbagai kasus korupsi mencuat ke permukaan. KPK berhasil mengungkap dan menangkap pelakunya. Akan tetapi, kasus korupsi masih marak terjadi. Upaya paling tepat yang dapat dilakukan masyarakat untuk menghentikan praktik kejahatan tersebut adalah ....",
+    "gambar_url": null,
+    "opsi_a": "Menjatuhkan sanksi berat terhadap terdakwa kasus korupsi",
+    "opsi_b": "Menegakkan hukum setegak-tegaknya tanpa pandang bulu",
+    "opsi_c": "Melakukan sosialisasi terkait tindak pidana korupsi dan dampaknya",
+    "opsi_d": "Mengembangkan sikap sadar hukum dalam kehidupan mulai dari lingkungan terkecil",
+    "opsi_e": "Membuat peraturan perundang-undangan tanpa memberi celah untuk berkembangnya praktik korupsi",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dalam penjelasan umum Undang-Undang tentang KPK disebutkan bahwa: “.... Tindak pidana korupsi yang meluas dan sistematis juga merupakan pelang- garan terhadap hak-hak sosial dan hak-hak ekonomi masyarakat, maka tindak pidana korupsi tidak lagi dapat digolongkan sebagai kejahatan biasa melainkan telah menjadi suatu kejahatan luar biasa”.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dilakukan masyarakat untuk menghentikan praktik kejahatan tersebut",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pertanyaan menanyakan peran masyarakat, tetapi kunci bank soal memilih penegakan hukum tanpa pandang bulu (peran aparat)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menjatuhkan sanksi berat adalah kewenangan hakim/pengadilan, bukan masyarakat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban asli bank soal, meskipun menegakkan hukum tanpa pandang bulu sebenarnya merupakan tugas aparat penegak hukum, bukan masyarakat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sosialisasi antikorupsi merupakan salah satu peran edukatif yang dapat dilakukan oleh masyarakat sipil."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mengembangkan sikap sadar hukum mulai dari lingkungan terkecil justru paling sesuai dengan subjek pertanyaan ('dilakukan masyarakat')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Membuat peraturan perundang-undangan adalah wewenang pembentuk undang-undang (DPR dan Presiden), bukan masyarakat langsung."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu verifikasi manual karena pertanyaan menanyakan peran masyarakat, sedangkan kunci soal justru menunjuk peran aparat penegak hukum.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1158",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "Kesadaran akan nasionalisme terkadang membelenggu dan menghambat rakyat dan pemerintahan sendiri. Hal ini bisa terjadi ketika …",
+    "gambar_url": null,
+    "opsi_a": "Nasionalisme dipahami secara mendalam sebagai sebuah ideologi",
+    "opsi_b": "Kedudukan nasionalisme semata-mata tidak hanya ideologi",
+    "opsi_c": "Sifat universal itu tetap dipegang teguh",
+    "opsi_d": "Nasionalisme dijadikan sebagai semangat dan semboyan bangsa",
+    "opsi_e": "Jiwa nasionalisme didasarkan pada ideologi bangsa",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Hambatan yang bisa menjadi serius ketika memahami Nasionalisme adalah ketika pemahaman nasionalisme didalami sebagai sebuah ideologi, bukan sebagai semangat, pola perilaku, dan cara pandang terhadap negeri atau bangsa. Jika demikian, akan menimbulkan sikap kapitalis bahkan cenderung individualistis.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "membelenggu dan menghambat rakyat dan pemerintahan sendiri",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dampak negatif ketika nasionalisme diperlakukan secara kaku sebagai ideologi tertutup/eksklusif."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ketika nasionalisme dipahami secara kaku/mendalam semata sebagai ideologi tertutup, ia berisiko membelenggu keterbukaan serta memicu eksklusivisme."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Justru menempatkan nasionalisme tidak semata sebagai ideologi (melainkan semangat/pola perilaku) mencegah sikap membelenggu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memegang sifat universal justru menjaga nasionalisme agar tidak menjadi sempit."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menjadikan nasionalisme sebagai semangat dan semboyan bangsa bersifat positif dan dinamis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Didasarkan pada ideologi bangsa (Pancasila) justru mengarahkan nasionalisme secara benar, bukan membelenggu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Nasionalisme sehat = semangat, kesadaran, dan pola perilaku terbuka; nasionalisme membelenggu = didalami kaku sebagai ideologi sempit.",
+      "perlu_review_manual": false
+    }
+  }
+]

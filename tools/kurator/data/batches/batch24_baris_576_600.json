@@ -1,0 +1,1427 @@
+[
+  {
+    "id_soal": "TWK-1284",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "BPUPKI dibentuk tanggal",
+    "gambar_url": null,
+    "opsi_a": "1 Maret 1945",
+    "opsi_b": "29 Mei 1945",
+    "opsi_c": "7 Agustus 1945",
+    "opsi_d": "29-Apr-45",
+    "opsi_e": "1 Juni 1945",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "BPUPKI dibentuk tanggal",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal pembentukan Dokuritsu Junbi Cosakai (BPUPKI) pada 29 April 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 1 Maret 1945 adalah tanggal pengumuman rencana pembentukan BPUPKI oleh Kumakichi Harada."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 29 Mei 1945 adalah hari dimulainya sidang pertama BPUPKI."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 7 Agustus 1945 adalah tanggal pembentukan PPKI setelah BPUPKI dibubarkan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Merujuk pada tanggal 29 April 1945 sebagai tanggal resmi pembentukan/peresmian BPUPKI bertepatan dengan hari ulang tahun Kaisar Hirohito, namun penulisannya terkonversi format Excel ('29-Apr-45')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 1 Juni 1945 adalah hari pidato Ir. Soekarno tentang Pancasila pada sidang pertama BPUPKI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena penulisan tanggal pada pilihan kunci terkonversi ke format singkat Excel ('29-Apr-45'), meski substansinya merujuk pada 29 April 1945.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1285",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Ketua BPUPKI adalah",
+    "gambar_url": null,
+    "opsi_a": "Ir. Soekarno",
+    "opsi_b": "Mohammad Yamin",
+    "opsi_c": "Dr. Radjiman Wideodiningrat",
+    "opsi_d": "Ahmad Soebardjo",
+    "opsi_e": "Mr.Soepomo",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Ketua BPUPKI",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tokoh yang memimpin Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ir. Soekarno menjabat sebagai Ketua PPKI dan Ketua Panitia Sembilan, bukan Ketua BPUPKI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mohammad Yamin adalah anggota BPUPKI yang menyampaikan usulan dasar negara pada 29 Mei 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ketua BPUPKI adalah dr. K.R.T. Radjiman Wedyodiningrat, didampingi wakil ketua Ichibangase Yosio dan R.P. Soeroso."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ahmad Soebardjo adalah anggota BPUPKI/Panitia Sembilan dan Menteri Luar Negeri pertama RI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Prof. Mr. Soepomo adalah anggota BPUPKI yang berpidato tentang negara integralistik pada 31 Mei 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ketua BPUPKI = dr. Radjiman Wedyodiningrat; Ketua PPKI = Ir. Soekarno.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1286",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "BPUPKI telah merumuskan bentuk dan nama Pancasila merupakan ......... dari Pancasila.",
+    "gambar_url": null,
+    "opsi_a": "Causa Materialis",
+    "opsi_b": "Causa Formalis",
+    "opsi_c": "Causa Efisien",
+    "opsi_d": "Causa Finalis",
+    "opsi_e": "Causa Efektif",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "merumuskan bentuk dan nama Pancasila",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Asal mula bentuk (causa formalis) Pancasila menurut teori kausalitas Notonagoro."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Causa materialis adalah asal mula bahan Pancasila yang digali dari adat-istiadat, budaya, dan agama bangsa Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Causa formalis (asal mula bentuk) adalah peran BPUPKI dan para pendiri bangsa dalam merumuskan bentuk, susunan, dan nama Pancasila."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Causa efisien (asal mula karya) adalah PPKI yang mengesahkan Pancasila sebagai dasar negara pada 18 Agustus 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Causa finalis (asal mula tujuan) adalah tujuan dirumuskannya Pancasila sebagai dasar negara Indonesia merdeka."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Causa efektif bukan istilah baku dalam empat kausa Notonagoro (materialis, formalis, efisien, finalis)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "4 Kausa Pancasila (Notonagoro): Materialis (budaya/adat), Formalis (BPUPKI merumuskan bentuk), Efisien (PPKI mengesahkan), Finalis (tujuan dasar negara).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1287",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Isi arti Pancasila yang umum Universal yaitu...",
+    "gambar_url": null,
+    "opsi_a": "Pancasila merupakan pangkal tolak derivasi dalam pelaksanaan bidang kenegaraan, tertib hukum dan realisasi praktis",
+    "opsi_b": "Pancasila merupakan pedoman kolektif dalam ketertiban umum",
+    "opsi_c": "Pancasila merupakan nilai-nilai yang harus terealisasi dalam bidang-bidang kehidupan",
+    "opsi_d": "Pancasila merupakan dasar Negara yang utama",
+    "opsi_e": "Pancasila merupakan hasil jerih payah perjuangan bangsa.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Isi arti Pancasila yang umum Universal",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pengertian Pancasila sebagai sumber derivasi tertib hukum dan pelaksanaan kenegaraan menurut Notonagoro."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut Notonagoro, isi arti Pancasila yang umum universal merupakan pangkal tolak derivasi bagi bidang kenegaraan, tertib hukum Indonesia, serta realisasi praktisnya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pedoman kolektif ketertiban umum lebih merujuk pada aspek umum kolektif, bukan fungsi derivasi tertib hukum universal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Realisasi dalam kehidupan sehari-hari menggambarkan isi arti khusus/konkret."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menyatakan kedudukan sebagai dasar negara utama, namun tidak menjelaskan konsep pangkal tolak derivasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menjelaskan aspek historis lahirnya Pancasila, bukan makna filsafat umum universal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Isi arti Pancasila umum universal (Notonagoro) = pangkal tolak derivasi dalam kenegaraan, tertib hukum, dan realisasi praktis.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1288",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Nilai yang terkandung dalam Pancasila, menurut Prof.Notonagoro dapat dibagi menjadi",
+    "gambar_url": null,
+    "opsi_a": "Nilai Materiil",
+    "opsi_b": "Nilai Vital",
+    "opsi_c": "Nilai Kerohanian",
+    "opsi_d": "Semua jawaban Benar",
+    "opsi_e": "Semua jawaban Salah",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Nilai yang terkandung dalam Pancasila, menurut Prof.Notonagoro",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tiga klasifikasi nilai menurut Prof. Notonagoro: nilai materiil, nilai vital, dan nilai kerohanian."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Nilai materiil memang salah satu dari tiga kategori nilai Notonagoro, tetapi belum lengkap tanpa nilai vital dan kerohanian."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Nilai vital merupakan salah satu kategori nilai Notonagoro, namun tidak berdiri sendiri."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Nilai kerohanian termasuk dalam pembagian nilai Notonagoro bersama nilai materiil dan vital."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Prof. Notonagoro membagi nilai menjadi tiga golongan: nilai materiil, nilai vital, dan nilai kerohanian, sehingga ketiganya benar."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Ketiga jenis nilai tersebut memang merupakan klasifikasi resmi teori nilai Notonagoro."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Klasifikasi Nilai Prof. Notonagoro: (1) Nilai Materiil, (2) Nilai Vital, (3) Nilai Kerohanian (kebenaran, keindahan, moral, religius).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1289",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Menurut Prof. Natonagoro, apa yang dimaksud nilai vital adalah",
+    "gambar_url": null,
+    "opsi_a": "Segala sesuatu yang berguna untuk unsur manusia",
+    "opsi_b": "Segala sesuatu yang berguna bagi jiwa/rohani manusia.",
+    "opsi_c": "Segala sesuatu yang benar-benar penting bagi manusia",
+    "opsi_d": "Segala sesuatu yang berguna untuk manusia agar dapat melakukan aktivitas",
+    "opsi_e": "Semua Jawaban Benar",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "nilai vital",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Segala sesuatu yang berguna bagi manusia untuk dapat melaksanakan kegiatan atau aktivitas."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Segala sesuatu yang berguna bagi unsur jasmani manusia merupakan definisi nilai materiil."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Segala sesuatu yang berguna bagi jiwa/rohani manusia merupakan definisi nilai kerohanian."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kalimat terlalu umum dan tidak menyebutkan kata kunci 'melakukan aktivitas/kegiatan'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut Prof. Notonagoro, nilai vital adalah segala sesuatu yang berguna bagi manusia untuk dapat mengadakan kegiatan atau aktivitas."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak semua definisi pada pilihan lain sesuai dengan konsep nilai vital."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Notonagoro: Materiil = berguna bagi jasmani; Vital = berguna untuk aktivitas; Kerohanian = berguna bagi rohani/jiwa.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1290",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila sebagai Way of Live dalam kehidupan bermasyarakat, berbangsa dan bernegara. Dalam konteks ini Pancasila memiliki makna sebagai",
+    "gambar_url": null,
+    "opsi_a": "Kristalisasi nilai",
+    "opsi_b": "Pedoman hidup",
+    "opsi_c": "Karakteristik bangsa",
+    "opsi_d": "Kepribadian bangsa",
+    "opsi_e": "Catatan sejarah bangsa",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Way of Live",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Padanan istilah 'way of life' yang berarti pandangan hidup atau pedoman hidup bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kristalisasi nilai merujuk pada proses terbentuknya Pancasila dari budaya bangsa, bukan padanan langsung 'way of life'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pancasila sebagai way of life (pandangan hidup) bermakna sebagai pedoman hidup yang menuntun sikap dan perilaku bangsa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Karakteristik bangsa lebih dekat dengan jati diri atau ciri khas bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kepribadian bangsa menonjolkan ciri pembeda Indonesia dengan bangsa lain, sedangkan 'way of life' adalah pedoman/pandangan hidup."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Catatan sejarah bangsa tidak menggambarkan fungsi Pancasila sebagai penuntun hidup sehari-hari."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pancasila sebagai Way of Life = pandangan hidup / pedoman hidup bangsa.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1291",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Siapakah yang berhak mengangkat hakim agung serta menegakan kehormatan perilaku hakim berdasarkan UUD 1945 pasal 24B…",
+    "gambar_url": null,
+    "opsi_a": "Presiden",
+    "opsi_b": "Komisi yudisial",
+    "opsi_c": "Jaksa agung",
+    "opsi_d": "DPR",
+    "opsi_e": "Mahkamah Agung",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menegakan kehormatan perilaku hakim",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kewenangan pengawasan etik dan kehormatan hakim dalam Pasal 24B Ayat (1) UUD 1945."
+        },
+        {
+          "frasa": "pasal 24B",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pasal dalam UUD 1945 yang mengatur keberadaan dan wewenang Komisi Yudisial."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden tidak bertugas menjaga dan menegakkan kehormatan serta perilaku hakim."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 24B Ayat (1) UUD 1945 mengatur Komisi Yudisial yang berwenang mengusulkan pengangkatan hakim agung serta menjaga dan menegakkan kehormatan, keluhuran martabat, dan perilaku hakim."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jaksa Agung adalah pimpinan lembaga penuntutan, bukan pengawas perilaku hakim."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR bertugas di bidang legislasi, anggaran, dan pengawasan eksekutif."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Agung adalah pemegang kekuasaan kehakiman tertinggi di peradilan umum/khusus, bukan lembaga yang diatur Pasal 24B."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 24A = MA; Pasal 24B = Komisi Yudisial (mengusulkan hakim agung + menegakkan kehormatan hakim); Pasal 24C = MK.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1292",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pasangan calon presiden dan wakil presiden diusulkan oleh partai politik atau gabungan partai politik peserta pemilihan umum sebelum pelaksanaan pemilihan umum, adalah berdasarkan pada…",
+    "gambar_url": null,
+    "opsi_a": "Pasal 6A ayat 2",
+    "opsi_b": "Pasal 7B ayat 1",
+    "opsi_c": "Pasal 8 ayat 1",
+    "opsi_d": "Pasal 11 ayat 2",
+    "opsi_e": "Pasal 15",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pasangan calon presiden dan wakil presiden diusulkan oleh partai politik",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Ketentuan pencalonan Presiden dan Wakil Presiden dalam Pasal 6A Ayat (2) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 6A Ayat (2) UUD 1945 menyatakan pasangan calon Presiden dan Wakil Presiden diusulkan oleh partai politik atau gabungan partai politik peserta pemilu sebelum pelaksanaan pemilu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 7B Ayat (1) mengatur mekanisme pemberhentian (impeachment) Presiden/Wakil Presiden oleh MPR atas usul DPR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 8 Ayat (1) mengatur pengisian jabatan Presiden oleh Wakil Presiden jika Presiden berhalangan tetap."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 11 Ayat (2) mengatur perjanjian internasional yang menimbulkan akibat luas dengan persetujuan DPR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 15 mengatur kewenangan Presiden memberi gelar, tanda jasa, dan tanda kehormatan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 6A UUD 1945 = Pemilihan Presiden & Wapres secara langsung oleh rakyat serta pengusulan oleh parpol/gabungan parpol (Ayat 2).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1293",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Macam dan harga mata uang ditetapkan dengan undang-undang. Hal ini terdapat pada pasal…",
+    "gambar_url": null,
+    "opsi_a": "23A",
+    "opsi_b": "23B",
+    "opsi_c": "23C",
+    "opsi_d": "23D",
+    "opsi_e": "24E",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Macam dan harga mata uang",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ketentuan moneter mengenai mata uang dalam Pasal 23B UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 23A mengatur tentang pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 23B UUD 1945 menyatakan bahwa macam dan harga mata uang ditetapkan dengan undang-undang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 23C mengatur bahwa hal-hal lain mengenai keuangan negara diatur dengan undang-undang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 23D mengatur tentang keberadaan bank sentral yang susunan, kedudukan, dan independensinya diatur undang-undang."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak terdapat Pasal 24E dalam UUD 1945 (Bab IX berakhir pada Pasal 24C/25)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Keuangan Negara UUD 1945: 23 = APBN, 23A = Pajak, 23B = Mata Uang, 23C = Keuangan Lainnya, 23D = Bank Sentral.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1294",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Apabila terjadi perselisihan hasil pemilu maka yang berwenang memutuskan perselisihan tersebut adalah MK. Hal ini terdapat dalam pasal…",
+    "gambar_url": null,
+    "opsi_a": "Pasal 24A",
+    "opsi_b": "Pasal 24B",
+    "opsi_c": "Pasal 24C",
+    "opsi_d": "Pasal 20A",
+    "opsi_e": "Pasal 22C",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "perselisihan hasil pemilu",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Salah satu kewenangan konstitusional Mahkamah Konstitusi dalam Pasal 24C Ayat (1) UUD 1945."
+        },
+        {
+          "frasa": "MK",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Lembaga pengadil sengketa hasil pemilihan umum pada tingkat pertama dan terakhir."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 24A mengatur kewenangan dan susunan Mahkamah Agung (MA)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 24B mengatur kewenangan dan keanggotaan Komisi Yudisial (KY)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 24C Ayat (1) UUD 1945 menetapkan bahwa Mahkamah Konstitusi berwenang memutus perselisihan tentang hasil pemilihan umum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 20A mengatur tentang fungsi dan hak-hak DPR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 22C mengatur tentang pemilihan dan keanggotaan Dewan Perwakilan Daerah (DPD)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kewenangan MK (Pasal 24C Ayat 1): uji UU terhadap UUD, sengketa kewenangan lembaga negara, pembubaran parpol, dan perselisihan hasil pemilu.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1295",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berdasarkan UUD 1945 pasal 14 ayat 1, Presiden memberikan grasi dan rehabilitasi dengan memperhatikan pertimbangan…",
+    "gambar_url": null,
+    "opsi_a": "Mahkamah Agung",
+    "opsi_b": "Mahkamah Konstitusi",
+    "opsi_c": "Mahkamah Militer",
+    "opsi_d": "DPR",
+    "opsi_e": "MPR",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 14 ayat 1",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Aturan pemberian grasi dan rehabilitasi oleh Presiden dengan pertimbangan Mahkamah Agung."
+        },
+        {
+          "frasa": "grasi dan rehabilitasi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Hak pengurangan/pengampunan hukuman dan pemulihan nama baik dengan pertimbangan lembaga yudikatif."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 14 Ayat (1) UUD 1945, Presiden memberikan grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi tidak memberikan pertimbangan grasi dan rehabilitasi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Militer adalah badan peradilan di bawah MA, bukan lembaga pemberi pertimbangan Pasal 14."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "DPR memberikan pertimbangan untuk amnesti dan abolisi (Pasal 14 Ayat 2), bukan grasi dan rehabilitasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak berperan dalam pemberian grasi dan rehabilitasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 14 Ayat (1): Grasi & Rehabilitasi = pertimbangan Mahkamah Agung; Ayat (2): Amnesti & Abolisi = pertimbangan DPR.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1296",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya. Terdapat dalam pasal…",
+    "gambar_url": null,
+    "opsi_a": "Pasal 32 ayat 2",
+    "opsi_b": "Pasal 33 ayat 4",
+    "opsi_c": "Pasal 37 ayat 1",
+    "opsi_d": "Pasal 36A",
+    "opsi_e": "Pasal 31 ayat 2",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ketentuan wajib belajar pendidikan dasar dalam Pasal 31 Ayat (2) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 32 Ayat (2) mengatur penghormatan dan pemeliharaan bahasa daerah sebagai kekayaan budaya nasional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 33 Ayat (4) mengatur prinsip penyelenggaraan perekonomian nasional."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 37 Ayat (1) mengatur syarat pengajuan usul perubahan pasal-pasal UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 36A mengatur lambang negara Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 31 Ayat (2) UUD 1945 menyatakan setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 31 UUD 1945 (Pendidikan): Ayat 1 = hak pendidikan; Ayat 2 = wajib pendidikan dasar dibiayai pemerintah; Ayat 4 = minimal 20% APBN/APBD.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1297",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berdasarkan pasal 20A DPR memiliki bebeapa fungsi, diantaranya…",
+    "gambar_url": null,
+    "opsi_a": "Fungsi anggaran",
+    "opsi_b": "Fungsi legislasi",
+    "opsi_c": "Fungsi pengawasan",
+    "opsi_d": "Jawaban A, B, C, benar",
+    "opsi_e": "Jawaban A dan B benar",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 20A",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pasal dalam UUD 1945 yang merinci tiga fungsi utama DPR beserta hak-haknya."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Fungsi anggaran memang benar merupakan fungsi DPR, tetapi masih ada fungsi legislasi dan pengawasan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Fungsi legislasi memang benar merupakan fungsi DPR, namun tidak berdiri sendiri."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Fungsi pengawasan memang benar merupakan fungsi DPR, namun belum mencakup dua fungsi lainnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 20A Ayat (1) UUD 1945, DPR memiliki tiga fungsi sekaligus, yaitu fungsi legislasi, fungsi anggaran, dan fungsi pengawasan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hanya mencakup fungsi anggaran dan legislasi sehingga mengabaikan fungsi pengawasan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 20A Ayat (1) UUD 1945: 3 Fungsi DPR = Legislasi (buat UU), Anggaran (APBN), dan Pengawasan (jalankan UU).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1298",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Amnesti dan abolisi diberikan oleh presiden dengan memperhatikan pertimbangan…",
+    "gambar_url": null,
+    "opsi_a": "MPR",
+    "opsi_b": "DPR",
+    "opsi_c": "DPD",
+    "opsi_d": "MK",
+    "opsi_e": "MA",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Amnesti dan abolisi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pengampunan dan penghentian penuntutan pidana yang diatur pada Pasal 14 Ayat (2) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak memberikan pertimbangan untuk amnesti dan abolisi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 14 Ayat (2) UUD 1945, Presiden memberikan amnesti dan abolisi dengan memperhatikan pertimbangan DPR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPD berperan dalam legislasi dan pengawasan otonomi daerah, bukan amnesti dan abolisi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MK tidak berwenang memberikan pertimbangan amnesti dan abolisi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "MA memberikan pertimbangan untuk grasi dan rehabilitasi, bukan amnesti dan abolisi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Amnesti & Abolisi (bernuansa politis/massal) -> pertimbangan DPR; Grasi & Rehabilitasi (yudisial individu) -> pertimbangan MA.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1299",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Fakir miskin dan anak-anak terlantar dipelihara oleh negara. Terdapat dalam pasal…",
+    "gambar_url": null,
+    "opsi_a": "Pasal 32",
+    "opsi_b": "Pasal 33",
+    "opsi_c": "Pasal 34",
+    "opsi_d": "Pasal 35",
+    "opsi_e": "Pasal 36",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Fakir miskin dan anak-anak terlantar dipelihara oleh negara",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Bunyi Pasal 34 Ayat (1) UUD 1945 tentang jaminan kesejahteraan sosial."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 32 mengatur tentang kebudayaan nasional Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 33 mengatur tentang perekonomian nasional dan penguasaan cabang produksi/SDA oleh negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 34 Ayat (1) UUD 1945 menyatakan bahwa fakir miskin dan anak-anak yang terlantar dipelihara oleh negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 35 mengatur tentang bendera negara Sang Merah Putih."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 36 mengatur tentang bahasa negara yaitu Bahasa Indonesia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 33 = Perekonomian & SDA; Pasal 34 = Fakir miskin, anak terlantar, jaminan sosial, dan fasilitas kesehatan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1300",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut adalah hak-hak Dewan Perwakilan Rakyat, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Hak interpelasi",
+    "opsi_b": "Hak angket",
+    "opsi_c": "Hak menyatakan pendapat",
+    "opsi_d": "Hak imunitas",
+    "opsi_e": "Hak paten",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "hak-hak Dewan Perwakilan Rakyat, kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Pasal 20A Ayat (2) & (3) UUD 1945 mengatur hak interpelasi, angket, menyatakan pendapat, mengajukan pertanyaan, menyampaikan usul/pendapat, dan imunitas."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hak interpelasi (meminta keterangan kepada pemerintah) merupakan hak resmi DPR dalam Pasal 20A Ayat (2)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hak angket (melakukan penyelidikan terhadap kebijakan pemerintah) merupakan hak resmi DPR dalam Pasal 20A Ayat (2)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hak menyatakan pendapat merupakan hak resmi DPR dalam Pasal 20A Ayat (2)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hak imunitas (kekebalan hukum dalam menjalankan tugas di rapat DPR) diatur pada Pasal 20A Ayat (3)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Hak paten adalah hak eksklusif atas invensi di bidang teknologi (kekayaan intelektual), bukan hak konstitusional anggota/lembaga DPR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hak DPR (Pasal 20A Ayat 2 & 3): Interpelasi, Angket, Menyatakan Pendapat, Imunitas, Mengajukan Pertanyaan, Usul/Pendapat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1301",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Bhineka Tunggal Ika merupakan semboyan negara Indonesia sebagai dasar untuk mewujudkan persatuan dan kesatuan Indonesia, dimana kita haruslah dapat menerapkannya dalam kehidupan sehari-hari. Yang bukan cerminan Bhineka Tunggal Ika adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Bahasa Indonesia dijadikan sebagai bahasa pengantar di sekolah",
+    "opsi_b": "Pernikahan antara Ayu yang bersuku Jawa dan dan Ucok yang bersuku Medan",
+    "opsi_c": "Umat Kristiani menghormati umat Islam yang sedang menjalankan ibadah puasa",
+    "opsi_d": "Perbedaan pendapat beberapa warga yang berakhir dengan tawuran antar desa",
+    "opsi_e": "Perbedaan pendapat anggota dewan saat rapat diselesaikan dengan bermusyawarah",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Yang bukan cerminan Bhineka Tunggal Ika",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari tindakan yang bertentangan dengan nilai persatuan dalam keberagaman."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Penggunaan bahasa Indonesia sebagai bahasa persatuan di sekolah mencerminkan kesatuan dalam keberagaman."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pernikahan antarsuku mencerminkan pembauran dan persatuan di tengah keberagaman suku."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Saling menghormati ibadah antarumat beragama mencerminkan toleransi Bhinneka Tunggal Ika."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tawuran antardesa akibat perbedaan pendapat merupakan tindakan anarkis dan perpecahan yang bertentangan dengan semboyan Bhinneka Tunggal Ika."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menyelesaikan perbedaan pendapat dengan musyawarah mencerminkan persatuan dan demokrasi Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Cerminan Bhinneka Tunggal Ika = toleransi, pembauran, dan musyawarah; lawannya = konflik/tawuran atau diskriminasi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1302",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sikap tenggang rasa dalam kehidupan bermasyarakat memiliki manfaat...",
+    "gambar_url": null,
+    "opsi_a": "Mewujudkan masyarakat yang taat pada hukum yang berlaku",
+    "opsi_b": "Memperlancar seluruh kegiatan yang diselenggarakan di lingkungan masyarakat",
+    "opsi_c": "Menjadi contoh bagi generasi penerus",
+    "opsi_d": "Menciptakan masyarakat yang selalu mematuhi peraturan",
+    "opsi_e": "Menciptakan suasana kehidupan yang rukun dan harmonis",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Sikap tenggang rasa",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sikap tepa selira/menghargai perasaan dan kondisi orang lain dalam kehidupan bermasyarakat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ketaatan hukum lebih berkaitan dengan kesadaran hukum dan kedisiplinan warga, bukan manfaat langsung tenggang rasa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kelancaran kegiatan sosial adalah dampak sekunder, bukan manfaat esensial tenggang rasa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menjadi teladan generasi penerus bersifat umum bagi semua sikap terpuji."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepatuhan peraturan berkaitan dengan ketertiban hukum formal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sikap tenggang rasa (tepa selira) menumbuhkan saling pengertian antarwarga sehingga menciptakan suasana kehidupan yang rukun dan harmonis."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tenggang rasa (tepa selira) = menghormati perasaan dan perbedaan sesama -> manfaat utama: kerukunan dan keharmonisan sosial.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1303",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Jiwa nasionalisme dapat tumbuh antara lain dengan...",
+    "gambar_url": null,
+    "opsi_a": "Melarang masuknya barang dari luar negeri",
+    "opsi_b": "Menahan masuknya budaya asing ke Indonesia",
+    "opsi_c": "Mencintai produk dalam negeri",
+    "opsi_d": "Memakai teknologi terbaru dari luar negeri sebagai wujud modernisasi",
+    "opsi_e": "Tidak berpergian ke luar negeri",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "PEMERINTAHAN PUSAT DAN DAERAH",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Jiwa nasionalisme dapat tumbuh",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Perwujudan konkret rasa cinta tanah air dan kebanggaan terhadap bangsa sendiri."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Melarang seluruh barang luar negeri bersifat ekstrem dan tidak realistis dalam perdagangan internasional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menahan semua budaya asing bersifat tertutup; sikap yang tepat adalah menyaringnya secara selektif."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mencintai dan menggunakan produk dalam negeri menumbuhkan kebanggaan nasional serta memperkuat kemandirian ekonomi bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memakai teknologi luar negeri berkaitan dengan modernisasi, bukan indikator langsung penumbuhan jiwa nasionalisme."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak bepergian ke luar negeri tidak serta-merta menumbuhkan nasionalisme."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Wujud konkret nasionalisme di era global = mencintai dan memakai produk dalam negeri, bukan menutup diri secara ekstrem.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1304",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Lembaga-lembaga Negara yang memegang kekuasaan menurut UUD 1945 (amandemen) adalah…",
+    "gambar_url": null,
+    "opsi_a": "MPR, DPR, Presiden, MA, MK, dan BPK",
+    "opsi_b": "MPR, DPR, Presiden, MA, DPA, dan BPK",
+    "opsi_c": "DPA, DPR, Presiden, MA, MK, dan BPK",
+    "opsi_d": "DPA, DPR, Presiden, MA, MK, dan KY",
+    "opsi_e": "MPR, DPR, Presiden, MA, MK, dan KY",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lembaga-lembaga Negara yang memegang kekuasaan menurut UUD 1945 (amandemen)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Lembaga tinggi negara pasca-amandemen tanpa DPA (dihapus) dan dengan kehadiran MK."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "MPR, DPR, Presiden, MA, MK, dan BPK seluruhnya merupakan lembaga negara pemegang kekuasaan konstitusional pasca-amandemen UUD 1945 (DPA telah dihapus)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPA sudah dihapuskan pada amandemen keempat UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Masih mencantumkan DPA yang sudah dihapuskan dalam UUD 1945 amandemen."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Masih mencantumkan DPA yang tidak lagi ada setelah amandemen UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Meski KY juga lembaga negara dalam UUD 1945, pilihan ini tidak mencantumkan BPK sebagai pemegang kekuasaan eksaminatif keuangan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Eliminasi cepat lembaga negara pasca-amandemen UUD 1945: coret semua pilihan yang masih memuat DPA!",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1305",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Sebelum UUD 1945 diamandemen, MPR berkedudukan sebagai lembaga tinggi negara. Namun, setelah UUD 1945 istilah lembaga tertinggi negara menjadi…",
+    "gambar_url": null,
+    "opsi_a": "Presiden",
+    "opsi_b": "DPR",
+    "opsi_c": "MA",
+    "opsi_d": "MK",
+    "opsi_e": "Tidak ada yang ada hanya lembaga Negara",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "istilah lembaga tertinggi negara menjadi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Perubahan struktur ketatanegaraan pasca-amandemen UUD 1945 yang menghapus hierarki lembaga tertinggi negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden berkedudukan sejajar dengan lembaga negara lainnya sebagai kepala negara dan kepala pemerintahan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR sejajar dengan Presiden, MPR, MA, MK, dan BPK dalam mekanisme checks and balances."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MA merupakan pemegang kekuasaan kehakiman yang sejajar dengan lembaga negara lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MK merupakan pemegang kekuasaan kehakiman yang sejajar dengan lembaga negara lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasca-amandemen UUD 1945, kedaulatan rakyat dilaksanakan menurut UUD sehingga tidak ada lagi lembaga tertinggi negara—semuanya berkedudukan sejajar sebagai lembaga negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasca-amandemen UUD 1945 (Pasal 1 Ayat 2): tidak ada lagi 'lembaga tertinggi negara'; MPR, DPR, DPD, Presiden, BPK, MA, MK sejajar.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1306",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Presiden merupakan lembaga negara yang mempunyai kekuasaan menjalankan pemerintahan sesuai dengan UUD 1945. Nama lain lembaga negara yang menjalankan pemerintahan adalah",
+    "gambar_url": null,
+    "opsi_a": "Yudikatif",
+    "opsi_b": "Eksaminatif",
+    "opsi_c": "Legislative",
+    "opsi_d": "Instruktif",
+    "opsi_e": "Ekskutif",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menjalankan pemerintahan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Fungsi eksekutif dalam pembagian kekuasaan negara (Trias Politika)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Yudikatif adalah lembaga yang menjalankan fungsi mengadili dan menegakkan hukum (MA dan MK)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Eksaminatif adalah lembaga pemeriksa pengelolaan dan tanggung jawab keuangan negara (BPK)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Legislatif adalah lembaga pembuat undang-undang (DPR)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Instruktif bukan merupakan nama cabang kekuasaan lembaga negara dalam teori tata negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Lembaga negara yang menjalankan pemerintahan dan melaksanakan undang-undang adalah kekuasaan eksekutif (tertera dengan salah ketik 'Ekskutif')."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Cabang kekuasaan: Eksekutif (menjalankan pemerintahan/Presiden), Legislatif (membuat UU/DPR), Yudikatif (mengadili/MA-MK), Eksaminatif (periksa keuangan/BPK).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1307",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Nama Patih Majapahit yang terkenal dengan sumpah Pallapa adalah...",
+    "gambar_url": null,
+    "opsi_a": "Hayam Wuruk",
+    "opsi_b": "Raden Wijaya",
+    "opsi_c": "Ken Arok",
+    "opsi_d": "Gajah Mada",
+    "opsi_e": "Tunggul Ametung",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Patih Majapahit",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mahapatih Amangkubhumi Kerajaan Majapahit pada masa pemerintahan Tribuana Tunggadewi dan Hayam Wuruk."
+        },
+        {
+          "frasa": "sumpah Pallapa",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Sumpah penyatuan Nusantara yang diucapkan Gajah Mada pada tahun 1336 M."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hayam Wuruk adalah Raja Majapahit yang membawa kerajaan mencapai puncak kejayaan, bukan patih pengucap Sumpah Palapa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Raden Wijaya adalah pendiri dan raja pertama Kerajaan Majapahit."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ken Arok adalah pendiri dan raja pertama Kerajaan Singasari."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mahapatih Majapahit yang terkenal mengucapkan Sumpah Palapa untuk menyatukan Nusantara adalah Gajah Mada."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tunggul Ametung adalah akuwu Tumapel sebelum berdirinya Kerajaan Singasari."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sumpah Palapa (menyatukan Nusantara) = Mahapatih Gajah Mada (Majapahit).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1308",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sejarawan Perancis bernama George Codes berhasil menemukan Kerajaan Maritim yang terletak di wilayah sungai Musi (Palembang). Kerajaan tersebut bernama....",
+    "gambar_url": null,
+    "opsi_a": "Majapahit",
+    "opsi_b": "Sriwijaya",
+    "opsi_c": "Kutai",
+    "opsi_d": "Tarumanegara",
+    "opsi_e": "Banten",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kerajaan Maritim",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kerajaan maritim bercorak Buddha terbesar di Asia Tenggara pada abad ke-7 hingga ke-13."
+        },
+        {
+          "frasa": "sungai Musi (Palembang)",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Lokasi pusat Kerajaan Sriwijaya berdasarkan penelitian George Coedes."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Majapahit berpusat di Jawa Timur (Trowulan, Mojokerto), bukan di Sungai Musi Palembang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "George Coedes mengidentifikasi Kerajaan Sriwijaya sebagai kerajaan maritim besar yang berpusat di wilayah Sungai Musi, Palembang, Sumatra Selatan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kutai berpusat di muara Sungai Mahakam, Kalimantan Timur."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tarumanegara berpusat di wilayah Jawa Barat sekitar Sungai Citarum/Cisadane."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kesultanan Banten merupakan kerajaan Islam di ujung barat Pulau Jawa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kerajaan maritim Sungai Musi Palembang (penelitian George Coedes) = Sriwijaya.",
+      "perlu_review_manual": false
+    }
+  }
+]

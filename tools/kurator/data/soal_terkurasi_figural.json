@@ -1,0 +1,812 @@
+[
+  {
+    "id_soal": "TIU-FIG-01",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Matriks 3x3",
+    "pertanyaan": "Perhatikan matriks gambar 3x3 berikut. Tentukan gambar yang paling tepat untuk mengisi kotak bertanda tanya (?) di pojok kanan bawah.",
+    "gambar_url": "/images/figural/tiu_fig_01_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_01_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_01_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_01_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_01_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_01_e.svg",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Baris 3 memakai bangun Segitiga (outline), jumlah titik bertambah 1-2-3, dan panah kuning berotasi +90° searah jarum jam (Bawah → Kiri → Atas).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "matriks gambar 3x3",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mengindikasikan pola perubahan atribut horizontal (per baris) atau vertikal (per kolom)"
+        },
+        {
+          "frasa": "kotak bertanda tanya (?)",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Target inferensi pola pada baris ke-3 kolom ke-3"
+        },
+        {
+          "frasa": "pojok kanan bawah",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Posisi akhir elemen matriks yang harus mematuhi kesinambungan baris 3"
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memenuhi ketiga aturan baris 3 secara sempurna: bangun dasar segitiga (outline), jumlah titik bertambah menjadi 3, dan panah kuning berotasi +90° searah jarum jam menghadap ke atas."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Memenuhi bentuk bangun segitiga dan jumlah titik, namun arah orientasi panah salah (tidak mengikuti rotasi +90° searah jarum jam)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Arah panah tepat mengarah ke atas, namun jumlah titik internal tidak bertambah (tetap 2 titik) sehingga melanggar deret kuantitas."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Elemen ornamen panah dan titik tepat, namun bentuk bingkai bangun datar dasar tidak konsisten dengan baris ke-3 (bukan segitiga outline)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Rotasi panah berlawanan arah jarum jam (-90°) serta terjadi inkonsistensi pada jumlah titik ornamen."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Analisis baris ke-3 secara independen untuk 3 elemen: 1) Geometri luar konsisten segitiga outline; 2) Jumlah titik deret aritmetika bertambah 1 (1 -> 2 -> 3); 3) Panah berotasi +90° searah jarum jam (Bawah -> Kiri -> Atas).",
+        "trik_cepat": "Eliminasi fitur panah terlebih dahulu: Bawah -> Kiri -> wajib Atas. Lalu verifikasi jumlah titik = 3. Jawaban langsung terkunci tanpa memeriksa seluruh matriks.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada SKD CPNS 2026, figural matriks 3x3 menguji multivariabel simultan (bentuk geometris dasar, pola deret kuantitas objek dalam, dan derajat rotasi sudut 90°/45°).",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-02",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Matriks 3x3",
+    "pertanyaan": "Amati pola perubahan bentuk, jumlah titik, isi bangun, dan arah panah pada matriks 3x3 berikut. Manakah gambar yang tepat menggantikan tanda tanya (?)?",
+    "gambar_url": "/images/figural/tiu_fig_02_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_02_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_02_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_02_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_02_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_02_e.svg",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada tiap baris: titik berkurang (3-2-1), isi berselang-seling (outline-solid-outline), dan panah berotasi 90° berlawanan jarum jam (Bawah → Kanan → Atas).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "matriks 3x3",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menunjukkan kerangka analisis pola baris demi baris atau kolom demi kolom secara terstruktur."
+        },
+        {
+          "frasa": "jumlah titik",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pola aritmetika penurunan kuantitas elemen kecil (3-2-1) pada setiap baris."
+        },
+        {
+          "frasa": "isi bangun",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pola pergantian status shading secara berkala (outline - solid - outline)."
+        },
+        {
+          "frasa": "arah panah",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pola orientasi spasial dengan rotasi 90 derajat berlawanan arah jarum jam (Bawah - Kanan - Atas)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Memenuhi jumlah titik dan arsiran tetapi gagal pada rotasi panah (panah mengarah ke kiri atau berputar searah jarum jam)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tepat memenuhi ketiga aturan matriks baris ke-3: jumlah titik tersisa 1, isi bangun kembali ke outline, dan arah panah berotasi ke atas."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Arah panah tepat menghadap ke atas, namun jumlah titik tidak berkurang (masih berjumlah 2)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Gagal pada status arsiran (bangun tetap terisi/solid) meskipun arah panah dan jumlah titik sudah tepat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Mengalami disorientasi arah panah (menghadap ke bawah) dan isi bangun salah."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Uji satu per satu elemen pada baris ke-3: hitung pengurangan titik (3 - 2 - 1 = butuh 1 titik), identifikasi siklus shading (outline - solid - outline = butuh outline), lalu periksa rotasi panah (Bawah - Kanan - Atas = butuh panah ke atas).",
+        "trik_cepat": "Gunakan teknik eliminasi silang 2 atribut tercepat: cari yang panahnya menghadap Ke Atas dan bertitik 1, langsung mengarah ke opsi B.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal figural matriks 3x3 CAT BKN konsisten menguji 3 parameter serentak (rotasi spasial, deret hitung elemen, dan transformasi arsiran) untuk mengukur kecepatan pemrosesan kognitif.",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-03",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Matriks 3x3",
+    "pertanyaan": "Setiap kolom dan baris pada matriks 3x3 berikut mengikuti aturan distribusi bangun dan rotasi. Gambar manakah yang melengkapi kotak (?)?",
+    "gambar_url": "/images/figural/tiu_fig_03_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_03_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_03_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_03_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_03_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_03_e.svg",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Aturan Latin Square: tiap baris memiliki {Lingkaran-1, Persegi-2, Belah Ketupat-3}, baris 3 berpola outline, dan panah bergeser +90° (Bawah → Kiri → Atas).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "matriks 3x3",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mengindikasikan relasi baris dan kolom 3x3 yang membutuhkan penelusuran konsistensi pola dua dimensi."
+        },
+        {
+          "frasa": "distribusi bangun dan rotasi",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Menyatakan dua aturan simultan yang wajib dipenuhi: kelengkapan elemen bangun (Latin Square) dan transformasi perputaran (rotasi)."
+        },
+        {
+          "frasa": "melengkapi kotak (?)",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Fokus pada sel matriks yang kosong di baris ke-3 kolom ke-3."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya memenuhi bentuk bangun tetapi gagal pada arah rotasi panah (panah tidak menghadap ke Atas)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Arah rotasi panah benar namun tipe isian/arsiran tidak memenuhi karakteristik baris ke-3 (outline)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memenuhi seluruh aturan secara lengkap: bentuk belah ketupat untuk melengkapi pola Latin Square, bertipe outline sesuai baris 3, dan panah berotasi +90 derajat mengarah ke Atas."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Menampilkan bentuk bangun duplikat yang melanggar aturan distribusi Latin Square baris dan kolom."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Bentuk bangun dan isian tepat namun orientasi rotasi panah statis (tidak mengalami pergeseran +90 derajat)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Uji secara bertingkat: 1) Cek distribusi bentuk bangun per baris/kolom ({Lingkaran, Persegi, Belah Ketupat}) sehingga sel (?) harus Belah Ketupat. 2) Cek isian baris 3 yang seragam outline. 3) Cek rotasi panah pada baris 3: Bawah (+90°) -> Kiri (+90°) -> Atas.",
+        "trik_cepat": "Gunakan eliminasi dua atribut sekaligus: cari bangun Belah Ketupat dengan panah menunjuk ke Atas, langsung tersisa opsi C.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal matriks figural CPNS 2026 konsisten menggabungkan aturan kombinatorik Latin Square (bentuk dan tipe isian) dengan transformasi posisi/rotasi sudut tetap untuk menguji ketelitian multi-atribut.",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-04",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Matriks 3x3",
+    "pertanyaan": "Perhatikan matriks gambar 3x3 berikut. Tentukan gambar yang tepat untuk mengisi kotak kosong (?)!",
+    "gambar_url": "/images/figural/tiu_fig_04_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_04_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_04_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_04_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_04_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_04_e.svg",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada baris 3: bangun Persegi, titik 1-2-3, isi solid-outline-solid, dan panah bolak-balik 180° (Bawah → Atas → Bawah).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "matriks gambar 3x3",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mengindikasikan relasi pola horizontal (baris) atau vertikal (kolom) dengan perubahan atribut simultan."
+        },
+        {
+          "frasa": "mengisi kotak kosong (?)",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Target inferensi pola pada posisi sel terakhir (baris 3, kolom 3)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Memenuhi bangun persegi dan jumlah titik, namun gagal pada arah panah atau sifat isian arsiran yang tidak sesuai siklus baris 3."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Pola titik tidak berjumlah 3 atau orientasi elemen panah tidak berbalik 180° menghadap ke bawah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Menggunakan isian outline (kosong), melanggar pola selang-seling isian baris 3 (solid → outline → solid)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sempurna memenuhi keempat aturan baris 3: bangun persegi, jumlah 3 titik, isian solid, dan panah menghadap ke bawah (hasil rotasi 180° dari sel tengah)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Arah panah menghadap ke atas (gagal berotasi kembali ke bawah) atau jumlah titik tidak sesuai deret aritmetika 1-2-3."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Analisis terpisah 4 komponen baris ke-3: (1) Bentuk geometri luar tetap persegi; (2) Jumlah titik bertambah 1 per kolom (1 -> 2 -> 3); (3) Shading/arsiran berselang-seling (solid -> outline -> solid); (4) Orientasi panah bolak-balik 180° (bawah -> atas -> bawah). Gabungan atribut: Persegi + 3 titik + Solid + Panah Bawah.",
+        "trik_cepat": "Fokus pada 2 filter paling mencolok: warna isian (harus solid) dan arah panah (harus bawah). Eliminasi langsung opsi outline dan panah atas dalam sekali pandang.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal matriks figural 3x3 SKD CPNS 2026 secara konsisten menguji 3 hingga 4 variabel perubahan simultan (geometri dasar, jumlah elemen dalam, rotasi/arah, dan arsiran). Kecepatan diperoleh dengan teknik eliminasi bertingkat mulai dari variabel paling kontras secara visual.",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-05",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Matriks 3x3",
+    "pertanyaan": "Identifikasi hubungan antar-elemen pada matriks 3x3 berikut, lalu pilih gambar yang paling tepat mengisi tanda tanya (?)!",
+    "gambar_url": "/images/figural/tiu_fig_05_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_05_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_05_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_05_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_05_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_05_e.svg",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jumlah titik tetap per baris (baris 3 = 3 titik), kolom 3 selalu solid, dan panah berotasi +90° searah jarum jam (Kanan → Bawah → Kiri).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "hubungan antar-elemen",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mengharuskan analisis pola relasional antar-sel secara simultan horizontal (baris) dan vertikal (kolom)."
+        },
+        {
+          "frasa": "matriks 3x3",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Struktur 9 sel dengan pola multi-atribut (jumlah titik, tipe isian/arsir, dan orientasi rotasi panah)."
+        },
+        {
+          "frasa": "tanda tanya (?)",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Target posisi sel pojok kanan bawah (baris ke-3, kolom ke-3)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya memenuhi sebagian aturan; arah panah belum berotasi ke kiri atau isian pola titik tidak sesuai dengan konsistensi baris ke-3."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Gagal pada atribut isian kolom 3 yang seharusnya solid (arsir penuh), atau jumlah titik tidak berjumlah 3."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Arah rotasi panah berlawanan arah jarum jam atau salah orientasi rotasi (tidak mengarah ke kiri)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Elemen titik dan orientasi panah benar namun gagal memenuhi syarat kolom 3 yang harus berupa elemen solid."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sempurna memenuhi ketiga kaidah simultan: jumlah titik tetap 3 (aturan baris 3), isian solid (aturan kolom 3), dan panah menghadap kiri hasil rotasi +90° searah jarum jam dari posisi bawah."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Uji ketiga pola bertahap: (1) Periksa konsistensi baris 3 untuk jumlah titik (harus berjumlah 3). (2) Periksa konsistensi kolom 3 untuk jenis isian (harus solid). (3) Periksa deret rotasi panah pada baris 3 dari sel 1 ke sel 2 (Kanan -> Bawah -> rotasi 90° searah jarum jam menghasilkan Kiri). Gabungkan ketiga elemen untuk menemukan gambar utuh.",
+        "trik_cepat": "Fokus eliminasi cepat via 1 atribut paling menonjol: Kolom 3 wajib solid (eliminasi opsi transparan/garis), lalu cek arah panah baris terakhir (+90° CW = Kiri). Opsi langsung mengerucut ke E dalam hitungan detik.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Model matriks multi-variabel 3x3 merupakan tipe figural standar CAT BKN yang mengombinasikan aturan baris (rotasi & jumlah) dengan aturan kolom (tipe shading/arsiran) untuk menguji ketelitian spasial dan daya abstraksi.",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-06",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Matriks 3x3",
+    "pertanyaan": "Tentukan gambar yang paling tepat untuk melengkapi bagian (?) pada matriks 3x3 berikut.",
+    "gambar_url": "/images/figural/tiu_fig_06_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_06_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_06_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_06_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_06_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_06_e.svg",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kolom 3 selalu Persegi dengan 3 titik. Baris 3 berpola outline, dan arah panah berotasi +90° (Bawah → Kiri → Atas).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "melengkapi bagian (?)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menentukan elemen sel kosong di posisi baris ke-3 kolom ke-3 matriks."
+        },
+        {
+          "frasa": "matriks 3x3",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Analisis pola dua arah (horizontal per baris dan vertikal per kolom) harus saling memvalidasi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memenuhi seluruh 4 aturan konsistensi matriks: bentuk persegi (pola kolom 3), berisi 3 titik (pola kolom 3), tipe garis outline murni tanpa arsiran (pola baris 3), dan arah panah menunjuk ke atas sesuai rotasi 90 derajat berlawanan jarum jam dari Bawah ke Kiri lalu ke Atas."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya memenuhi bentuk luar namun gagal pada orientasi rotasi panah atau jumlah titik pengisi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Mengalami inkonsistensi pada gaya isian/arsiran figur (tidak berupa outline polos baris ke-3)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Salah dalam memproyeksikan bentuk dasar geometris yang seharusnya persegi untuk kolom ke-3."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Arah panah berlawanan (mengarah ke kanan/bawah) yang melanggar aturan sekuens rotasi baris 3."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Uji 4 variabel matriks berturut-turut: (1) Kolom 3 konstan persegi, (2) Jumlah titik kolom 3 bernilai 3, (3) Isian baris 3 berupa garis tepi/outline, (4) Vektor panah baris 3 berotasi 90° berlawanan arah jarum jam (Bawah -> Kiri -> Atas). Gabungan seluruh variabel hanya ada pada gambar A.",
+        "trik_cepat": "Gunakan eliminasi fitur ganda: cek kolom 3 (wajib persegi 3 titik), lalu cek vektor baris 3 (bawah -> kiri -> wajib mengarah ke atas). Langsung kunci opsi A dalam hitungan detik.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal matriks 3x3 figural TIU CAT BKN 2026 konsisten memadukan aturan kolom (bentuk & jumlah elemen statis) dengan aturan baris (rotasi vektor & tekstur arsiran) untuk menguji ketelitian visual bertingkat.",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-07",
+    "subtes": "TIU",
+    "topik_2026": "Serial Gambar",
+    "pertanyaan": "Perhatikan deret perubahan gambar dari kiri ke kanan berikut. Gambar manakah yang tepat untuk mengisi kotak ke-5 (?)?",
+    "gambar_url": "/images/figural/tiu_fig_07_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_07_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_07_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_07_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_07_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_07_e.svg",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Panah berotasi +90° searah jarum jam (Atas→Kanan→Bawah→Kiri→Atas), isi berselang-seling (outline→solid→outline→solid→outline), dan jumlah titik berulang 1-2-3-1-2.",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "deret perubahan gambar dari kiri ke kanan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menunjukkan pola serial linier yang berjalan berurutan sesuai kaidah transformasi geometris"
+        },
+        {
+          "frasa": "mengisi kotak ke-5 (?)",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Menargetkan suku ke-5 dari 3 sub-aturan serial yang berjalan serentak"
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya memenuhi arah rotasi panah, namun gagal mengikuti pola siklus jumlah titik atau warna arsiran elemen."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tepat memenuhi ketiga parameter: rotasi panah 90° searah jarum jam menghadap ke atas, isian panah berselang-seling berupa outline, dan jumlah titik bernilai 2 (siklus 1-2-3-1-2)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Memenuhi jumlah titik sebanyak 2, tetapi rotasi arah panah salah (berlawanan jarum jam atau melompat sudut 180°)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjebak mengulang elemen dari posisi sebelumnya tanpa memperhitungkan transisi rotasi dan pergantian isi (solid ke outline)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Arah rotasi dan jumlah titik tepat, namun jenis isian panah tetap solid, melanggar pola selang-seling (outline-solid)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Analisis terpisah 3 variabel pada deret: (1) Rotasi panah +90° searah jarum jam: Atas-Kanan-Bawah-Kiri-Atas; (2) Tekstur panah: Outline-Solid-Outline-Solid-Outline; (3) Siklus titik: 1-2-3-1-2. Gambar ke-5 wajib memiliki panah menghadap atas, tidak terisi (outline), dan 2 titik.",
+        "trik_cepat": "Eliminasi bertahap: Amati arah panah (wajib ke ATAS). Langsung cek tekstur panah (wajib OUTLINE). Dari opsi tersisa, hitung jumlah titik (wajib 2). Opsi B langsung terisolasi dalam 2 langkah pandang.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal serial figural SKD CPNS 2026 secara konsisten menggabungkan 3 variabel dinamis (posisi rotasi sudut, inversi warna/arsir, dan siklus bilangan cacah) untuk menyaring ketelitian visual peserta dalam waktu terbatas.",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-08",
+    "subtes": "TIU",
+    "topik_2026": "Serial Gambar",
+    "pertanyaan": "Amati urutan perubahan bangun, titik, dan panah berikut. Pilihlah gambar ke-5 yang melanjutkan pola secara konsisten.",
+    "gambar_url": "/images/figural/tiu_fig_08_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_08_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_08_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_08_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_08_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_08_e.svg",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bangun berulang siklus 3 (Lingkaran-Segitiga-Persegi → Segitiga), titik berulang 3-2-1-3-2, dan panah berputar 90° berlawanan jarum jam (Kanan → Atas).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "urutan perubahan bangun, titik, dan panah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menunjukkan adanya 3 elemen independen yang masing-masing memiliki aturan perubahan tersendiri."
+        },
+        {
+          "frasa": "gambar ke-5",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Target indeks urutan serial yang harus diprediksi."
+        },
+        {
+          "frasa": "melanjutkan pola secara konsisten",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Aturan konsistensi serial figural (siklus bentuk, kuantitas titik, dan rotasi panah)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya memenuhi orientasi panah, tetapi bentuk bangun utama atau jumlah titik tidak sesuai dengan pola urutan ke-5."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Bentuk bangun utama benar (Segitiga), tetapi jumlah titik salah (misalnya 1 atau 3 titik) atau arah rotasi panah terbalik searah jarum jam."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai sempurna dengan ketiga aturan: bangun berbentuk Segitiga (siklus ke-5: L-S-P-L-S), jumlah titik sebanyak 2 (pola 3-2-1-3-2), dan arah panah mengarah ke Atas sesuai rotasi 90° berlawanan arah jarum jam."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Jumlah titik benar (2 titik), namun bangun utama berupa Lingkaran atau Persegi yang melompati aturan siklus bangun."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Mengalami rotasi panah 180° atau salah penempatan elemen pendukung sehingga menggugurkan konsistensi serial."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Uraikan 3 parameter: 1) Pola bangun: Siklus 3 (L-S-P) maka urutan 5 mod 3 = 2 (Segitiga). 2) Pola titik: Deret 3, 2, 1, 3, 2 maka posisi ke-5 adalah 2 titik. 3) Pola rotasi panah: Rotasi 90° berlawanan jarum jam menghasilkan arah Atas pada posisi ke-5. Cari opsi yang memenuhi ketiga kriteria.",
+        "trik_cepat": "Eliminasi bertahap: Cek bangun utama urutan ke-5 (harus Segitiga) untuk langsung mencoret 2-3 opsi, lalu cek jumlah titik (harus 2). Opsi C langsung terpilih dalam hitungan detik tanpa harus menganalisis panah secara rumit.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal serial figural SKD CPNS 2026 secara konsisten menggabungkan 2 hingga 3 atribut (bentuk luar, jumlah objek internal, dan orientasi rotasi). Trik tercepat selalu eliminasi bentuk dominan terlebih dahulu.",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-09",
+    "subtes": "TIU",
+    "topik_2026": "Serial Gambar",
+    "pertanyaan": "Tentukan gambar kelima (?) yang tepat berdasarkan pola serial gambar berikut.",
+    "gambar_url": "/images/figural/tiu_fig_09_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_09_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_09_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_09_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_09_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_09_e.svg",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Titik bergerak naik-turun (1-2-3-2-1), isi berpasangan 2-2 (solid-solid-outline-outline-solid), dan panah berputar +90° searah jarum jam (Kanan → Bawah).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "gambar kelima (?)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menargetkan elemen ke-5 pada susunan serial yang harus memenuhi kesinambungan pola dari 4 elemen sebelumnya."
+        },
+        {
+          "frasa": "pola serial gambar",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Menunjukkan bahwa perubahan antar-frame mengikuti kaidah matematis/logis sekuensial multi-elemen."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya memenuhi arah orientasi panah, namun gagal pada jumlah titik atau sifat arsir titik (bukan solid tunggal)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Jumlah titik benar 1, tetapi warna/arsir titik tidak mengikuti sekuens solid-solid-outline-outline-solid (masih outline)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjebak mengulang elemen ke-4 (2 titik) atau salah menghitung siklus naik-turun jumlah titik."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memenuhi ketiga aturan secara simultan: jumlah titik kembali ke 1, isian titik berubah kembali menjadi solid, dan orientasi panah berputar +90° searah jarum jam mengarah ke bawah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Karakteristik titik tepat, namun rotasi panah berlawanan arah jarum jam (-90°) atau melompati sudut 180°."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Analisis tiga elemen secara independen: (1) Jumlah titik membentuk pola naik-turun 1-2-3-2-1, sehingga frame ke-5 wajib 1 titik. (2) Sifat titik berpola pasangan 2-2: hitam-hitam-putih-putih-hitam (solid). (3) Rotasi panah bertambah 90° searah jarum jam tiap langkah sehingga frame ke-5 mengarah ke bawah. Cari opsi yang memenuhi ketiga parameter.",
+        "trik_cepat": "Gunakan filter tercepat: perhatikan jumlah titik (pola 1,2,3,2 -> pasti 1 titik) dan warnanya (pasti solid). Opsi langsung mengerucut ke D tanpa perlu menganalisis panah secara rumit.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal serial figural SKD CPNS secara konsisten menggabungkan 3 variabel perubahan: progresi kuantitas simetris (1-2-3-2-1), modulasi isian/arsir berkala, dan rotasi sudut ortogonal (90°/180°).",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-10",
+    "subtes": "TIU",
+    "topik_2026": "Serial Gambar",
+    "pertanyaan": "Lanjutkan seri gambar berikut dengan memilih opsi A–E yang paling tepat untuk kotak (?).",
+    "gambar_url": "/images/figural/tiu_fig_10_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_10_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_10_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_10_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_10_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_10_e.svg",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bangun siklus 4 (Segitiga-Persegi-Belah Ketupat-Lingkaran → kembali Segitiga), jumlah titik naik berpasangan (1,1,2,2 → 3), isi selang-seling (outline), panah +90° (Atas → Kanan).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lanjutkan seri gambar",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menuntut identifikasi pola perubahan berurutan antar bingkai secara konsisten."
+        },
+        {
+          "frasa": "paling tepat untuk kotak (?)",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Menentukan elemen gambar berikutnya yang harus memenuhi seluruh variabel aturan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya memenuhi bentuk bangun (segitiga) dan arah panah, namun gagal pada jumlah titik atau arsiran."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Mempertahankan bentuk bangun siklus sebelumnya atau salah mengidentifikasi perputaran rotasi panah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Jumlah titik benar (3), namun bentuk bangun luar tidak kembali ke segitiga atau orientasi panah melenceng."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menampilkan bentuk segitiga dengan titik 3, tetapi pola arsir/isian tidak selang-seling (berisi/solid, bukan outline)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memenuhi seluruh 4 aturan secara simultan: bentuk kembali ke Segitiga (siklus 4), jumlah titik menjadi 3 (pola 1,1,2,2,3), arsiran berupa outline (selang-seling), dan panah berotasi +90 derajat searah jarum jam menghadap ke Kanan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Analisis elemen satu per satu: 1) Bentuk luar membentuk siklus Segitiga-Persegi-Belah Ketupat-Lingkaran sehingga elemen ke-5 adalah Segitiga; 2) Jumlah titik bertambah berpasangan (1, 1, 2, 2, maka berikutnya 3); 3) Isian selang-seling antara solid dan outline (berikutnya outline); 4) Arah panah berputar searah jarum jam +90 derajat dari Atas ke Kanan.",
+        "trik_cepat": "Eliminasi cepat 2 langkah: Cek bentuk luar (wajib Segitiga) dan arah panah (wajib ke Kanan). Opsi selain itu langsung gugur.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal serial figural SKD CPNS sering menggabungkan 3-4 atribut independen (bentuk luar, jumlah ornamen dalam, isian/warna, dan rotasi sudut). Peserta yang menguji satu elemen saja rentan terjebak opsi partial match.",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-11",
+    "subtes": "TIU",
+    "topik_2026": "Analogi Gambar",
+    "pertanyaan": "Perhatikan hubungan pasangan gambar kiri, lalu terapkan transformasi yang sama pada gambar kanan untuk mengisi tanda tanya (?).",
+    "gambar_url": "/images/figural/tiu_fig_11_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_11_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_11_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_11_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_11_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_11_e.svg",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Aturan transformasi: bangun tetap, jumlah titik +1 (2→3), isi berubah outline → solid, dan panah berbalik 180° (Kanan → Kiri).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "hubungan pasangan gambar kiri",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mengidentifikasi aturan perubahan simultan antar elemen pada pasangan referensi."
+        },
+        {
+          "frasa": "terapkan transformasi yang sama",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Menerapkan seluruh parameter perubahan (bentuk, jumlah titik, shading, dan arah panah) secara konsisten."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memenuhi keempat parameter transformasi secara tepat: bangun tetap, jumlah elemen titik bertambah dari 2 menjadi 3, arsiran berubah dari outline menjadi solid (hitam penuh), dan arah panah berbalik 180 derajat ke kiri."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya memenuhi perubahan jumlah titik dan orientasi panah, namun gagal mengubah shading/isi bangun (tetap berupa outline)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Mengabaikan aturan pertambahan titik (titik tetap berjumlah 2) meski arah panah dan isi bidang sudah disesuaikan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Arah panah tidak dibalik 180 derajat (tetap menghadap ke kanan), melanggar aturan orientasi vektor panah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Terjadi perubahan bentuk bangun utama secara acak/tidak konsisten padahal aturan bangun dasar harus dipertahankan tetap."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Urai matriks 4 atribut: 1) Geometri luar (konstan), 2) Shading (outline ke solid), 3) Kuantitas titik n ke n+1 (2 ke 3), 4) Orientasi vektor (rotasi 180 derajat). Cek satu per satu opsi yang memenuhi keempat kondisi.",
+        "trik_cepat": "Eliminasi cepat dengan 2 fitur paling kontras: periksa arah panah (wajib ke kiri) dan warna isi (wajib solid/hitam), lalu hitung titik (wajib 3). Opsi A langsung terpilih dalam hitungan detik.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Soal analogi figural SKD 2026 konsisten memadukan minimal 3-4 variabel transformasi simultan (rotasi vektor, perubahan shading/arsiran, dan pola aritmetika elemen internal n+1 atau n-1).",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-FIG-12",
+    "subtes": "TIU",
+    "topik_2026": "Analogi Gambar",
+    "pertanyaan": "Carilah gambar pengganti (?) yang memiliki hubungan analogi yang sama seperti pasangan gambar di sebelah kiri.",
+    "gambar_url": "/images/figural/tiu_fig_12_q.svg",
+    "opsi_a": "/images/figural/tiu_fig_12_a.svg",
+    "opsi_b": "/images/figural/tiu_fig_12_b.svg",
+    "opsi_c": "/images/figural/tiu_fig_12_c.svg",
+    "opsi_d": "/images/figural/tiu_fig_12_d.svg",
+    "opsi_e": "/images/figural/tiu_fig_12_e.svg",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Aturan transformasi: bangun tetap, titik 3 → 1, isi solid → outline, dan panah berotasi +90° searah jarum jam (Kanan → Bawah).",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "gambar pengganti (?)",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Target penentuan pola keluaran berdasarkan hubungan analogis"
+        },
+        {
+          "frasa": "hubungan analogi yang sama",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menuntut penerapan aturan transformasi ganda yang identik dari pasangan premis"
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Gagal memenuhi rotasi panah atau perubahan isi; hanya menerapkan sebagian transformasi atribut."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memenuhi seluruh aturan transformasi secara konsisten: bentuk luar tetap, jumlah titik berkurang dari 3 menjadi 1, isi solid berubah menjadi outline, dan panah berotasi 90 derajat searah jarum jam (kanan ke bawah)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Jumlah titik atau orientasi panah tidak berubah sesuai kaidah analogi pasangan kiri."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Transformasi isian (solid vs outline) tidak konsisten dengan pola gambar premis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Rotasi arah panah berlawanan atau titik tidak tereduksi menjadi 1."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Identifikasi 4 parameter perubahan dari pasangan kiri: 1) Bentuk geometri dasar tetap; 2) Jumlah dot/titik berkurang dari 3 menjadi 1; 3) Warna isian berubah dari solid (hitam pekat) menjadi outline (putih kosong); 4) Panah berotasi 90 derajat searah jarum jam. Terapkan keempat aturan ini secara berurutan pada gambar ketiga untuk menghasilkan gambar pengganti.",
+        "trik_cepat": "Fokus pada 2 elemen paling mencolok: rotasi panah (harus menghadap ke bawah) dan isi bangun (harus outline/kosong). Eliminasi cepat opsi yang melanggar kedua aturan ini, lalu konfirmasi jumlah titik (harus 1 titik).",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pola analogi figural CAT BKN 2026 secara konsisten mengombinasikan 3-4 variabel transformasi simultan: modifikasi kuantitas elemen interior, manipulasi shading/fill, dan rotasi komponen arah sebesar 90 atau 180 derajat.",
+      "perlu_review_manual": false
+    },
+    "status_kurasi": "verified"
+  }
+]

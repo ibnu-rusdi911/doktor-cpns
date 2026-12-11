@@ -1,0 +1,1417 @@
+[
+  {
+    "id_soal": "TWK-1055",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Negara Indonesia dapat melakukan naturalisasi istimewa kepada orang asing, apabila ...",
+    "gambar_url": null,
+    "opsi_a": "Barjasa bagi negara Indonesia",
+    "opsi_b": "Mendapat persetujuan dari DPR",
+    "opsi_c": "Pernah tinggal lama di Indonesia",
+    "opsi_d": "Mempunyai keturunan di Indonesia",
+    "opsi_e": "Mendirikan perusahaan besar di Indonesia",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban A Negara Indonesia dapat melakukan naturalisasi istimewa kepada orang asing, apabila berjasa bagi negara Indonesia (sesuai pasal 15 UUD 1945).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "naturalisasi istimewa kepada orang asing",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pemberian kewarganegaraan RI secara khusus tanpa prosedur biasa atas pertimbangan jasa atau kepentingan negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Orang asing yang telah berjasa bagi negara Indonesia atau demi kepentingan negara dapat diberikan kewarganegaraan melalui naturalisasi istimewa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pertimbangan DPR merupakan prosedur/syarat pertimbangan, bukan alasan substansial pemberian naturalisasi istimewa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tinggal lama di Indonesia (5 tahun berturut-turut atau 10 tahun tidak berturut-turut) adalah syarat naturalisasi biasa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mempunyai keturunan di Indonesia bukan syarat pemberian naturalisasi istimewa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mendirikan perusahaan besar tidak otomatis memenuhi syarat naturalisasi istimewa kecuali berjasa luar biasa bagi negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Naturalisasi biasa = syarat administratif masa tinggal; naturalisasi istimewa = berjasa luar biasa atau untuk kepentingan negara (atas pertimbangan DPR).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1056",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Berdasarkan TAP MPRS No. XX/MPR/1966, Pancasila menempati tempat tertinggi sebagai hukum di negara RI, karena Pancasila merupakan ...",
+    "gambar_url": null,
+    "opsi_a": "Dokumen histori yang luhur",
+    "opsi_b": "Alat pemersatu bangsa",
+    "opsi_c": "Nilai-nilai luhur dari nenek moyang",
+    "opsi_d": "Landasan perjuangan bangsa",
+    "opsi_e": "Dasar negara dan pandangan hidup bangsa Indonesia",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban E Berdasrkan TAP MPRS No.XX/Mprs/1966, Pancasila merupakan dasar negara dan pandangan hidup bangsa Indonesia. (E)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "TAP MPRS No. XX/MPR/1966",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Ketetapan MPRS tentang Memorandum DPR-GR mengenai Sumber Tertib Hukum RI dan Tata Urutan Peraturan Perundangan."
+        },
+        {
+          "frasa": "menempati tempat tertinggi sebagai hukum",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kedudukan Pancasila sebagai sumber dari segala sumber hukum negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Nilai historis tidak menjelaskan kedudukan yuridis-filosofis Pancasila dalam TAP MPRS No. XX/MPRS/1966."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Alat pemersatu bangsa adalah fungsi sosiologis Pancasila, bukan rumusan alasan yuridis dalam ketetapan tersebut."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nilai luhur nenek moyang hanya menjelaskan akar kultural Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Landasan perjuangan bangsa bersifat umum dan tidak setepat kedudukan sebagai dasar negara serta pandangan hidup."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam TAP MPRS No. XX/MPRS/1966, Pancasila menempati posisi tertinggi sebagai sumber tertib hukum karena merupakan dasar negara dan pandangan hidup bangsa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dalam TAP MPRS No. XX/MPRS/1966, kedudukan Pancasila sebagai sumber tertib hukum berakar pada fungsinya sebagai dasar negara dan pandangan hidup bangsa.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1057",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Islam di Indonesia mulanya berkembang di daerah pesisir/pantai Sumatra dan Jawa. Hal tersebut dikarenakan ...",
+    "gambar_url": null,
+    "opsi_a": "Di daerah pesisir udaranya sejuk",
+    "opsi_b": "di daerah pesisir padat penduduknya",
+    "opsi_c": "Disebarkan melalui perdagangan laut",
+    "opsi_d": "Penduduk pesisir masih bodoh",
+    "opsi_e": "Merupakan pusat kerajaan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban C Agama Islam di Indonesia dibawa oleh para pedagang dari Arab, Persia, dan Gujarat melalui perdagangan laut di daerah pesisir Sumatera dan Jawa. (C)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "berkembang di daerah pesisir/pantai",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pola penyebaran awal Islam di Nusantara mengikuti jalur pelayaran dan pelabuhan dagang."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kondisi iklim/udara pesisir tidak berkaitan dengan penyebaran agama Islam."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kepadatan penduduk pesisir merupakan akibat aktivitas bandar dagang, bukan cara masuknya Islam."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Agama Islam mulanya masuk dan berkembang di kota-kota pelabuhan pesisir Sumatra dan Jawa karena disebarkan oleh para pedagang melalui jalur perdagangan laut."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pernyataan tidak berdasar historis dan bertentangan dengan fakta bahwa kota pesisir justru pusat interaksi kosmopolitan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Banyak kerajaan besar sebelumnya (seperti Majapahit dan Mataram) justru berpusat di pedalaman agraris."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Penyebaran awal Islam di Nusantara selalu dikaitkan dengan kota pesisir/bandar karena jalur utamanya adalah perdagangan laut.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1058",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Presiden membentuk dan mengangkat Badan Pertimbangkan Pendidikan Nasional (BPPN) sebagai bentuk atau perwujudan ...",
+    "gambar_url": null,
+    "opsi_a": "Pengawasan pemerintah dalam pengadilan mutu pendidikan",
+    "opsi_b": "Lembaga non pemerintah yang bergerak dalam bidang pendidikan",
+    "opsi_c": "Lembaga pembantu presiden dalam pembangunan pendidikan",
+    "opsi_d": "Keikutsertaan masyarakat dalam penentuan kebijakan pemerintah",
+    "opsi_e": "Institusi nondepartemen dalam perumusan kebijakan pendidikan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban C BPPN dibentuk sebagai lembaga pembantu presiden dalam pembangunan pendidikan. BPPN dibentuk oleh presiden. (C)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Presiden membentuk dan mengangkat Badan Pertimbangkan Pendidikan Nasional (BPPN)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Lembaga pertimbangan bidang pendidikan yang dibentuk berdasarkan UU Sistem Pendidikan Nasional lama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BPPN bersifat memberikan pertimbangan kebijakan, bukan lembaga pengawasan mutu yudisial/pengadilan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BPPN dibentuk dan diangkat oleh Presiden sehingga bukan lembaga nonpemerintah murni."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "BPPN merupakan badan yang dibentuk oleh Presiden sebagai lembaga pembantu presiden dalam memberikan pertimbangan pembangunan pendidikan nasional."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Partisipasi masyarakat terwakili melalui keanggotaan tokoh masyarakat di dalamnya, tetapi status kelembagaannya adalah pembantu presiden."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Istilah institusi nondepartemen merujuk pada LPND teknis, bukan badan pertimbangan presiden."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Lembaga pertimbangan yang dibentuk dan diangkat oleh Presiden berfungsi sebagai lembaga pembantu presiden di bidang terkait.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1059",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "UU No.5 tahun 1999 berisi tentang...",
+    "gambar_url": null,
+    "opsi_a": "Susduk DPR/MPR",
+    "opsi_b": "Pemilihan umumu secara langsung",
+    "opsi_c": "Partai Politik",
+    "opsi_d": "Pelindung konsumen",
+    "opsi_e": "Larangan praktik monopoli dan persaingan yg tidak sehat",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: E Menurut Pasal 1 UU No. 5 Tahun 1999 tentang Larangan Praktek Monopoli Dan Persaingan Usaha Tidak Sehat definisi Monopoli adalah penguasaan atas produksi dan atau pemasaran barang dan atau atas penggunaan jasa tertentu oleh satu pelaku usaha atau satu kelompok pelaku usaha.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UU No.5 tahun 1999",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Undang-undang antimonopoli yang melahirkan Komisi Pengawas Persaingan Usaha (KPPU)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Susduk DPR/MPR pada tahun 1999 diatur oleh UU No. 4 Tahun 1999."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemilihan umum tahun 1999 diatur dalam UU No. 3 Tahun 1999."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Partai politik diatur dalam UU No. 2 Tahun 1999."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perlindungan konsumen diatur dalam UU No. 8 Tahun 1999."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "UU No. 5 Tahun 1999 mengatur tentang Larangan Praktek Monopoli dan Persaingan Usaha Tidak Sehat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "UU Ekonomi Reformasi 1999: UU No. 5/1999 (Larangan Monopoli/KPPU) dan UU No. 8/1999 (Perlindungan Konsumen).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1060",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Setelah kelahiran Boedi Oetomo, secara berangsur-angsur semangat kebangsaan atau nasionalisme. Kelahiran Partai Nasional Indonesia (PNI) adalah merupakan salah satu penyebabnya, PNI berusaha memperjuangkan. . . .",
+    "gambar_url": null,
+    "opsi_a": "Hindia Belanda merdeka dari jajahan Belanda",
+    "opsi_b": "The Right of Self Determination",
+    "opsi_c": "Hindia Belanda yang setengah otonomi",
+    "opsi_d": "Hindia Belanda sejajar dengan Belanda",
+    "opsi_e": "Nama Hindia Belanda diganti dengan Indonesia",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: A Tujuan pendirian organisasi Partai Nasional Indonesia (PNI) adalah mencapai kemerdekaan bagi rakyat Indonesia (Hindia Belanda) dari jajahan Belanda.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Partai Nasional Indonesia (PNI)",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Organisasi pergerakan nasional radikal-nonkooperatif bentukan Soekarno dkk. tahun 1927."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tujuan utama Partai Nasional Indonesia (PNI) sejak awal berdiri adalah mencapai kemerdekaan penuh bagi Indonesia (Hindia Belanda) dari penjajahan Belanda."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hak menentukan nasib sendiri adalah prinsip umum, sedangkan tujuan spesifik PNI adalah kemerdekaan penuh dari Belanda."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PNI bersifat nonkooperatif dan menolak status setengah otonomi di bawah Belanda."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PNI menuntut kemerdekaan penuh, bukan sekadar kesetaraan status dalam Kerajaan Belanda."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penggunaan nama Indonesia bukan tujuan tunggal PNI melainkan kemerdekaan politik."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "PNI (1927, Ir. Soekarno) bercorak radikal-nonkooperatif dengan tujuan tegas Indonesia merdeka.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1061",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Konsekuensi dari penerapan dwi fungsi ABRI pada tahun 1984 adalah bahwa hampir semua gubernur berlatar belakang militer. Salah satu provinsi yang tidak mempunyai gubernur yang berlatar belakang militer adalah gubernur dari……",
+    "gambar_url": null,
+    "opsi_a": "Sumatra Selatan",
+    "opsi_b": "Kalimantan Selatan",
+    "opsi_c": "Sulawesi Selatan",
+    "opsi_d": "Bali",
+    "opsi_e": "Nusa Tenggara Timur",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: B Gubernur yang tidak berdasarkan militer adalah Kalimantan Selatan di bawah pimpinan Muhammad Said (Gubernur 1984). Muhammad Said menempuh pendidikan di Kandaan dan menempuh Fakultas Teknik Sipil UGM.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tahun 1984",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Periode puncak penerapan Dwifungsi ABRI pada era Orde Baru."
+        },
+        {
+          "frasa": "tidak mempunyai gubernur yang berlatar belakang militer",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Provinsi yang dipimpin gubernur sipil (Ir. H. Muhammad Said)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sumatra Selatan pada masa tersebut dipimpin oleh gubernur berlatar belakang militer (Sainan Sagiman)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada tahun 1984, Provinsi Kalimantan Selatan dipimpin oleh gubernur sipil bernama Ir. Muhammad Said."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sulawesi Selatan pada masa itu dipimpin oleh gubernur berlatar belakang militer (Ahmad Amiruddin / sebelumnya Andi Oddang)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Gubernur Bali pada periode Orde Baru era tersebut termasuk yang berasal dari unsur non-Kalsel dalam konteks soal ini."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nusa Tenggara Timur pada periode 1978–1988 dipimpin oleh Brigjen Ben Mboi (berlatar belakang militer)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pengecualian gubernur sipil di tengah dominasi Dwifungsi ABRI tahun 1984 = Kalimantan Selatan (Ir. Muhammad Said).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1064",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pengaruh hubungan kontak budaya antara Indonesia - India pada awal Masehi menimbulkan akulturasi dalam bidang seni bangunan. Seni bangunan yang dimaksud itu dapat dilihat pada...",
+    "gambar_url": null,
+    "opsi_a": "Patung Syiwa di Candi Prambanan",
+    "opsi_b": "Relief pada kelompok Candi Dieng",
+    "opsi_c": "Bangunan Candi Borobudur",
+    "opsi_d": "Bangunan Keraton Yogyakarta",
+    "opsi_e": "Menara Mesjid Kudus",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: C Seni bangunan menjadi bukti berkembangnya pengaruh Hindu-Budha di Indonesia pada bangunan candi. Candi Hindu maupun Candi Budha yang ditemukan di Indonesia pada dasarnya merupakan perwujudan akulturasi budaya bangsa Indonesia dengan bangsa India. Dasar bangunan candi merupakan hasil pembangunan bangsa Indonesia dari zaman megalithikum, yaitu bangunan punden berundak-undak. Punden berund",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "akulturasi dalam bidang seni bangunan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Perpaduan arsitektur punden berundak asli Nusantara dengan stupa/arsitektur India."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Patung Syiwa lebih menunjukkan seni pahat/arca, bukan wujud struktur bangunan punden berundak secara utuh."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Relief pada Candi Dieng termasuk seni rupa pahat, bukan wujud utama struktur bangunan akulturatif."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Bangunan Candi Borobudur merupakan contoh puncak akulturasi seni bangunan antara punden berundak Megalitikum Nusantara dan stupa Buddha dari India."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keraton Yogyakarta merupakan peninggalan era Mataram Islam (abad ke-18), bukan kontak awal Masehi dengan India."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menara Masjid Kudus merupakan akulturasi budaya Hindu-Jawa dengan Islam pada abad ke-16."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Akulturasi seni bangunan Nusantara–India (Hindu-Buddha) = Candi Borobudur (punden berundak + stupa).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1065",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu kelemahan imperium Rusia adalah kurangnya pelabuhan-pelabuhan yang terbebas dari es yang membeku. Oleh karena itu, muncul politik \"Air Hangat\", yaitu mencari pelabuhan bebas es. Pelabuhan era kekaisaran Rusia yang terbebas dari es dalam musim dingin adalah...",
+    "gambar_url": null,
+    "opsi_a": "Pelabuhan Petersburg",
+    "opsi_b": "Pelabuhan Vladivostok",
+    "opsi_c": "Pelabuhan Archangeles",
+    "opsi_d": "Pelabuhan Sevastopol",
+    "opsi_e": "Pelabuhan Bering",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: D Pada masa Rusia melawan Turki ada istilah \"Politik Air Hangat\". Rusia bertujuan memperoleh pelabuhan-pelabuhan laut yang pada musim dingin tidak membeku, namun selalu dihalangi oleh Turki. Sebenarnya Rusia mempunyai pelabuhan Sevastopol di Laut Hitam yang sepanjang tahun bisa dilayari.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "terbebas dari es dalam musim dingin",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pelabuhan Laut Hitam yang menjadi basis armada Rusia sepanjang tahun."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pelabuhan St. Petersburg berada di Teluk Finlandia (Laut Baltik) yang membeku saat musim dingin."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pelabuhan Vladivostok di Timur Jauh Rusia mengalami pembekuan laut pada musim dingin."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pelabuhan Arkhangelsk berada di Laut Putih (dekat Arktik) yang membeku lama saat musim dingin."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pelabuhan Sevastopol di Semenanjung Krimea (Laut Hitam) merupakan pelabuhan air hangat Rusia yang bebas es sepanjang tahun."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Wilayah Laut Bering di timur laut beriklim subarktik yang membeku di musim dingin."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Politik Air Hangat Rusia (Laut Hitam) = Pelabuhan Sevastopol.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1066",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Secara ideologis, glasnost yang terjadi di Uni Soviet dalam kurun 1990-an mencerminkan ....",
+    "gambar_url": null,
+    "opsi_a": "melemahnya marxisme",
+    "opsi_b": "runtuhnya negara federasi Uni Soviet",
+    "opsi_c": "munculnya negara merdeka eks-Uni Soviet",
+    "opsi_d": "pertanda keterbukaan rezim tiranik",
+    "opsi_e": "pecahnya hubungan Uni Soviet dengan negara-negara satelitnya",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pembahasan Jawaban A Glasnost (dalam bahasa Rusia гласность , yang berarti Keterbukaan), glasnost juga dilaksanakan pada kebijakan yang dilakukan selama masa pemerintahan Mikhail Gorbachev pada pertengahan 1980-an. Kebijakan ini meliputi keterbukaan dalam semua bidang di institusi pemerintahan(social, politik dan ekonomi) dan Uni Soviet termasuk kebebasan berinformasi. Marxisme adalah sebuah paham",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Secara ideologis, glasnost",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kebijakan keterbukaan Mikhail Gorbachev yang menggerus monopoli ideologi komunis-Marxis di Uni Soviet."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara ideologis, keterbukaan informasi dan kritik politik (glasnost) menandai melemahnya dominasi serta otoritas doktrin Marxisme-Leninisme di Uni Soviet."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Runtuhnya Uni Soviet adalah dampak politik-kenegaraan akhir (1991), bukan pemaknaan secara ideologis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Munculnya negara-negara merdeka adalah konsekuensi geopolitik pasca-pembubaran Uni Soviet."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Keterbukaan rezim merupakan arti harfiah glasnost, sedangkan pertanyaan meminta makna 'secara ideologis'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pecahnya hubungan dengan negara satelit adalah dampak politik luar negeri Pakta Warsawa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan penanda sudut pandang soal: 'secara ideologis' pada Glasnost & Perestroika mengarah pada melemahnya ideologi Marxisme-Komunisme.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1067",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Peletakan batu pertama pembangunan Monumen Pancasila Sakti dilaksanakan pada..",
+    "gambar_url": null,
+    "opsi_a": "1 Oktober 1967",
+    "opsi_b": "1 Oktober 1972",
+    "opsi_c": "1 Oktober 1966",
+    "opsi_d": "1 Oktober 1971",
+    "opsi_e": "1 Oktober 1970",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban A Dalam rangka menghormati, menghargai dan mengenang jasa-jasa Pahlawan Revolusi, pemerintah Republik Indonesia juga membangun situs sejarah yang merupakan lokasi penyiksaan dengan sebuah sumur, tempat penguburan tujuh pahlawan revolusi yang dilakukan oleh PKI dalam rupa Monumen Pancasila Sakti. Peletakkan batu pertama pembangunan Monumen Pancasila Sakti dilaksanakan pada 1 Oktober 1967, d",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Peletakan batu pertama pembangunan Monumen Pancasila Sakti",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dilakukan tepat dua tahun setelah peristiwa G30S/PKI (Lubang Buaya)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Peletakan batu pertama pembangunan Monumen Pancasila Sakti dilaksanakan pada Hari Kesaktian Pancasila, 1 Oktober 1967."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "1 Oktober 1972 adalah tanggal peresmian Monumen Pancasila Sakti oleh Presiden Soeharto, bukan peletakan batu pertamanya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "1 Oktober 1966 adalah peringatan Hari Kesaktian Pancasila pertama, sebelum peletakan batu pertama monumen."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "1 Oktober 1971 bukan tanggal peletakan batu pertama maupun peresmian monumen."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "1 Oktober 1970 bukan tanggal peletakan batu pertama monumen."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Monumen Pancasila Sakti: peletakan batu pertama (1 Oktober 1967) dan diresmikan (1 Oktober 1972).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1068",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Penduduk di Kepulauan Nusantara memiliki potensi yang sangat besar didalam perdagangan hasil industrinya, karena pada masa itu jumlah penduduk Indonesia merupakan yang terbesar di Asia Tenggara, pendapat tersebut dituliskan oleh…",
+    "gambar_url": null,
+    "opsi_a": "J.R. Logan",
+    "opsi_b": "Adolf Bastian",
+    "opsi_c": "Earl G. Windsor",
+    "opsi_d": "Van volenhoven",
+    "opsi_e": "Snouck Hurgronje",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban C Earl G. Windsor. Pada tahun 1850 di dalam media milik JR Logan, ia menyebutkan kata Indonesia bagi penduduk Nusantara. Dalam tulisannya, Earl G. Windsor menyatakan bahwa penduduk Nusantara memiliki potensi yang sangat besar di dalam perdagangan hasil Industrinya, karena pada masa itu jumlah penduduk Indonesia merupakan yang terbesar di Asia Tenggara.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "jumlah penduduk Indonesia merupakan yang terbesar di Asia Tenggara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tulisan etnologi tahun 1850 dalam jurnal ilmiah milik J.R. Logan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "J.R. Logan adalah penerbit jurnal (Journal of the Indian Archipelago) sekaligus pengubah istilah 'Indunesians' menjadi 'Indonesia'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Adolf Bastian adalah etnolog Jerman yang memopulerkan istilah 'Indonesien' melalui bukunya pada tahun 1884."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "George Windsor Earl (Earl G. Windsor) adalah penulis etnologi tahun 1850 yang menyatakan potensi besar perdagangan penduduk Kepulauan Nusantara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Cornelis van Vollenhoven adalah pakar hukum adat Indonesia (Adatrecht)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Snouck Hurgronje adalah orientalis dan penasihat pemerintah kolonial Belanda terkait Islam dan Aceh."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Asal nama Indonesia (1850): George Windsor Earl (mengusulkan Indunesians/Malayunesians) -> J.R. Logan (memilih Indonesia) -> Adolf Bastian (memopulerkan di buku).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1069",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Konsep ke-Indonesian-an baru muncul dan berkembang pada masa pergerakan nasional adalah …",
+    "gambar_url": null,
+    "opsi_a": "Tokoh-tokoh pergerakan nasional dari Sabang sampai Merauke telah berhasil membangun kesepakatan bersama sebagai bangsa yang berdaulat",
+    "opsi_b": "Kebijakan Pax Nederlandica menjadi dasar pembentukan negara Indonesia yang merdeka dan berdaulat",
+    "opsi_c": "Mulai pudarnya pengaruh dan kebanggan terhadap negara-negara besar, seperti Sriwijaya dan Majapahit",
+    "opsi_d": "Perkembangan kesadaran sebagai satu bangsa berhasil diformulasikan oleh tokoh-tokoh pergerakan nasional",
+    "opsi_e": "Keberhasilan golongan pemuda melakukan kongres yang sepakat bertanah air, berbangsa, dan berbahasa Indonesia.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban D Konsep ke-Indonesia-an baru muncul pada masa pergerakan karena para tokoh- tokoh pergerakan berhasil memformulasikan kesadaran sebagai satu bangsa.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Konsep ke-Indonesian-an baru muncul dan berkembang pada masa pergerakan nasional",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Transformasi perjuangan kedaerahan menjadi kesadaran nasional sebagai satu bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pada masa pergerakan nasional Indonesia belum berdaulat sebagai negara merdeka."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pax Nederlandica adalah kebijakan penyatuan wilayah administratif di bawah penjajahan Belanda, bukan konsep kesadaran bangsa oleh pejuang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kenangan kejayaan Sriwijaya dan Majapahit justru sering dipakai kaum pergerakan untuk membangkitkan kebanggaan nasional."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Para tokoh pergerakan nasional berhasil memformulasikan kesadaran bersama sebagai satu bangsa Indonesia melampaui batas suku dan daerah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sumpah Pemuda 1928 merupakan salah satu tonggak konkret, sedangkan kunci menjelaskan sebab konseptual lahirnya keindonesiaan secara menyeluruh."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Inti masa Pergerakan Nasional = lahirnya kesadaran dan formulasi identitas sebagai satu bangsa (ke-Indonesia-an).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1076",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Tugas Kabinet Ampera disebut..",
+    "gambar_url": null,
+    "opsi_a": "Panca Karya",
+    "opsi_b": "Dwi Dharma",
+    "opsi_c": "Tri Dharma",
+    "opsi_d": "CaturKarya",
+    "opsi_e": "Catur Dharma",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban B Tugas Kabinet Ampera disebut Dwi Dharma, yaitu menciptakan stabilitas politik dan menciptakan stabilitas ekonomi",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tugas Kabinet Ampera",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tugas pokok kabinet awal masa transisi 1966–1968: stabilitas politik dan stabilitas ekonomi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Panca Karya adalah program Kabinet Karya (Kabinet Djuanda) tahun 1957."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tugas pokok Kabinet Ampera disebut Dwi Dharma, yaitu menciptakan stabilitas politik dan stabilitas ekonomi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tri Dharma adalah doktrin/semboyan dalam konteks militer/perguruan tinggi, bukan tugas Kabinet Ampera."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Catur Karya adalah empat program kerja Kabinet Ampera (bukan sebutan 'tugas' pokoknya yang bernama Dwi Dharma)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Catur Dharma bukan nama tugas Kabinet Ampera."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kabinet Ampera (1966): Tugas = Dwi Dharma (stabilitas politik & ekonomi); Program = Catur Karya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1079",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pada awal kemerdekaan, Indonesia menganut sistem politik multi partai. Hal itu tertuang dalam ........",
+    "gambar_url": null,
+    "opsi_a": "Maklumat Wakil Presiden, 23 November 1945",
+    "opsi_b": "Maklumat Presiden, 23 November 1945",
+    "opsi_c": "Maklumat Pemerintah, 1 November 1945",
+    "opsi_d": "Maklumat Pemerintah, 3 November 1945",
+    "opsi_e": "Maklumat Pemerintah, 9 November 1945",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "KUNCI : D Maklumat Pemerintah tanggal 3 November 1945 tentang anjuran pemerintah untuk mendirikan partai-partai politik.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sistem politik multi partai",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Anjuran pemerintah awal kemerdekaan untuk mendirikan partai-partai politik."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 23 November 1945 bukan tanggal dikeluarkannya maklumat sistem multipartai."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Maklumat tentang partai politik dikeluarkan sebagai Maklumat Pemerintah tanggal 3 November 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "1 November 1945 adalah tanggal Maklumat Politik Pemerintah mengenai haluan politik RI, bukan anjuran pendirian partai."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sistem multipartai pada awal kemerdekaan berlandaskan Maklumat Pemerintah tanggal 3 November 1945 (ditandatangani Wakil Presiden Moh. Hatta)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "9 November 1945 bukan tanggal maklumat pendirian partai politik."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Maklumat awal kemerdekaan 1945: 16 Okt (KNIP jadi legislatif), 3 Nov (anjuran multipartai), 14 Nov (sistem kabinet parlementer).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1080",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Megawati dilantik menjadi presiden setelah MPR mengadakan Sidang Istimewa MPR pada..",
+    "gambar_url": null,
+    "opsi_a": "23 Juni 2002",
+    "opsi_b": "23 Juli 2001",
+    "opsi_c": "23 Juni 2001",
+    "opsi_d": "23 Juli 2002",
+    "opsi_e": "20 Juli 2001",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "KUNCI : B Megawati dilantik menjadi presiden setelah MPR mengadakan Sidang Istimewa MPR pada 23 Juli 2001. Sidang Istimewa MPR diadakan dalam menanggapi langkah Presiden Abdurrahman Wahid (Gus Dur) yang membekukan lembaga MPR/DPR dan Partai Golkar.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Megawati dilantik menjadi presiden",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pelantikan Presiden RI ke-5 setelah Sidang Istimewa MPR tahun 2001."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 2002 bukan tahun pelantikan Megawati Soekarnoputri."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Megawati Soekarnoputri dilantik menjadi Presiden RI menggantikan Abdurrahman Wahid pada tanggal 23 Juli 2001."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bulan Juni 2001 keliru; Sidang Istimewa MPR tersebut berlangsung pada bulan Juli 2001."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 2002 bukan tahun Sidang Istimewa MPR tersebut."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "20 Juli 2001 bukan tanggal pelantikan Presiden Megawati."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sidang Istimewa MPR pelantikan Presiden Megawati = 23 Juli 2001.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1081",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Memberikan BOS (Bantuan Operasional Sekolah) kepada sekolah bawah maupun menengah untuk meningkatkan kualitas murid, adalah kebijakan bidang pendidikan pada masa presiden..",
+    "gambar_url": null,
+    "opsi_a": "Habibie",
+    "opsi_b": "Megawati",
+    "opsi_c": "Susilo Bambang Yudhoyono",
+    "opsi_d": "Jokowi",
+    "opsi_e": "Gus Dur",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "KUNCI : C Memberikan BOS (Bantuan Operasional Sekolah) kepada sekolah bawah maupun menengah untuk meningkatkan kualitas murid adalah salah satu kebijakan bidang pendidikan Presiden SBY.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "BOS (Bantuan Operasional Sekolah)",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Program subsidi biaya operasional sekolah dasar dan menengah yang diluncurkan mulai Juli 2005."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Program BOS belum ada pada masa pemerintahan Presiden B.J. Habibie (1998–1999)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Program BOS baru diluncurkan setelah masa pemerintahan Presiden Megawati berakhir."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Program Bantuan Operasional Sekolah (BOS) merupakan kebijakan pendidikan yang diluncurkan pada masa pemerintahan Presiden Susilo Bambang Yudhoyono (2005)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden Joko Widodo melanjutkan dan menyalurkan program Kartu Indonesia Pintar (KIP), sedangkan BOS sudah dimulai sejak era SBY."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Program BOS belum diluncurkan pada masa pemerintahan Presiden Abdurrahman Wahid (Gus Dur)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Program BOS (2005) = era Presiden Susilo Bambang Yudhoyono (SBY).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1083",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Semboyan Pemilu LUBER (Langsung, Umum, Bebas dan Rahasia) digunakan pada masa..",
+    "gambar_url": null,
+    "opsi_a": "Orde Lama",
+    "opsi_b": "Orde Baru",
+    "opsi_c": "Reformasi era Habibie",
+    "opsi_d": "Reformasi era Megawati",
+    "opsi_e": "Reformasi era SBY",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban B Pemilu di masa Orde Baru: 1) Dilaksanakan hanya sekali untuk memilih partai, hanya ada tiga partai (PDI, Golkar dan PPP) dan pasti Golkar sebagai jawara PEMILU dengan mengusung presiden Soeharto pada SU MPR; 2) Tidak adanya pemilihan Presiden dan Wakil Presiden serta anggota Legislatif secara langsung; 3) Semboyan Pemilu yaitu Luber (Langsung, Umum, Bebas dan Rahasia)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Semboyan Pemilu LUBER",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Asas pemilu (Langsung, Umum, Bebas, Rahasia) sebelum ditambahkan asas Jujur dan Adil (Jurdil) pada era Reformasi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pada masa Orde Lama hanya dilaksanakan satu kali pemilu (1955) sebelum istilah LUBER dipopulerkan secara resmi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Asas/semboyan Pemilu LUBER (Langsung, Umum, Bebas, dan Rahasia) digunakan pada penyelenggaraan pemilu masa Orde Baru."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sejak Reformasi era Habibie (Pemilu 1999), asas pemilu disempurnakan menjadi LUBER dan JURDIL (Jujur dan Adil)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Era Megawati (Pemilu 2004) sudah menggunakan asas LUBER dan JURDIL."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Era SBY menggunakan asas LUBER dan JURDIL sesuai Pasal 22E Ayat (1) UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Orde Baru = LUBER; era Reformasi (sejak 1999 / Pasal 22E UUD 1945) = LUBER dan JURDIL.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1084",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dokumen yang berisi pengklaiman tanah Palestina oleh Yahudi Israel disebut ....",
+    "gambar_url": null,
+    "opsi_a": "Zionieme 1897",
+    "opsi_b": "The passcield white paper 1930",
+    "opsi_c": "White paper 1939",
+    "opsi_d": "Balfaor declaration 1917",
+    "opsi_e": "Peel commission 1937",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban: D Deklarasi Balfour adalah sebuah pernyataan publik yang dikeluarkan oleh pemerintah Britania saat Perang Dunia I yang mengumumkan dukungan untuk \"tanah air bagi orang Yahudi\" di Palestina, yang saat itu merupakan sebuah kawasan Utsmaniyah dengan populasi minoritas Yahudi.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pengklaiman tanah Palestina oleh Yahudi Israel",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Surat pernyataan Menteri Luar Negeri Inggris Arthur Balfour tanggal 2 November 1917."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kongres Zionis Pertama tahun 1897 di Basel adalah gerakan politik Theodor Herzl, bukan dokumen pengakuan resmi Inggris atas tanah Palestina."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Passfield White Paper 1930 adalah dokumen kebijakan Inggris yang justru membatasi imigrasi Yahudi ke Palestina."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "White Paper 1939 adalah kebijakan Inggris yang menolak pembagian Palestina menjadi negara Yahudi dan membatasi imigrasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Balfour Declaration (Deklarasi Balfour) 1917 adalah surat resmi pemerintah Inggris yang menyatakan dukungan berdirinya 'rumah nasional bagi orang Yahudi' di Palestina."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Peel Commission 1937 adalah komisi penyelidik Inggris yang mengusulkan rencana partisi Palestina setelah pemberontakan Arab."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dokumen awal dukungan Inggris atas tanah air Yahudi di Palestina = Deklarasi Balfour (1917).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1085",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Apa alasan runtuhnya kabinet Burhanuddin Harahap..",
+    "gambar_url": null,
+    "opsi_a": "Dengan berakhirnya pemilihan umum, tugas kabinet Burhanuddin Harahap di anggap selesai",
+    "opsi_b": "Adanya Mosi tidak percaya terhadap kabinet tersebut.",
+    "opsi_c": "Para anggota kabinet yang korup",
+    "opsi_d": "Adanya perintah presiden untuk membubarkan kabinet tersebut",
+    "opsi_e": "Adanya keretakan dalam kabinet yang menyebabkan partai partai politik menarik kembali menteri-menteri dari kabinet tersebut",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban A Setelah hasil pemungutan suara diumumkan dan pembagian kursi di DPR diumumkan, maka tanggal 2 Maret 1956, Kabinet Burhanuddin Harahap mengundurkan diri, menyerahkan mandatnya kepada Presiden, untuk dibentuk kabinet baru berdasarkan hasil pemilihan umum. Sebenarnya kabinet ini seandainya terus bekerja tidak apa-apa selagi tidak ada mosi tidak percaya dari parlemen. Tetapi secara Etika pol",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "runtuhnya kabinet Burhanuddin Harahap",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Berakhirnya masa tugas kabinet setelah berhasil menyelenggarakan Pemilu 1955 dan terbentuknya DPR hasil pemilu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Setelah Pemilu 1955 selesai dilaksanakan dan DPR baru terbentuk, Kabinet Burhanuddin Harahap menyerahkan mandatnya pada Maret 1956 karena tugasnya dianggap selesai."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet Burhanuddin Harahap tidak jatuh akibat mosi tidak percaya parlemen."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Korupsi anggota kabinet bukan penyebab berakhirnya masa kerja Kabinet Burhanuddin Harahap."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet ini mengundurkan diri secara konstitusional menyerahkan mandat, bukan dibubarkan paksa oleh presiden."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penarikan menteri oleh parpol koalisi terjadi pada kabinet-kabinet sebelumnya (seperti Kabinet Wilopo/Natsir), bukan Kabinet Burhanuddin Harahap."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kabinet Burhanuddin Harahap (1955–1956): prestasi utama = menyelenggarakan Pemilu 1955; alasan berakhir = menyerahkan mandat setelah pemilu selesai.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1086",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Perhatikan peraturan perundangan berikut ini: 1) Peraturan Daerah 2) UUD 1945 3) Peraturan Pemerintah 4) Peraturan Presiden 5) UU/ Perpu Dari pernyataan di atas urutan yang tepat perundang-undangan RI menurut UU no. 10 tahun 2004 ditunjukkan oleh ....",
+    "gambar_url": null,
+    "opsi_a": "25341",
+    "opsi_b": "25431",
+    "opsi_c": "25413",
+    "opsi_d": "25314",
+    "opsi_e": "25143",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban A Terbaru thn 2011 Uud 45 Tap mpr Uu/perpu Per.pemernth Per. Pres Perda prov Perda kot/kab",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menurut UU no. 10 tahun 2004",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tata urutan peraturan perundang-undangan sebelum digantikan UU No. 12 Tahun 2011 (TAP MPR belum masuk kembali)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Urutan hierarki menurut UU No. 10 Tahun 2004 adalah (2) UUD 1945, (5) UU/Perpu, (3) Peraturan Pemerintah, (4) Peraturan Presiden, dan (1) Peraturan Daerah (2-5-3-4-1)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Keliru menempatkan Peraturan Presiden (4) lebih tinggi daripada Peraturan Pemerintah (3)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keliru menempatkan Peraturan Daerah (1) di atas Peraturan Pemerintah (3)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keliru menempatkan Peraturan Daerah (1) di atas Peraturan Presiden (4)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keliru menempatkan Peraturan Daerah (1) tepat di bawah UU/Perpu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hierarki UU No. 10/2004: UUD 1945 -> UU/Perpu -> PP -> Perpres -> Perda (pada UU No. 12/2011 ditambahkan TAP MPR setelah UUD 1945).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1088",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kabinet yang pembentukannya di luar campur tangan parlemen disebut dengan….",
+    "gambar_url": null,
+    "opsi_a": "Kabinet Ministerial",
+    "opsi_b": "Kabinet Parlementer",
+    "opsi_c": "Kabinet Presidential",
+    "opsi_d": "Kabinet Reformasi",
+    "opsi_e": "Kabinet Extra Parlementer",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban E Kabinet Extra Parlementer adalah kabinet yang biasanya terbentuk apabila formatur tidak berhasil menyusun kabinet parlementer karena tidak mendapat persesuaian paham dari partai-partai politik besar di dalam parlemen",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "di luar campur tangan parlemen",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kabinet yang dibentuk langsung oleh kepala negara saat partai-partai di parlemen gagal mencapai kata sepakat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet ministerial dipimpin oleh para menteri dalam sistem parlementer biasa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet parlementer dibentuk berdasarkan dukungan mayoritas kursi dan campur tangan parlemen."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kabinet presidensial memang terpisah dari parlemen, tetapi istilah khusus bagi kabinet darurat yang dibentuk di luar campur tangan parlemen pada sistem parlementer adalah kabinet ekstraparlementer."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabinet Reformasi Pembangunan adalah nama kabinet era Presiden B.J. Habibie, bukan istilah teori tata negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kabinet Ekstraparlementer adalah kabinet yang pembentukannya di luar campur tangan parlemen (contohnya Kabinet Djuanda 1957)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kabinet dibentuk di luar campur tangan parlemen = Kabinet Ekstraparlementer (contoh: Kabinet Djuanda / Zaken Kabinet).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1089",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Negara Sumatra Selatan, terbentuk atas persetujuan Van Mook pada tanggal 30 Agustus 1948. Presiden Negara tersebut adalah..",
+    "gambar_url": null,
+    "opsi_a": "Moh Hatta",
+    "opsi_b": "Abdul Malik",
+    "opsi_c": "Sultan Hamid II",
+    "opsi_d": "Agus Salim",
+    "opsi_e": "Maramis",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban B Negara Sumatra Selatan, terbentuk atas persetujuan Van Mook pada tanggal 30 Agustus DaerahNehata yang meliputi Palembang dan sekitarnya. Presidennya adalah Abdul Malik.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Negara Sumatra Selatan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Salah satu negara bagian bentukan Belanda (BFO) pada 1948."
+        },
+        {
+          "frasa": "Presiden Negara tersebut",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Wali Negara / Kepala Negara Sumatra Selatan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Moh. Hatta adalah Wakil Presiden Republik Indonesia (Yogyakarta), bukan pimpinan negara bagian bentukan Van Mook."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Wali Negara / Presiden Negara Sumatra Selatan yang terbentuk pada 30 Agustus 1948 adalah Abdul Malik."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sultan Hamid II adalah Kepala Daerah Istimewa Kalimantan Barat dan Ketua BFO."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "H. Agus Salim adalah Menteri Luar Negeri Republik Indonesia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "A.A. Maramis adalah tokoh nasional dan Menteri Keuangan RI / anggota Panitia Sembilan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pemimpin negara bagian bentukan Van Mook: Sumatra Selatan (Abdul Malik), Jawa Timur (R.T.P. Kusumonegoro), Pasundan (Wiranatakusumah), Negara Indonesia Timur (Tjokorda Gde Raka Soekawati).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1092",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Beberapa anggota Kabinet RIS yang mendukung Unitarisme dan Sistem Federal adalah…",
+    "gambar_url": null,
+    "opsi_a": "Moh Hatta dan Sultan Hamengku Buwono IX",
+    "opsi_b": "Djuanda dan Herling Laoh",
+    "opsi_c": "Sultan Hamid II dan Anak Agung Gde Agung",
+    "opsi_d": "Mr. Supomo dan Arnold Mononutu",
+    "opsi_e": "Herling Laoh da. Moh Hatta",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban C Ir. Soekarno membentuk kabinet RIS pada tanggal 20 Desember 1949 dengan menunjuk empat orang formatur yakni Moh. Hatta dan Sultan Hamengku Buwono IX dari pihak RI, dan dua orang lainnya dari pihak negara federal yaitu Anak Agung Gde Agung dan Sultan Hamid II. Kabinet RIS dibawah pimpinan Moh. Hatta memerintah hingga tanggal 17 Agustus 1950. Artinya kabinet ini hanya berusia tidak sampai ",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mendukung Unitarisme dan Sistem Federal",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Redaksi soal rancu karena menggabungkan dua kubu berlawanan; opsi kunci hanya memuat tokoh kubu federalis."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Moh. Hatta dan Sultan Hamengku Buwono IX adalah dua formatur Kabinet RIS yang mewakili kubu Republik Indonesia (unitarisme)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Djuanda dan Herling Laoh adalah menteri di Kabinet RIS dari kubu Republik, bukan pasangan formatur federalis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci CSV: Sultan Hamid II dan Anak Agung Gde Agung adalah dua formatur Kabinet RIS dari kubu negara bagian/federal (BFO), meski redaksi soal rancu menyebut 'Unitarisme dan Sistem Federal'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mr. Soepomo dan Arnold Mononutu bukan pasangan tokoh utama formatur BFO dalam Kabinet RIS."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keduanya berasal dari kubu Republik, bukan perwakilan negara federal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu perbaikan redaksi soal: formatur Kabinet RIS terdiri atas kubu unitaris/RI (Hatta, HB IX) dan kubu federalis/BFO (Sultan Hamid II, Anak Agung Gde Agung).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1093",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Undang-undang baru yang mengatur tentang minyak dan gas bumi adalah….",
+    "gambar_url": null,
+    "opsi_a": "UU No. 21 tahun 2000",
+    "opsi_b": "UU No. 22 tahun 2001",
+    "opsi_c": "UU No. 21 tahun 2002",
+    "opsi_d": "UU No. 22 tahun 2003",
+    "opsi_e": "UU No. 21 tahun 2004",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jawaban B Undang - undang yang mengatur tentang minyak dan gas bumi adalah UU Nom 22 Tahun 2001.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "minyak dan gas bumi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Undang-undang sektoral migas tahun 2001."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UU No. 21 Tahun 2000 mengatur tentang Serikat Pekerja/Serikat Buruh."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "UU No. 22 Tahun 2001 adalah undang-undang yang mengatur tentang Minyak dan Gas Bumi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UU No. 21 Tahun 2002 mengatur tentang Pembentukan Kabupaten Nagan Raya, Aceh Jaya, dll. di Provinsi NAD."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UU No. 22 Tahun 2003 mengatur tentang Susunan dan Kedudukan MPR, DPR, DPD, dan DPRD."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UU No. 21 Tahun 2004 mengatur pengesahan Protokol Cartagena tentang Keamanan Hayati."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "UU Migas = UU No. 22 Tahun 2001.",
+      "perlu_review_manual": false
+    }
+  }
+]

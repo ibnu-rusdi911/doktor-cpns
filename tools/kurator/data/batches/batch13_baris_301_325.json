@@ -1,0 +1,1437 @@
+[
+  {
+    "id_soal": "TWK-0516",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut ini pihak yang terlibat dalam pemilihan, pertimbangan, serta pengesahan anggota BPK, yaitu…",
+    "gambar_url": null,
+    "opsi_a": "Presiden, Wakil Presiden, DPR",
+    "opsi_b": "MPR, DPD, Presiden",
+    "opsi_c": "MA, MK, Presiden",
+    "opsi_d": "DPR, DPD, MPR",
+    "opsi_e": "DPR, DPD, Presiden",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "BPK dipilih oleh DPR atas pertimbangan DPD dan dilantik oleh presiden.(E)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pemilihan, pertimbangan, serta pengesahan anggota BPK",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tiga tahap pengisian anggota BPK sesuai Pasal 23F Ayat (1) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Wakil Presiden tidak memiliki kewenangan konstitusional dalam mekanisme pemilihan atau pertimbangan anggota BPK."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak memilih anggota BPK; kewenangan memilih berada pada DPR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MA dan MK adalah lembaga yudikatif yang tidak terlibat dalam pengangkatan anggota BPK."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak meresmikan anggota BPK; pengesahan dilakukan oleh Presiden."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 23F Ayat (1) UUD 1945, anggota BPK dipilih oleh DPR dengan memperhatikan pertimbangan DPD dan diresmikan oleh Presiden."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Alur pengangkatan anggota BPK (Pasal 23F UUD 1945): dipilih DPR -> pertimbangan DPD -> diresmikan Presiden.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0517",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lembaga Negara yang membawahi badan-badan peradilan dalam lingkungan Peradilan Umum, lingkungan Peradilan Agama, lingkungan Peradilan militer dan lingkungan Peradilan I Tata Usaha Negara (PTUN) adalah…",
+    "gambar_url": null,
+    "opsi_a": "Mahkamahgung",
+    "opsi_b": "Komisiudisial",
+    "opsi_c": "MahkamahKonstitusi",
+    "opsi_d": "DPR",
+    "opsi_e": "MPR",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tingkat peradilan tertinggi yang dapat membawahi peradilan umum maupun peradilan khusus adalah Mahkamah Agung.(A)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "membawahi badan-badan peradilan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Merujuk pada puncak kekuasaan kehakiman atas empat lingkungan peradilan menurut Pasal 24 Ayat (2) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mahkamah Agung membawahi empat lingkungan peradilan: Umum, Agama, Militer, dan Tata Usaha Negara (PTUN)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Komisi Yudisial bertugas menjaga kehormatan hakim dan mengusulkan hakim agung, bukan membawahi pengadilan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi mengadili perkara konstitusional pada tingkat pertama dan terakhir tanpa membawahi badan peradilan di bawahnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR adalah lembaga legislatif, bukan lembaga peradilan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR adalah lembaga legislatif/konstitutif, bukan pelaksana kekuasaan kehakiman."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Puncak 4 lingkungan peradilan (Umum, Agama, Militer, PTUN) adalah Mahkamah Agung (MA).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0518",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Referendum yang harus terlebih dahulu mendapat persetujuan langsung dari rakyat sebelum UU tertentu diberlakukan merupakan …",
+    "gambar_url": null,
+    "opsi_a": "Referendum Obligatoir",
+    "opsi_b": "Referendum Fakultatif",
+    "opsi_c": "Referendum Konsultatif",
+    "opsi_d": "Referendum Terpusat",
+    "opsi_e": "Referendum Kerakyatan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Referendum obligator (referendum wajib) adalah pemungutan suara rakyat yang wajib dilaksanakan untuk menentukan berlakunya suatu undang-undang dasar negara. Misal- nya, referendum mengadakan perubah-an UUD. Jadi, suatu undang-undang berlaku bila sudah mendapat persetujuan dari rakyat (A)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "harus terlebih dahulu mendapat persetujuan langsung dari rakyat sebelum UU tertentu diberlakukan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ciri referendum wajib (obligatoir) untuk mengesahkan berlakunya aturan penting seperti perubahan UUD."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Referendum obligatoir adalah referendum yang wajib dilaksanakan untuk memperoleh persetujuan rakyat sebelum undang-undang tertentu berlaku."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Referendum fakultatif bersifat tidak wajib dan dilakukan jika ada permintaan sejumlah warga terhadap UU yang sudah berjalan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Referendum konsultatif hanya meminta pendapat rakyat tanpa mengikat secara mutlak terhadap pemberlakuan UU."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Referendum terpusat bukan kategori baku jenis referendum dalam ilmu ketatanegaraan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Referendum kerakyatan bukan istilah klasifikasi resmi referendum."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jenis referendum: obligatoir (wajib sebelum UU berlaku), fakultatif (opsional atas permintaan warga), konsultatif (sekadar meminta pendapat).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0519",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Keuntungan utama yang dapat diperoleh dari pelayanan dan perdagangan antar pulau dan antar daerah adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Mempercepat proses integrasi bangsa Indonesia.",
+    "opsi_b": "Budaya salah satu daerah musnah",
+    "opsi_c": "Saling mengenal suku-suku bangsa.",
+    "opsi_d": "Menimbulkan persaudaraan antar pulau dan antar daerah",
+    "opsi_e": "Perkawinan antar suku dan antar daerah",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Keuntungan utama yang dapat diperoleh dari pelayaran dan perdagangan antar pulau dan antar daerah adalah mempercepat proses integrasi (pemersatuan) bangsa Indonesia karena adanya ikatan emosional yang terbangun antar suku.(A)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Keuntungan utama",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan dampak strategis tertinggi bagi keutuhan NKRI."
+        },
+        {
+          "frasa": "perdagangan antar pulau dan antar daerah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Interaksi ekonomi lintas pulau yang mengikat ketergantungan dan persatuan nasional."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pelayaran dan perdagangan antarpulau membangun ketergantungan ekonomi dan ikatan sosial yang mempercepat integrasi bangsa Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Musnahnya budaya daerah merupakan dampak negatif, bukan keuntungan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Saling mengenal suku bangsa adalah manfaat antara yang kemudian bermuara pada integrasi nasional."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Persaudaraan antardaerah merupakan bagian dari proses menuju integrasi bangsa sebagai keuntungan utama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Perkawinan antarsuku hanyalah salah satu dampak sosial ikutan, bukan keuntungan strategis utama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Interaksi ekonomi dan pelayaran antarpulau dalam wawasan nusantara selalu diarahkan pada percepatan integrasi nasional.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0520",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemilu Pertama pada tahun 1955 digunakan untuk memilih…",
+    "gambar_url": null,
+    "opsi_a": "Anggota MPR",
+    "opsi_b": "Anggota DPR dan Konstituante",
+    "opsi_c": "Presiden dan Wakil Presiden",
+    "opsi_d": "KNIP",
+    "opsi_e": "Menteri",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sesuai tujuannya, Pemilu 1955 ini dibagi menjadi dua tahap, yaitu: a. Tahap pertama adalah Pemilu untuk memilih anggota DPR. Tahap ini diselenggarakan pada tanggal Y29 September 1955, dan diikuti oleh 29 partai politik dan individu, b. Tahap kedua adalah Pemilu untuk memilih anggota onstituante. Tahap ini diselenggarakan pada tanggal 15 Desember 1955. (B)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemilu Pertama pada tahun 1955",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dilaksanakan dalam dua gelombang: 29 September 1955 dan 15 Desember 1955."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR dibentuk berdasarkan UUD 1945 setelah Dekrit Presiden 1959, bukan dipilih pada Pemilu 1955."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pemilu 1955 memilih anggota DPR (September 1955) dan anggota Konstituante (Desember 1955)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemilihan langsung Presiden dan Wakil Presiden oleh rakyat baru dimulai pada Pemilu 2004."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KNIP dibentuk pada Agustus 1945 sebelum Pemilu 1955."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri diangkat oleh presiden/perdana menteri, tidak dipilih melalui pemilu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pemilu 1955 (2 tahap): memilih DPR dan Konstituante.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0521",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Candi Prambanan yang bercorak Hindu dibangun pada masa dinasti …",
+    "gambar_url": null,
+    "opsi_a": "Syailendra",
+    "opsi_b": "Sanjaya",
+    "opsi_c": "Nalanda",
+    "opsi_d": "Ken Arok",
+    "opsi_e": "Tohjaya",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Raka I Pikatan, dalam kekuasaannya Hindu dan Buddha hidup berdampingan, dinasti syailendra berada dibawah dinasti sanjaya. Ia bangun Candi Prambanan yang bercorak Hindu. (B)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Candi Prambanan yang bercorak Hindu",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dibangun pada masa pemerintahan Rakai Pikatan di Kerajaan Mataram Kuno."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dinasti Syailendra membangun candi bercorak Buddha seperti Candi Borobudur."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Candi Prambanan yang bercorak Hindu dibangun pada masa Wangsa/Dinasti Sanjaya (Rakai Pikatan)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nalanda adalah pusat pendidikan Buddha di India yang terkait prasasti Kerajaan Sriwijaya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ken Arok adalah pendiri Kerajaan Singasari pada abad ke-13, jauh setelah berdirinya Prambanan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tohjaya adalah raja Singasari, bukan pembangun Candi Prambanan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Mataram Kuno: Dinasti Sanjaya = Hindu (Candi Prambanan); Dinasti Syailendra = Buddha (Candi Borobudur).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0522",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kerajaan yang menjadi pusat kegiatan walisogo adalah…",
+    "gambar_url": null,
+    "opsi_a": "Kerajaan Aceh",
+    "opsi_b": "KerajaanDemak",
+    "opsi_c": "KerajaanMataram",
+    "opsi_d": "KerajaanamuderaPasai",
+    "opsi_e": "KerajaanKutai",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kerajaan Demak merupakan kerajaan Islam pertama di pulau Jawa dan merupakan kerajaan yang menjadi pusat kegiatan walisogo.(B)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pusat kegiatan walisogo",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kerajaan Islam pertama di Pulau Jawa yang menjadi basis dakwah Wali Songo."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerajaan Aceh berada di ujung barat Sumatra, bukan pusat kegiatan Wali Songo di Jawa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kerajaan Demak adalah kesultanan Islam pertama di Jawa yang menjadi pusat dakwah dan kegiatan Wali Songo."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerajaan Mataram Islam berdiri lebih belakangan setelah runtuhnya Demak dan Pajang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Samudera Pasai berada di Aceh sebagai kerajaan Islam pertama di Nusantara, bukan pusat Wali Songo."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerajaan Kutai adalah kerajaan Hindu tertua di Kalimantan Timur."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Wali Songo berpusat di Kerajaan Demak (Jawa), sedangkan kerajaan Islam pertama di Indonesia adalah Samudera Pasai (Aceh).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0523",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dr. Sun Yat Sen selain dikenal sebagai tokoh nasionalis Cina juga dikenal sebagai pemimpin partai ...",
+    "gambar_url": null,
+    "opsi_a": "Yoshinabu",
+    "opsi_b": "The Propaganda Movement",
+    "opsi_c": "AFC",
+    "opsi_d": "Inkata",
+    "opsi_e": "Kno Min Tang",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dr. Sun Yat Sen selain dikenal sebagai tokoh nasionalis Cina juga dikenal sebagai pemimpin partaiKno Min Tang. (E)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dr. Sun Yat Sen",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Bapak Republik Tiongkok yang mendirikan Partai Nasionalis (Kuomintang)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Yoshinobu (Tokugawa Yoshinobu) adalah shogun terakhir Jepang, tidak terkait partai Tiongkok."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "The Propaganda Movement adalah gerakan nasionalis di Filipina (Jose Rizal)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "AFC bukan nama partai politik pimpinan Sun Yat-sen."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Inkata adalah organisasi politik di Afrika Selatan, bukan Tiongkok."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sun Yat-sen adalah pendiri dan pemimpin Partai Kuomintang (tertulis 'Kno Min Tang' pada data OCR soal)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tokoh nasionalisme Asia: Sun Yat-sen (Kuomintang, Tiongkok), Mahatma Gandhi (Kongres Nasional India), Jose Rizal (Liga Filipina).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0524",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut ini adalah tujuan Indonesia mengikuti AFTA, yaitu …",
+    "gambar_url": null,
+    "opsi_a": "Mengadakan perjanjian ekstradisi terhadap seluruh anggota ASEAN",
+    "opsi_b": "Saling menanamkan investasi di wilayah Negara ASEAN",
+    "opsi_c": "Meningkatkan daya saing ASEAN sebagai basis produksi dalam pasar dunia",
+    "opsi_d": "Menghapuskan semua biaya administrasi ekspor dan impor dari Negara ASEAN",
+    "opsi_e": "Membentuk badan keuangan untuk wilayah ASEAN",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "ASEAN Free Trade Area atau AFTA adalah sebuah persetujuan oleh ASEAN mengenai I sector produksi local di seluruh Negara ASEAN. Tujuannya adalah sebagi berikut: a) Meningkatkan daya saing ASEAN sebagi basis produksi alam pasar dunia melalui penghapusan bead an halangan non-bea dalam ASEAN b) Menarik investasi asing langsung ke ASEAN (C)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tujuan Indonesia mengikuti AFTA",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "ASEAN Free Trade Area berfokus pada penguatan daya saing produksi kawasan ASEAN."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perjanjian ekstradisi termasuk kerja sama bidang hukum dan keamanan, bukan tujuan kawasan perdagangan bebas AFTA."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Investasi merupakan salah satu sasaran penunjang, namun tujuan utama AFTA adalah menjadikan ASEAN basis produksi yang kompetitif di pasar dunia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tujuan pokok AFTA adalah meningkatkan daya saing ekonomi ASEAN sebagai basis produksi di pasar dunia melalui penghapusan hambatan tarif dan nontarif."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "AFTA tidak menghapus seluruh biaya administrasi kepabeanan secara mutlak, melainkan menurunkan/menghapus tarif bea masuk tertentu (CEPT)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembentukan badan keuangan tunggal bukan tujuan dari kesepakatan AFTA."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci tujuan AFTA: 'basis produksi' dan 'daya saing ASEAN di pasar dunia'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0525",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Para pemilik tiket dipersilahkan untuk segera menempati kursi masing-masing, karena film akan segera dimulai. Jenis kalimat di atas adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Kalimat ajakan",
+    "opsi_b": "Kalimat anjuran",
+    "opsi_c": "Kalimat permohonan",
+    "opsi_d": "Kalimat harapan",
+    "opsi_e": "Kalimat penjelas",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kalimat pada soal menganjurkan para pemilik tiket untuk segera menempati kursi masing- masing, sehingga termasuk sebagai kalimat anjuran. (B)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dipersilahkan untuk segera menempati kursi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menyatakan imbauan sopan agar pendengar melakukan tindakan tertentu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kalimat ajakan umumnya menggunakan penanda seperti 'ayo' atau 'mari' yang melibatkan pembicara bersama lawan bicara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kalimat ini menganjurkan/mengimbau para pemilik tiket agar segera duduk sebelum film dimulai sehingga termasuk kalimat anjuran."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kalimat permohonan biasanya ditandai kata 'mohon' atau 'tolong' untuk meminta kesediaan pihak lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat harapan menggunakan penanda seperti 'semoga' atau 'mudah-mudahan'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat penjelas merujuk pada fungsi kalimat dalam paragraf, bukan jenis kalimat berdasarkan maksud tuturan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan jenis kalimat: ajakan ('mari/ayo'), permohonan ('mohon/harap'), harapan ('semoga'), dan anjuran ('dipersilakan/sebaiknya').",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0526",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Kalimat di bawah ini yang memiliki makna denotasi, kecuali ...",
+    "gambar_url": null,
+    "opsi_a": "Kiper itu berhasil menangkap bola yang datang sangat kencang dengan sempurna.",
+    "opsi_b": "Tanpa sebab jelas, tiba-tib a Amir melempar buku ke arah belakang.",
+    "opsi_c": "Ucapan tetangga tersebut telah merobek hati Pak Tarja",
+    "opsi_d": "Pak Herman memburu sapinya yang lepas dari kandang",
+    "opsi_e": "Ia sedang mengerjakan PR saat ibunya pulang.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Makna denotasi adalah makna yang sebenarnya dari sebuah kalimat. Pada kalimat pilihan C terdapat kata merobekyang bukan merupakan makna sebenarnya (memiliki makna konotasi) yang berarti menyakiti. (C)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "makna denotasi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Makna lugas atau makna sebenarnya sesuai kamus."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari kalimat yang mengandung makna kiasan (konotasi)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Menangkap bola' bermakna denotasi (lugas/sebenarnya)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Melempar buku' bermakna denotasi sesuai arti fisik sebenarnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Frasa 'merobek hati' bermakna konotasi (kiasan) yang berarti sangat menyakiti perasaan, bukan makna denotasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Memburu sapinya' bermakna denotasi (mengejar sapi yang lepas)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "'Mengerjakan PR' bermakna denotasi sesuai arti sebenarnya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Denotasi = makna sebenarnya; konotasi = makna kiasan/tidak sebenarnya (seperti 'merobek hati', 'gulung tikar').",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0527",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Penggunaan kata depan „di‟ yang tepat penulisannya terdapat pada kalimat ...",
+    "gambar_url": null,
+    "opsi_a": "Burung Pak Harso yang lepas berhasil ditangkap oleh Kang Parto",
+    "opsi_b": "Acara pentas musik di balai desa berlangsung meriah",
+    "opsi_c": "Ketika saudaranya datang, ia sedang mandi disungai",
+    "opsi_d": "AAyam jago Pak Janu di beli dengan harga murah sekali",
+    "opsi_e": "Rumah itu telah lama di jual oleh pemiliknya.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penulisan di sebagai kata depan harus ditulis terpisah dengan kata yang mengikutinya (kata benda). (B)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kata depan „di‟ yang tepat penulisannya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Preposisi 'di' (menunjuk tempat) wajib ditulis terpisah, sedangkan awalan 'di-' (verba pasif) ditulis serangkai."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pada kata 'ditangkap', 'di-' adalah imbuhan awalan pembentuk kata kerja pasif, bukan kata depan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "'di balai desa' menggunakan kata depan 'di' penunjuk tempat yang ditulis terpisah secara tepat sesuai EYD/PUEBI."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penulisan 'disungai' salah karena kata depan penunjuk tempat harus dipisah menjadi 'di sungai'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penulisan 'di beli' salah karena 'di-' di sini adalah awalan verba pasif yang seharusnya dirangkai menjadi 'dibeli'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penulisan 'di jual' salah karena merupakan kata kerja pasif yang seharusnya ditulis serangkai 'dijual'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Uji cepat 'di': jika diikuti nama tempat dan bisa diganti 'ke/dari', tulis terpisah (kata depan); jika kata kerja pasif yang bisa diubah ke 'me-', tulis serangkai.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0528",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Tiga hari yang lalu penjahit itu menyampaikan bahwa bajunya sudah selesai. Anak kalimat pada kalimat di atas berfungsi sebagai ...",
+    "gambar_url": null,
+    "opsi_a": "Subjek",
+    "opsi_b": "Predikat",
+    "opsi_c": "Objek",
+    "opsi_d": "Keterangan",
+    "opsi_e": "Pelengkap",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Anak kalimatnya: “bahwa bajunya sudah selesai” menjadi objek dari kata “menyampaikan”. (C)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menyampaikan bahwa bajunya sudah selesai",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Klausa 'bahwa bajunya sudah selesai' mengisi posisi sasaran verba transitif 'menyampaikan'."
+        },
+        {
+          "frasa": "Anak kalimat",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan fungsi sintaksis klausa bawahan yang diawali konjungsi 'bahwa'."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Subjek kalimat tersebut adalah frasa 'penjahit itu', bukan anak kalimat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Predikat kalimat adalah kata kerja 'menyampaikan'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Anak kalimat 'bahwa bajunya sudah selesai' menempati fungsi Objek karena melengkapi verba transitif 'menyampaikan' dan dapat dipasifkan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fungsi Keterangan pada kalimat ini diisi oleh frasa 'Tiga hari yang lalu'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pelengkap tidak bisa dijadikan subjek saat kalimat dipasifkan, sedangkan klausa ini dapat dipasifkan ('Bahwa bajunya sudah selesai disampaikan oleh penjahit itu')."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Anak kalimat yang diawali konjungsi 'bahwa' setelah verba transitif (menyampaikan, mengatakan, menyatakan) berfungsi sebagai Objek.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0559",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Istilah Pancasila pertama kali dikemukakan oleh...",
+    "gambar_url": null,
+    "opsi_a": "Mr. Muhammad Yamin pada tanggal 29 Mei 1945 dalam sidang BPUPKI",
+    "opsi_b": "Mr. Muhammad Yamin pada tanggal 01 Juni 1945 dalam sidang BPUPKI",
+    "opsi_c": "Ir. Soekarno pada tanggal 29 Mei 1945 dalam sidang BPUPKI",
+    "opsi_d": "Ir. Soekarno pada tanggal 01 Juni 1945 dalam sidang BPUPKI",
+    "opsi_e": "Ir. Soekarno pada tanggal 01 Juni 1945 dalam siding PPKI",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Istilah Pancasila pertama kali dikemukakan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Merujuk pada pidato Ir. Soekarno pada 1 Juni 1945 di depan sidang BPUPKI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Muhammad Yamin menyampaikan usulan dasar negara pada 29 Mei 1945, tetapi tidak mengemukakan istilah 'Pancasila'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pidato 1 Juni 1945 disampaikan oleh Ir. Soekarno, bukan Muhammad Yamin."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 29 Mei 1945 adalah jadwal pidato Muhammad Yamin, bukan Ir. Soekarno."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Istilah Pancasila sebagai nama lima dasar negara pertama kali dikemukakan oleh Ir. Soekarno pada 1 Juni 1945 dalam sidang BPUPKI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pada 1 Juni 1945 forumnya adalah sidang BPUPKI, bukan sidang PPKI (PPKI baru dibentuk Agustus 1945)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Istilah Pancasila = Ir. Soekarno, 1 Juni 1945, Sidang BPUPKI I.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0560",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pasal 28 A – J UUD 1945. Hakikatnya merupakan penjabaran dari Pancasila sila…..",
+    "gambar_url": null,
+    "opsi_a": "Pertama",
+    "opsi_b": "Kedua",
+    "opsi_c": "Ketiga",
+    "opsi_d": "Keempat",
+    "opsi_e": "Kelima",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pasal 28 A – J UUD 1945",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Bab XA tentang Hak Asasi Manusia dalam UUD 1945 hasil amandemen."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama lebih spesifik mengenai ketuhanan dan kebebasan beragama (Pasal 29)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 28A–28J UUD 1945 mengatur jaminan Hak Asasi Manusia (HAM) yang merupakan penjabaran langsung dari Sila Kedua (Kemanusiaan yang Adil dan Beradab)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga berfokus pada persatuan bangsa dan keutuhan wilayah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berkaitan dengan kedaulatan rakyat dan sistem permusyawaratan/perwakilan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kelima lebih spesifik dijabarkan dalam pasal kesejahteraan sosial dan perekonomian (Pasal 33–34)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 28A–J UUD 1945 (HAM) = penjabaran Sila Kedua; Pasal 29 (Agama) = Sila Pertama; Pasal 33–34 (Ekonomi/Kesejahteraan) = Sila Kelima.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0612",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Hubungan kausal-organis antara Pancasila, Pembukaan UUD 1945, dan Batang tubuh UUD 1945 terkandung empat hubungan seperti di bawah ini, kecuali",
+    "gambar_url": null,
+    "opsi_a": "Ditetapkannya dasar Negara Pancasila",
+    "opsi_b": "Negara Indonesia ialah berbentuk Republik",
+    "opsi_c": "Kedaulatan Negara berada di tangan rakyat",
+    "opsi_d": "Keberadaan UUD lebih tinggi dari Pancasila",
+    "opsi_e": "Indonesia bukan negara yang sekuler",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Hubungan kausal-organis antara Pancasila, Pembukaan UUD 1945, dan Batang tubuh UUD 1945",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pancasila merupakan sumber nilai dan kaidah fundamental yang menjiwai Pembukaan serta Batang Tubuh UUD 1945."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang keliru secara hierarki ideologi-konstitusi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penetapan dasar negara Pancasila merupakan bagian sah dari hubungan kausal-organis Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bentuk negara Republik tercantum dalam Pembukaan alinea IV dan Pasal 1 Ayat (1) UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kedaulatan rakyat merupakan prinsip utama yang menghubungkan Pancasila, Pembukaan, dan Batang Tubuh."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pernyataan bahwa UUD lebih tinggi dari Pancasila adalah keliru, karena Pancasila merupakan sumber dari segala sumber hukum dan dasar filosofis UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Indonesia memang bukan negara sekuler karena berdasar Ketuhanan Yang Maha Esa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dalam tata urutan nilai dan hukum Indonesia, Pancasila adalah sumber dari segala sumber hukum sehingga kedudukannya tidak pernah berada di bawah Batang Tubuh UUD.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0613",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Dalam sumber tata hukum di Indonesia, Pancasila dijadikan sebagai",
+    "gambar_url": null,
+    "opsi_a": "Sumber dari segala hukum",
+    "opsi_b": "Hukum tertinggi di Indonesia",
+    "opsi_c": "Hukum tertulis tertinggi di Indonesia",
+    "opsi_d": "Setingkat dengan UUD 1945",
+    "opsi_e": "Setingkat dibawah UUD 1945",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sumber tata hukum di Indonesia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kedudukan Pancasila sesuai Pasal 2 UU No. 12 Tahun 2011."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pancasila berkedudukan sebagai sumber dari segala sumber hukum negara di Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hukum tertinggi secara yuridis tertulis adalah UUD 1945, sedangkan Pancasila adalah sumber filosofis segala hukum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hukum tertulis tertinggi di Indonesia adalah UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pancasila bukan peraturan perundang-undangan yang disejajarkan tingkatannya dengan pasal-pasal UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kedudukan Pancasila sebagai sumber hukum tidak berada di bawah UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pancasila = sumber dari segala sumber hukum; UUD 1945 = hukum dasar tertulis tertinggi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0614",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Untuk mewujudkan sikap kemandirian yang meyeluruh dan merata pada bangsa Indonesia diperlukan...",
+    "gambar_url": null,
+    "opsi_a": "Semangat gotong royong pada anggota masyarakat",
+    "opsi_b": "Toleransi antar umat beragama",
+    "opsi_c": "Semangat kekeluargaan pada semua lapisan masyarakat",
+    "opsi_d": "Etos kerja keras pada semua masyarakat Indonesia",
+    "opsi_e": "Keanekaragaman budaya bangsa",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mewujudkan sikap kemandirian",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kemandirian bangsa mensyaratkan produktivitas dan kerja keras seluruh warga."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Gotong royong lebih mengarah pada solidaritas sosial dan persatuan, bukan pendorong utama kemandirian ekonomi-individu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Toleransi beragama mendukung kerukunan sosial, bukan secara langsung mewujudkan kemandirian."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Semangat kekeluargaan berkaitan dengan harmoni sosial, bukan etos kemandirian."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Etos kerja keras pada seluruh lapisan masyarakat merupakan kunci utama untuk membangun kemandirian bangsa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keanekaragaman budaya adalah kekayaan identitas bangsa, bukan faktor langsung pencipta kemandirian."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci 'kemandirian' dan 'daya saing bangsa' dalam TWK selalu berpasangan dengan 'etos kerja keras'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0624",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Dalamhubungankausal-organisantaraPancasila, PembukaanUUD 1945, dan BatangtubuhUUD 1945 terkandung empathubungansepertidi bawahini, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "DitetapkannyadasarNegara Pancasila",
+    "opsi_b": "Negara Indonesia ialahberbentukRepublik",
+    "opsi_c": "KedaulatanNegara beradadi tanganrakyat",
+    "opsi_d": "KeberadaanUUD lebihtinggidariPancasila",
+    "opsi_e": "Indonesia bukannegara yang sekuler",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "PilihanD salah karenakeberadaanUUD lebihtinggidariPancasila",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "empat",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Empat pokok hubungan kausal-organis Pancasila, Pembukaan, dan Batang Tubuh UUD 1945."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang salah mengenai kedudukan Pancasila terhadap UUD."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penetapan dasar negara Pancasila termasuk hubungan kausal-organis yang benar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bentuk Republik adalah ketentuan sah dalam hubungan Pembukaan dan Batang Tubuh."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kedaulatan di tangan rakyat tercantum dalam Pembukaan dan Batang Tubuh UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Keberadaan UUD lebih tinggi dari Pancasila adalah pernyataan salah karena Pancasila merupakan sumber dari segala sumber hukum."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Indonesia bukan negara sekuler karena berdasar Ketuhanan Yang Maha Esa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pancasila adalah kaidah pokok fundamental yang menjiwai Pembukaan dan Batang Tubuh UUD 1945, bukan berkedudukan di bawah UUD.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0625",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Sesuai dengan Pasal 24 C UUD 1945 maka wewenang dan kewajiban Mahkamah Konstitusi, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Mengadili pada tingkat pertama dan terakhir yang putusannya bersifat final untuk menguji undang- undang terhadap UUD",
+    "opsi_b": "Memutuskan sengketa kewenangan lembaga negara yang kewenangannya diberikan UUD",
+    "opsi_c": "Menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim",
+    "opsi_d": "Memutuskan pembubaran partai politik",
+    "opsi_e": "Memutuskan perselisihan tentang hasil pemilu",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pasal 24 C UUD 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Mengatur empat wewenang dan satu kewajiban Mahkamah Konstitusi."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari tugas lembaga yudikatif lain (Komisi Yudisial) yang disisipkan sebagai pengecoh."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menguji undang-undang terhadap UUD adalah wewenang MK dalam Pasal 24C Ayat (1)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memutus sengketa kewenangan lembaga negara adalah wewenang MK."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim adalah wewenang Komisi Yudisial (Pasal 24B UUD 1945), bukan MK."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memutus pembubaran partai politik adalah wewenang MK."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memutus perselisihan hasil pemilu adalah wewenang MK."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan Pasal 24B (KY: perilaku hakim & usul hakim agung) dengan Pasal 24C (MK: uji UU, sengketa lembaga, bubar parpol, sengketa pemilu).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0626",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila merupakan ideologi yang terbuka dan tidak bersifat utopis. Apa maksud pancasila tidak bersifat utopis?",
+    "gambar_url": null,
+    "opsi_a": "Artinya Pancasila adalah ideologi yang filosofis",
+    "opsi_b": "Artinya Pancasila adalah ideologi yang jauh dari realita",
+    "opsi_c": "Artinya Pancasila itu bisa diterapkan dalam kehidupan sehari-hari secara nyata, bukan ide- ide yang jauh dari realita",
+    "opsi_d": "Artinya Pancasila itu memang sulit untuk diterapkan dalam kehidupan riil",
+    "opsi_e": "Artinya Pancasila itu harus diterapkan dalam kehidupan sehari-hari",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak bersifat utopis",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Utopis berarti khayalan yang mustahil diwujudkan; tidak utopis berarti realistis dan dapat diamalkan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Filosofis tidak menjelaskan lawan kata dari utopis (khayalan)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Justru mendefinisikan arti 'utopis', padahal soal menanyakan 'tidak bersifat utopis'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tidak bersifat utopis berarti nilai Pancasila realistis dan dapat diterapkan secara nyata dalam kehidupan sehari-hari."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sulit diterapkan dalam kehidupan riil justru ciri ideologi yang utopis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hanya menyatakan keharusan normatif tanpa menjelaskan makna kontras terhadap sifat khayalan (utopis)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci 'tidak utopis' = realistis, membumi, dapat diterapkan secara nyata (bukan angan-angan kosong).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0702",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Toleransi antar umat beragama yang diperbolehkan adalah dengan cara…….",
+    "gambar_url": null,
+    "opsi_a": "Menghadiri peribadatan di rumah ibadah yang berlainan agama",
+    "opsi_b": "Aktif dalam kegiatan ritual umat pantas akan diberikan beragama lain",
+    "opsi_c": "Menghadiri kegiatan seremonial penganut agama lain",
+    "opsi_d": "Turut berdoa bersama-sama dalam satu rumah ibadah",
+    "opsi_e": "Mengatur tata cara beribadah secara bersama",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Toleransi antar umat beragama yang diperbolehkan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Batas toleransi beragama adalah menghormati urusan sosial tanpa mencampuri ritual/tata cara ibadah agama lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menghadiri peribadatan di rumah ibadah agama lain umumnya melampaui batas toleransi ritual."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ikut aktif dalam kegiatan ritual agama lain bukan toleransi yang dibenarkan; teks opsi juga rusak pada frasa 'pantas akan diberikan'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menghadiri kegiatan seremonial sosial (non-ritual) penganut agama lain sebenarnya lebih dekat dengan praktik toleransi yang diperbolehkan dibanding opsi kunci."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Turut berdoa bersama dalam ritual agama lain mencampuradukkan keyakinan ibadah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban asli bank soal, meskipun secara substansi 'mengatur tata cara beribadah secara bersama' keliru karena menyentuh ranah internum ibadah agama lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci soal ('mengatur tata cara beribadah secara bersama') bertentangan dengan prinsip toleransi yang menghormati otonomi ibadah masing-masing agama.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0727",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Bentuk pemerintahan ideal yang dipimpin oleh sejumlah orang cendekia dan sesuai dengan pikiran keadilan, dinamakan ....",
+    "gambar_url": null,
+    "opsi_a": "Tirani",
+    "opsi_b": "Monarki",
+    "opsi_c": "Oligarsi",
+    "opsi_d": "Demokrasi",
+    "opsi_e": "Aristokrasi",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Aristokrasi adalah bentuk pemerintahan yang dipegang oleh kaum cendekiawan sesuai dengan pikiran keadilan. (E)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dipimpin oleh sejumlah orang cendekia dan sesuai dengan pikiran keadilan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi bentuk pemerintahan ideal menurut Aristoteles/filsafat klasik Yunani."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tirani adalah bentuk penyimpangan dari monarki (pemerintahan satu orang secara sewenang-wenang)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Monarki adalah pemerintahan yang dipimpin oleh satu orang (raja/ratu) demi kepentingan umum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Oligarki ('oligarsi') adalah bentuk penyimpangan dari aristokrasi, yaitu kekuasaan segelintir orang demi kepentingan kelompoknya sendiri."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi adalah pemerintahan oleh rakyat banyak (atau dalam klasifikasi Aristoteles disebut politeia sebagai bentuk idealnya)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Aristokrasi adalah pemerintahan ideal yang dipegang oleh sekelompok orang cendekia/terbaik demi keadilan dan kepentingan umum."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Klasifikasi Aristoteles: 1 orang (Monarki -> Tirani), beberapa orang (Aristokrasi -> Oligarki), banyak orang (Politeia -> Demokrasi/Mobokrasi).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0788",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kebijakan Landrente yang diterapkan Raffles pada masa pemerintahannya di Indonesia (1811-1816), ternyata mengalami kesulitan karena rakyat Indonesia….",
+    "gambar_url": null,
+    "opsi_a": "Tidak mau membayar",
+    "opsi_b": "Tidak dapat baca tulis",
+    "opsi_c": "Tidak mau menyewakan Tanahnya",
+    "opsi_d": "Belum mengenal jenis tanaman ekspor",
+    "opsi_e": "Belum mengenal sistem ekonomi uang dengan baik",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "E. Belum mengenal sistem ekonomi uang dengan baik Sebab-Sebab kegagalan perapan kebijakan Landrente yang diterapkan Raffles Antara lain : 1) Tidak cocok diterapkan kepada masyarakat Indonesia yang masih feodal. Sebab dalam masyarakat feodalis kebayakan tanahnya dimiliki kaum bangsawan. 2) Para petani belum siap menghadapi sistem penjualan langsung ke pasar dan masih belum mengenal tata ekonomi uan",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kebijakan Landrente yang diterapkan Raffles",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sistem pajak sewa tanah (1811–1816) yang menuntut pembayaran dengan uang tunai."
+        },
+        {
+          "frasa": "mengalami kesulitan karena",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan hambatan ekonomi masyarakat agraris-feodal saat itu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Kesulitan bukan semata karena penolakan, melainkan ketidaksiapan struktur ekonomi masyarakat desa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Keterbatasan administrasi memang ada, tetapi penyebab utama kegagalan sistem sewa tanah adalah belum dikenalnya ekonomi uang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dalam sistem landrente, pemerintah kolonial mengklaim tanah sebagai milik negara lalu menyewakannya kepada petani, bukan petani menyewakan tanah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanaman ekspor lebih terkait dengan sistem Tanam Paksa (Cultuurstelsel), bukan fokus utama kegagalan landrente."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rakyat Indonesia saat itu masih hidup dalam ekonomi barter/feodal sehingga belum mengenal sistem ekonomi uang untuk membayar pajak tanah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kegagalan Landrente Raffles: masyarakat feodal + petani belum mengenal sistem ekonomi uang.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0789",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Kemampuan ideologi dalam mempengaruhi dan sekaligus menyesuaikan diri dengan pertumbuhan atau perkembangan masyarakatnya disebut dimensi ...",
+    "gambar_url": null,
+    "opsi_a": "Realita",
+    "opsi_b": "Idealisme",
+    "opsi_c": "Fleksibelitas",
+    "opsi_d": "Kerohanian",
+    "opsi_e": "Dinamis",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dimensi dinamis merupakan Kemampuan ideologi dalam mempengaruhi dan sekaligus menyesuaikan diri dengan pertumbuhan atau perkembangan masyarakatnya.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menyesuaikan diri dengan pertumbuhan atau perkembangan masyarakatnya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dalam teori Alfian, ciri ini adalah Dimensi Fleksibilitas/Pengembangan, namun kunci soal memilih Dimensi Dinamis."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dimensi realita berarti nilai dasar ideologi berakar pada kenyataan hidup masyarakat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dimensi idealisme berarti ideologi mampu memberi harapan dan cita-cita masa depan yang lebih baik."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dalam teori Alfian tentang ideologi terbuka, kemampuan menyesuaikan diri dengan perkembangan zaman sebenarnya disebut Dimensi Fleksibilitas, sehingga berkonflik dengan kunci soal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dimensi kerohanian bukan bagian dari tiga dimensi ideologi terbuka menurut Alfian."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban asli bank soal ('Dinamis'), meskipun istilah baku dalam modul TWK CPNS adalah Dimensi Fleksibilitas."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena dalam tiga dimensi ideologi terbuka (Realitas, Idealisme, Fleksibilitas), definisi pada soal merujuk pada Dimensi Fleksibilitas.",
+      "perlu_review_manual": true
+    }
+  }
+]

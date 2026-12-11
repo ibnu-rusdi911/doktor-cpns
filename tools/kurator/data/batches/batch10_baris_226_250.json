@@ -1,0 +1,1497 @@
+[
+  {
+    "id_soal": "TWK-0436",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dalam kehidupan bermasyarakat, berbangsa, dan bernegara sebenarnya sudah ada peraturan yang wajib ditaati, tetapi masih banyak anggota masyarakat yang melanggarnya. Faktor yang menjadikan banyak masyarakat melanggar peraturan yang sesuai di bawah ini ialah…",
+    "gambar_url": null,
+    "opsi_a": "Kurangnya teladan dari para tokoh masyarakat",
+    "opsi_b": "Rendahnya kesadaran masyarakat akan pentingnya menaati peraturan",
+    "opsi_c": "Kurangnya sosialisasi akan pentingnya menaati peraturan",
+    "opsi_d": "Tingkat pendidikan masyarakat masih rendah",
+    "opsi_e": "Tidak diberlakukan UU yang mengikat pelanggaran",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Faktor yang menjadikan banyak masyarakat melanggar peraturan adalah rendahnya kesadaran masyarakat akan pentingnya menaati peraturan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sudah ada peraturan yang wajib ditaati",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menunjukkan aturan formal sebenarnya sudah tersedia."
+        },
+        {
+          "frasa": "banyak anggota masyarakat yang melanggarnya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Masalah utama berada pada kepatuhan internal masyarakat, bukan ketiadaan aturan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Keteladanan tokoh berpengaruh, tetapi bukan akar penyebab paling langsung dari pelanggaran aturan oleh masyarakat luas."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rendahnya kesadaran hukum masyarakat adalah faktor utama mengapa peraturan yang sudah ada tetap dilanggar."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kurangnya sosialisasi merupakan faktor eksternal pendukung, namun kepatuhan tetap bergantung pada kesadaran warga."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pelanggaran peraturan tidak semata-mata disebabkan tingkat pendidikan formal yang rendah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bertentangan dengan premis soal bahwa peraturan yang wajib ditaati sebenarnya sudah ada."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika soal menyatakan aturan sudah ada tetapi tetap dilanggar, akar masalahnya hampir selalu merujuk pada kesadaran hukum internal masyarakat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0437",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Nilai subjektif Pancasila artinya nilai-nilai tersebut adalah hasil pemikiran bangsa Indonesia sendiri sepanjang sejarahnya. Berikut ini yang termasuk dalam nilai subjektif Pancasila yang tepat yaitu?",
+    "gambar_url": null,
+    "opsi_a": "Nilai-nilai Pancasila terkait dengan hidup kemanusiaan yang mutlak antara manusia dengan Tuhan, antara manusia dengan manusia lain dan antara manusia dengan lingkungannya",
+    "opsi_b": "Pancasila dalam Pembukaan UUD Tahun 1945 menurut ilmu hukum memenuhi syarat sebagai kaidah negara yang fundamental, tidak dapat diabaikan oleh setiap orang atau bada kecuali pembentuk negara yaitu PPKI yang sekarang sudah tidak ada",
+    "opsi_c": "Pembukaan UUD Tahun 1945 secara hukum tidak dapat diubah oleh siapa pun termasuk MPR hasil pemilihan umum. Mengubah Pembukaan UUD Tahun 1945 artinya membubarkan negara Indonesia",
+    "opsi_d": "Nilai-nilai Pancasila mengandung tujuan nilai kerohanian yaitu nilai kebenaran, keadilan, kebaikan, kebijaksanaan, etis, estetis dan religius yang perwujudannya sesuai dengan kepribadian bangsa Indoesia",
+    "opsi_e": "Nilai-nilai yang ada dalam Pancasila diakui kebenarannya dan keadilannya oleh bangsa-bangsa lain di dunia",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Nilai subjektif Pancasila artinya nilai-nilai tersebut adalah hasil pemikiran bangsa Indonesia sendiri sepanjang sejarahnya. Artinya, nilai- nilai Pancasila mengandung tujuan nilai kerohanian yaitu nilai kebenaran, keadilan, kebaikan, kebijaksanaan, etis, estetis dan religius yang perwujudannya sesuai dengan kepribadian bangsa Indoesia",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Nilai subjektif Pancasila",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada nilai Pancasila sebagai hasil pemikiran dan kepribadian bangsa Indonesia."
+        },
+        {
+          "frasa": "hasil pemikiran bangsa Indonesia sendiri",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ciri khas nilai subjektif yang lahir dari jati diri dan budaya bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pernyataan tentang hubungan manusia dengan Tuhan, sesama, dan lingkungan adalah ciri nilai objektif Pancasila."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kedudukan Pembukaan UUD 1945 sebagai kaidah fundamental negara merupakan aspek nilai objektif secara yuridis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Ketentuan bahwa Pembukaan UUD 1945 tidak dapat diubah termasuk konsekuensi nilai objektif konstitusional."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Nilai kerohanian yang selaras dengan kepribadian bangsa Indonesia adalah perwujudan tepat dari nilai subjektif Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengakuan keadilan dan kebenaran Pancasila oleh bangsa lain mencerminkan sifat nilai objektif yang universal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan nilai subjektif (bersumber dari kepribadian dan pemikiran bangsa Indonesia) dengan nilai objektif (berlaku universal dan fundamental secara hukum).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0438",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Nilai-nilai Pancasila terkait dengan hidup kemanusiaan yang mutlak antara manusia dengan Tuhan, antara manusia dengan manusia lain dan antara manusia dengan lingkungannya. Nilai yang terkandung dalam pernyataan tersebut adalah?",
+    "gambar_url": null,
+    "opsi_a": "Nilai subjektif",
+    "opsi_b": "Nilai objektif",
+    "opsi_c": "Nilai falsafah",
+    "opsi_d": "Nilai heterogenitas",
+    "opsi_e": "Nilai homogenitas",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Nilai-nilai Pancasila terkait dengan hidup kemanusiaan yang mutlak antara manusia dengan Tuhan, antara manusia dengan manusia lain dan antara manusia dengan lingkungannya. Nilai yang terkandung dalam pernyataan tersebut merupakan nilai objektif Pancasila.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "hidup kemanusiaan yang mutlak",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kata 'mutlak' menandakan keberlakuan universal lintas ruang dan waktu."
+        },
+        {
+          "frasa": "antara manusia dengan Tuhan, antara manusia dengan manusia lain",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Relasi dasar kemanusiaan yang menjadi landasan nilai objektif Pancasila."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Nilai subjektif berfokus pada Pancasila sebagai produk budaya dan kepribadian khas Indonesia, bukan kemutlakan universal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Hubungan mutlak manusia dengan Tuhan, sesama, dan lingkungan mencerminkan nilai objektif Pancasila yang diakui universal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Falsafah adalah kedudukan Pancasila sebagai dasar pemikiran, bukan kategori dikotomi subjektif-objektif."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Heterogenitas merujuk pada keberagaman sosial, bukan klasifikasi nilai Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Homogenitas berarti keseragaman dan tidak relevan dengan klasifikasi nilai Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Frasa 'mutlak' dan relasi universal kemanusiaan selalu mengarah pada nilai objektif Pancasila.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0439",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berdasarkan UUD 1945 Pasal 1 Ayat 1 menyatakan bahwa Negara Indonesia adalah Negara Kesatuan yang berbentuk Republik.. Perbedaan negara kesatuan dengan negara serikat terletak pada?",
+    "gambar_url": null,
+    "opsi_a": "Jabatan kepala Negara",
+    "opsi_b": "Sistem pemerintahan",
+    "opsi_c": "Hak untuk mengatur daerahnya",
+    "opsi_d": "Jumlah undang-undang dasar yang dimiliki",
+    "opsi_e": "Kedaulatan keluar dipegang oleh pemerintah pusat",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Berdasarkan UUD 1945 Pasal 1 Ayat 1 menyatakan bahwa negara Indonesia adalah negara kesatuan yang berbentuk republik. Perbedaan negara kesatuan dengan negara serikat terletak pada sistem pemerintahannya.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Negara Kesatuan yang berbentuk Republik",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada bentuk negara Indonesia menurut Pasal 1 Ayat 1 UUD 1945."
+        },
+        {
+          "frasa": "Perbedaan negara kesatuan dengan negara serikat",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan pembeda utama struktur penyelenggaraan negara antara unitaris dan federal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Baik negara kesatuan maupun serikat sama-sama dapat memiliki presiden atau raja sebagai kepala negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai pembagian kewenangan dan susunan pemerintahan pusat-daerah dalam sistem penyelenggaraan negaranya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Negara kesatuan dengan desentralisasi tetap memberi hak mengatur daerah, sehingga bukan pembeda mutlak."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jumlah konstitusi memang berbeda secara teknis, namun kunci soal menekankan sistem penyelenggaraan pemerintahannya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dalam negara kesatuan maupun serikat, kedaulatan keluar umumnya tetap dipegang pemerintah pusat/federal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pahami konteks istilah 'sistem pemerintahan' pada soal bentuk negara yang merujuk pada pola hubungan kewenangan pusat dan daerah.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0440",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Bacalah berita di bawah ini! Pada 2001 silam, terjadi konflik antara suku di Sampit.Tragedi itu dapat dikatakan sebagai kerusuhan paling mengerikan yang pernah terjadi di Indonesia. Penyebab konflik ini diduga akibat adanya warga Dayak yang dibantai oleh Warga Madura yang menetap di sana. Versi lain mengatakan jika kedua suku saling membakar rumah dan mengakibatkan Suku Dayak yang memenuhi hampir semua wilayah Kalimantan Tengah murka. Karena tragedi ini 500 orang dikabarkan meninggal dunia, 100 di antaranya mengalami pemenggalan kepala oleh Suku Dayak.Pemenggalan ini dilakukan oleh Suku Dayak karena mereka ingin mempertahankan wilayah yang saat itu mulai dikuasai oleh Suku Madura.Pihak Kepolisian setempat sebenarnya sudah menangkap orang-orang yang dianggap sebagai dalang dari kerusuhan.Namun setelah ditangkap, Kantor Polisi justru dikepung oleh Suku Dayak hingga Polisi tepaksa melepaskan kembali tahanan.Konflik yang terjadi di tahun 2001 ini akhirnya berakhir setelah setahun berlangsung. (Sumber :https://www.ayocirebon.com/read) Berdasarkan berita di atas, penyebab utama konflik yaitu",
+    "gambar_url": null,
+    "opsi_a": "Perbedaan SARA",
+    "opsi_b": "Perbedaan kebudayaan",
+    "opsi_c": "Perbedaan agama dan kepercayaan",
+    "opsi_d": "Perbedaan keyakinan dan adat istiadat",
+    "opsi_e": "Perbedaan golongan antar lintas daerah",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penyebab utama konflik yang terjadi antara suku Sampit, Dayak dan Madura yaitu perbedaan SARA (Suku Agama Ras dan Antar golongan).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "konflik antara suku di Sampit",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menunjukkan inti peristiwa berupa benturan antarsuku (Dayak dan Madura)."
+        },
+        {
+          "frasa": "penyebab utama konflik",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan akar masalah sosial yang memicu tragedi Sampit."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Konflik Dayak dan Madura di Sampit merupakan konflik horizontal yang dipicu sentimen SARA (khususnya aspek suku/etnis)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Perbedaan kebudayaan terlalu umum dan tidak spesifik mencakup dimensi konflik etnis-sosial dalam kerangka SARA."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks berita secara eksplisit menyoroti pertikaian antarsuku, bukan perbedaan agama atau kepercayaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fokus berita adalah benturan dua kelompok suku, bukan perselisihan keyakinan keagamaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah golongan antar lintas daerah kurang tepat dibanding kategori baku SARA."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Konflik horizontal antar-etnis atau antar-kelompok identitas dalam soal TWK diklasifikasikan sebagai isu SARA.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0441",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Konflik antara Gerakan Aceh Merdeka atau GAM dengan pemerintah sempat menjadi perhatian internasional. Konflik ini terjadi akibat banyak dari milisi GAM menginginkan lepas dari Indonesia. Sayangnya pemerintah tak mau hingga adu kekuatan terjadi selama bertahun-tahun. Konflik ini akhirnya selesai setelah muncul sebuah kesepakatan yang salah satunya adalah membuat Aceh menjadi daerah otonomi khusus. Selain GAM adalah lagi RMS atau Republik Maluku Selatan dan Operasi Papua Merdeka atau OPM. Kelompok ini menginginkan merdeka dan lepas dari Indonesia. Untuk memenuhi hasrat ini tindakan-tindakan pemberontakan kerap terjadi dan membuat warga sekitar merasa sangat terganggu. Pasalnya gerakan separatis seperti ini hanya akan membuat situasi menjadi buruk. Konflik GAM dan OPM merupakan salah satu bentuk penyimpangan pancasila yaitu sila ke ?",
+    "gambar_url": null,
+    "opsi_a": "Satu",
+    "opsi_b": "Dua",
+    "opsi_c": "Tiga",
+    "opsi_d": "Empat",
+    "opsi_e": "Lima Konflik GAM dan OPM merupakan salah satu bentuk gerakan separatis. Semua tindakan separatis dan ingin memecah belah tidak mempertahankan persatuan adalah penyimpangan sila ketiga.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Gerakan Aceh Merdeka",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Contoh gerakan separatis yang mengancam keutuhan NKRI."
+        },
+        {
+          "frasa": "gerakan separatis",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kata kunci utama yang bertentangan dengan nilai Persatuan Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama berkaitan dengan ketuhanan dan kebebasan beragama, bukan keutuhan wilayah negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kedua mengatur nilai kemanusiaan dan HAM, bukan ancaman separatisme terhadap persatuan nasional."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Gerakan separatis seperti GAM, RMS, dan OPM ingin memisahkan diri sehingga menyimpang langsung dari Sila Ketiga (Persatuan Indonesia)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berkaitan dengan demokrasi dan musyawarah mufakat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kelima berfokus pada keadilan sosial; opsi ini juga mengandung kebocoran teks pembahasan pada data sumber."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Setiap tindakan separatisme atau upaya memecah belah NKRI pasti merupakan pelanggaran Sila Ketiga Pancasila.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0442",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pernyataan di bawah ini yang mencerminkan Pancasila sila kemanusiaan yang tepat adalah?",
+    "gambar_url": null,
+    "opsi_a": "Keputusan yang diambil harus dapat dipertanggung jawabkan secara moral kepada Tuhan Yang Maha Esa, menjunjung tinggi harkat dan martabat manusia serta nilai-nilai kebenaran dan keadilan",
+    "opsi_b": "Hormat menghormati dan bekerja sama antar pemeluk agama dan penganut-penganut kepercayaan yang berbeda-beda sehingga terbina kerukunan hidup",
+    "opsi_c": "Bangsa Indonesia merasa dirinya sebagai bagian dari seluruh umat manusia, karena itu dikembangkan sikap hormat- menghormati dan bekerja sama dengan bangsa lain",
+    "opsi_d": "Mengembangkan perbuatan-perbuatan yang luhur yang mencerminkan sikap dan suasana kekeluargaan dan gotong-royong",
+    "opsi_e": "Percaya dan takwa kepada Tuhan Yang Maha Esa sesuai dengan agama dan kepercayaan masing-masing menurut dasar kemanusiaan yang adil dan beradab",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pernyataan yang sesuai dengan pancasila sila kemanusiaan atau sila kedua adalah bangsa Indonesia merasa dirinya sebagai bagian dari seluruh umat manusia, karena itu dikembangkan sikap hormat-menghormati dan bekerja sama dengan bangsa lain. Pernyataan tersebut mengandung arti bahwa setiap orang hendaknya mampu bertoleransi tanpa membedakan satu sama lain.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila sila kemanusiaan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Merujuk langsung pada Sila Kedua: Kemanusiaan yang Adil dan Beradab."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pernyataan tersebut merupakan butir pengamalan Sila Keempat (tanggung jawab moral dalam musyawarah)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerukunan antarumat beragama dan kepercayaan merupakan butir pengamalan Sila Pertama."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Merasa sebagai bagian dari seluruh umat manusia serta saling menghormati antarbangsa adalah butir resmi Sila Kedua."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sikap kekeluargaan dan gotong-royong merupakan butir pengamalan Sila Kelima."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Percaya dan takwa kepada Tuhan Yang Maha Esa merupakan butir pengamalan Sila Pertama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kenali butir Sila Kedua lewat kata kunci 'martabat manusia', 'persamaan derajat', atau 'bagian dari seluruh umat manusia'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0443",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Sikap di bawah ini yang paling sesuai dengan Pancasila yang dilambangkan dengan padi dan kapas, yaitu?",
+    "gambar_url": null,
+    "opsi_a": "Tidak bergaya hidup mewah",
+    "opsi_b": "Tidak semena-mena terhadap orang lain",
+    "opsi_c": "Gemar melakukan kegiatan kemanusiaan",
+    "opsi_d": "Tidak memaksakan suatu agama dan kepercayaan kepada orang lain",
+    "opsi_e": "Mengembangkan sikap hormat menghormati dan bekerja sama dengan bangsa lain",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sikap yang paling sesuai dengan Pancasila yang dilambangkan dengan padi dan kapas atau sila kelima dalam pancasila adalah tidak bergaya hidup mewah (tidak boros).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dilambangkan dengan padi dan kapas",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Padi dan kapas adalah lambang Sila Kelima Pancasila."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tidak bergaya hidup mewah dan tidak bersikap boros merupakan butir resmi Sila Kelima (lambang padi dan kapas)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak semena-mena terhadap orang lain termasuk pengamalan Sila Kedua (lambang rantai)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Gemar melakukan kegiatan kemanusiaan adalah pengamalan Sila Kedua."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak memaksakan agama dan kepercayaan adalah pengamalan Sila Pertama (lambang bintang)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hormat-menghormati dan bekerja sama dengan bangsa lain merupakan pengamalan Sila Kedua."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Padi dan kapas melambangkan Sila Kelima; padankan dengan butir pengamalan tentang keadilan sosial, hak milik, dan gaya hidup sederhana.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0444",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pandu adalah seorang siswa yang kaya. Orang tuanya adalah pengusaha konveksi sekaligus donatur di sekolahnya. Tidak hanya itu, Pandu juga merupakan siswa yang pintar. Hampir setiap terima rapor, Pandu selalu ranking satu. Akan tetapi, dia hampir tidak memiliki teman akrab. Hal tersebut dikarenakan sikap Pandu yang sombong dan suka meremehkan teman lainnya. Khususnya teman yang dia anggap kurang mampu dan bodoh. Perilaku Pandu sebagai seorang siswa yang sombong tidak mencerminkan perilaku sesuai pancasila sila ke?",
+    "gambar_url": null,
+    "opsi_a": "Lima",
+    "opsi_b": "Empat",
+    "opsi_c": "Tiga",
+    "opsi_d": "Dua",
+    "opsi_e": "Satu Perilaku sombong tidak mencerminkan perilaku sesuai pancasila sila kedua. Karena, sombong berarti meremehkan orang lain, semena- mena, serta melanggar hak asasi manusia.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sombong dan suka meremehkan teman lainnya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menunjukkan sikap tidak menghargai derajat dan martabat sesama manusia."
+        },
+        {
+          "frasa": "tidak mencerminkan perilaku sesuai pancasila",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Meminta identifikasi sila yang dilanggar oleh perilaku merendahkan orang lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kelima lebih menekankan pemerataan hak dan keadilan sosial, bukan perendahan martabat personal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berkaitan dengan musyawarah dan demokrasi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga berfokus pada persatuan bangsa dan cinta tanah air."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sikap sombong dan meremehkan orang lain melanggar prinsip persamaan derajat dan martabat manusia pada Sila Kedua."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama mengatur hubungan ketuhanan dan toleransi beragama; opsi ini juga mengandung kebocoran pembahasan di data sumber."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perilaku meremehkan, semena-mena, atau merendahkan martabat sesama selalu mengarah pada pelanggaran Sila Kedua.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0445",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Tim gabungan yang melakukan pencarian para korban susur sungai SMPN 1 Turi Sleman, pagi ini menemukan lagi 2 korban dalam kondisi meninggal. Keduanya adalah korban terakhir. Dengan ditemukannya keduanya, seluruh korban hilang telah ditemukan. Pada Sabtu malam, sekitar pukul 21.00 WIB, Basarnas menutup operasi pencarian siswa SMPN 1 Turi di hari kedua dengan pertimbangan jarak pandang terbatas. Pencarian dilanjutkan hari ini dan ternyata membuahkan hasil. Pencarian hari ini dimulai sekitar pukul 06.00 WIB untuk mencari dua siswa yang belum ditemukan yakni Yasinta Bunga (13) dan Zahra Imelda (12). Sedangkan delapan korban lain sudah berhasil dievakuasi dan dinyatakan meninggal dunia. Upaya yang dilakukan oleh tim gabungan dalam pencarian korban susur sungai merupakan bentuk pengamalan pancasila yang dilambangkan oleh?",
+    "gambar_url": null,
+    "opsi_a": "Kepala banteng",
+    "opsi_b": "Pohon beringin Tim gabungan yang melakukan pencarian para korban susur sungai SMPN 1 Turi Sleman, pagi ini menemukan lagi 2 korban dalam kondisi meninggal. Keduanya adalah korban terakhir. Dengan ditemukannya keduanya, seluruh korban hilang telah ditemukan. Pada Sabtu malam, sekitar pukul 21.00 WIB, Basarnas menutup operasi pencarian siswa SMPN 1 Turi di hari kedua dengan pertimbangan jarak pandang terbatas. Pencarian dilanjutkan hari ini dan ternyata membuahkan hasil. Pencarian hari ini dimulai sekitar pukul 06.00 WIB untuk mencari dua siswa yang belum ditemukan yakni Yasinta Bunga (13) dan Zahra Imelda (12). Sedangkan delapan korban lain sudah berhasildievakuasi dan dinyatakan meninggal dunia.",
+    "opsi_c": "Padi dan kapas",
+    "opsi_d": "Bintang",
+    "opsi_e": "Rantai Upaya yang dilakukan oleh tim gabungan dalam pencarian korban susur sungai merupakan bentuk aksi kemanusiaan dan rasa peduli. Hal ini sejalan dengan pengamalan pancasila yang dilambangkan oleh rantai. Rantai adalah lambing dari sila kedua.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pencarian para korban susur sungai",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menggambarkan aksi kemanusiaan dan solidaritas menolong korban bencana."
+        },
+        {
+          "frasa": "dilambangkan oleh",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Meminta simbol Pancasila yang sesuai dengan aksi kemanusiaan tersebut."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepala banteng adalah lambang Sila Keempat (kerakyatan/musyawarah)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pohon beringin adalah lambang Sila Ketiga (persatuan); opsi ini juga rusak karena berisi duplikasi teks soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Padi dan kapas adalah lambang Sila Kelima (keadilan sosial)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bintang adalah lambang Sila Pertama (ketuhanan)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Aksi kemanusiaan dan kepedulian menolong korban mencerminkan Sila Kedua yang dilambangkan rantai (meski opsi di CSV bocor dengan pembahasan)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kegiatan SAR, pertolongan bencana, dan aksi sosial kemanusiaan merupakan pengamalan Sila Kedua (lambang rantai).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0446",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "Pada tahun 1997 Sandiaga Uno bersama teman SMA-nya, Rosan Perkasa Roeslani, mendirikan perusahaan penasihat keuangan bernama PT Recapital Advisors. Salah satu mentor bisnisnya adalah William Soeryadjaya yang merupakan pendiri PT ASTRA International. Kemudian, pada 1998 ia dan Edwin Soeryadjaya -putra William- mendirikan perusahaan investasi bernama PT Saratoga Investama Sedaya. Bidang usahanya meliputi pertambangan, telekomunikasi, dan produk kehutanan. Mekanisme kinerja perusahaan tersebut adalah menghimpun modal investor untuk mengakuisisi perusahaan-perusahaan yang mengalami masalah keuangan. Kinerja perusahaan yang krisis itu kemudian dibenahi dan dikembangkan. Setelah kembali sehat, aset perusahaan tersebut dijual kembali dengan nilai yang lebih tinggi. Dari cerita di atas, nilai integritas paling utama yang dapat diteladani yaitu?",
+    "gambar_url": null,
+    "opsi_a": "Etos kerja dan kegigihan",
+    "opsi_b": "Tanggung jawab",
+    "opsi_c": "Kejujuran",
+    "opsi_d": "Disiplin tinggi",
+    "opsi_e": "Kreatif Nilai integritas yang perlu diteladani dari perjalanan kesuksesan Sandiaga Uno adalah etos kerja yang tinggi serta kegigihan.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kinerja perusahaan yang krisis itu kemudian dibenahi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menggambarkan kerja keras dan ketekunan memulihkan perusahaan bermasalah."
+        },
+        {
+          "frasa": "nilai integritas paling utama",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Meminta nilai etos kerja dari kisah kegigihan membangun bisnis."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Upaya membenahi perusahaan krisis hingga sehat dan bernilai tinggi mencerminkan etos kerja keras serta kegigihan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tanggung jawab memang ada dalam pengelolaan usaha, tetapi narasi paling menonjolkan ketekunan dan kerja keras."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Narasi tidak membahas aspek kejujuran dalam pelaporan atau anti-kecurangan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Narasi tidak menyoroti ketaatan pada aturan waktu atau tata tertib."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kreatif lebih dekat ke inovasi, sedangkan teks menonjolkan kegigihan; opsi ini juga mengandung bocoran pembahasan di CSV."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Nilai integritas KPK meliputi 9 nilai (jujur, peduli, mandiri, disiplin, tanggung jawab, kerja keras, sederhana, berani, adil); cocokkan dengan aksi utama di teks.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0447",
+    "subtes": "TWK",
+    "topik_2026": "Integritas & Anti-Korupsi",
+    "pertanyaan": "Erza melewatkan deadline untuk proyek yang penting karena dua anggota timnya tidak memberikan pekerjaan yang diharapkan. Alih-alih menyalahkan anggota tim, Erza mengambil tindakan terhadap keterlambatan tersebut dengan memastikan untuk melakukan perbaikan terhadap proses kerja dan pelatihan anggota timnya agar mencegah peristiwa yang sama terulang kembali. Sikap Erza merupakan salah satu bentuk integritas yaitu?",
+    "gambar_url": null,
+    "opsi_a": "Disiplin",
+    "opsi_b": "Tenggang rasa",
+    "opsi_c": "Semangat tinggi",
+    "opsi_d": "Tanggung jawab",
+    "opsi_e": "Berjiwa kepemimpinan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Erza melewatkan deadline untuk proyek yang penting karena dua anggota timnya tidak memberikan pekerjaan yang diharapkan. Alih-alih menyalahkan anggota tim, Erza mengambil tindakan terhadap keterlambatan tersebut dengan memastikan untuk melakukan perbaikan terhadap proses kerja dan pelatihan anggota timnya agar mencegah peristiwa yang sama terulang kembali. Sikap Erza dalam mengambil tindakan dengan memastikan melakukan perbaikan terhadap proses kerja timnya merupakan salah satu sikap bertanggung jawab.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Alih-alih menyalahkan anggota tim",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menunjukkan sikap tidak melempar kesalahan dan mengambil alih tanggung jawab."
+        },
+        {
+          "frasa": "melakukan perbaikan terhadap proses kerja",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Bentuk konkret pertanggungjawaban pemimpin atas kegagalan tim."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Disiplin berkaitan dengan kepatuhan waktu/aturan, sedangkan Erza justru melewati tenggat dan berfokus pada perbaikan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tenggang rasa berfokus pada empati sosial, bukan pengambilan akuntabilitas atas hasil kerja tim."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Semangat tinggi terlalu umum dan tidak menjelaskan inti sikap tidak menyalahkan orang lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menanggung akibat keterlambatan tim tanpa menyalahkan bawahan serta memperbaiki sistem kerja adalah wujud tanggung jawab."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jiwa kepemimpinan terlihat, namun dalam taksonomi nilai integritas sikap tersebut spesifik disebut tanggung jawab."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jika tokoh tidak menyalahkan orang lain dan langsung membenahi kesalahan, nilai integritas yang diuji adalah tanggung jawab.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0448",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Indonesia merupakan bangsa yang masyarakatnya memiliki keragaman suku, ras,agama, dan adat kebiasaan.Keragaman itu pula yang menjadi suatu kekayaan akan potensi yang dimiliki olehbangsa Indonesia. Sama halnya pada Butet, dia merupakan karyawan yang bersukuBatak, pada suatu hari Butet ditugaskan oleh atasan untuk dipindahkan ke daerahBali. Pada awalnya Butet belum pernah berkunjung ke daerah tersebut danpengalaman tersebut merupakan pertama kali. Selang beberapa minggu Butet berkunjung ke suatu objek wisata dan tanpa sengaja dia merusak barang di objekwisata tersebut. Sikap yang paling tepat yang harus Butet lakukan pertama kali adalah?",
+    "gambar_url": null,
+    "opsi_a": "Berusaha mencari barang yang rusak tersebut dan menggantikannya",
+    "opsi_b": "Mengantikan barang tersebut dan menyesali atas perbuatan yang telah dilakukan",
+    "opsi_c": "Meminta maaf kepada pihak terkait serta menerima konsekuensinya sesuai norma adat yang berlaku",
+    "opsi_d": "Menggantikannya barang tersebut berapapun harganya karena hal tersebut merupakan tanggung jawab Butet",
+    "opsi_e": "Bersikap kreatif sebisa mungkin agar barang tersebut masih dapat diperbaiki dan saya tidak akan mengulangi kembali",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sikap yang paling tepat yang harus dilakukan pertama kali ketika kita melakukan kesalahan adalah meminta maaf kepada pihak terkait serta menerima konsekuensinya sesuai adat yang berlaku.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tanpa sengaja dia merusak barang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menunjukkan kesalahan tidak disengaja di lingkungan budaya setempat."
+        },
+        {
+          "frasa": "harus Butet lakukan pertama kali",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan langkah etis awal saat melakukan pelanggaran di wilayah adat lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mengganti barang tanpa meminta maaf terlebih dahulu mengabaikan etika dan norma adat setempat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penyesalan dan ganti rugi penting, tetapi langkah pertama yang beradab adalah meminta maaf kepada pihak terkait."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Meminta maaf terlebih dahulu dan siap menerima konsekuensi sesuai norma adat menunjukkan sikap bertanggung jawab dan menghargai budaya lokal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menekankan pembayaran uang saja terkesan mengabaikan tata krama adat setempat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memperbaiki sendiri barang milik objek wisata tanpa izin pengelola tidak tepat secara etika."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal sikap berbudaya di daerah baru, langkah pertama saat berbuat salah selalu dimulai dengan meminta maaf dan menghormati norma adat setempat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0449",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Jakarta, CNN Indonesia Direktorat Jenderal Pajak Kementrian Keuangan (DJP Kemenkeu) mengungkapkan perusahaan bidang teknologi Google telah membayar penuh kewajiban pajaknya tahun 2015 pada hari ini, Kamis - 30 November. Jenis pajak yang dibayarkan terdiri dari PPN dan PPh. Dengan pembayaran pajak oleh Google ini, maka Indonesia menjadi salah satu negara yang mampu mengejar pajak dari perusahaan asal AS. Selain Indonesia, baru ada tiga negara lain yang juga mampu mendapatkan penerimaan pajak dari Google yaitu Inggris, India, dan Australia. Direktur Jenderal Pajak Ken Dwijugiasteadi mengatakan, pembayaran pajak ini dilakukan melalui enam billing yang dibayarkan langsung dari AS. Berdasarkan kutipan di atas, maka realitas kehidupan masyarakat berpedoman pada?",
+    "gambar_url": null,
+    "opsi_a": "Persatuan",
+    "opsi_b": "Ketuhanan",
+    "opsi_c": "Kemanusiaan",
+    "opsi_d": "Keadilan sosial",
+    "opsi_e": "Permusyawaratan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Membayar pajak merupakan contoh realitas kehidupan masyarakat yang berpedoman pada sila kelima (keadilan sosial bagi seluruh rakyat Indonesia).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "membayar penuh kewajiban pajaknya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pajak adalah instrumen pemerataan pembangunan dan keadilan sosial."
+        },
+        {
+          "frasa": "realitas kehidupan masyarakat berpedoman pada",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menanyakan nilai sila Pancasila yang tercermin dari kepatuhan pajak."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Persatuan berfokus pada integrasi bangsa, bukan kewajiban fiskal untuk kesejahteraan bersama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ketuhanan mengatur kehidupan beragama dan moral spiritual."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kemanusiaan berfokus pada pengakuan harkat manusia dan aksi kemanusiaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kepatuhan membayar pajak mendukung pembiayaan negara untuk kesejahteraan umum, sesuai Sila Kelima (Keadilan Sosial)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Permusyawaratan berfokus pada pengambilan keputusan demokratis."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Topik pajak, APBN, dan pemerataan kesejahteraan rakyat selalu beririsan dengan Sila Kelima Pancasila.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0450",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Pemerintah RI dan Belanda sebelumnya pada 17 Agustus1947 sepakat untuk melakukan gencatan senjata hingga ditandatanganinya persetujuan Renville, tetapi pertempuran terus terjadi antara tentara Belanda dengan berbagai laskar-laskar yang tidak termasuk TNI, dan sesekali unit pasukan TNI juga terlibat baku tembak dengan tentara Belanda, seperti yang terjadi antara Karawang dan Bekasi Wilayah Indonesia yang diakui sesuai perjanjian Renville yaitu?",
+    "gambar_url": null,
+    "opsi_a": "Jawa Tengah, Yogyakarta, dan Sumatra",
+    "opsi_b": "Jawa Timur, Yogyakarta, dan Bali",
+    "opsi_c": "Sumatra, Madura, Jawa Tengah",
+    "opsi_d": "Jakarta, Sumatra, dan Madura",
+    "opsi_e": "Jawa, Sumatra, Bali",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Wilayah Indonesia yang diakui sesuai perjanjian Renville yaitu Jawa Tengah, Yogyakarta, Sumatra.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Wilayah Indonesia yang diakui sesuai perjanjian Renville",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan wilayah de facto RI pasca-Perjanjian Renville (1948)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Perjanjian Renville mempersempit wilayah de facto RI hanya meliputi Jawa Tengah, Yogyakarta, dan sebagian Sumatra."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jawa Timur dan Bali berada di luar wilayah kekuasaan RI menurut garis demarkasi Van Mook pada Renville."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Madura diakui sebagai bagian wilayah RI pada Perjanjian Linggarjati (Jawa, Madura, Sumatra), bukan Renville."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jakarta (Batavia) dikuasai Belanda dan Madura tidak termasuk wilayah RI dalam Perjanjian Renville."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Seluruh Jawa dan Bali bukan cakupan pengakuan wilayah RI dalam Perjanjian Renville."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hafalkan perbedaan wilayah RI: Linggarjati (Jawa, Madura, Sumatra) vs Renville (Jawa Tengah, Yogyakarta, sebagian Sumatra).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0451",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pada masa orde baru, kabinet Sukiman dianggapmelakukan penyimpangan dari politik luar negeri bebas aktif sebab?",
+    "gambar_url": null,
+    "opsi_a": "Indonesia memihak blok barat dan menolak blok timur",
+    "opsi_b": "Adanya peristiwa 17 oktober yang didahului unjuk rasa",
+    "opsi_c": "Indonesia mendapat bantuan senjata dari uni Soviet",
+    "opsi_d": "Indonesia menjalin hubungan bilateral dengan Singapura",
+    "opsi_e": "Ditandatanganinya kerja sama dengan AS atas dasar Mutual Security Act (MSA)",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada masa orde baru, kabinet Sukiman dianggapmelakukan penyimpangan dari politik luar negeri bebas aktif sebab dianggap memihak blok barat dan menolak blok timur.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kabinet Sukiman",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kabinet pada era Demokrasi Liberal (1951–1952), keliru disebut Orde Baru di soal."
+        },
+        {
+          "frasa": "penyimpangan dari politik luar negeri bebas aktif",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Merujuk pada kerja sama MSA dengan AS yang dinilai condong ke Blok Barat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kabinet Sukiman dianggap menyimpang dari politik bebas aktif karena dinilai memihak Blok Barat (AS) melalui kerja sama MSA."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Peristiwa 17 Oktober 1952 terjadi pada masa Kabinet Wilopo terkait desakan pembubaran parlemen."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bantuan militer Uni Soviet terjadi pada era Demokrasi Terpimpin (pembebasan Irian Barat), bukan Kabinet Sukiman."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hubungan bilateral dengan Singapura bukan penyebab jatuhnya Kabinet Sukiman."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penandatanganan MSA dengan AS sebenarnya adalah wujud konkret pemihakan ke Blok Barat, sehingga tumpang tindih dengan kunci."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan kesalahan zaman pada soal (Kabinet Sukiman adalah era 1951–1952, bukan Orde Baru) serta tumpang tindih antara Blok Barat dan MSA.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0452",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Perhatikan kalimat berikut! Dua solusi yang ditawarkan dalam editorial ini adalah pemanfaatan kemajuan teknologi melalui palapa ring. Makna kata palapa ring adalah?",
+    "gambar_url": null,
+    "opsi_a": "Program pemerintah untuk menaikkan nilai mata uang Indonesia",
+    "opsi_b": "Program pemerintah untuk pembangunan pendidikan di Indonesia",
+    "opsi_c": "Program pemerintah untuk pembangunan ekonomi pemerintah",
+    "opsi_d": "Program pemerintah untuk menarik minat wisatawan asing ke Indonesia",
+    "opsi_e": "Program pemerintah untuk memajukan budaya di Indonesia",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Makna kata “palapa ring” adalah program pemerintah untuk meningkatkan pendidikan di Indonesia.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pemanfaatan kemajuan teknologi melalui palapa ring",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat ini merujuk pada proyek teknologi informasi Palapa Ring."
+        },
+        {
+          "frasa": "Makna kata palapa ring",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kunci di bank soal menyebut pendidikan, padahal faktanya Palapa Ring adalah jaringan serat optik telekomunikasi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Palapa Ring bukan kebijakan moneter untuk menaikkan nilai tukar rupiah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci jawaban bank soal (konteks editorial pendidikan), meskipun secara faktual Palapa Ring adalah proyek jaringan serat optik telekomunikasi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak mendefinisikan program pembangunan ekonomi secara langsung."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Palapa Ring bukan program promosi pariwisata mancanegara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Palapa Ring bukan program khusus pemajuan kebudayaan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu verifikasi manual karena secara faktual Palapa Ring adalah proyek infrastruktur jaringan serat optik nasional, bukan program pendidikan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0453",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Bacalah teks berikut! Semburan lumpur, air, dan gas baru keluar dari halaman belakang rumah salah seorang penduduk warga Desa Mendi, Kecamatan Porong, Kabupaten Sidoarjo.Semburan ini merupakan semburan ke-59 yang muncul di sekitaran pusat semburan utama. Menurut seorang ahli dari Leader Team Fergaco, perusahaan yang mengawasi gas-gas berbahaya disekitar pusat semburan, semburan sama dengan 58 semburan liar sebelumnya. Semburan liar itu juga tidak berbahaya dan akan membesar. Kalau dibiarkan semburan itu akan mengecil sendiri. Untuk menutup semburan, hari ini akan dimasukkan 100 kilogram semen ke dalam lubang asal semburan. Ide pokok dari paragraf kedua bacaan di atas adalah?",
+    "gambar_url": null,
+    "opsi_a": "Munculnya semburan liar",
+    "opsi_b": "Mengecilnya semburan liar",
+    "opsi_c": "Penutupan lubang semburan",
+    "opsi_d": "Pengawasan gas oleh tim ahli",
+    "opsi_e": "Pendapat tentang semburan liar",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bacalah teks berikut! Semburan lumpur, air, dan gas baru keluar dari halaman belakang rumah salah seorang penduduk warga DesaMendi, Kecamatan Porong, Kabupaten Sidoarjo.Semburan ini merupakan semburan ke-59 yang muncul di sekitaranpusat semburan utama. Menurut seorang ahli dari Leader Team Fergaco, perusahaan yang mengawasi gas-gas berbahaya disekitar pusat semburan, semburan sama dengan 58 semburan liar sebelumnya. Semburan liar itu juga tidak berbahaya dan akan membesar. Kalau dibiarkan semburan itu akan mengecil sendiri. Untuk menutup semburan, hari ini akan dimasukkan Ide pokok dari paragraf kedua pada bacaan adalah pendapat tentang semburan liar.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Menurut seorang ahli dari Leader Team Fergaco",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menandai bagian paragraf kedua yang berisi penilaian ahli terhadap semburan liar."
+        },
+        {
+          "frasa": "Ide pokok dari paragraf kedua",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan gagasan utama pernyataan ahli mengenai sifat semburan liar."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Munculnya semburan ke-59 dibahas pada bagian awal (paragraf pertama), bukan paragraf kedua."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mengecilnya semburan hanya satu rincian dari penjelasan ahli, belum mencakup keseluruhan gagasan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penutupan lubang dengan semen adalah rincian penutup, bukan gagasan utama pendapat ahli."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengawasan gas hanya keterangan profesi ahli, bukan inti informasi paragraf kedua."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Seluruh bagian kedua berpusat pada pendapat ahli mengenai karakteristik dan bahaya semburan liar."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ide pokok paragraf dicari dengan merangkum subjek dan inti bahasan paling umum yang menaungi kalimat-kalimat penjelasnya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0454",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Bacalah paragraf berikut dengan seksama! Pada catatan akhir tahun 2004 lembaga penegak hokum dalam berfungsi maksimal. Hal itu terlihat semakin banyaknya putusan-putusan yang sama sekali tidak berdasarkan hukum dan tidak layak disebut sebagai keputusan yang keluar dari suatu lembaga peradilan yang seharusnya berwibawa. Di samping itu, pemerintah belum sungguh- sungguh dan tidak serius menangani dalam penegakan hukum.Kejaksaan Agung sebagai ujung tombak pemerintahan tampak belum serius menangani para tersangka dalam kasus BLBI. Fakta umum dalam paragraf tersebut adalah?",
+    "gambar_url": null,
+    "opsi_a": "Lembaga penegak hukum belum berfungsi maksimal",
+    "opsi_b": "Putusan-putusan peradilan tidak berdasarkan hukum",
+    "opsi_c": "Kasus BLBI belum ditangani secara serius dan benar",
+    "opsi_d": "Pemerintah belum serius dalam penegakan hukum",
+    "opsi_e": "Putusan peradilan tidak memuaskan masyarakat",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Fakta umum dalam paragraf adalah lembaga penegak hukum belum berfungsi maksimal.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "lembaga penegak hokum dalam berfungsi maksimal",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat pertama menjadi pernyataan payung yang dirinci kalimat berikutnya."
+        },
+        {
+          "frasa": "Fakta umum dalam paragraf",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Meminta pernyataan umum yang menaungi contoh-contoh spesifik di paragraf."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kalimat awal menyatakan kondisi umum lembaga penegak hukum belum berfungsi maksimal, lalu dijelaskan dengan bukti putusan dan kasus BLBI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Putusan tidak berdasarkan hukum adalah rincian pendukung ('Hal itu terlihat...'), bukan pernyataan umum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penanganan kasus BLBI merupakan contoh khusus, bukan fakta umum paragraf."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Ketidakseriusan pemerintah adalah poin tambahan ('Di samping itu...'), bukan payung utama paragraf."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Teks tidak menyebut kata 'tidak memuaskan masyarakat'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Fakta umum atau gagasan umum biasanya terletak di kalimat utama yang diikuti penanda rujukan seperti 'Hal itu terlihat...'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0455",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Pemerintah Kota Salatiga memperbaiki 54 sekolah. Dana diperoleh dari pinjaman Bank Jateng. Sepuluh sekolah diantaranya mengalami kerusakan yang sangat parah. Hidayat selaku pimpinan mengatakan bahwa kecil kemungkinan proyek tersebut gagal. Kalimat opini dalam paragraf di atas terdapat pada kalimat?",
+    "gambar_url": null,
+    "opsi_a": "Pertama dan kedua",
+    "opsi_b": "Kedua dan ketiga",
+    "opsi_c": "Ketiga dan keempat",
+    "opsi_d": "Keempat",
+    "opsi_e": "Ketiga Kalimat opini dalam paragraf terdapat pada kalimat ketiga, “Sepuluh sekolah diantaranya mengalami kerusakan yang sangat parah”.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Sepuluh sekolah diantaranya mengalami kerusakan yang sangat parah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat ketiga memuat kata sifat subjektif 'sangat parah' tanpa parameter terukur."
+        },
+        {
+          "frasa": "Kalimat opini dalam paragraf",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menanyakan kalimat berunsur pendapat; kalimat keempat juga mengandung opini ('kecil kemungkinan')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat pertama dan kedua berisi fakta jumlah sekolah dan sumber dana pinjaman."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat kedua murni fakta mengenai sumber pendanaan dari Bank Jateng."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara kaidah bahasa Indonesia, kalimat ketiga ('sangat parah') dan keempat ('kecil kemungkinan') sama-sama berunsur opini sehingga opsi ini rancu dengan kunci."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kalimat keempat jelas memuat prediksi subjektif ('kecil kemungkinan proyek tersebut gagal')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kunci memilih kalimat ketiga karena frasa evaluatif 'sangat parah', meski opsi di CSV bocor dengan pembahasan dan kalimat keempat juga opini."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Waspadai soal opini yang mengandung lebih dari satu kalimat subjektif (kata sifat 'sangat parah' vs prediksi 'kecil kemungkinan').",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0456",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Perhatikan penggalan puisi berikut! Karangan Bunga Tiga anak kecil Dalam langkah malu-malu Datang ke Salemba Ini dari kami bertiga Pita hitam dalam karangan bunga Sebab kami ikut berduka Bagi kakak yang tertembak mati tadi siang (Karya :Taufik Ismail) Tema dalam puisi tersebut adalah ?",
+    "gambar_url": null,
+    "opsi_a": "Ketuhanan",
+    "opsi_b": "Religious",
+    "opsi_c": "Kemanusiaan",
+    "opsi_d": "Percintaan",
+    "opsi_e": "Kritik sosial",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tema dalam puisi karangan Taufik Ismail adalah kemanusiaan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ikut berduka",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menunjukkan rasa empati dan bela sungkawa atas gugurnya sesama manusia."
+        },
+        {
+          "frasa": "kakak yang tertembak mati",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Peristiwa kemanusiaan di balik puisi berlatar demonstrasi mahasiswa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Puisi tidak membahas hubungan spiritual atau ibadah kepada Tuhan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak terdapat muatan ajaran keagamaan atau religiusitas dalam kutipan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Puisi menggambarkan duka cita dan empati mendalam atas hilangnya nyawa manusia, sehingga bertema kemanusiaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kata 'kakak' bukan merujuk pada kisah asmara atau percintaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Meski berlatar sejarah demonstrasi 1966, inti penggalan yang ditonjolkan adalah duka dan empati kemanusiaan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Puisi 'Karangan Bunga' karya Taufiq Ismail dalam soal bahasa Indonesia klasik dikategorikan bertema kemanusiaan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0458",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pada waktu krisis ekonomi melanda negara-negara Asia, khususnya Asia Tenggara, yang paling menderita adalah Indonesia. Sistem ekonomi yang dibangun oleh pemerintah Orde Baru tidak berhasil sepenuhnya untuk mewujudkan kesejahteraan sosial. Akibatnya, terjadi kesulitan ekonomi, kesenjangan sosial, dan meluasnya krisis kepercayaan. Pada gilirannya ketidakpuasan masyarakat memuncak dan menyebabkan?",
+    "gambar_url": null,
+    "opsi_a": "Gerakan reformasi",
+    "opsi_b": "Anarkisme",
+    "opsi_c": "Gerakan benteng",
+    "opsi_d": "Gerakan separatis",
+    "opsi_e": "Aksi demonstrasi pemantapan ekonomi",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sistem ekonomi yang dibangun oleh pemerintah Orde Baru tidak berhasil sepenuhnya untuk mewujudkan kesejahteraan sosial. Akibatnya, terjadi kesulitan ekonomi, kesenjangan sosial, dan meluasnya krisis kepercayaan. Pada gilirannya ketidakpuasan masyarakat memuncak dan menyebabkan terjadinya gerakan reformasi.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pemerintah Orde Baru",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menentukan latar sejarah akhir tahun 1997–1998."
+        },
+        {
+          "frasa": "ketidakpuasan masyarakat memuncak",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pemicu langsung runtuhnya Orde Baru dan lahirnya era Reformasi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Krisis ekonomi dan krisis kepercayaan pada akhir Orde Baru memicu lahirnya Gerakan Reformasi 1998."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Anarkisme bukan nama gerakan historis yang menjadi konsekuensi politik utama pasca-Orde Baru."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Gerakan Benteng adalah program ekonomi Kabinet Natsir pada tahun 1950-an, bukan 1998."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tuntutan utama masyarakat 1998 adalah reformasi pemerintahan, bukan pemisahan wilayah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah 'aksi demonstrasi pemantapan ekonomi' tidak dikenal sebagai nama peristiwa sejarah 1998."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Krisis moneter + krisis kepercayaan + akhir Orde Baru selalu bermuara pada Gerakan Reformasi 1998.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0459",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Makna dari nasionalisme humaniter yaitu?",
+    "gambar_url": null,
+    "opsi_a": "Nasionalisme yang demokratis, tetapi doktriner dan fanatik terhadap bangsa lain",
+    "opsi_b": "Nasionalisme yang menekankan keunikan setiap bangsa dan mempertahankan tradisi dan sejarahnya",
+    "opsi_c": "Nasionalisme yang menekankan pentingnya dunia berpegang pada prinsip dimana setiap bangsa berhak menentukan nasibnya sendiri",
+    "opsi_d": "Nasionalisme yang menekankan kepentingan nasional ada di atas kepentingan individu",
+    "opsi_e": "Nasionalisme yang mendasarkan pandangannya bahwa setiap bangsa berhak memperjuangkan kesejahteraan bangsanya berdasarkan caranya sendiri",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Makna dari nasionalisme humaniter yaitu nasionalisme yang mendasarkan bahwa setiap bangsa berhak memperjuangkan kesejahteraan bangsanya berdasarkan caranya sendiri.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "nasionalisme humaniter",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Salah satu tipe nasionalisme menurut klasifikasi Louis Snyder."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nasionalisme yang demokratis namun doktriner dan fanatik terhadap bangsa lain adalah nasionalisme Jacobin."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nasionalisme yang menekankan keunikan tradisi dan sejarah setiap bangsa adalah nasionalisme tradisional."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Prinsip hak menentukan nasib sendiri bagi setiap bangsa merupakan ciri nasionalisme liberal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menempatkan kepentingan nasional di atas kepentingan individu adalah ciri nasionalisme integral."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Nasionalisme humaniter berpandangan bahwa setiap bangsa berhak memperjuangkan kesejahteraannya dengan caranya sendiri."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kenali tipologi nasionalisme: humaniter (kesejahteraan bangsa), liberal (hak menentukan nasib sendiri), integral (negara di atas individu), tradisional (keunikan tradisi), Jacobin (doktriner).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0460",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Nasionalisme merupakan suatu sikap politik atau pemahaman dari masyarakat suatu bangsa yang memiliki keselarasan kebudayaan dan wilayah. Juga memiliki kesamaan cita-cita dan tujuan sehingga timbul rasa ingin mempertahankan negaranya, baik dari internal maupun eksternal. Tantangan Nasionalisme yang dihadapi bangsa Indonesia sebelum kemerdekaan adalah?",
+    "gambar_url": null,
+    "opsi_a": "Melawan kolonialisme bangsa asing",
+    "opsi_b": "Krisis multidimensial terutama di sektor ekonomi",
+    "opsi_c": "Kembalinya kolonialisme dan bangsa asing lainnya ke Indonesia",
+    "opsi_d": "Kesenjangan kesejahteraan rakyat serta tantangan peningkatan pembangunan",
+    "opsi_e": "Bertumbuhnya sifat-sifat individualisme dan kebebasan yang berlebihan pada warga negara",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tantangan Nasionalisme yang dihadapi bangsa Indonesia sebelum masa kemerdekaan adalah melawan penjajah dan kolonialisme bangsa asing dalam kurun waktu yang lama.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sebelum kemerdekaan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Penanda periode waktu sebelum 17 Agustus 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sebelum kemerdekaan, tantangan utama nasionalisme Indonesia adalah melawan penjajahan dan kolonialisme bangsa asing."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Krisis multidimensi ekonomi merupakan tantangan pada masa Reformasi (akhir 1990-an)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menghadapi kembalinya kolonialisme asing terjadi pada masa awal kemerdekaan (1945–1949), bukan sebelum merdeka."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kesenjangan kesejahteraan dan tantangan pembangunan merupakan tantangan masa Orde Baru hingga kini."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Individualisme dan kebebasan berlebihan adalah tantangan era globalisasi dan reformasi modern."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan penanda periodisasi tantangan nasionalisme: sebelum merdeka (melawan kolonialisme), awal merdeka (mempertahankan kemerdekaan), pasca-1999 (globalisasi, individualisme, kesenjangan).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0461",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Nasionalisme merupakan perwujudan dari rasa cinta tanah air yang mengutamakan semangat kebangsaan yang kuat. misalnya gerakan mencintai produk produk dalam negri dengan cara tetap menggunakan produk dalam negeri. Tantangan nasionalisme yang dihadapi oleh bangsa Indonesia pada tahun 1999 hingga saat ini yang tepat adalah?",
+    "gambar_url": null,
+    "opsi_a": "Melawan kolonialisme bangsa asing ke Indonesia",
+    "opsi_b": "Mempertahankan kemerdekaan dari kembalinya kolonialisme bangsa asing",
+    "opsi_c": "Tumbuhnya sifat individualisme dan liberalisme pada masyarakat",
+    "opsi_d": "Krisis multidimensial terutama di sektor ekonomi",
+    "opsi_e": "Banyaknya kesenjangan sosial dan tidak meratanya pembangunan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tantangan nasionalisme yang dihadapi oleh bangsa Indonesia pada tahun 1999 hingga saat ini yang tepat adalah liberalism dan sikap indivualisme pada diri masyarakat.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pada tahun 1999 hingga saat ini",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Menunjuk periode era Reformasi dan globalisasi pasca-1998."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Melawan kolonialisme fisik adalah tantangan era sebelum kemerdekaan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mempertahankan kemerdekaan dari agresi kolonial merupakan tantangan periode 1945–1949."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada era Reformasi hingga globalisasi saat ini (1999–sekarang), tantangan utama nasionalisme adalah menguatnya individualisme dan liberalisme."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Krisis multidimensi memuncak pada 1997–1998 sebagai pemicu reformasi, sedangkan setelah 1999 tantangan ideologisnya bergeser ke individualisme-liberalisme."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kesenjangan sosial dan ketimpangan pembangunan lebih banyak disoroti pada masa Orde Baru."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Era pasca-1999 (Reformasi dan globalisasi) dalam modul TWK selalu dipasangkan dengan tantangan individualisme, liberalisme, dan lunturnya cinta produk dalam negeri.",
+      "perlu_review_manual": false
+    }
+  }
+]

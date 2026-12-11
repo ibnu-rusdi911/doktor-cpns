@@ -1,0 +1,1422 @@
+[
+  {
+    "id_soal": "TWK-1221",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri, merupakan nilai yang terkandung dalam sila ... Page | 1 NOMOR 1 s.d. 35",
+    "gambar_url": null,
+    "opsi_a": "Pertama Aturan hidup tentang",
+    "opsi_b": "Kedua dan buruk berdasarkan",
+    "opsi_c": "Ketiga",
+    "opsi_d": "Keempat",
+    "opsi_e": "Kelima",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri, merupakan nilai yang terkandung dalam Pancasila Dewan Perwakilan Rakyat. APBN berisi sila kelima.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Butir pengamalan sila kelima Pancasila tentang kemandirian dan keadilan sosial."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama berfokus pada ketuhanan; teks pilihan ini tercampur fragmen OCR ('Aturan hidup tentang')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kedua berfokus pada kemanusiaan; teks pilihan ini tercampur fragmen OCR ('dan buruk berdasarkan')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga berfokus pada persatuan bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berfokus pada musyawarah mufakat dan kerakyatan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memberi pertolongan kepada orang lain agar dapat berdiri sendiri merupakan butir pengamalan sila kelima Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena badan soal mengandung footer halaman dokumen dan dua pilihan awal tercampur teks OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1226",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemisahan kekuasaan pada tiga lembaga disampaikan oleh …",
+    "gambar_url": null,
+    "opsi_a": "Indische Partij eksekutif) disebut …",
+    "opsi_b": "KAMI A. Trias Politika Page | 2",
+    "opsi_c": "Jong Celebes",
+    "opsi_d": "Tiga Serangkai",
+    "opsi_e": "Jong Java A. DPR",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemisahan kekuasaan pada 3 lembaga yang berbeda (legislative, eksekutif) disebut Trias politika.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemisahan kekuasaan pada tiga lembaga",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Konsep Trias Politika (legislatif, eksekutif, yudikatif) yang dikemukakan Montesquieu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun isinya rusak karena mencampur 'Indische Partij' dengan fragmen pertanyaan Trias Politika."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks pilihan mencampur 'KAMI' dengan kunci soal lain ('Trias Politika Page | 2')."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jong Celebes adalah organisasi pemuda daerah, tidak berkaitan dengan pemisahan kekuasaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tiga Serangkai adalah tokoh pendiri Indische Partij, bukan penggagas pemisahan kekuasaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks pilihan mencampur Jong Java dengan fragmen pilihan lain ('A. DPR')."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena seluruh pilihan jawaban tertukar dan tercampur OCR dua kolom dari soal sejarah organisasi pergerakan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1227",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dibawah ini yang bukan hal yang bisa diwariskan di dalam lingkungan keluarga, yakni . . . .",
+    "gambar_url": null,
+    "opsi_a": "Mental serta Moralitas",
+    "opsi_b": "Nilai serta Norma",
+    "opsi_c": "Iptek yang tinggi",
+    "opsi_d": "Sistem Kepercayaan",
+    "opsi_e": "Adat-Istiadat",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "yang bukan hal yang bisa diwariskan",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Penanda negasi untuk mencari unsur yang tidak diwariskan melalui sosialisasi keluarga."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Mental serta moralitas merupakan karakter dasar yang ditanamkan dan diwariskan sejak dini dalam keluarga."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Nilai serta norma sosial pertama kali disosialisasikan dan diwariskan oleh lingkungan keluarga."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ilmu pengetahuan dan teknologi (iptek) yang tinggi diperoleh melalui pendidikan formal, riset, dan pelatihan profesional, bukan pewarisan kultural keluarga."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sistem kepercayaan atau nilai keagamaan umumnya diwariskan secara turun-temurun dalam keluarga."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Adat-istiadat merupakan tradisi yang dijaga dan diwariskan melalui keluarga serta komunitas."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pewarisan sosial dalam keluarga mencakup moral, nilai, norma, kepercayaan, dan adat; penguasaan iptek tinggi diperoleh melalui pendidikan/riset.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1228",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di negara Indonesia yang dimaksud norma dasar negara ialah . . . .",
+    "gambar_url": null,
+    "opsi_a": "Undang-undang",
+    "opsi_b": "UUD 1945",
+    "opsi_c": "Pancasila",
+    "opsi_d": "Konvensi",
+    "opsi_e": "Konstitusi",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "norma dasar negara",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Staatsfundamentalnorm (kaidah fundamental negara) dalam tata hukum Indonesia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Undang-undang adalah peraturan perundang-undangan yang dibentuk DPR dan Presiden di bawah UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "UUD 1945 adalah hukum dasar tertulis (konstitusi), sedangkan norma dasar tertinggi (staatsfundamentalnorm) adalah Pancasila."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pancasila berkedudukan sebagai norma dasar negara (grundnorm/staatsfundamentalnorm) sekaligus sumber dari segala sumber hukum di Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konvensi adalah kebiasaan ketatanegaraan yang tidak tertulis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Konstitusi merujuk pada hukum dasar negara, bukan norma dasar filosofis tertinggi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Norma dasar negara (staatsfundamentalnorm) = Pancasila; hukum dasar tertulis (konstitusi) = UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1230",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Dalam Pembukaan UUD 1945 sudah tercantum tujuan dari negara, yakni melindungi segenap bangsa Indonesia serta seluruh bangsa Indonesia … Hal ini juga yang menunjukkan bangsa Indonesia sudah menganut sistem dalam artian …",
+    "gambar_url": null,
+    "opsi_a": "Negara hukum kesejahteraan",
+    "opsi_b": "Negara Kepolisiaan dan Jaksa",
+    "opsi_c": "Negara Jaksa dalam arti terbatas",
+    "opsi_d": "Negara hukum demokras",
+    "opsi_e": "Negara penjaga malam Didalam perkara apakah Jaksa Penuntut Hukum di pakai dalam persidangan. . . . A. Niaga B. Agama C. Pidana D. Administrasi E. Negara",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "melindungi segenap bangsa Indonesia",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tujuan negara dalam alinea keempat Pembukaan UUD 1945 yang mencerminkan konsep negara hukum kesejahteraan (welfare state)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Secara materiil Pembukaan UUD 1945 mencerminkan negara hukum kesejahteraan (welfare state), namun bukan yang ditunjuk kunci data asal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Frasa negara kepolisian dan jaksa mengandung salah ketik dan tidak dikenal sebagai konsep baku tata negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun istilah 'Negara Jaksa dalam arti terbatas' tidak lazim dan terindikasi salah kunci/OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Negara hukum demokratis mengalami salah ketik ('demokras') dan bukan konsep spesifik tujuan kesejahteraan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pilihan ini tercampur penuh dengan teks soal lain mengenai Jaksa Penuntut Umum."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban tidak sesuai dengan konsep negara hukum kesejahteraan dan salah satu pilihan memuat soal lain.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1231",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Zona Ekonomi Eklusif (ZEE) menurut dari Hukum Laut Internasional adalah…..",
+    "gambar_url": null,
+    "opsi_a": "Sebuah wilayah laut yang lebarnya tak boleh melebihi 24 mil laut yang diukur dari garis pangkal dari pada lebar territorial",
+    "opsi_b": "Landas kontinen sebuah negara yang berpantai",
+    "opsi_c": "Batas penggalian untuk sumber daya alam yang terdapat dilaut tak boleh melebihi 200 mil laut dari sebuah garis pangkal yang diukur dari lebar territorial",
+    "opsi_d": "Wilayah laut yang lebarnya tak melebihi 12 mil laut yang diukur dari garis pangkal",
+    "opsi_e": "Wilayah laut yang lebarnya harus 12 mil dari garis pangkal diukur dari lebar territorial",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Zona Ekonomi Eklusif (ZEE)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Zona maritim berdaulat untuk eksplorasi dan eksploitasi sumber daya alam laut berdasarkan UNCLOS 1982."
+        },
+        {
+          "frasa": "Hukum Laut Internasional",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Batas maksimal ZEE adalah 200 mil laut dari garis pangkal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Batas 24 mil laut dari garis pangkal merupakan definisi zona tambahan (contiguous zone), bukan ZEE."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Landas kontinen merujuk pada dasar laut dan tanah di bawahnya sebagai kelanjutan alamiah wilayah daratan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut Konvensi Hukum Laut PBB (UNCLOS 1982), ZEE adalah jalur laut selebar maksimal 200 mil laut diukur dari garis pangkal untuk pemanfaatan sumber daya alam."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Lebar maksimal 12 mil laut dari garis pangkal merupakan definisi laut teritorial."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jarak 12 mil laut merujuk pada laut teritorial, bukan batas ZEE 200 mil laut."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Batas laut UNCLOS: Laut Teritorial = 12 mil laut, Zona Tambahan = 24 mil laut, ZEE = 200 mil laut.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1232",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Yang menjadi sebuah landasan konstitusional dari perlindungan hukum di Indonesia ialah….",
+    "gambar_url": null,
+    "opsi_a": "Undang-undang",
+    "opsi_b": "Keppres",
+    "opsi_c": "Pancasila",
+    "opsi_d": "UUD 1945",
+    "opsi_e": "TAP MPR",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "landasan konstitusional",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Konstitusi tertulis negara yang menjadi dasar hukum tertinggi perlindungan hak warga."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Undang-undang adalah peraturan pelaksana di bawah UUD 1945, bukan landasan konstitusional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keputusan Presiden (Keppres) bersifat penetapan administratif di bawah undang-undang dan peraturan pemerintah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pancasila merupakan landasan idiil (filosofis), sedangkan landasan konstitusional adalah UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "UUD 1945 merupakan konstitusi tertulis Indonesia sehingga menjadi landasan konstitusional bagi perlindungan hukum warga negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ketetapan MPR berada di bawah UUD 1945 dalam tata urutan peraturan perundang-undangan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Landasan Idiil = Pancasila; Landasan Konstitusional = UUD 1945; Landasan Operasional = UU/Peraturan di bawahnya.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1233",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Dikarenakan nilai dasar Pancasila tetap tak mengalami perubahan, maka pancasila yang tergolong kepada ideologi yang …",
+    "gambar_url": null,
+    "opsi_a": "Progresif",
+    "opsi_b": "Kontemporer",
+    "opsi_c": "Terbuka",
+    "opsi_d": "Inovatif",
+    "opsi_e": "Kaku",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "nilai dasar Pancasila tetap tak mengalami perubahan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sifat nilai dasar Pancasila yang bersifat tetap sebagai ideologi terbuka."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Progresif berarti terus maju mengikuti perkembangan zaman."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kontemporer merujuk pada sifat kekinian."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Secara doktrin resmi PPKn, Pancasila tergolong ideologi terbuka karena nilai instrumental dan praksisnya dinamis meski nilai dasarnya tetap."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Inovatif merujuk pada pembaruan gagasan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun bertentangan dengan ajaran resmi bahwa Pancasila adalah ideologi terbuka, bukan ideologi kaku."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban ('Kaku') bertentangan dengan konsep resmi Pancasila sebagai ideologi terbuka.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1234",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila tak mengenal adanya fasisme yang bertitik tolak kepada …",
+    "gambar_url": null,
+    "opsi_a": "Mengutamakan pada individualisme radikal",
+    "opsi_b": "Pemusatan kekuasaan kepada satu orang",
+    "opsi_c": "Material modern serta individualisme",
+    "opsi_d": "Memasakkan sebuah praktek liberalisme",
+    "opsi_e": "Pemusatan kekuasaan kepada beberapa orang",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "fasisme",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Ideologi otoriter-totaliter yang memusatkan kekuasaan mutlak pada negara/pemimpin tunggal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun secara ilmu politik individualisme radikal adalah ciri liberalisme/anarkisme, bukan fasisme."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pemusatan kekuasaan pada satu pemimpin tertinggi justru merupakan karakteristik utama fasisme."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Materialisme dan individualisme lebih lekat dengan kapitalisme-liberalisme daripada fasisme."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fasisme justru menentang praktik liberalisme dan demokrasi parlementer."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemusatan kekuasaan pada beberapa orang merupakan ciri oligarki."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal tertukar dengan ciri ideologi liberalisme.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1235",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Semua warga negara tanpa yang terkecuali mendapatkan perlindungan hukum, dikarenakan…",
+    "gambar_url": null,
+    "opsi_a": "Hukum yang berada di atas segalanya",
+    "opsi_b": "Hukum yang melindungi semua warga negara",
+    "opsi_c": "Kedudukan sama di hadapan hukum",
+    "opsi_d": "Negara kita merupakan negara hukum",
+    "opsi_e": "Di jamin oleh PBB",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mendapatkan perlindungan hukum",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Prinsip persamaan kedudukan di hadapan hukum (equality before the law) dalam Pasal 27 Ayat (1) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Supremasi hukum adalah prinsip umum, sedangkan alasan kesetaraan perlakuan setiap warga adalah kedudukan yang sama di muka hukum."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pernyataan ini bersifat sirkular karena hanya mengulang premis pertanyaan tanpa menjelaskan asas hukumnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 27 Ayat (1) UUD 1945, segala warga negara bersamaan kedudukannya di dalam hukum dan pemerintahan (equality before the law)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Indonesia adalah negara hukum (Pasal 1 Ayat 3), namun dasar spesifik kesetaraan perlindungan setiap warga adalah persamaan di hadapan hukum."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perlindungan hukum warga negara merupakan kewajiban konstitusional negara RI, bukan sekadar jaminan PBB."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Setiap warga tanpa terkecuali mendapat perlindungan hukum = asas equality before the law (Pasal 27 Ayat 1 UUD 1945).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1236",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Masyarakat dari luar negeri yang berperan sebagai seorang produsen tercermin didalam kegiatan :",
+    "gambar_url": null,
+    "opsi_a": "impor",
+    "opsi_b": "Ekspor",
+    "opsi_c": "Konsumsi",
+    "opsi_d": "Konsumsi dan impor",
+    "opsi_e": "Konsumsi dan ekspor",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Masyarakat dari luar negeri",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pihak luar negeri sebagai penyedia barang/jasa yang masuk ke dalam negeri."
+        },
+        {
+          "frasa": "berperan sebagai seorang produsen",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dalam arus perdagangan internasional, barang dari produsen luar negeri masuk ke dalam negeri sebagai kegiatan impor."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ketika masyarakat luar negeri berperan sebagai produsen yang memasok barang/jasa ke dalam negeri, kegiatan tersebut tercermin sebagai impor bagi negara penerima."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ekspor terjadi apabila produsen dalam negeri menjual barang atau jasa ke luar negeri."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konsumsi merujuk pada peran pengguna barang/jasa, bukan arus perdagangan lintas negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Jika masyarakat luar negeri bertindak sebagai konsumen sekaligus produsen barulah mencakup konsumsi dan impor."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konsumsi dan ekspor tidak menggambarkan posisi produsen luar negeri yang memasok ke dalam negeri."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Produsen luar negeri memasok barang ke dalam negeri = kegiatan impor; produsen dalam negeri menjual ke luar negeri = kegiatan ekspor.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1237",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Wawasan nusantara yang sebagai sebuah pedoman untuk perwujudan cita-cita serta mencapai tujuan nasional didalam kehidupan berbangsa serta bernegara memiliki fungsi kedalam yakni . . . .",
+    "gambar_url": null,
+    "opsi_a": "Ingin melaksanakan sebuah ketertiban dunia",
+    "opsi_b": "Ingin mencerdaskan semua kehidupan bangsa",
+    "opsi_c": "Ingin mewujudkan kesatuan didalam berbagai macam aspek alamiah serta aspek sosial",
+    "opsi_d": "Ingin mewujudkan sebuah kesejahteraan ekonomi pada seluruh rakyat",
+    "opsi_e": "Ingin mewujudkan masyarakat yang adil dan makmur",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Wawasan nusantara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Cara pandang bangsa Indonesia mengenai diri dan lingkungannya berdasarkan Pancasila dan UUD 1945."
+        },
+        {
+          "frasa": "fungsi kedalam",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Orientasi internal Wawasan Nusantara untuk menyatukan seluruh aspek kehidupan nasional."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Melaksanakan ketertiban dunia merupakan fungsi ke luar (hubungan internasional), bukan fungsi ke dalam."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Mencerdaskan kehidupan bangsa adalah salah satu tujuan nasional dalam Pembukaan UUD 1945, bukan definisi spesifik fungsi ke dalam Wawasan Nusantara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Fungsi ke dalam Wawasan Nusantara bertujuan mewujudkan kesatuan dalam segenap aspek kehidupan nasional, baik aspek alamiah (trigatra) maupun aspek sosial (pancagatra)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kesejahteraan ekonomi hanyalah salah satu bagian dari aspek sosial/ekonomi, belum mencakup keseluruhan aspek alamiah dan sosial."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Masyarakat adil dan makmur merupakan cita-cita umum bernegara, bukan rumusan khusus fungsi ke dalam Wawasan Nusantara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Fungsi ke dalam Wawasan Nusantara = mewujudkan kesatuan seluruh aspek alamiah (trigatra) dan aspek sosial (pancagatra).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1238",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Eksepsi didalam pengadilan perkara pidana ialah…",
+    "gambar_url": null,
+    "opsi_a": "Jawaban terdakwa diatas pertanyaan jaksa",
+    "opsi_b": "Permintaan untuk penangguhan penahanan dari terdakwa",
+    "opsi_c": "Perlawanan kepada putusan hakim",
+    "opsi_d": "Pengecualian didalam tuntutan",
+    "opsi_e": "Pernyataan keberatan dari terdakwa kepada tuntutan jaksa",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Eksepsi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Istilah hukum acara pidana untuk nota keberatan terdakwa/penasihat hukum atas surat dakwaan jaksa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jawaban terdakwa atas pertanyaan dalam pemeriksaan adalah keterangan terdakwa, bukan eksepsi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Permintaan penangguhan penahanan adalah permohonan izin agar terdakwa tidak ditahan, bukan sanggahan atas dakwaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perlawanan terhadap putusan hakim merupakan upaya hukum seperti banding, kasasi, atau verzet."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengecualian dalam tuntutan merupakan terjemahan harfiah yang tidak tepat dalam konteks hukum acara pidana Indonesia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Eksepsi adalah nota atau pernyataan keberatan yang diajukan terdakwa atau penasihat hukumnya terhadap dakwaan/tuntutan jaksa penuntut umum."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Istilah persidangan pidana: Eksepsi = keberatan terdakwa atas dakwaan; Replik = tanggapan jaksa atas pembelaan; Pledoi = pembelaan terdakwa.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1239",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di negara Indonesia, lembaga yang berhak untuk melakukan constitutional review ialah …",
+    "gambar_url": null,
+    "opsi_a": "MK",
+    "opsi_b": "KY",
+    "opsi_c": "MPR",
+    "opsi_d": "DPR",
+    "opsi_e": "MA",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "constitutional review",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pengujian konstitusionalitas undang-undang terhadap UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 24C Ayat (1) UUD 1945, Mahkamah Konstitusi (MK) berwenang mengadili pada tingkat pertama dan terakhir untuk menguji undang-undang terhadap UUD (constitutional review)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Komisi Yudisial (KY) berwenang menjaga kehormatan serta perilaku hakim dan mengusulkan calon hakim agung."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR berwenang mengubah dan menetapkan UUD, bukan melakukan pengujian konstitusionalitas undang-undang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR adalah lembaga pembentuk undang-undang (legislatif), bukan penguji konstitusionalitasnya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mahkamah Agung (MA) berwenang menguji peraturan di bawah undang-undang terhadap undang-undang (judicial review peraturan di bawah UU)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Uji UU terhadap UUD (constitutional review) = MK; uji peraturan di bawah UU terhadap UU = MA.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1240",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dibawah ini yang bukan sebuah pahlawan pergerakan nasional ialah …",
+    "gambar_url": null,
+    "opsi_a": "Dewi Sartika",
+    "opsi_b": "Hasyim Asya’ri",
+    "opsi_c": "Cipto Mangunkusumo",
+    "opsi_d": "Untung Surapati",
+    "opsi_e": "Danudirja Setiabudi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "yang bukan sebuah pahlawan pergerakan nasional",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Membedakan tokoh era Pergerakan Nasional (awal abad ke-20) dengan pahlawan perlawanan kedaerahan pra-1908."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Dewi Sartika merupakan tokoh pelopor pendidikan perempuan pada era pergerakan nasional (mendirikan Sakola Istri tahun 1904)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "KH Hasyim Asy'ari adalah tokoh pergerakan nasional sekaligus pendiri Nahdlatul Ulama (1926)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "dr. Cipto Mangunkusumo adalah tokoh pergerakan nasional dan anggota Tiga Serangkai pendiri Indische Partij (1912)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Untung Surapati merupakan pahlawan perlawanan bersenjata melawan VOC pada akhir abad ke-17 hingga awal abad ke-18, jauh sebelum era Pergerakan Nasional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Danudirja Setiabudi (Douwes Dekker) adalah tokoh pergerakan nasional dan pendiri Indische Partij."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Periodisasi sejarah: tokoh abad 17–19 (Untung Surapati, Diponegoro, Pattimura) = perlawanan daerah; tokoh pasca-1908 = Pergerakan Nasional.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1241",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Kesatuan Pertahanan Keamanan yang sudah di gariskan ke dalam Wawasan Nusantara itu mengandung arti …",
+    "gambar_url": null,
+    "opsi_a": "Bahwa sanya masyarakat Indonesia iyalah satu perikehidupan bangsa yang sangat serasi, tingkat kemajuannya itu sama, merata serta seimbang",
+    "opsi_b": "Bahwa kekayaan pada wilayah nusantara yang secara potensial serta efektif adalah modal milik Bersama",
+    "opsi_c": "Seluruh kepulauan yang ada nusantara adalah satu kesatuan dari sistem hukum nasional yang sudah mengabdi pada kepentingan nasional",
+    "opsi_d": "Bangsa Indonesia memiliki satu kesatuan ideologi serta pemahaman yakni Pancasila serta UUD 1945",
+    "opsi_e": "Bahwa ancaman kepada sebuah pulau, adalah ancaman kepada seluruh bangsa serta UUD 1945",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kesatuan Pertahanan Keamanan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Salah satu wujud Wawasan Nusantara yang berarti ancaman terhadap satu daerah merupakan ancaman terhadap seluruh bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pernyataan ini merupakan wujud kesatuan sosial budaya dalam Wawasan Nusantara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pernyataan ini merupakan wujud kesatuan ekonomi dalam Wawasan Nusantara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pernyataan ini merupakan bagian dari wujud kesatuan politik (hukum nasional)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun isinya merujuk pada kesatuan politik/ideologi, bukan kesatuan pertahanan keamanan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Ancaman terhadap satu pulau merupakan ancaman bagi seluruh bangsa seharusnya merupakan makna Kesatuan Pertahanan Keamanan, meski ujung kalimatnya mengalami salah teks OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal tertukar dengan makna Kesatuan Politik dan pilihan pertahanan keamanan mengalami korup OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1242",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Jabatan ASN atau Aparatur Sipil Negara yang terdiri atas, kecuali …",
+    "gambar_url": null,
+    "opsi_a": "Jabatan fungsional",
+    "opsi_b": "Jabatan administrasi",
+    "opsi_c": "Jabatan teknis",
+    "opsi_d": "Jabatan pimpinan tinggi",
+    "opsi_e": "jabatan pengganti",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Jabatan ASN",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Berdasarkan UU ASN, jabatan ASN hanya terdiri atas Jabatan Administrasi, Jabatan Fungsional, dan Jabatan Pimpinan Tinggi."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Penanda negasi untuk mencari jenis jabatan yang tidak termasuk dalam UU ASN."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jabatan Fungsional termasuk kategori resmi jabatan ASN menurut undang-undang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jabatan Administrasi termasuk kategori resmi jabatan ASN menurut undang-undang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Jabatan teknis memang tidak tercantum sebagai kategori jabatan ASN, namun terdapat pilihan lain ('jabatan pengganti') yang juga bukan kategori jabatan ASN sehingga menimbulkan jawaban ganda."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jabatan Pimpinan Tinggi termasuk kategori resmi jabatan ASN menurut undang-undang."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Jabatan pengganti juga tidak dikenal sebagai kategori jabatan ASN sehingga membuat soal memiliki dua pengecualian."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena terdapat dua pilihan yang sama-sama bukan merupakan kategori jabatan ASN dalam undang-undang.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1243",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berdasarkan Undang Undang Dasar 1945, Mahkamah Agung hanya memiliki hak menguji formil kepada peraturan perundang-undangan yang berupa sebuah ….",
+    "gambar_url": null,
+    "opsi_a": "Keputusan Presiden",
+    "opsi_b": "Peraturan Daerah",
+    "opsi_c": "Peraturan Pemerintah",
+    "opsi_d": "Peraturan Menteri",
+    "opsi_e": "Undang-undang",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Mahkamah Agung",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Lembaga yudikatif yang berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Peraturan/Keputusan Presiden yang bersifat mengatur di bawah undang-undang juga termasuk objek pengujian Mahkamah Agung."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun soal mengandung kekeliruan karena MA berwenang menguji seluruh peraturan di bawah UU (termasuk PP, Perpres, Permen), bukan hanya Perda."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Peraturan Pemerintah berada di bawah undang-undang dan juga dapat diuji oleh Mahkamah Agung."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Peraturan Menteri termasuk peraturan perundang-undangan di bawah undang-undang yang menjadi objek uji materiil MA."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengujian undang-undang terhadap UUD 1945 merupakan kewenangan Mahkamah Konstitusi, bukan MA."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena premis soal membatasi objek uji MA hanya pada satu jenis peraturan serta menyebut uji formil.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1244",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu dari perbedaan prinsipil diantara orde reformasi dari orde sebelumnya adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Aspirasi rakyat langsung bisa disampaikan",
+    "opsi_b": "Presiden dibantu Menteri Negara",
+    "opsi_c": "DPR bersidang yang sekurang-kurangnya sekali didalam setahun",
+    "opsi_d": "DPR serta MPR sifatnya dua kamar",
+    "opsi_e": "Presiden dibantu badan Nondepartemen",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "perbedaan prinsipil diantara orde reformasi dari orde sebelumnya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Keterbukaan demokrasi dan kebebasan warga negara menyampaikan aspirasi secara langsung pasca-1998."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ciri pembeda mendasar era Reformasi dibanding masa sebelumnya adalah terbukanya ruang demokrasi sehingga aspirasi rakyat dapat disampaikan secara langsung dan bebas."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Presiden dibantu menteri negara sudah berlaku sejak awal kemerdekaan berdasarkan Pasal 17 UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Ketentuan DPR bersidang sekurang-kurangnya sekali dalam setahun sudah ada dalam teks UUD 1945 sebelum reformasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Setelah amandemen UUD 1945 pada era Reformasi, MPR terdiri atas anggota DPR dan DPD, bukan menjadikan DPR dan MPR sebagai dua kamar yang terpisah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Lembaga pemerintah nondepartemen/nonkementerian sudah ada sejak era sebelum Reformasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pembeda prinsipil Reformasi = demokratisasi, kebebasan berpendapat, dan penyampaian aspirasi rakyat secara langsung.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1245",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Negara berdasarkan dari hukum (Rechtsstat), tak berdasar diatas …",
+    "gambar_url": null,
+    "opsi_a": "Kedaulatan rakyat",
+    "opsi_b": "Lembaga Negara",
+    "opsi_c": "Majelis Permusyawaratan Rakyat",
+    "opsi_d": "Kekuasaan belaka",
+    "opsi_e": "Kekuasaan Eksekutif",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Negara berdasarkan dari hukum (Rechtsstat)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Prinsip negara hukum yang menolak kekuasaan sewenang-wenang (machtsstaat)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kedaulatan rakyat justru sejalan dengan negara hukum demokratis di Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Lembaga negara menjalankan kekuasaan konstitusional yang dibatasi oleh hukum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR merupakan lembaga tinggi negara dalam sistem ketatanegaraan Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam Penjelasan UUD 1945 ditegaskan bahwa Indonesia ialah negara yang berdasar atas hukum (rechtsstaat), tidak berdasar atas kekuasaan belaka (machtsstaat)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kekuasaan eksekutif merupakan salah satu cabang kekuasaan pemerintahan yang sah jika berjalan sesuai konstitusi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasangan istilah klasik Penjelasan UUD 1945: Rechtsstaat (negara hukum) >< Machtsstaat (kekuasaan belaka).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1249",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut ini, adalah hal yang termasuk kedalam bidang hukum privat ialah …",
+    "gambar_url": null,
+    "opsi_a": "Pelanggaran terhadap hukum",
+    "opsi_b": "Penggelapan suatu barang",
+    "opsi_c": "Hubungan antar daerah",
+    "opsi_d": "Melanggar sebuah perjanjian",
+    "opsi_e": "Penggelapan Pajak Kekayaan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bidang hukum privat",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Hukum yang mengatur hubungan keperdataan atau kepentingan antarindividu/badan hukum."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pelanggaran terhadap hukum terlalu umum dan mencakup hukum publik maupun privat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penggelapan suatu barang merupakan tindak pidana yang termasuk ranah hukum publik (hukum pidana)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hubungan antar daerah merupakan ranah hukum tata negara atau administrasi negara (hukum publik)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Melanggar sebuah perjanjian (wanprestasi) mengatur kepentingan antarpribadi/pihak yang berkontrak sehingga termasuk bidang hukum privat (perdata)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penggelapan pajak kekayaan termasuk pelanggaran hukum pajak dan pidana (hukum publik)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hukum privat (perdata) = perjanjian, jual beli, utang piutang, waris, keluarga; Hukum publik = pidana, tata negara, administrasi negara, pajak.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1250",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berapa kali UUD 1945 di amandemen ....",
+    "gambar_url": null,
+    "opsi_a": "1",
+    "opsi_b": "2",
+    "opsi_c": "3",
+    "opsi_d": "4",
+    "opsi_e": "5",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UUD 1945 di amandemen",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Total perubahan (amandemen) UUD 1945 oleh MPR pada tahun 1999, 2000, 2001, dan 2002."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen pertama tahun 1999 bukan satu-satunya perubahan UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dua kali hanya mencakup perubahan tahun 1999 dan 2000."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tiga kali hanya mencakup perubahan hingga tahun 2001."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "UUD 1945 telah mengalami 4 kali amandemen oleh MPR, yaitu pada tahun 1999, 2000, 2001, dan 2002."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Belum ada amandemen kelima terhadap UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "UUD 1945 diamandemen sebanyak 4 kali secara bertahap pada Sidang MPR tahun 1999–2002.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1251",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Kapan amandemen pertama dilakukan ....",
+    "gambar_url": null,
+    "opsi_a": "19 Oktober 1999",
+    "opsi_b": "19 Oktober 2000",
+    "opsi_c": "19 Oktober 2001",
+    "opsi_d": "19 Oktober 2002",
+    "opsi_e": "19 Oktober 1998",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "amandemen pertama",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal pengesahan Perubahan Pertama UUD 1945 dalam Sidang Umum MPR 1999."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Amandemen Pertama UUD 1945 ditetapkan oleh MPR pada tanggal 19 Oktober 1999."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 2000 merupakan tahun amandemen kedua (18 Agustus 2000), bukan 19 Oktober."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 2001 merupakan tahun amandemen ketiga (9 November 2001)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 2002 merupakan tahun amandemen keempat (10 Agustus 2002)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 1998 adalah awal era Reformasi sebelum MPR mengesahkan amandemen pertama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tanggal amandemen UUD 1945: I = 19 Okt 1999; II = 18 Ags 2000; III = 9 Nov 2001; IV = 10 Ags 2002.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1252",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Kapan amandemen kedua dilakukan....",
+    "gambar_url": null,
+    "opsi_a": "18 Agustus 2000",
+    "opsi_b": "18 Agustus 2001",
+    "opsi_c": "18 Agustus 2002",
+    "opsi_d": "18 Agustus 2003",
+    "opsi_e": "18 Agustus 2004",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "amandemen kedua",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal pengesahan Perubahan Kedua UUD 1945 dalam Sidang Tahunan MPR 2000."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Amandemen Kedua UUD 1945 ditetapkan oleh MPR pada tanggal 18 Agustus 2000."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 2001 merupakan tahun pengesahan amandemen ketiga pada bulan November."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 2002 merupakan tahun pengesahan amandemen keempat pada 10 Agustus."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada amandemen UUD 1945 yang dilakukan pada tahun 2003."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada amandemen UUD 1945 yang dilakukan pada tahun 2004."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Amandemen II UUD 1945 disahkan pada 18 Agustus 2000 (memuat otonomi daerah, DPR, wilayah negara, dan HAM).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1253",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Kapan amandemen ketiga dilakukan....",
+    "gambar_url": null,
+    "opsi_a": "09-Nov-01",
+    "opsi_b": "09-Nov-02",
+    "opsi_c": "09-Nov-03",
+    "opsi_d": "09-Nov-04",
+    "opsi_e": "09-Nov-05",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "amandemen ketiga",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal pengesahan Perubahan Ketiga UUD 1945 pada 9 November 2001."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Merujuk pada tanggal 9 November 2001 sebagai tanggal pengesahan Amandemen Ketiga UUD 1945, namun penulisannya terkonversi format tanggal Excel ('09-Nov-01')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 2002 adalah tahun amandemen keempat (10 Agustus 2002), dengan format tanggal Excel."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada amandemen UUD 1945 pada tahun 2003."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada amandemen UUD 1945 pada tahun 2004."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada amandemen UUD 1945 pada tahun 2005."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena seluruh pilihan tanggal terkonversi menjadi format singkat Excel ('09-Nov-01'), meski substansinya 9 November 2001.",
+      "perlu_review_manual": true
+    }
+  }
+]

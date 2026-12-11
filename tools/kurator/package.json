@@ -1,0 +1,17 @@
+{
+  "name": "skd-xray-kurator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "pdf-to-md": "python3 pdf_to_md.py",
+    "md-to-csv": "node md_to_csv.js",
+    "curate": "node kurator_xray.js",
+    "validate": "node validate_xray.js",
+    "export-sql": "node export_sql.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "csv-parse": "^5.6.0"
+  }
+}

@@ -1,0 +1,29 @@
+# Doktor CPNS — Robots Policy
+User-agent: *
+Allow: /
+Allow: /paket
+Allow: /tentang
+Allow: /privacy
+Allow: /terms
+Disallow: /api/
+Disallow: /auth/
+Disallow: /review/
+Disallow: /analitik
+
+# Blokir AI training scrapers agar bank soal & pola X-Ray tidak di-scrape otomatis
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: PerplexityBot
+Disallow: /
+
+Sitemap: /sitemap.xml

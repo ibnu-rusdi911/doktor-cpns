@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" fill="none">
+  <rect width="360" height="360" rx="16" fill="#0f172a"/>
+  <!-- 3x3 Grid -->
+  <g stroke="#334155" stroke-width="2">
+    <rect x="20" y="20" width="100" height="100" rx="8" fill="#1e293b"/>
+    <rect x="130" y="20" width="100" height="100" rx="8" fill="#1e293b"/>
+    <rect x="240" y="20" width="100" height="100" rx="8" fill="#1e293b"/>
+    <rect x="20" y="130" width="100" height="100" rx="8" fill="#1e293b"/>
+    <rect x="130" y="130" width="100" height="100" rx="8" fill="#1e293b"/>
+    <rect x="240" y="130" width="100" height="100" rx="8" fill="#1e293b"/>
+    <rect x="20" y="240" width="100" height="100" rx="8" fill="#1e293b"/>
+    <rect x="130" y="240" width="100" height="100" rx="8" fill="#1e293b"/>
+    <rect x="240" y="240" width="100" height="100" rx="8" fill="#0c4a6e" stroke="#22d3ee" stroke-dasharray="6 4"/>
+  </g>
+  <!-- Row 1: Lingkaran (1, 2, 3 titik) dengan arah panah rotasi 0, 90, 180 -->
+  <g stroke="#38bdf8" stroke-width="3" fill="none">
+    <!-- (1,1): Lingkaran, 1 titik, panah Atas -->
+    <circle cx="70" cy="70" r="24"/>
+    <circle cx="70" cy="70" r="4" fill="#38bdf8"/>
+    <path d="M70 36 L70 28 M65 33 L70 28 L75 33" stroke="#facc15" stroke-width="2.5"/>
+    <!-- (1,2): Lingkaran, 2 titik, panah Kanan -->
+    <circle cx="180" cy="70" r="24"/>
+    <circle cx="172" cy="70" r="4" fill="#38bdf8"/>
+    <circle cx="188" cy="70" r="4" fill="#38bdf8"/>
+    <path d="M214 70 L222 70 M217 65 L222 70 L217 75" stroke="#facc15" stroke-width="2.5"/>
+    <!-- (1,3): Lingkaran, 3 titik, panah Bawah -->
+    <circle cx="290" cy="70" r="24"/>
+    <circle cx="290" cy="60" r="4" fill="#38bdf8"/>
+    <circle cx="281" cy="76" r="4" fill="#38bdf8"/>
+    <circle cx="299" cy="76" r="4" fill="#38bdf8"/>
+    <path d="M290 104 L290 112 M285 107 L290 112 L295 107" stroke="#facc15" stroke-width="2.5"/>
+  </g>
+  <!-- Row 2: Persegi (1, 2, 3 titik) dengan arah panah rotasi 90, 180, 270 -->
+  <g stroke="#a78bfa" stroke-width="3" fill="none">
+    <!-- (2,1): Persegi, 1 titik, panah Kanan -->
+    <rect x="48" y="158" width="44" height="44" rx="4"/>
+    <circle cx="70" cy="180" r="4" fill="#a78bfa"/>
+    <path d="M104 180 L112 180 M107 175 L112 180 L107 185" stroke="#facc15" stroke-width="2.5"/>
+    <!-- (2,2): Persegi, 2 titik, panah Bawah -->
+    <rect x="158" y="158" width="44" height="44" rx="4"/>
+    <circle cx="172" cy="180" r="4" fill="#a78bfa"/>
+    <circle cx="188" cy="180" r="4" fill="#a78bfa"/>
+    <path d="M180 214 L180 222 M175 217 L180 222 L185 217" stroke="#facc15" stroke-width="2.5"/>
+    <!-- (2,3): Persegi, 3 titik, panah Kiri -->
+    <rect x="268" y="158" width="44" height="44" rx="4"/>
+    <circle cx="290" cy="171" r="4" fill="#a78bfa"/>
+    <circle cx="281" cy="187" r="4" fill="#a78bfa"/>
+    <circle cx="299" cy="187" r="4" fill="#a78bfa"/>
+    <path d="M256 180 L248 180 M253 175 L248 180 L253 185" stroke="#facc15" stroke-width="2.5"/>
+  </g>
+  <!-- Row 3: Segitiga (1, 2, ?) dengan arah panah rotasi 180, 270, 0 (Atas) -->
+  <g stroke="#34d399" stroke-width="3" fill="none">
+    <!-- (3,1): Segitiga, 1 titik, panah Bawah -->
+    <polygon points="70,264 46,310 94,310"/>
+    <circle cx="70" cy="296" r="4" fill="#34d399"/>
+    <path d="M70 322 L70 330 M65 325 L70 330 L75 325" stroke="#facc15" stroke-width="2.5"/>
+    <!-- (3,2): Segitiga, 2 titik, panah Kiri -->
+    <polygon points="180,264 156,310 204,310"/>
+    <circle cx="173" cy="296" r="4" fill="#34d399"/>
+    <circle cx="187" cy="296" r="4" fill="#34d399"/>
+    <path d="M146 290 L138 290 M143 285 L138 290 L143 295" stroke="#facc15" stroke-width="2.5"/>
+  </g>
+  <!-- (3,3): Question mark -->
+  <text x="290" y="304" text-anchor="middle" fill="#22d3ee" font-family="system-ui, sans-serif" font-size="42" font-weight="700">?</text>
+</svg>

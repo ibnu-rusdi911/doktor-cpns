@@ -1,0 +1,1407 @@
+[
+  {
+    "id_soal": "TWK-1309",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dalam buku Jaringan Ulama Indonesia menyebutkan kontak Sriwijaya dengan Islam sudah ada pada abad ke 7 M. Raja Sriwijaya mengirim surat ke khalifah Umar untuk…",
+    "gambar_url": null,
+    "opsi_a": "Mengirimkan mubaligh-mubaligh Islam ke Sriwijaya",
+    "opsi_b": "Melakukan kerja sama militer",
+    "opsi_c": "Pertukaran rempah-rempah dengan minyak wangi",
+    "opsi_d": "Perjanjian wilayah",
+    "opsi_e": "Adanya persahabatan kerajaan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kontak Sriwijaya dengan Islam sudah ada pada abad ke 7 M",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Korespondensi Maharaja Sriwijaya dengan Kekhalifahan Umayyah (Khalifah Umar bin Abdul Aziz)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan catatan sejarah Islam Nusantara (termasuk Jaringan Ulama karya Azyumardi Azra), Raja Sriwijaya mengirim surat kepada Khalifah Umar bin Abdul Aziz untuk meminta dikirimkan mubalig guna mengajarkan Islam."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Surat tersebut tidak bertujuan membentuk aliansi atau kerja sama militer."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hubungan dagang rempah memang ada di jalur maritim, tetapi isi khusus surat kepada Khalifah Umar adalah permintaan pengiriman mubalig/ulama."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak terdapat perjanjian batas wilayah antara Sriwijaya dan Kekhalifahan Umayyah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Persahabatan kerajaan bersifat umum, sedangkan tujuan spesifik surat tersebut adalah permintaan pengajar agama Islam."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Surat Raja Sriwijaya (Srindrawarman) kepada Khalifah Umar bin Abdul Aziz = meminta pengiriman mubalig/ulama Islam.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1310",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Diantara tokoh berikut yang bukan pelopor dari Gerakan Non Blok adalah…",
+    "gambar_url": null,
+    "opsi_a": "Ir. Soekarno",
+    "opsi_b": "Yoseph Bross Tito",
+    "opsi_c": "J. Nehru",
+    "opsi_d": "Tuanku Abdul Razak",
+    "opsi_e": "Nasser",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bukan pelopor dari Gerakan Non Blok",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Lima tokoh pemrakarsa GNB: Soekarno, Josip Broz Tito, Jawaharlal Nehru, Gamal Abdel Nasser, dan Kwame Nkrumah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Ir. Soekarno (Indonesia) merupakan salah satu dari lima tokoh pendiri/pelopor Gerakan Non-Blok."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Josip Broz Tito (Yugoslavia) merupakan salah satu tokoh pelopor Gerakan Non-Blok."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Jawaharlal Nehru (India) merupakan salah satu tokoh pelopor Gerakan Non-Blok."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tuanku Abdul Razak (Perdana Menteri Malaysia ke-2) bukan termasuk lima tokoh pemrakarsa/pelopor berdirinya Gerakan Non-Blok pada tahun 1961."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Gamal Abdel Nasser (Mesir) merupakan salah satu tokoh pelopor Gerakan Non-Blok."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "5 Pelopor GNB (1961): Soekarno (RI), Tito (Yugoslavia), Nehru (India), Nasser (Mesir), Kwame Nkrumah (Ghana).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1311",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Perjuangan Gerakan Non Blok untuk mewujudkan ‘tata dunia yang lebih adil’ menghadapi beberapa kendala, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Posisi tawar menawar lemah yang dimilikinya",
+    "opsi_b": "Dominasi negara-negara besar dalam Dewan Keamanan PBB",
+    "opsi_c": "Keberpihakan PBB kepada negara-negara di Eropa",
+    "opsi_d": "Isu bahwa negara-negara berkembang kurang menghormati HAM",
+    "opsi_e": "Isu bahwa negara-negara berkembang banyak melakukan perusakan alam",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tata dunia yang lebih adil",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Agenda ekonomi-politik Gerakan Non-Blok untuk mengatasi ketimpangan global."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang tidak termasuk kendala perjuangan GNB."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Lemahnya posisi tawar negara berkembang di hadapan negara maju memang menjadi kendala GNB."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Dominasi hak veto negara-negara besar di Dewan Keamanan PBB merupakan kendala nyata bagi GNB."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Keberpihakan PBB khusus kepada negara-negara di Eropa bukan rumusan kendala resmi yang dihadapi GNB dalam konteks kesetaraan global (melainkan dominasi negara adi daya/DK PBB)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tekanan isu HAM terhadap negara berkembang kerap menjadi hambatan diplomatik dalam forum internasional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Isu perusakan lingkungan di negara berkembang sering digunakan untuk menekan posisi tawar ekonomi negara anggota GNB."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kendala GNB: posisi tawar lemah, dominasi hak veto DK PBB, serta tekanan isu HAM dan lingkungan terhadap negara berkembang.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1312",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "KTT Non Blok I di Beograd, Yugoslavia pada tahun…",
+    "gambar_url": null,
+    "opsi_a": "1960",
+    "opsi_b": "1961",
+    "opsi_c": "1962",
+    "opsi_d": "1963",
+    "opsi_e": "1964",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "BAHASA INDONESIA",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "KTT Non Blok I di Beograd",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Konferensi Tingkat Tinggi pertama Gerakan Non-Blok di Beograd, Yugoslavia pada 1–6 September 1961."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 1960 mendahului penyelenggaraan KTT Non-Blok pertama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "KTT Gerakan Non-Blok I diselenggarakan di Beograd, Yugoslavia pada tanggal 1–6 September 1961."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 1962 bukan tahun penyelenggaraan KTT GNB pertama."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 1963 bukan tahun penyelenggaraan KTT GNB pertama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 1964 adalah tahun penyelenggaraan KTT Non-Blok II di Kairo, Mesir."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "KTT GNB I = Beograd, Yugoslavia (1961); KTT GNB II = Kairo, Mesir (1964); KTT GNB X = Jakarta (1992).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1313",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Bacalah paragraf berikut! (1) Setiap pengunjung akan berdecak kagum bila melihat keindahan Gunung Rinjani. (2) Di sana kita dapat melihat gedung-gedung yang menjulang tinggi. (3) Dipayungi langit biru dan gumpalan-gumpalan awan. (4) Gunung itu tampak kokoh menghijau dengan puncak yang berpasir. (5) Begitulah Gunung Rinjani menyuguhkan pemndangan alam yang indah. Kalimat penjelas yang sumbang dalam paragraf di atas ditandai dengan nomor ....",
+    "gambar_url": null,
+    "opsi_a": "-1",
+    "opsi_b": "-2",
+    "opsi_c": "-3",
+    "opsi_d": "-4",
+    "opsi_e": "-5",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kalimat penjelas yang sumbang",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kalimat yang menyimpang dari gagasan pokok paragraf mengenai keindahan alam Gunung Rinjani."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat nomor 1 merupakan kalimat utama yang memperkenalkan keindahan Gunung Rinjani."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kalimat nomor 2 ('gedung-gedung yang menjulang tinggi') tidak koheren dengan tema pemandangan alam pegunungan Rinjani sehingga merupakan kalimat sumbang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat nomor 3 mendukung deskripsi keindahan alam berupa langit biru dan gumpalan awan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat nomor 4 mendukung gambaran fisik Gunung Rinjani yang kokoh menghijau dan berpuncak pasir."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat nomor 5 merupakan kalimat penutup yang menegaskan keindahan alam Gunung Rinjani."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kalimat sumbang = kalimat yang keluar dari topik utama paragraf (gedung bertingkat di tengah deskripsi alam pegunungan).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1314",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Bacalah paragraf berikut dengan cermat! (1) Bahasa bukan sekadar alat komunikasi, bahasa itu bersistem. (2) Oleh karena itu berbahasa bukan sekadar berkomunikasi melainkan menaati kaidah yang berlaku. (3) …. (4) Kaidah bahasa yang tersirat berupa intuisi penutur bahasa. (5) Kaidah bahasa yang tersurat adalah aturan bahasa yang dituangkan secara tertulis seperti buku-buku tata bahasa, kamus, dan berbagai pedoman. Kalimat penjelas yang tepat untuk mengisi bagian rumpang dalam paragraf di atas adalah …",
+    "gambar_url": null,
+    "opsi_a": "Kaidah bahasa berisi tentang kebahasaan.",
+    "opsi_b": "Kaidah bahasa menjadi rujukan dalam berkomunikasi.",
+    "opsi_c": "Kaidah bahasa ada yang tersirat dan ada yang tersurat.",
+    "opsi_d": "Kaidah bahasa harus dipahami oleh pengguna bahasa.",
+    "opsi_e": "Kaidah bahasa merupakan pedoman dalam berbahasa.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengisi bagian rumpang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat (3) harus menjadi jembatan logis menuju kalimat (4) 'kaidah tersirat' dan kalimat (5) 'kaidah tersurat'."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Terlalu umum dan tidak memperkenalkan pembagian 'tersirat' serta 'tersurat' pada dua kalimat berikutnya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tidak mengantarkan rincian jenis kaidah bahasa (tersirat dan tersurat) setelahnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kalimat 'Kaidah bahasa ada yang tersirat dan ada yang tersurat.' menjadi pengantar langsung bagi kalimat (4) tentang kaidah tersirat dan kalimat (5) tentang kaidah tersurat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bersifat imbauan normatif dan tidak menyambungkan koherensi ke definisi kaidah tersirat dan tersurat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mengulang gagasan umum tanpa merujuk pada dua jenis kaidah yang dijelaskan sesudahnya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Melengkapi paragraf rumpang: baca kalimat tepat sebelum dan sesudah bagian kosong, lalu cari pengikat istilah yang sama ('tersirat' & 'tersurat').",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1315",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Cermatilah paragraf berikut! (1) Setiap akhir semester, seluruh siswa mengadakan pertandingan antar kelas. (2) Mereka dengan sukacita melaksanakannya. (3) Kegiatan ektrakurikuler tersebut dilaksanakan dalam rangka mendukung program sekolah. (4) Pertandingan dipandu oleh guru olahraga dan pengurus OSIS. (5) Selesai pertandingan, pengurus OSIS harus membuat laporan pertanggungjawaban. Penulisan kata yang tidak sesuai dengan EYD terdapat pada kalimat nomor ....",
+    "gambar_url": null,
+    "opsi_a": "-1",
+    "opsi_b": "-2",
+    "opsi_c": "-3",
+    "opsi_d": "-4",
+    "opsi_e": "-5",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak sesuai dengan EYD",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Penulisan bentuk terikat 'antar-' harus ditulis serangkai dengan kata dasar ('antarkelas', bukan 'antar kelas')."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada kalimat nomor 1 terdapat penulisan 'antar kelas' yang dipisah; menurut EYD/PUEBI, bentuk terikat 'antar-' wajib ditulis serangkai menjadi 'antarkelas'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penulisan 'sukacita' pada kalimat nomor 2 sudah baku dan ditulis serangkai."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Meski terdapat salah ketik 'ektrakurikuler' pada kalimat 3, kaidah EYD utama yang diujikan adalah penulisan bentuk terikat 'antarkelas' pada kalimat 1."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penulisan 'olahraga' dan 'OSIS' pada kalimat nomor 4 sudah sesuai kaidah EYD."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penulisan 'pertanggungjawaban' pada kalimat nomor 5 sudah baku ditulis serangkai."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kaidah EYD bentuk terikat (antar-, pasca-, sub-, non-, tuna-, anti-): selalu ditulis SERANGKAI dengan kata dasar (antarkelas, pascasarjana).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1316",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "BPUPKI dibubarkan pada tanggal",
+    "gambar_url": null,
+    "opsi_a": "29 Mei 1945",
+    "opsi_b": "1 Juni 1945",
+    "opsi_c": "22 Juni 19465",
+    "opsi_d": "7 Agustus 1945",
+    "opsi_e": "18 Agustus 1945",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "BPUPKI dibubarkan pada tanggal",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal pembubaran BPUPKI oleh Jepang sekaligus pembentukan PPKI pada 7 Agustus 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 29 Mei 1945 adalah dimulainya sidang pertama BPUPKI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 1 Juni 1945 adalah hari pidato Soekarno tentang Pancasila pada sidang pertama BPUPKI."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 22 Juni 1945 (tertulis salah ketik 19465) adalah tanggal lahirnya Piagam Jakarta."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "BPUPKI resmi dibubarkan pada 7 Agustus 1945 karena dianggap telah menyelesaikan tugasnya, lalu dibentuklah PPKI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 18 Agustus 1945 adalah hari sidang pertama PPKI yang mengesahkan UUD 1945 dan memilih Presiden/Wapres."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "BPUPKI: dibentuk 29 April 1945 -> dibubarkan 7 Agustus 1945 (digantikan PPKI pada hari yang sama).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1317",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Sidang pertama BPUPKI untuk merumuskan dasar Negara berlangsung di",
+    "gambar_url": null,
+    "opsi_a": "Rumah Laksamana Maeda",
+    "opsi_b": "Lapangan Ikada",
+    "opsi_c": "Jalan Pegangsaan Timur No.56",
+    "opsi_d": "Gedung Chua Sangi in",
+    "opsi_e": "Kediaman Mohammad Yamin",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Sidang pertama BPUPKI",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sidang 29 Mei – 1 Juni 1945 di Gedung Chuo Sangi In (kini Gedung Pancasila), Jakarta."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rumah Laksamana Maeda (Jl. Imam Bonjol No. 1) adalah tempat perumusan naskah Proklamasi 16–17 Agustus 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Lapangan Ikada adalah tempat rapat raksasa rakyat Jakarta pada 19 September 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jalan Pegangsaan Timur No. 56 adalah lokasi pembacaan teks Proklamasi Kemerdekaan 17 Agustus 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sidang pertama BPUPKI berlangsung di Gedung Chuo Sangi In (tertera 'Gedung Chua Sangi in') di Jakarta, yang sekarang dikenal sebagai Gedung Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kediaman Mohammad Yamin bukan lokasi sidang resmi BPUPKI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Lokasi peristiwa 1945: Sidang BPUPKI = Gedung Chuo Sangi In; Rumusan Proklamasi = Rumah Laksamana Maeda; Pembacaan Proklamasi = Pegangsaan Timur 56.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1318",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Yang bukan termasuk anggota panitia sembilan adalah",
+    "gambar_url": null,
+    "opsi_a": "Ir Soekarno, Mohammad Hatta, Ahmad Soebarjo",
+    "opsi_b": "Mr Soepomo, Dr. Radjiman Wideodiningrat, Sukarni",
+    "opsi_c": "Muh Yamin, Wahid Hasyim, Abdul Kahar Muzakir",
+    "opsi_d": "Agus Salim, AA Maramis, Abikoesno Cokrosoeyoso",
+    "opsi_e": "AA Maramis, Abdul Kahar Muzakir, Ahmad Soebarjo",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Yang bukan termasuk anggota panitia sembilan",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Anggota Panitia Sembilan: Soekarno, Hatta, Moh. Yamin, Ahmad Soebardjo, A.A. Maramis, Agus Salim, Wahid Hasyim, Abdul Kahar Muzakir, Abikoesno Tjokrosoejoso."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Ir. Soekarno, Mohammad Hatta, dan Ahmad Soebardjo seluruhnya adalah anggota Panitia Sembilan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mr. Soepomo, dr. Radjiman Wedyodiningrat, dan Sukarni bukan anggota Panitia Sembilan (Soepomo & Radjiman di BPUPKI, Sukarni tokoh golongan muda)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Moh. Yamin, Wahid Hasyim, dan Abdul Kahar Muzakir seluruhnya adalah anggota Panitia Sembilan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Agus Salim, A.A. Maramis, dan Abikoesno Tjokrosoejoso seluruhnya adalah anggota Panitia Sembilan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "A.A. Maramis, Abdul Kahar Muzakir, dan Ahmad Soebardjo seluruhnya adalah anggota Panitia Sembilan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Cek cepat Panitia Sembilan: Soepomo, Radjiman, dan golongan muda (Sukarni/Wikana) BUKAN anggota Panitia Sembilan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1319",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Panitia sembilan diketuai oleh",
+    "gambar_url": null,
+    "opsi_a": "Ir. Soekarno",
+    "opsi_b": "Moh. Hatta",
+    "opsi_c": "Moh.Yamin",
+    "opsi_d": "Ahmad Soebarjo",
+    "opsi_e": "Mr. Soepomo",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Panitia sembilan diketuai oleh",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ketua Panitia Sembilan yang merumuskan Piagam Jakarta pada 22 Juni 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Panitia Sembilan diketuai oleh Ir. Soekarno dengan Mohammad Hatta sebagai wakil ketuanya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Drs. Mohammad Hatta menjabat sebagai Wakil Ketua Panitia Sembilan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mr. Moh. Yamin adalah anggota Panitia Sembilan yang mencetuskan nama Piagam Jakarta."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ahmad Soebardjo adalah anggota Panitia Sembilan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mr. Soepomo tidak termasuk dalam keanggotaan Panitia Sembilan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ketua Panitia Sembilan = Ir. Soekarno; Wakil Ketua = Moh. Hatta.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1320",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Sila pertama pada Piagam Jakarta dirubah dengan alasan",
+    "gambar_url": null,
+    "opsi_a": "Mempunyai tata bahasa yang kurang baik",
+    "opsi_b": "Usulan masyarakat Indonesia bagian Timur demi keutuhan Bangsa dan Negara",
+    "opsi_c": "Tidak mencapai kata sepakat dari seluruh anggota panitia Sembilan",
+    "opsi_d": "Tidak mencerminkan nilai pengorbanan para pejuang bangsa",
+    "opsi_e": "Usulan kalangan muslim untuk merubah sila pertama.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Sila pertama pada Piagam Jakarta dirubah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Perubahan tujuh kata pada sila pertama dalam sidang PPKI 18 Agustus 1945 menjadi Ketuhanan Yang Maha Esa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perubahan sila pertama bukan disebabkan masalah tata bahasa, melainkan pertimbangan persatuan nasional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mohammad Hatta menyampaikan aspirasi tokoh masyarakat Indonesia bagian Timur yang beragama non-Muslim agar rumusan sila pertama diganti menjadi 'Ketuhanan Yang Maha Esa' demi menjaga keutuhan bangsa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Panitia Sembilan telah menyepakati Piagam Jakarta secara bulat pada 22 Juni 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alasan perubahan berkaitan dengan keberagaman agama warga Indonesia, bukan isu pengorbanan pejuang."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Usulan perubahan berasal dari wakil-wakil Indonesia Timur yang diterima dengan lapang dada oleh tokoh Islam."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perubahan sila pertama Piagam Jakarta (18 Agustus 1945) = mengakomodasi aspirasi masyarakat Indonesia Timur demi persatuan dan keutuhan NKRI.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1321",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Setiap produk hukum yang dihasilkan Negara Indonesia tidak boleh bertentangan dengan Pancasila. Pancasila sebagai sumber dari segala hukum tercantum pada",
+    "gambar_url": null,
+    "opsi_a": "TAP MPR. No.V/MPRS/1973",
+    "opsi_b": "TAP MPR. No.II/MPR/1978",
+    "opsi_c": "TAP MPR. No.IV/MPR/1978",
+    "opsi_d": "TAP MPR. No.XX/MPRS/1966",
+    "opsi_e": "TAP MPR. No.V/MPR/1978",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila sebagai sumber dari segala hukum",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ketetapan MPRS tahun 1966 yang menetapkan Pancasila sebagai sumber tertib hukum RI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "TAP MPR No. V/MPRS/1973 tidak dikenal dalam tata urutan ketetapan sumber tertib hukum."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "TAP MPR No. II/MPR/1978 mengatur tentang Pedoman Penghayatan dan Pengamalan Pancasila (P4 / Ekaprasetia Pancakarsa)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "TAP MPR No. IV/MPR/1978 mengatur tentang Garis-Garis Besar Haluan Negara (GBHN)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "TAP MPRS No. XX/MPRS/1966 menetapkan Memorandum DPR-GR mengenai Sumber Tertib Hukum RI yang menempatkan Pancasila sebagai sumber dari segala sumber hukum."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "TAP MPR No. V/MPR/1978 tidak mengatur penetapan Pancasila sebagai sumber segala sumber hukum."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pancasila sebagai sumber dari segala sumber hukum = TAP MPRS No. XX/MPRS/1966 (diperkuat UU No. 12 Tahun 2011 Pasal 2).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1322",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Dalam kehidupan bernegara, Pancasila berperan sebagai",
+    "gambar_url": null,
+    "opsi_a": "Dasar Negara",
+    "opsi_b": "Dasar berfikir",
+    "opsi_c": "Dasar kenegaraan",
+    "opsi_d": "Dasar beragama",
+    "opsi_e": "Dasar ketatanegaraaan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dalam kehidupan bernegara, Pancasila berperan sebagai",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kedudukan yuridis-konstitusional Pancasila sebagai dasar negara (philosophische grondslag)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam kehidupan bernegara, fungsi utama Pancasila sebagaimana tertuang dalam Pembukaan UUD 1945 adalah sebagai Dasar Negara Republik Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dasar berpikir lebih bersifat umum dan bukan istilah baku kedudukan konstitusional Pancasila."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dasar kenegaraan bukan terminologi resmi yang digunakan dalam UUD 1945 maupun TAP MPR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pancasila bukan agama dan bukan dasar beragama, melainkan dasar negara yang menjamin kebebasan beragama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah dasar ketatanegaraan tidak setepat 'Dasar Negara' sebagai status resmi Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Fungsi utama Pancasila dalam kehidupan bernegara = Dasar Negara dan Ideologi Nasional.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1323",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Jika Presiden dan Wakil Presiden mangkat, berhenti, diberhentikan atau tidak dapat melakukan kewajibanya dalam masa jabatanya secara bersamaan, siapakah pelaksana tuags kepersidenan…",
+    "gambar_url": null,
+    "opsi_a": "Menteri Luar Negeri",
+    "opsi_b": "Menteri Dalam Negeri",
+    "opsi_c": "Menteri Pertahanan",
+    "opsi_d": "Menteri Luar Negri dan Menteri Dalam Negeri",
+    "opsi_e": "Menteri Dalam Negeri, Menteri Luar Negeri dan Menteri Pertahanan",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "secara bersamaan",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Kekosongan jabatan Presiden dan Wakil Presiden secara serentak (Pasal 8 Ayat 3 UUD 1945)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menteri Luar Negeri hanya satu dari tiga menteri yang bertugas bersama-sama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menteri Dalam Negeri tidak menjalankan tugas kepresidenan sendirian."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menteri Pertahanan harus bertugas kolektif bersama Mendagri dan Menlu."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hanya menyebutkan dua menteri dan menghilangkan Menteri Pertahanan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 8 Ayat (3) UUD 1945, pelaksana tugas kepresidenan apabila Presiden dan Wapres berhalangan tetap secara bersamaan adalah Mendagri, Menlu, dan Menhan secara bersama-sama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 8 Ayat (3) UUD 1945: Presiden & Wapres kosong bersamaan -> 3 Menteri (Mendagri + Menlu + Menhan).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1324",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Siapakah yang berhak mengangkat duta dan konsul berdasarkan pasal 13 UUD 1945…",
+    "gambar_url": null,
+    "opsi_a": "Presiden",
+    "opsi_b": "Wakil Presiden",
+    "opsi_c": "MPR",
+    "opsi_d": "DPR",
+    "opsi_e": "Menteri Luar Negeri",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 13 UUD 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Kewenangan kepala negara dalam hubungan diplomatik untuk mengangkat duta dan konsul."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 13 Ayat (1) UUD 1945, Presiden mengangkat duta dan konsul (dengan memperhatikan pertimbangan DPR pada Ayat 2)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Wakil Presiden tidak memiliki kewenangan konstitusional mengangkat duta dan konsul."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak berwenang mengangkat pejabat diplomatik."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "DPR hanya memberikan pertimbangan dalam pengangkatan duta dan penerimaan duta negara lain, bukan pihak yang mengangkat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Luar Negeri membantu Presiden di bidang luar negeri, bukan pemegang kewenangan pengangkatan duta dalam UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 13 UUD 1945: Presiden mengangkat duta dan konsul dengan memperhatikan pertimbangan DPR.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1325",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Presiden dan Wakil Presiden memgang jabatan selama lima tahun, dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan, hal ini merupakan hasil amandemen…",
+    "gambar_url": null,
+    "opsi_a": "Kesatu",
+    "opsi_b": "Kedua",
+    "opsi_c": "Ketiga",
+    "opsi_d": "Keempat",
+    "opsi_e": "Tidak ada jawaban yang benar",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "lima tahun, dan sesudahnya dapat dipilih kembali dalam jabatan yang sama, hanya untuk satu kali masa jabatan",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pembatasan masa jabatan Presiden dan Wakil Presiden maksimal 2 periode dalam Pasal 7 hasil Amandemen I (1999)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pembatasan masa jabatan Presiden dan Wakil Presiden maksimal dua periode (5 tahun dan dapat dipilih kembali 1 kali) ditetapkan pada Amandemen Kesatu UUD 1945 tanggal 19 Oktober 1999 (Pasal 7)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen Kedua (2000) berfokus pada pemerintahan daerah, DPR, wilayah negara, dan HAM."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen Ketiga (2001) mengatur pemilihan presiden langsung (Pasal 6A), DPD, MK, dan KY."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen Keempat (2002) mengatur putaran kedua pilpres, penghapusan DPA, pendidikan, dan perekonomian."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pembatasan masa jabatan Presiden secara jelas disahkan pada Amandemen Kesatu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pembatasan masa jabatan Presiden maks. 2 periode (Pasal 7) = Amandemen Kesatu (19 Oktober 1999).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1326",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut UUD 1945 pasal 30 siapakah yang berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara…",
+    "gambar_url": null,
+    "opsi_a": "TNI",
+    "opsi_b": "Kepolisian Negara Republik Indonesia",
+    "opsi_c": "TNI dan Kepolisian Negara Republik Indonesia",
+    "opsi_d": "Menteri Pertahanan",
+    "opsi_e": "Tiap-tiap warga negara",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 30",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pasal 30 Ayat (1) UUD 1945 tentang hak dan kewajiban warga negara dalam pertahanan dan keamanan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "TNI merupakan kekuatan utama dalam pertahanan negara (Pasal 30 Ayat 2), sedangkan hak dan kewajiban ikut serta berlaku bagi tiap-tiap warga negara (Ayat 1)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Polri merupakan kekuatan utama keamanan dan ketertiban masyarakat (Pasal 30 Ayat 2)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "TNI dan Polri adalah komponen utama dalam Ayat (2), bukan subjek 'berhak dan wajib ikut serta' dalam Ayat (1)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Pertahanan adalah pejabat penyelenggara kebijakan pertahanan, bukan subjek pasal hak dan kewajiban warga."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 30 Ayat (1) UUD 1945 berbunyi: 'Tiap-tiap warga negara berhak dan wajib ikut serta dalam usaha pertahanan dan keamanan negara.'"
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 30 Ayat (1) = 'Tiap-tiap warga negara'; Pasal 27 Ayat (3) = 'Setiap warga negara' (pembelaan negara).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1327",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Presiden dapat menyatakan perang, membuat perdamaian dan perjanjian dengan negara lain atas persetujuan DPR, merupakan hasil amandemen…",
+    "gambar_url": null,
+    "opsi_a": "Tahun 1999",
+    "opsi_b": "Tahun 2000",
+    "opsi_c": "Tahun 2001",
+    "opsi_d": "Tahun 2002",
+    "opsi_e": "Tahun 2003",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menyatakan perang, membuat perdamaian dan perjanjian dengan negara lain",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Ketentuan Pasal 11 Ayat (1) UUD 1945 yang sebenarnya merupakan naskah asli 1945 dan tidak diamandemen."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen tahun 1999 tidak mengubah Pasal 11 UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amandemen tahun 2000 tidak mengubah Pasal 11 UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pada amandemen tahun 2001 (Ketiga), MPR menambahkan Pasal 11 Ayat (2) dan (3), sementara Ayat (1) tetap naskah asli UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun keliru secara konstitusional karena Pasal 11 Ayat (1) adalah naskah asli dan penambahan Ayat (2)-(3) terjadi tahun 2001, bukan 2002."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada amandemen UUD 1945 pada tahun 2003."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena bunyi soal merujuk pada Pasal 11 Ayat (1) yang tidak diamandemen dan kunci jawaban (2002) keliru.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1328",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Hal keuangan diatur dalam UUD 1945 pasal…",
+    "gambar_url": null,
+    "opsi_a": "Pasal 28",
+    "opsi_b": "Pasal 27",
+    "opsi_c": "Pasal 29",
+    "opsi_d": "Pasal 23",
+    "opsi_e": "Pasal 26",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Hal keuangan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Judul Bab VIII UUD 1945 yang dimulai pada Pasal 23 tentang APBN dan keuangan negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 28 mengatur tentang kemerdekaan berserikat, berkumpul, dan hak asasi manusia (28A–28J)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 27 mengatur persamaan kedudukan warga negara, pekerjaan layak, dan bela negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 29 mengatur tentang negara berdasar Ketuhanan YME dan kebebasan beragama."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Bab VIII tentang Hal Keuangan dalam UUD 1945 diatur mulai Pasal 23 (beserta Pasal 23A–23D)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 26 mengatur tentang warga negara dan penduduk."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bab VIII Hal Keuangan = Pasal 23, 23A (pajak), 23B (mata uang), 23C (hal lain keuangan), 23D (bank sentral).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1329",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Untuk memeriksa pengelolaan dan tanggung jawab tentang keuangan negara menurut UUD 1945 diserahkan kepada…",
+    "gambar_url": null,
+    "opsi_a": "Menteri Keuangan",
+    "opsi_b": "Gubernur Bank Indonesia",
+    "opsi_c": "BPK",
+    "opsi_d": "OJK",
+    "opsi_e": "KPK",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "memeriksa pengelolaan dan tanggung jawab tentang keuangan negara",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tugas konstitusional Badan Pemeriksa Keuangan dalam Pasal 23E Ayat (1) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Keuangan bertindak sebagai pengelola keuangan negara di pihak pemerintah (eksekutif), bukan pemeriksa eksternal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Gubernur Bank Indonesia bertugas menjaga stabilitas moneter dan sistem pembayaran."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 23E Ayat (1) UUD 1945, untuk memeriksa pengelolaan dan tanggung jawab tentang keuangan negara diadakan satu Badan Pemeriksa Keuangan (BPK) yang bebas dan mandiri."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "OJK bertugas mengawasi sektor jasa keuangan (perbankan, pasar modal, IKNB)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KPK bertugas memberantas tindak pidana korupsi, bukan memeriksa laporan keuangan negara secara konstitusional menurut Pasal 23E."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pemeriksa pengelolaan dan tanggung jawab keuangan negara (Pasal 23E UUD 1945) = BPK.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1330",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional, hal ini disebutkan oleh pasal …",
+    "gambar_url": null,
+    "opsi_a": "Pasal 32",
+    "opsi_b": "Pasal 33",
+    "opsi_c": "Pasal 34",
+    "opsi_d": "Pasal 35",
+    "opsi_e": "Pasal 36",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Bunyi Pasal 32 Ayat (2) UUD 1945 tentang pelestarian bahasa daerah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 32 Ayat (2) UUD 1945 menegaskan bahwa negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 33 mengatur perekonomian nasional dan kesejahteraan sosial."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 34 mengatur pemeliharaan fakir miskin, anak terlantar, dan jaminan sosial."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 35 mengatur bendera negara ialah Sang Merah Putih."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pasal 36 mengatur Bahasa Negara ialah Bahasa Indonesia, sedangkan bahasa daerah diatur pada Pasal 32 Ayat (2)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bahasa Negara = Pasal 36 (Bahasa Indonesia); Bahasa Daerah = Pasal 32 Ayat (2) (kekayaan budaya nasional).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1331",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Dalam UUD 1945 DPR dapat melakukan pengawasan atas pelaksanaan Undang-undang mengenai hal berikut, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Otonomi daerah",
+    "opsi_b": "Pembentukan, pemekaran dan penggabungan daerah",
+    "opsi_c": "Pajak, pendidikan dan agama",
+    "opsi_d": "Partai politik",
+    "opsi_e": "Pengelolaan sumber daya alam dan sumber daya ekonomi lain",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "DPR dapat melakukan pengawasan atas pelaksanaan Undang-undang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Rumusan dalam soal tertukar dengan kewenangan DPD pada Pasal 22D Ayat (3) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun redaksi soal rancu karena daftar materi tersebut adalah kewenangan pengawasan DPD (Pasal 22D Ayat 3) yang justru mencakup otonomi daerah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pembentukan, pemekaran, dan penggabungan daerah merupakan salah satu objek pengawasan DPD dalam Pasal 22D Ayat (3)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pajak, pendidikan, dan agama merupakan objek pertimbangan DPD atas RUU APBN dalam Pasal 22D Ayat (2)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Partai politik tidak termasuk daftar khusus kewenangan pengawasan DPD dalam Pasal 22D Ayat (3)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pengelolaan sumber daya alam dan sumber daya ekonomi lainnya termasuk objek pengawasan DPD dalam Pasal 22D Ayat (3)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena subjek lembaga pada soal tertulis DPR padahal daftar objeknya merujuk pada Pasal 22D tentang DPD, serta kunci jawaban keliru.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1332",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Lambang Negara ialah Garuda Pancasila dengan semboyan Bhineka Tunggal Ika. Terdapat dalam pasal…",
+    "gambar_url": null,
+    "opsi_a": "Pasal 36A",
+    "opsi_b": "Pasal 36B",
+    "opsi_c": "Pasal 36C",
+    "opsi_d": "Pasal 36D",
+    "opsi_e": "Pasal 36E",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lambang Negara ialah Garuda Pancasila dengan semboyan Bhineka Tunggal Ika",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Bunyi Pasal 36A UUD 1945 hasil Amandemen Kedua."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 36A UUD 1945 berbunyi: 'Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika.'"
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 36B mengatur bahwa Lagu Kebangsaan ialah Indonesia Raya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 36C menyatakan ketentuan lebih lanjut mengenai bendera, bahasa, lambang negara, dan lagu kebangsaan diatur dengan undang-undang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak terdapat Pasal 36D dalam UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak terdapat Pasal 36E dalam UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Atribut Negara UUD 1945: 35 = Bendera, 36 = Bahasa, 36A = Lambang & Semboyan, 36B = Lagu Kebangsaan, 36C = Diatur UU.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1333",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Ungkapan Bhinneka Tunggal Ika muncul pada awalnya dimaksudkan...",
+    "gambar_url": null,
+    "opsi_a": "Untuk mempersatukan Nusantara menjadi satu kesatuan wilayah yang berada di bawah satu pimpinan Kekuasaan",
+    "opsi_b": "Untuk mempersatukan wilayah kekuasaan Kerajaan Majapahit seperti yang pernah diungkapkan Mahapatih Gajah Mada bahwa ia tidak akan berhenti berpuasa sebelum berhasil mempersatukan wilayah yang terdiri dari beragam agama,kepercayaan, ideologi politik, etnis, bahasa, dan budaya",
+    "opsi_c": "Agar agama Budha dan agama Hindu dapat hidup berdampingan dengan damai karena hakikat keduanya itu satu,berbeda-beda namun satu, tiada kebenaran yang bermuka dua",
+    "opsi_d": "Untuk dijadikan semboyan Negara Kesatuan Republik Indonesia",
+    "opsi_e": "Untuk dimasukkan ke dalam Kitab Ramayana",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Ungkapan Bhinneka Tunggal Ika muncul pada awalnya",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Konteks asli dalam Kitab Sutasoma karya Mpu Tantular di era Majapahit."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penyatuan Nusantara di bawah kekuasaan Majapahit dirumuskan dalam Sumpah Palapa, bukan konteks awal ungkapan dalam Kitab Sutasoma."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menggabungkan konteks Sumpah Palapa Gajah Mada dengan konsep keberagaman modern."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam Kitab Sutasoma karya Mpu Tantular, ungkapan 'Bhinneka Tunggal Ika Tan Hana Dharma Mangrwa' awalnya dimaksudkan untuk menyatukan kerukunan umat Hindu (Siwa) dan Buddha yang hakikat kebenarannya satu."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penetapan sebagai semboyan NKRI terjadi berabad-abad kemudian pada masa kemerdekaan, bukan tujuan awal kemunculannya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ungkapan tersebut berasal dari Kitab Sutasoma karya Mpu Tantular, bukan Kitab Ramayana."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Konteks awal Bhinneka Tunggal Ika (Kitab Sutasoma, Mpu Tantular) = toleransi dan kesatuan hakikat agama Hindu dan Buddha di Majapahit.",
+      "perlu_review_manual": false
+    }
+  }
+]

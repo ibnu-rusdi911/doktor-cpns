@@ -1,0 +1,11 @@
+# Salin menjadi app/.dev.vars untuk mengetes Google Login, Email, & SociaBuzz Webhook di lokal
+GOOGLE_CLIENT_ID=your_google_client_id.apps.googleusercontent.com
+GOOGLE_CLIENT_SECRET=your_google_client_secret
+
+# SociaBuzz TRIBE (untuk mengaktifkan Akun Bebas otomatis minimal Rp 10.000)
+SOCIABUZZ_URL=https://sociabuzz.com/username_kamu/tribe
+SOCIABUZZ_WEBHOOK_TOKEN=your_sociabuzz_webhook_token
+
+# Opsional: isi jika ingin mengetes pengiriman email sungguhan di lokal
+# RESEND_API_KEY=re_xxxxxxxxx
+# EMAIL_FROM=Doktor CPNS <onboarding@resend.dev>

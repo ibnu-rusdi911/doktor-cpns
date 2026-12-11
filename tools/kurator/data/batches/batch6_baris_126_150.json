@@ -1,0 +1,1417 @@
+[
+  {
+    "id_soal": "TWK-0272",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Hukum yang mengatur hubungan antara negara dengan alat-alat perlengkapannya atau hubungan antara negara dengan warga negara, termasuk dalam....",
+    "gambar_url": null,
+    "opsi_a": "Hukum privat",
+    "opsi_b": "Hukum pidana",
+    "opsi_c": "Hukum perdata",
+    "opsi_d": "Hukum administrasi negara",
+    "opsi_e": "Hukum Publik",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Hukum yang mengatur hubungan antara negara dengan alat-alat perlengkapannya atau hubungan antara negara dengan warga negara, termasuk dalamukum privat.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "hubungan antara negara dengan alat-alat perlengkapannya atau hubungan antara negara dengan warga negara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Definisi hukum publik (mengatur kepentingan umum dan negara), namun kunci_jawaban CSV tertulis 'A' (Hukum privat)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci_jawaban CSV ('A'), namun secara keilmuan hukum ini keliru karena hukum privat mengatur hubungan antarindividu, sehingga wajib direview."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hukum pidana adalah bagian dari hukum publik yang khusus mengatur perbuatan terlarang dan sanksinya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hukum perdata adalah bagian dari hukum privat yang mengatur hubungan kepentingan antarperseorangan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hukum administrasi negara adalah bagian dari hukum publik terkait pelaksanaan pemerintahan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara materiil, Hukum Publik adalah jawaban yang tepat untuk definisi pada soal, tetapi tidak dipilih sebagai kunci di CSV."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Klasifikasi hukum: Hukum Publik (negara & alat perlengkapan/warga) vs Hukum Privat (hubungan antarindividu).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0273",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut ini lembaga Negara yang tidak dipilih langsung oleh rakyat adalah..",
+    "gambar_url": null,
+    "opsi_a": "Anggota DPR",
+    "opsi_b": "Anggota DPD",
+    "opsi_c": "Presiden",
+    "opsi_d": "Wakil Presiden",
+    "opsi_e": "Anggota BPK",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Anggota BPK dipilih oleh DPR atas pertimbangan DPD.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak dipilih langsung oleh rakyat",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pejabat/lembaga negara yang pengisiannya melalui pemilihan oleh lembaga lain (DPR/DPD), bukan pemilu langsung."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Anggota DPR dipilih langsung oleh rakyat melalui pemilihan umum legislatif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Anggota DPD dipilih langsung oleh rakyat di setiap provinsi melalui pemilu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Presiden dipilih langsung oleh rakyat melalui pemilihan presiden."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Wakil Presiden dipilih langsung oleh rakyat dalam satu pasangan bersama Presiden."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 23F ayat (1) UUD 1945, anggota BPK dipilih oleh DPR dengan memperhatikan pertimbangan DPD, bukan langsung oleh rakyat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pejabat dipilih langsung rakyat (Pemilu): Presiden/Wapres, DPR, DPD, DPRD. Anggota BPK dipilih DPR atas pertimbangan DPD.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0274",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di antara negara-negara berikut ini, yang menerapkan sistem pemerintahan referendum adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Swiss",
+    "opsi_b": "Inggris",
+    "opsi_c": "Italia",
+    "opsi_d": "Belanda",
+    "opsi_e": "Belgia",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Swiss menganut sistem pemerintahan referendum (parlementer dan presidensil) yang berarti diketuai oleh presiden dan parlemen. Referendum berasal dari kata refer (mengembalikan) yang berarti pelaksanaan pemerintahan dikembalikan / diawasi oleh masyarakatnya. Di Swiss, parlemen sepenuhnya m engatur pemerintahan dalam negara, dan mereka selalu berusaha mencapai keseimbangan dinamika di antara badan legislatif dan eksekutif. Ada dua jenis referendum yang diterapkan di Negara Swiss, yaitu facultative referendum dan obligatory referendum. Facultative referendum adalah ketika Jika penduduk menolak suatu hukum, mereka harus bisa mendapatkan 50.000 tanda tangan yang tidak menyetujui hukum tersebut dalam waktu 100 hari. Jika sudah didapati demikian, maka akan diadakan suatu pemilihan nasional untuk menentukan apakah para penduduk lainnya juga menyetujui atau menolak hukum tersebut. Ini adalah tipe referendum yang sering digunakan. Obligatory referendum adalah suatu kewenangan untuk penduduk agar dapat membuat suatu amandemen konstitusi apabila mereka mendapatkan 100.000 tanda tangan yang menyetujuinya dalam waktu 18 bulan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sistem pemerintahan referendum",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sistem pemerintahan di mana rakyat mengawasi langsung parlemen dan undang-undang melalui pemungutan suara (referendum)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Swiss adalah negara yang secara khas menerapkan sistem pemerintahan referendum (demokrasi langsung melalui referendum fakultatif dan wajib)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Inggris menerapkan sistem pemerintahan parlementer dengan bentuk monarki konstitusional."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Italia menerapkan sistem pemerintahan republik parlementer."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Belanda menerapkan sistem pemerintahan parlementer dengan monarki konstitusional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Belgia menerapkan sistem pemerintahan parlementer dengan monarki konstitusional federal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Contoh klasik sistem pemerintahan dunia: Presidensial (AS, Indonesia), Parlementer (Inggris, Belanda), Referendum (Swiss).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0275",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lembaga kekuasaan kehakiman yang berwenang memeriksa dan memutus permohonan banding adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Komisi Yudisial",
+    "opsi_b": "Pengadilan Tinggi",
+    "opsi_c": "Pengadilan Negeri",
+    "opsi_d": "Mahkamah Agung",
+    "opsi_e": "Mahkamah Konstitusi",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pengadilan Tinggi adalah pengadilan tingkat banding, yaitu pengadilan yang memeriksa kembali perkara yang telah diputuskan pengadilan negeri. Tempat kedudukan pengadilan tinggi di ibukota provinsi.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "memeriksa dan memutus permohonan banding",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Wewenang peradilan tingkat kedua setelah putusan Pengadilan Negeri."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Komisi Yudisial berwenang mengusulkan pengangkatan hakim agung dan menjaga kehormatan hakim, bukan memutus perkara banding."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pengadilan Tinggi adalah pengadilan tingkat banding yang memeriksa ulang perkara dari Pengadilan Negeri."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengadilan Negeri adalah pengadilan tingkat pertama."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Agung berwenang memutus pada tingkat kasasi dan peninjauan kembali."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi berwenang menguji UU terhadap UUD, sengketa kewenangan lembaga negara, pembubaran parpol, dan sengketa hasil pemilu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tingkatan peradilan umum: PN (tingkat pertama), PT (banding), MA (kasasi & PK).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0276",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Suatu model atau pola berpikir sebagai upaya untuk melaksanakan perubahan yang direncanakan disebut ...",
+    "gambar_url": null,
+    "opsi_a": "Rencana pembangunan",
+    "opsi_b": "Paradigma pembangunan",
+    "opsi_c": "Strategi pembangunan",
+    "opsi_d": "Pola pembangunan",
+    "opsi_e": "Upaya pembangunan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pengertian Paradigma Pembangunan adalah suatu model, pola yang merupakan sistem berfikir sebagai upaya mewujudkan perubahan yang direncanakan sesuai dengan cita-cita kehidupan bermasyarakat menuju hari esok yang lebih baik secara kuantitas maupun kualitasnyaN.Hakekat kedudukan Pancasila sebagai paradgima pembangunan nasional mengandung suatu konsekuensi bahwa di dalam semua aspek pembangunan, niai-nilai Pancasila harus mewarnai jiwa pembangunan baik dalam perencanaan, pelaksanaan, pengorganisasian, pengawasan maupun dalam evaluasinya. Pembangunan yang dilakukan di berbagai bidang kehidupan ini adalah untuk meningkatkan harkat dan martabat masyarakat Indonesia berdasarkan nilai kodrat manusia.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "model atau pola berpikir sebagai upaya untuk melaksanakan perubahan yang direncanakan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi baku dari paradigma pembangunan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Rencana pembangunan adalah dokumen/tahapan program konkret, bukan model atau kerangka berpikir."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Paradigma pembangunan adalah model, pola, atau kerangka berpikir untuk mewujudkan perubahan terencana menuju cita-cita masyarakat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Strategi pembangunan adalah cara atau taktik mencapai target, bukan pola berpikir dasarnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pola pembangunan merujuk pada bentuk/arah pelaksanaan, bukan model berpikir filosofisnya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Upaya pembangunan merujuk pada tindakan/usaha nyata, bukan kerangka berpikir."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci 'model/pola berpikir untuk perubahan yang direncanakan' selalu merujuk pada istilah Paradigma Pembangunan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0278",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Hasil keputusan sidang II PPKI pada 19 Agustus 1945 adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Pemilihan presiden dan wakil presiden",
+    "opsi_b": "Penetapan dan pengesahan UUD 1945",
+    "opsi_c": "Pembentukan Badan Komite Nasional sebagai pembantu presiden",
+    "opsi_d": "Penetapan 12 menteri untuk membantu tugas presiden",
+    "opsi_e": "Penetapan dan pengesahan pembukaan UUD 1945",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Hasil keputusan sidang II PPKI pada 19 Agustus 1945: a. Pembagian wilayah, terdiri atas 8 provinsi. Ib. Membentuk Komite Nasional (Daerah). Nc. Menetapkan 12 departemen dengan menterinya yang mengepalai departemen dan 4 menteri negara.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sidang II PPKI pada 19 Agustus 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Sidang kedua PPKI menghasilkan pembagian 8 provinsi, pembentukan KNI daerah, dan penetapan 12 departemen/menteri."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemilihan Presiden dan Wakil Presiden (Soekarno-Hatta) terjadi pada Sidang I PPKI tanggal 18 Agustus 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penetapan dan pengesahan UUD 1945 terjadi pada Sidang I PPKI tanggal 18 Agustus 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembentukan Komite Nasional (pusat) sebagai pembantu presiden diputuskan pada Sidang I PPKI 18 Agustus 1945 (sedangkan 19 Agustus membahas KNI Daerah)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada Sidang II PPKI (19 Agustus 1945), diputuskan pembagian 8 provinsi dan penetapan 12 departemen/menteri beserta 4 menteri negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengesahan Pembukaan UUD 1945 dilakukan bersama batang tubuh UUD pada Sidang I PPKI 18 Agustus 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sidang PPKI: 18 Ags (UUD, Presiden/Wapres, KNIP); 19 Ags (8 provinsi, 12 departemen/menteri); 22 Ags (KNI, PNI, BKR).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0279",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Rumah adat Tongkonan berasal dari Provinsi …",
+    "gambar_url": null,
+    "opsi_a": "Sulawesi Selatan",
+    "opsi_b": "Sulawesi Utara",
+    "opsi_c": "Sulawesi Tengah",
+    "opsi_d": "Sulawesi Tenggara",
+    "opsi_e": "Maluku",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Rumah adat Sulawesi Selatan (Rumah Tongkonan) Rumah adat Sulawesi Utara (Rumah Mongondow) Rumah adat Sulawesi Tengah (Rumah Saoraja) Rumah adat Sulawesi Tenggara (Rumah Istana Buton) Rumah adat Maluku (Rumah Baileo)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Rumah adat Tongkonan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Rumah tradisional masyarakat Toraja."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rumah adat Tongkonan adalah rumah tradisional suku Toraja yang berasal dari Provinsi Sulawesi Selatan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rumah adat Sulawesi Utara antara lain Walewangko / Rumah Bolaang Mongondow."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rumah adat Sulawesi Tengah antara lain Tambi dan Souraja."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rumah adat Sulawesi Tenggara antara lain Banua Tada / Istana Buton."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rumah adat Maluku adalah Rumah Baileo."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasangan rumah adat Sulawesi: Sulsel (Tongkonan), Sulut (Walewangko), Sulteng (Tambi/Souraja), Sultra (Banua Tada).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0280",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sebagai akibat diterapkannya politik ekonomi liberal pada akhir abad ke-19 terjadi pemindahan penduduk ke industri seperti di bawah ini, kecuali ...",
+    "gambar_url": null,
+    "opsi_a": "Industri gula",
+    "opsi_b": "Industri kelapa sawit",
+    "opsi_c": "Industri teh",
+    "opsi_d": "Industri kopi",
+    "opsi_e": "Industri tembakau",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sebagai akibat diterapkannya politik ekonomi liberal pada akhir abad ke-A19 terjadi pemindahan penduduk ke industri:  Perkebunan tembakau di Deli, Sumatra Utara.  Perkebunan tebu di Jawa Tengah dan Jawa Timur.  Perkebunan kina di Jawa Barat.  Perkebunan karet di Sumatra Timur.  Perkebunan kelapa sawit di Sumatera Utara.  Perkebunan teh di Jawa Barat dan Sumatera Utara.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "politik ekonomi liberal pada akhir abad ke-19",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Era Politik Pintu Terbuka (1870–1900) yang membuka perkebunan swasta asing."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Kunci CSV menyebut Industri gula (A), namun pembahasan justru mencantumkan perkebunan tebu (bahan baku gula) dan tidak mencantumkan kopi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci_jawaban CSV ('A'), namun pembahasan soal justru mencantumkan perkebunan tebu (gula) di Jawa sehingga perlu review manual."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Perkebunan kelapa sawit berkembang di Sumatra Utara sejak masa politik ekonomi liberal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Perkebunan teh di Jawa Barat dan Sumatra Utara tercantum dalam pembahasan soal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Industri kopi tidak tercantum dalam daftar pada pembahasan soal meski secara historis kopi merupakan komoditas kolonial penting."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Perkebunan tembakau Deli di Sumatra Utara merupakan komoditas utama era ekonomi liberal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Politik Ekonomi Liberal (1870): perkebunan swasta besar mencakup tembakau Deli, tebu/gula Jawa, teh, kina, karet, dan kelapa sawit.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0282",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Berikut ini ciri-ciri ideologi tertutup, kecuali ...",
+    "gambar_url": null,
+    "opsi_a": "Bersifat totaliter",
+    "opsi_b": "Pluralisme pandangan dan kebudayaan ditiadakan",
+    "opsi_c": "Menuntut masyarakat untuk memiliki kesetiaan total",
+    "opsi_d": "Tidak diciptakan oleh negara, tetapi ditemukan dalam masyarakat sendiri",
+    "opsi_e": "Isi ideologi tidak hanya nilai-nilai dan cita-cita, tetapi tuntutan konkret dan operasional yang keras, mutlak, dan total.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tidak diciptakan oleh negara, tetapi ditemukan dalam masyarakat sendiri → merupakan ciri ideologi terbuka.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ciri-ciri ideologi tertutup",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Ideologi yang bersifat dogmatis, kaku, mutlak, dan dipaksakan oleh penguasa."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang merupakan ciri ideologi terbuka."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Bersifat totaliter merupakan ciri ideologi tertutup."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Meniadakan pluralisme pandangan dan kebudayaan merupakan ciri ideologi tertutup."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menuntut kesetiaan total masyarakat merupakan ciri ideologi tertutup."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tidak diciptakan oleh negara tetapi digali dari masyarakat sendiri merupakan ciri utama ideologi terbuka (seperti Pancasila)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi tuntutan operasional yang keras, mutlak, dan total merupakan ciri ideologi tertutup."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ideologi Terbuka = digali dari masyarakat, menghargai pluralisme, dinamis. Ideologi Tertutup = diciptakan kelompok/negara, mutlak, totaliter.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0283",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Maksud dari pancasila sebagai ideologi terbuka adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Dapat menerima kemajuan bila menguntungkan",
+    "opsi_b": "Perpaduan dari berbagai ideologi bangsa lain",
+    "opsi_c": "Menerima kemajuan pengetahuan sesuai dengan kepribadian",
+    "opsi_d": "Terbuka untuk ditafsirkan bersama bangsa dan negara lain",
+    "opsi_e": "Membuka diri dan menerima semua kemajuan yang ada",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Maksud dari pancasila sebagai ideologi terbuka adalah Menerima kemajuan pengetahuan sesuai dengan kepribadian.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pancasila sebagai ideologi terbuka",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Keterbukaan menerima perkembangan zaman dengan tetap menyaringnya berdasar nilai dasar Pancasila."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tolok ukur Pancasila bukan sekadar keuntungan pragmatis, melainkan kesesuaian nilai dan kepribadian bangsa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pancasila digali dari budaya bangsa sendiri, bukan campuran ideologi bangsa lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ideologi terbuka berarti mampu berinteraksi dengan perkembangan ilmu pengetahuan dan zaman sesuai kepribadian bangsa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Penafsiran Pancasila tetap berada dalam bingkai nilai dasar konstitusional Indonesia, bukan diserahkan ke bangsa lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menerima semua kemajuan tanpa filter dapat menggerus jati diri dan nilai dasar Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kata kunci Pancasila sebagai ideologi terbuka: menerima perkembangan/kemajuan yang sesuai dengan nilai dasar dan kepribadian bangsa.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0284",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila sebagai dasar negara secara yuridis konstitusional tercantum dalam pembukaan UUD 1945, merupakan ...",
+    "gambar_url": null,
+    "opsi_a": "Kepribadian bangsa",
+    "opsi_b": "Cita-cita bangsa",
+    "opsi_c": "Pemersatu bangsa",
+    "opsi_d": "Ideologi terbuka",
+    "opsi_e": "Sumber dari segala sumber hukum",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila sebagai dasar negara secara yuridis konstitusional tercantum dalam pembukaan UUD 1945, merupakan Sumber dari segala sumber hukum.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila sebagai dasar negara secara yuridis konstitusional",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kedudukan tertinggi Pancasila dalam tata urutan peraturan perundang-undangan (UU No. 12 Tahun 2011)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepribadian bangsa lebih merujuk pada fungsi sosiologis-kultural Pancasila dalam perilaku bangsa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Cita-cita bangsa merujuk pada fungsi Pancasila sebagai pandangan hidup/tujuan nasional."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemersatu bangsa adalah fungsi integratif Pancasila sebagai ideologi persatuan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ideologi terbuka menggambarkan sifat dinamis Pancasila terhadap perkembangan zaman."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara yuridis konstitusional sebagai dasar negara, Pancasila berkedudukan sebagai sumber dari segala sumber hukum negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Aspek yuridis-konstitusional Pancasila (Pasal 2 UU 12/2011) = Sumber dari segala sumber hukum negara.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0285",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Mengembangkan sikap gotong royong dan kekeluargaan dalam lingkup masyarakat merupakan wujud sikap yang sesuai dengan sila ...",
+    "gambar_url": null,
+    "opsi_a": "Pertama",
+    "opsi_b": "KAedua",
+    "opsi_c": "Ketiga",
+    "opsi_d": "Keempat",
+    "opsi_e": "Kelima",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Mengembangkan sikap gotong royong dan kekeluargaan dalam lingkup masyarakat merupakan wujud sikap yang sesuai dengan sila Kelima.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "gotong royong dan kekeluargaan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Butir pengamalan sila kelima Pancasila (Keadilan Sosial bagi Seluruh Rakyat Indonesia)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama berfokus pada ketuhanan dan kerukunan antarumat beragama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kedua berfokus pada kemanusiaan, persamaan derajat, dan tenggang rasa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga berfokus pada persatuan bangsa, bela negara, dan cinta tanah air."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berfokus pada musyawarah mufakat dan demokrasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengembangkan perbuatan luhur yang mencerminkan sikap dan suasana kekeluargaan serta kegotongroyongan adalah butir sila kelima."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Butir pertama sila ke-5 Pancasila: mengembangkan sikap adil, kekeluargaan, dan gotong royong.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0286",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Lembaga yang secara resmi menetapkan Pancasila sebagai dasar negara adalah ...",
+    "gambar_url": null,
+    "opsi_a": "BPUPKI",
+    "opsi_b": "PPKI",
+    "opsi_c": "KNIP",
+    "opsi_d": "MPR",
+    "opsi_e": "Presiden",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila sebagai dasar negara ditetapkan oleh BPUPKI.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "secara resmi menetapkan Pancasila sebagai dasar negara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pengesahan resmi Pembukaan UUD 1945 yang memuat Pancasila dilakukan oleh PPKI pada 18 Agustus 1945, namun kunci CSV memilih BPUPKI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci_jawaban CSV ('A'), namun secara historis BPUPKI hanya merumuskan rancangan, sedangkan pengesahan resmi dilakukan oleh PPKI sehingga wajib direview."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara fakta sejarah ketatanegaraan, PPKI adalah lembaga yang mengesahkan UUD 1945 dan Pancasila secara resmi pada 18 Agustus 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KNIP dibentuk setelah UUD dan Pancasila disahkan sebagai badan pembantu Presiden."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR baru terbentuk jauh setelah penetapan dasar negara pada Agustus 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden tidak menetapkan dasar negara secara sepihak."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan BPUPKI (merumuskan rancangan dasar negara & UUD) vs PPKI (mengesahkan secara resmi pada 18 Agustus 1945).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0287",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Amandemen UUD 1945 tahap kedua dilaksanakan dalam sidang tahunan MPR 2000 tanggal ...",
+    "gambar_url": null,
+    "opsi_a": "7 – 18 Agustus 2000",
+    "opsi_b": "8 – 28 Agustus 2000",
+    "opsi_c": "7 – 18 Agustus 2001",
+    "opsi_d": "8 – 28 Agustus 2001",
+    "opsi_e": "7 – 8 Agustus 2001",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Amandemen UUD 1945 tahap kedua dilaksanakan dalam sidang tahunan MPR 2000 pada tanggal 7 – 18 Agustus 2000.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Amandemen UUD 1945 tahap kedua",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sidang Tahunan MPR tahun 2000."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Perubahan Kedua UUD 1945 ditetapkan dalam Sidang Tahunan MPR pada tanggal 7–18 Agustus 2000."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Rentang tanggal tidak sesuai dengan jadwal resmi Sidang Tahunan MPR 2000."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 2001 adalah waktu pelaksanaan Amandemen Ketiga (November 2001), bukan Kedua."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun dan rentang tanggal tidak tepat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun dan rentang tanggal tidak tepat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jadwal 4 Amandemen UUD 1945: I (14-21 Okt 1999), II (7-18 Ags 2000), III (1-9 Nov 2001), IV (1-11 Ags 2002).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0288",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Sesuai dengan ketentuan UUD 1945, setelah amandemen anggota MPR terdiri atas ...",
+    "gambar_url": null,
+    "opsi_a": "Presiden dan keluarga",
+    "opsi_b": "Anggota partai politik",
+    "opsi_c": "Anggota golongan karya dan politik",
+    "opsi_d": "DPR dan presiden",
+    "opsi_e": "DPR dan DPD",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Anggota MPR terdiri atas DPR dan DPD",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "setelah amandemen anggota MPR terdiri atas",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Komposisi keanggotaan MPR sesuai Pasal 2 ayat (1) UUD 1945 pasca-amandemen."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden dan keluarganya tidak pernah menjadi unsur keanggotaan MPR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak mencerminkan keterwakilan daerah (DPD) yang merupakan ciri MPR pasca-amandemen."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Utusan golongan dan ABRI/TNI-Polri merupakan komposisi MPR sebelum amandemen."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden adalah pemegang kekuasaan eksekutif, bukan anggota MPR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 2 ayat (1) UUD 1945 hasil amandemen menyatakan MPR terdiri atas anggota DPR dan anggota DPD yang dipilih melalui pemilu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Susunan MPR: Sebelum amandemen = DPR + Utusan Daerah + Utusan Golongan; Setelah amandemen = DPR + DPD.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0289",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut Kusnardi dan Ibrahim (1983), UUD merupakan konstitusi yang ...",
+    "gambar_url": null,
+    "opsi_a": "tidak tertulis",
+    "opsi_b": "tercatat",
+    "opsi_c": "tertulis",
+    "opsi_d": "tidak tercatat",
+    "opsi_e": "mutlak",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menurut Kusnardi dan Ibrahim (1983), UUD merupakan konstitusi yang tertulis",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UUD merupakan konstitusi yang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pembedaan konstitusi dalam arti luas (tertulis + tidak tertulis) dengan UUD (konstitusi tertulis)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konstitusi tidak tertulis disebut konvensi ketatanegaraan, bukan UUD."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah hukum tata negara yang baku adalah 'tertulis' (written constitution), bukan 'tercatat'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut Kusnardi dan Ibrahim, Undang-Undang Dasar (UUD) adalah bagian dari konstitusi yang bersifat tertulis."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Lawan kata yang tidak sesuai dengan sifat kodifikasi UUD."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Konstitusi dapat bersifat fleksibel atau kaku (rigid), bukan istilah 'mutlak'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Konstitusi mencakup hukum dasar tertulis (UUD) dan hukum dasar tidak tertulis (konvensi).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0290",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut pasal 1 ayat (1) U UD 1945; negara Indonesia ialah negara kesatuan yang berbentuk ....",
+    "gambar_url": null,
+    "opsi_a": "Republik",
+    "opsi_b": "Presidensial",
+    "opsi_c": "Parlementer",
+    "opsi_d": "Demokrasi",
+    "opsi_e": "Monarki",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menurut pasal 1 ayat (1) UUD 1945; negara Indonesia ialah negara kesatuan yang berbentuk Republik.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 1 ayat (1) U UD 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Menetapkan bentuk negara (kesatuan) dan bentuk pemerintahan (republik)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Bunyi Pasal 1 ayat (1) UUD 1945 adalah 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presidensial adalah sistem pemerintahan, bukan istilah bentuk negara/pemerintahan pada Pasal 1 ayat (1)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Parlementer adalah sistem pemerintahan dan tidak dianut oleh UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi merujuk pada kedaulatan rakyat pada Pasal 1 ayat (2), bukan redaksi Pasal 1 ayat (1)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Monarki adalah bentuk pemerintahan kerajaan, bertentangan dengan Pasal 1 ayat (1)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 1 UUD 1945: Ayat (1) Kesatuan & Republik; Ayat (2) Kedaulatan rakyat; Ayat (3) Negara hukum.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0291",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di bawah ini adalah teori-teori asal mula terjadinya negara, kecuali ....",
+    "gambar_url": null,
+    "opsi_a": "Teori ketuhanan",
+    "opsi_b": "Teori kedaulatan",
+    "opsi_c": "Teori kekuasaan",
+    "opsi_d": "Teori perjanjian masyarakat",
+    "opsi_e": "Teori hukum alam",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Teori asal mula terjadinya negara yang dimaksud adalah teori terbentuknya negara, yakni teori ketuhanan, teori hukum alam, teori perjanjian, dan teori kekuasaan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "teori-teori asal mula terjadinya negara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teori spekulatif terbentuknya negara: ketuhanan, hukum alam, perjanjian masyarakat, dan kekuasaan."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari teori yang bukan merupakan teori asal mula terjadinya negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Teori ketuhanan (teokrasi) termasuk teori asal mula terjadinya negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Teori kedaulatan membahas sumber kekuasaan tertinggi dalam negara yang sudah berdiri, bukan teori asal mula terjadinya negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Teori kekuasaan (kekuatan) termasuk teori asal mula terjadinya negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Teori perjanjian masyarakat (kontrak sosial) termasuk teori asal mula terjadinya negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Teori hukum alam termasuk teori asal mula terjadinya negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan teori asal mula negara (Ketuhanan, Kekuasaan, Perjanjian Masyarakat, Hukum Alam) vs teori kedaulatan (Tuhan, Raja, Negara, Hukum, Rakyat).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0292",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berdirinya suatu negara dapat diakui apabila memiliki unsur utama, yaitu ...",
+    "gambar_url": null,
+    "opsi_a": "Tentara",
+    "opsi_b": "Rakyat",
+    "opsi_c": "Perjanjian",
+    "opsi_d": "Rekomendasi PBB",
+    "opsi_e": "Pejabat",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Unsur terbentuknya negara yakni adanya wilayah, rakyat, dan pemerintahan yang berdaulat.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "unsur utama",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada salah satu unsur konstitutif berdirinya negara (rakyat, wilayah, pemerintah berdaulat)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tentara adalah alat pertahanan negara yang baru dibentuk setelah negara berdiri, bukan unsur konstitutif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rakyat adalah salah satu unsur konstitutif (unsur utama/mutlak) berdirinya suatu negara bersama wilayah dan pemerintah berdaulat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perjanjian internasional bukan unsur konstitutif berdirinya negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rekomendasi atau pengakuan PBB/negara lain bersifat deklaratif, bukan unsur utama konstitutif."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pejabat adalah individu penyelenggara pemerintahan, sedangkan unsur konstitutifnya adalah pemerintah yang berdaulat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tiga unsur utama (konstitutif) negara: Rakyat, Wilayah, Pemerintah Berdaulat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0293",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Bentuk negara Indonesia sebagai NKRI diatur pada Pasal .... UUD 19",
+    "gambar_url": null,
+    "opsi_a": "Pasal 1 ayat (1)",
+    "opsi_b": "Pasal 1 ayat (2)",
+    "opsi_c": "Pasal 1 ayat (3)",
+    "opsi_d": "Pasal 2 ayat (1)",
+    "opsi_e": "Pasal 2 ayat (2)",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pasal 1 ayat (1) UUD 1945 menjelaskan tentang Bentuk negara Indonesia adalah kesatuan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Bentuk negara Indonesia sebagai NKRI",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Penegasan Negara Kesatuan Republik Indonesia dalam pasal pembuka UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 1 ayat (1) UUD 1945 menyatakan 'Negara Indonesia ialah Negara Kesatuan, yang berbentuk Republik'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 1 ayat (2) mengatur bahwa kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 1 ayat (3) mengatur bahwa Negara Indonesia adalah negara hukum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 2 ayat (1) mengatur susunan keanggotaan MPR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 2 ayat (2) mengatur persidangan MPR sedikitnya sekali dalam lima tahun."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 1 ayat (1) = NKRI (Kesatuan & Republik); Pasal 1 ayat (2) = Kedaulatan rakyat; Pasal 1 ayat (3) = Negara hukum.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0294",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sarjana Bahasa Indonesia pertama yang menggunakan nama “Indonesia” adalah…",
+    "gambar_url": null,
+    "opsi_a": "Ki Hajar Dewantara",
+    "opsi_b": "Drs. Moh Hatta",
+    "opsi_c": "Mr. Ahmad Subarjo",
+    "opsi_d": "Sukiman",
+    "opsi_e": "Ali Sastroamijoyo",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ki Hajar Dewantara merupakan orang Indonesia pertama yang menggunakan istilah „Indonesia‟ saat beliau sedang dalam masa pembuangan di Belanda dan menjadi Penulis Berita disana.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "menggunakan nama “Indonesia”",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tokoh cendekiawan Indonesia pertama yang mempopulerkan nama 'Indonesia' di bidang pers/politik."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ki Hajar Dewantara (Soewardi Soerjaningrat) adalah cendekiawan Indonesia pertama yang menggunakan istilah 'Indonesia' saat mendirikan biro pers Indonesisch Pers-bureau di Belanda (1913)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Moh. Hatta mempopulerkan nama Indonesia melalui Perhimpunan Indonesia (1922–1925) setelah masa pembuangan Ki Hajar Dewantara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ahmad Subarjo adalah tokoh pergerakan dan Menlu pertama RI, bukan pengguna pertama istilah Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sukiman Wirjosandjojo adalah tokoh Masyumi dan Perdana Menteri RI era 1951."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ali Sastroamijoyo adalah tokoh PNI dan Perdana Menteri RI pada masa Konferensi Asia-Afrika 1955."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pengguna istilah 'Indonesia': pencetus istilah (George Earl & James Logan), mempopulerkan secara ilmiah (Adolf Bastian), orang Indonesia pertama (Ki Hajar Dewantara).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0295",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Hak kewarganegaan yang Odiperoleh seseorang (individu) berdasarkan kewarganegaraan ayah dan ibu biologisnya disebut …",
+    "gambar_url": null,
+    "opsi_a": "Ius soli",
+    "opsi_b": "Ius sanguinis",
+    "opsi_c": "Stelsel aktif",
+    "opsi_d": "Stelsel pasif",
+    "opsi_e": "Repudiasi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ius Soli adalah hak mendapatkan kewarganegaraan berdasarkan tempat lahirnya. Hak repudiasi Nadalah hak untuk menolak suatu kewarganegaraan (stelsel pasif). Hak opsi adalah hak untuk memilih suatu kewarganegaraan (dalam stelsel aktif).",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "berdasarkan kewarganegaraan ayah dan ibu biologisnya",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Definisi asas Ius sanguinis, namun kunci_jawaban CSV tertulis 'D' (Stelsel pasif)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ius soli adalah asas kewarganegaraan berdasarkan tempat kelahiran."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Secara materiil, Ius sanguinis adalah jawaban yang tepat untuk definisi pada soal, tetapi tidak dipilih sebagai kunci di CSV."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Stelsel aktif mengharuskan seseorang melakukan tindakan hukum aktif untuk menjadi warga negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci_jawaban CSV ('D'), namun secara materiil stelsel pasif berarti seseorang otomatis menjadi warga negara tanpa tindakan hukum aktif (terkait hak repudiasi), bukan asas keturunan ayah/ibu."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Repudiasi adalah hak untuk menolak suatu kewarganegaraan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan asas keturunan (Ius Sanguinis) dan tempat lahir (Ius Soli) dengan cara memperolehnya (Stelsel Aktif/Hak Opsi vs Stelsel Pasif/Hak Repudiasi).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-0296",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Keseluruhan cara hidup masyarakat yang perwujudannya tampak pada tingkah laku para anggotanya disebut dengan ...",
+    "gambar_url": null,
+    "opsi_a": "Struktur sosial",
+    "opsi_b": "KAebahagiaan",
+    "opsi_c": "Kebudayaan",
+    "opsi_d": "Kepercayaan",
+    "opsi_e": "Ideologi",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kebudayaan adalah Keseluruhan cara hidup masyarakat yang perwujudannya tampak pada tingkah laku para anggotanya.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Keseluruhan cara hidup masyarakat yang perwujudannya tampak pada tingkah laku",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi sosiologis-antropologis dari kebudayaan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Struktur sosial merujuk pada tatanan status, peran, dan lembaga dalam masyarakat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kebahagiaan adalah kondisi emosional subjektif, bukan keseluruhan cara hidup kolektif."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kebudayaan adalah keseluruhan sistem gagasan, tindakan, dan cara hidup masyarakat yang tampak dalam tingkah laku anggotanya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepercayaan hanyalah salah satu unsur dari kebudayaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ideologi adalah sistem gagasan atau cita-cita politik dan kenegaraan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Frasa 'keseluruhan cara hidup masyarakat' dan 'tingkah laku para anggotanya' merujuk pada konsep Kebudayaan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0297",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Perwujudan dari kebhinnekaan adalah proses pemilihan anggota DPR/ MPR yang melalui proses ...",
+    "gambar_url": null,
+    "opsi_a": "Pemilihan parpol",
+    "opsi_b": "Instruksi presiden",
+    "opsi_c": "Pemilihan langsung",
+    "opsi_d": "Pemilu demokratis",
+    "opsi_e": "Tidak ada jawaban yang benar",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemilu demokratis merupakan salah satu Perwujudan dari kebhinnekaan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Perwujudan dari kebhinnekaan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pemilihan wakil rakyat yang mewakili keragaman bangsa secara demokratis."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pemilihan oleh parpol secara tertutup tidak mencerminkan kedaulatan rakyat yang demokratis."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Instruksi presiden untuk memilih anggota legislatif bertentangan dengan prinsip demokrasi dan pemisahan kekuasaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Anggota DPR dipilih melalui sistem proporsional (daftar parpol), sedangkan istilah konstitusional menyeluruhnya adalah pemilu yang demokratis."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pemilu demokratis menjamin partisipasi seluruh elemen masyarakat yang majemuk untuk memilih wakilnya di DPR dan MPR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Sudah terdapat jawaban yang tepat pada pilihan lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pemilihan anggota DPR dan DPD/MPR secara berkala berdasarkan asas Luber Jurdil merupakan wujud demokrasi dalam kebhinnekaan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0298",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Hubungan antara manusia dan masyarakatnya adalah terciptanya keselarasan, keserasian, dan keseimbangan yang berarti ...",
+    "gambar_url": null,
+    "opsi_a": "Mengutamakan kepentingan umum dan mendahulukan kepenting an pribadi dan golongan",
+    "opsi_b": "Melepaskan diri demi kepentingan umum dan meletakkan kepentingan pribadi sebagai urutan pertama",
+    "opsi_c": "Meletakan kepentingan umum diatas kepentingan pribadi",
+    "opsi_d": "Memperlakukan dengan sama antara kepentingan umum dan kepentingan pribadi",
+    "opsi_e": "Melepaskan kepentingan umum dan mengutamakan kepentingan golongan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Untuk menjaga keselarasan, maka seseorang harus mau Meletakan kepentingan umum diatas kepentingan pribadinya.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "keselarasan, keserasian, dan keseimbangan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Prinsip harmonisasi individu dan masyarakat dalam nilai Pancasila."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mengandung kontradiksi karena tidak mungkin sekaligus mendahulukan kepentingan pribadi di atas kepentingan umum."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Meletakkan kepentingan pribadi sebagai urutan pertama bertentangan dengan nilai keselarasan sosial."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Keselarasan antara individu dan masyarakat menuntut kesediaan mendahulukan kepentingan umum di atas kepentingan pribadi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Ketika terjadi benturan antara kepentingan pribadi dan kepentingan umum, kepentingan umum harus diutamakan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengutamakan kepentingan golongan di atas kepentingan umum bertentangan dengan sila ketiga dan kelima Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dalam Pancasila, keseimbangan individu-masyarakat berarti menempatkan kepentingan bangsa/umum di atas kepentingan pribadi dan golongan.",
+      "perlu_review_manual": false
+    }
+  }
+]

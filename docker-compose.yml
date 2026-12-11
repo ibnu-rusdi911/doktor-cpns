@@ -1,0 +1,47 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: docker/web.Dockerfile
+    container_name: skd-xray-web
+    network_mode: bridge
+    ports:
+      - "127.0.0.1:5175:5173"
+    volumes:
+      - ./app:/workspace/app
+      - ./db:/workspace/db
+      # Isolasi node_modules & state D1 Linux agar tidak bentrok dengan OS host (macOS/Windows)
+      - web_node_modules:/workspace/app/node_modules
+      - d1_local_state:/workspace/app/.wrangler
+    environment:
+      - NODE_ENV=development
+      - WRANGLER_SEND_METRICS=false
+      - VITE_HMR_CLIENT_PORT=5175
+    restart: unless-stopped
+
+  kurator:
+    build:
+      context: .
+      dockerfile: docker/kurator.Dockerfile
+    container_name: skd-xray-kurator
+    network_mode: bridge
+    profiles: ["tools"]
+    volumes:
+      - ./tools/kurator:/workspace/tools/kurator
+      - ./db:/workspace/db
+      - kurator_node_modules:/workspace/tools/kurator/node_modules
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      - GEMINI_EXTRACT_MODEL=${GEMINI_EXTRACT_MODEL:-gemini-3.5-flash}
+      - GEMINI_MODEL=${GEMINI_MODEL:-gemini-3.8-flash}
+      - GEMINI_FALLBACK_MODELS=${GEMINI_FALLBACK_MODELS:-gemini-3.5-flash-lite,gemini-3.6-flash,gemini-3.8-flash}
+      - GEMINI_DELAY_MS=${GEMINI_DELAY_MS:-6500}
+      - GEMINI_MAX_RETRIES=${GEMINI_MAX_RETRIES:-5}
+      - ENABLE_PARAPHRASE=${ENABLE_PARAPHRASE:-true}
+
+volumes:
+  web_node_modules:
+  kurator_node_modules:
+  d1_local_state:

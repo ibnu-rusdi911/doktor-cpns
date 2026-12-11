@@ -1,0 +1,1427 @@
+[
+  {
+    "id_soal": "TWK-0241",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pengadilan tinggi pertama bagi rakyat untuk mendapatkan keadilan adalah Pengadilan Negeri, sedangkan Pengadilan Tinggi dan Mahkamah Agung berfungsi sebagai ...",
+    "gambar_url": null,
+    "opsi_a": "peradilan istimewa.",
+    "opsi_b": "peradilan KKN.",
+    "opsi_c": "peradilan perkara berat dan lebih berat.",
+    "opsi_d": "peradilan banding dan kasasi.",
+    "opsi_e": "peradilan khusus.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pengadilan Tinggi dan Mahkamah Agung",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Lembaga peradilan tingkat kedua dan tingkat puncak dalam sistem peradilan umum."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tidak ada istilah peradilan istimewa untuk Pengadilan Tinggi dan Mahkamah Agung."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perkara tindak pidana korupsi ditangani oleh Pengadilan Tipikor (pengadilan khusus di bawah peradilan umum)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pembagian wewenang peradilan bukan berdasarkan berat-ringannya perkara, melainkan tingkatan upaya hukum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pengadilan Tinggi memeriksa perkara di tingkat banding, sedangkan Mahkamah Agung memeriksa di tingkat kasasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Peradilan khusus adalah pengadilan tertentu di bawah lingkungan peradilan (seperti Tipikor, Niaga, atau Anak)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hierarki peradilan umum: Pengadilan Negeri (tingkat pertama), Pengadilan Tinggi (banding), Mahkamah Agung (kasasi).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0242",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Politik luar negeri Indonesia bersifat bebas aktif, artinya ...",
+    "gambar_url": null,
+    "opsi_a": "tegas menentukan sikap dalam pergaulan internasional dan regional.",
+    "opsi_b": "ikut menciptakan perdamaian dunia dalam pergaulan internasional.",
+    "opsi_c": "ikut serta menciptakan ketertiban dunia dan tidak memihak.",
+    "opsi_d": "bebas dalam pergaulan internasional dan ikut mewujudkan perdamaian dunia.",
+    "opsi_e": "bersikap aktif reaktif dalam pergaulan internasional dan tidak memihak. CPNSONLINE INDONESIA WWW.CPNSONLINE.COM 8 Bidang Tata Negara",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bebas aktif",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Prinsip politik luar negeri RI: bebas menentukan sikap/tidak memihak blok dan aktif memperjuangkan perdamaian."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hanya menggambarkan ketegasan sikap, belum mencakup makna unsur 'bebas' dan 'aktif'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hanya menjelaskan unsur 'aktif' (perdamaian dunia) tanpa menjelaskan unsur 'bebas'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Membalik dan menyempitkan makna 'bebas' hanya menjadi tidak memihak serta mengabaikan kebebasan berinteraksi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menggabungkan unsur bebas (bebas menentukan sikap/bergaul internasional) dan aktif (ikut mewujudkan perdamaian dunia)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bersikap 'reaktif' bertentangan dengan makna 'aktif' yang berinisiatif memperjuangkan perdamaian."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Definisi lengkap politik luar negeri bebas aktif harus memuat dua komponen: bebas (tidak terikat pakta/blok) dan aktif (mewujudkan perdamaian dunia).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0244",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Istilah negara hukum yang merupakan isi pokok Demokrasi Pancasila tercantum dalam ...",
+    "gambar_url": null,
+    "opsi_a": "pasal 1 ayat (3) UUD 1945 yang diamandemen.",
+    "opsi_b": "pembukaaan UUD 1945.",
+    "opsi_c": "batang tubuh UUD 1945.",
+    "opsi_d": "pasal 27 ayat (1) UUD 1945.",
+    "opsi_e": "pembukaan UUD 1945 alenia keempat.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Istilah negara hukum",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Penegasan eksplisit 'Negara Indonesia adalah negara hukum' dalam UUD 1945 hasil amandemen."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 1 ayat (3) UUD 1945 hasil amandemen ketiga secara tegas menyatakan 'Negara Indonesia adalah negara hukum'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembukaan UUD 1945 memuat cita-cita dan dasar negara, bukan istilah eksplisit 'negara hukum'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Terlalu umum dan merujuk pada istilah lama sebelum adanya rincian pasal spesifik."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 27 ayat (1) mengatur persamaan kedudukan di dalam hukum dan pemerintahan, bukan pernyataan dasar negara hukum."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea keempat Pembukaan UUD 1945 memuat tujuan negara dan rumusan Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Setelah amandemen UUD 1945, ketentuan negara hukum berpindah dari Penjelasan ke Pasal 1 ayat (3).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0245",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berdasarkan aturan peralihan pasal 3 UUD 1945 untuk pertama kali Presiden dan wakil Presiden dipilih oleh...... CPNSONLINE INDONESIA WWW.CPNSONLINE.COM 9 Bidang Tata Negara",
+    "gambar_url": null,
+    "opsi_a": "BPUPKI.",
+    "opsi_b": "PPKI.",
+    "opsi_c": "KNIP.",
+    "opsi_d": "BPKNIP.",
+    "opsi_e": "BP MPR.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "aturan peralihan pasal 3 UUD 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Ketentuan peralihan naskah asli UUD 1945 untuk pemilihan Presiden dan Wapres pertama kali."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BPUPKI bertugas menyelidiki dan merumuskan rancangan dasar negara serta UUD sebelum kemerdekaan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Aturan Peralihan Pasal III UUD 1945 (asli) menetapkan untuk pertama kali Presiden dan Wakil Presiden dipilih oleh PPKI."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KNIP dibentuk sebagai badan pembantu Presiden sebelum MPR/DPR terbentuk."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BPKNIP adalah Badan Pekerja KNIP yang menjalankan fungsi legislatif harian."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BP MPR adalah Badan Pekerja MPR yang baru ada setelah lembaga MPR terbentuk."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pemilihan Soekarno-Hatta pada 18 Agustus 1945 dilakukan oleh PPKI berdasar Pasal III Aturan Peralihan UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0246",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Salah satu prinsip Demokrasi Pancasila adalah ...",
+    "gambar_url": null,
+    "opsi_a": "perlindungan terhadap hak asasi manusia.",
+    "opsi_b": "menonjolkan hak asasi manusia.",
+    "opsi_c": "mengutamakan kebebasan perseorangan.",
+    "opsi_d": "menganut asas individualistis.",
+    "opsi_e": "merupakan khas orang timur. CPNSONLINE INDONESIA WWW.CPNSONLINE.COM 10 Bidang Tata Negara",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "prinsip Demokrasi Pancasila",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sepuluh pilar Demokrasi Pancasila menurut Ahmad Sanusi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Demokrasi Pancasila menjunjung tinggi dan melindungi hak asasi manusia yang selaras dengan kewajiban sosial."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menonjolkan HAM tanpa batas/kewajiban adalah ciri demokrasi liberal individualistis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengutamakan kebebasan perseorangan merupakan prinsip demokrasi liberal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Asas individualistis bertentangan dengan semangat kekeluargaan dan gotong royong Demokrasi Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Demokrasi Pancasila berakar pada nilai luhur bangsa Indonesia, bukan sekadar stereotip budaya timur."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ciri Demokrasi Pancasila: melindungi HAM, berkedaulatan rakyat, berkeadilan sosial, dan menolak individualisme liberal.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0247",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu unsur yang membedakan bentuk pemerintahan Kerajaan dengan Republik adalah …..",
+    "gambar_url": null,
+    "opsi_a": "Jumlah orang yang memegang kekuasaan.",
+    "opsi_b": "gaya kekuasaan yang dilaksanakan.",
+    "opsi_c": "tujuan kekuasaan yang dilakasanakan pemerintah.",
+    "opsi_d": "usaha-usaha untuk mencapai tujuan negara.",
+    "opsi_e": "pengangkatan masa jabatan kepala negara.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "membedakan bentuk pemerintahan Kerajaan dengan Republik",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kriteria penentu menurut Leon Duguit terletak pada cara pengangkatan kepala negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jumlah pemegang kekuasaan adalah kriteria Aristoteles (monarki, aristokrasi, politeia), bukan pembeda utama kerajaan vs republik modern."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Gaya kekuasaan dapat sama-sama demokratis maupun otoriter di kedua bentuk pemerintahan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tujuan negara umumnya sama-sama untuk kesejahteraan rakyat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Usaha mencapai tujuan negara bukan pembeda struktural antara monarki dan republik."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kerajaan mengangkat kepala negara secara turun-temurun (seumur hidup), sedangkan Republik melalui pemilihan untuk masa jabatan tertentu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pembeda Kerajaan (Monarki) vs Republik menurut Leon Duguit: cara pengangkatan dan masa jabatan kepala negara (pewarisan vs pemilihan).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0250",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Asas lus Sanguinis merupakan asas yang digunakan suatu negara untuk menentukan kewarganegaraan seseorang yang berdasarkan atas ...",
+    "gambar_url": null,
+    "opsi_a": "sejarah hidupnya.",
+    "opsi_b": "tempat kelahirannya.",
+    "opsi_c": "asal-usul kejadiannya.",
+    "opsi_d": "agama yang dianutnya.",
+    "opsi_e": "asal-usul keturunannya.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Asas lus Sanguinis",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Asas ius sanguinis (hak darah) menentukan kewarganegaraan berdasarkan garis keturunan orang tua."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sejarah hidup tidak menentukan asas kewarganegaraan primer."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tempat kelahiran merupakan dasar dari asas ius soli (hak wilayah/tanah)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah 'asal-usul kejadian' tidak baku dan tidak merujuk pada hubungan darah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Agama yang dianut bukan dasar penentuan asas kewarganegaraan ius sanguinis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ius sanguinis menetapkan kewarganegaraan seseorang berdasarkan asal-usul keturunan atau hubungan darah orang tuanya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Asas kewarganegaraan: Ius Sanguinis (sanguis = darah/keturunan) vs Ius Soli (solum = tanah/tempat lahir).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0251",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Politik luar negeri Indonesia berlandaskan pada Pembukaan UUD 1945 Alenia ...",
+    "gambar_url": null,
+    "opsi_a": "pertama",
+    "opsi_b": "kedua",
+    "opsi_c": "ketiga",
+    "opsi_d": "keempat",
+    "opsi_e": "pertama dan keempat",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Politik luar negeri Indonesia berlandaskan pada Pembukaan UUD 1945",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Landasan konstitusional hubungan luar negeri RI dalam Pembukaan UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Alinea pertama memang memuat penghapusan penjajahan, tetapi belum mencakup misi ketertiban dunia di alinea keempat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea kedua berbicara tentang perjuangan pergerakan kemerdekaan Indonesia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Alinea ketiga berisi pernyataan kemerdekaan atas berkat rahmat Allah Yang Maha Kuasa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Alinea keempat memuat 'ikut melaksanakan ketertiban dunia', namun melupakan alinea pertama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Alinea pertama (menghapus penjajahan di atas dunia) dan alinea keempat (ikut melaksanakan ketertiban dunia) menjadi landasan politik luar negeri RI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Landasan politik luar negeri di Pembukaan UUD 1945 selalu mengacu pada gabungan Alinea I dan Alinea IV.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0253",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Peraturan yang dianggap sebagai suara hati manusia. Aturan hidup tentang perilaku baik dan buruk berdasarkan kebenaran dan keadilan, disebut ...",
+    "gambar_url": null,
+    "opsi_a": "Norma Agama",
+    "opsi_b": "Norma Kesusilaan",
+    "opsi_c": "Norma Kesopanan",
+    "opsi_d": "Norma Keadilan",
+    "opsi_e": "Norma Hukum",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Norma Kesusilaan yaitu norma atau peraturan yang dianggap sebagai suara hati manusia. Aturan hidup tentang perilaku baik dan buruk berdasarkan kebenaran dan keadilan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "suara hati manusia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ciri khas norma kesusilaan yang bersumber dari hati nurani individu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Norma agama bersumber dari wahyu Tuhan Yang Maha Esa."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Norma kesusilaan bersumber dari suara hati nurani manusia mengenai perilaku baik dan buruk."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Norma kesopanan bersumber dari pergaulan dan kebiasaan masyarakat setempat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Norma keadilan bukan merupakan salah satu dari empat penggolongan norma dasar masyarakat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Norma hukum bersumber dari lembaga berwenang/negara dengan sanksi tegas memaksa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Empat sumber norma: Tuhan (Agama), Hati Nurani (Kesusilaan), Masyarakat (Kesopanan), Negara/Penguasa (Hukum).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0254",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Monarkisme merupakan paham dimana kerajaan merupakan sumber utama dari kesejahteraan negaranya. Negara yang menerapkan ideologi ini adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Amerika Serikat",
+    "opsi_b": "Australia",
+    "opsi_c": "Brunei Darussalam",
+    "opsi_d": "Rusia",
+    "opsi_e": "Jerman",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Monarkisme merupakan paham dimana kerajaan merupakan sumber utama dari kesejahteraan negaranya. Saat ini masih ada banyak negara yang menganut paham monarki diantaranya adalah Brunei Darussalam, Arab Saudi dan lainnya. Jadi pusat kekuasaan tertinggi adalah raja yang memerintah dan segenap keturunannya.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Monarkisme",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sistem pemerintahan dengan raja/sultan sebagai kepala negara berdaulat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amerika Serikat menganut bentuk pemerintahan republik presidensial."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Australia menganut sistem monarki konstitusional parlementer Persemakmuran, bukan monarki absolut/tradisional seperti Brunei."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Brunei Darussalam adalah negara kesultanan (monarki) yang menempatkan Sultan sebagai pusat kekuasaan tertinggi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rusia berbentuk negara republik federasi semipresidensial."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jerman berbentuk negara republik federasi parlementer."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Identifikasi negara monarki di Asia Tenggara/Timur Tengah: Brunei Darussalam, Arab Saudi, Thailand, Malaysia.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0255",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Secara harfiah, pancasila itu diartikan ...",
+    "gambar_url": null,
+    "opsi_a": "Lima pedoman kebangsaan",
+    "opsi_b": "Dasar yang memiliki lima unsur",
+    "opsi_c": "Lima komponen penting",
+    "opsi_d": "Lima unsur hidup manusia",
+    "opsi_e": "Falsafah yang memiliki lima pedoman bernegara",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Secara harfiah, pancasila itu diartikan sebagai dasar yang memiliki lima unsur.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Secara harfiah, pancasila",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Etimologi bahasa Sanskerta: panca (lima) dan sila (dasar/batu sendi/unsur)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sila secara harfiah berarti batu sendi/alas/dasar, bukan 'pedoman kebangsaan'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara harfiah panca berarti lima dan sila berarti dasar/sendi, sehingga diartikan dasar yang memiliki lima unsur."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tidak mencerminkan makna kata 'sila' sebagai dasar atau alas."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menghilangkan makna 'dasar' dan menyempitkannya menjadi unsur hidup manusia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Merupakan pemaknaan filosofis yang diperluas, bukan arti harfiah kata."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Arti harfiah Pancasila (Sanskerta): Panca = lima, Sila = dasar/sendi/alas/asas.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0257",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri, merupakan nilai yang terkandung dalam Pancasila sila ...",
+    "gambar_url": null,
+    "opsi_a": "Pertama",
+    "opsi_b": "Kedua",
+    "opsi_c": "Ketiga",
+    "opsi_d": "Keempat",
+    "opsi_e": "Kelima",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri, merupakan nilai yang terkandung dalam Pancasila silakelima.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "memberi pertolongan kepada orang lain agar dapat berdiri sendiri",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Salah satu butir pengamalan sila ke-5 Pancasila (Keadilan Sosial)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama berfokus pada ketuhanan dan toleransi beragama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kedua berfokus pada kesetaraan martabat dan saling mencintai sesama manusia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga berfokus pada persatuan, kesatuan, dan cinta tanah air."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berfokus pada musyawarah, mufakat, dan penghormatan pendapat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memberi pertolongan agar orang lain dapat berdiri sendiri (pemberdayaan sosial-ekonomi) adalah butir resmi sila kelima Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ciri butir Sila ke-5: kemandirian, gotong royong sosial-ekonomi, hidup hemat, dan menghargai karya orang lain.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0258",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Tanggal 10 Januari 1950 dibentuk Panitia Teknis yang ditugaskan Presiden Soekarno untuk I merencanakan, meran-cang dan merumuskan gambar lambang negara, yang dinamakan ...",
+    "gambar_url": null,
+    "opsi_a": "Panitia Delapan",
+    "opsi_b": "Panitia Sembilan",
+    "opsi_c": "Panitia Lencana Negara",
+    "opsi_d": "Panitia Pembangunan",
+    "opsi_e": "Panitia Lambang Negara",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tanggal 10 Januari 1950 dibentuk Panitia Teknis dengan nama Panitia Lencana Negara di bawah koordinator Menteri Negara Zonder Porto Folio Sultan Hamid II yang ditugaskan Presiden Soekarno untuk merencanakan, merancang dan merumuskan gambar lambang negara.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "10 Januari 1950",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal pembentukan Panitia Teknis perancang lambang negara Garuda Pancasila."
+        },
+        {
+          "frasa": "merumuskan gambar lambang negara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tugas panitia yang dikoordinasikan oleh Sultan Hamid II."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Panitia Delapan adalah panitia kecil BPUPKI pada masa perumusan dasar negara (1945)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Panitia Sembilan adalah perumus Piagam Jakarta (22 Juni 1945)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Panitia teknis yang dibentuk 10 Januari 1950 untuk merancang lambang negara bernama resmi Panitia Lencana Negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bukan nama panitia resmi perancang lambang negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengecoh sinonim kata 'lencana' menjadi 'lambang'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perancang Garuda Pancasila (10 Jan 1950): Panitia Lencana Negara, diketuai Sultan Hamid II.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0259",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Rancangan lambang negara karya Sultan Hamid II akhirnya disetujui oleh Presiden Soekano pada tanggal 10 Februari 1950 dan diresmikan pemakaiannya dalam ...",
+    "gambar_url": null,
+    "opsi_a": "Sidang PBB",
+    "opsi_b": "Konferensi Asia-Afrika",
+    "opsi_c": "Sidang Kabinet RIS",
+    "opsi_d": "Kraton Kadriyah Pontianak",
+    "opsi_e": "Konferensi Meja Bundar",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Rancangan lambang negara karya Sultan Hamid II akhirnya disetujui oleh Presiden Soekano pada tanggal 10 Februari 1950 dan diresmikan pemakaiannya dalam Sidang Kabinet RIS pada tanggal 11 Februari 1950.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Rancangan lambang negara karya Sultan Hamid II",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pengesahan resmi Garuda Pancasila pada Februari 1950."
+        },
+        {
+          "frasa": "10 Februari 1950",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Terjadi pada era Republik Indonesia Serikat (RIS)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sidang PBB tidak berwenang meresmikan lambang negara Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konferensi Asia-Afrika baru berlangsung pada tahun 1955 di Bandung."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Lambang negara karya Sultan Hamid II diresmikan pemakaiannya dalam Sidang Kabinet RIS tanggal 11 Februari 1950."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kraton Kadriyah Pontianak adalah tempat Sultan Hamid II berasal, bukan forum peresmian kenegaraan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konferensi Meja Bundar berlangsung akhir 1949 terkait pengakuan kedaulatan RI oleh Belanda."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan petunjuk tahun 1950 (awal tahun): Indonesia sedang berada pada periode pemerintahan RIS (Kabinet RIS).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0260",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Dalam penjelasan UUD 1945 dinyatakan bahwa “negara Indonesia berdasarkan atas hukum (“rechsstaat”) tidak berdasarkan atas kekuasaan belaka (“machsstaat”). Oleh karena itu, negara dalam menjalankan aktivitasnya harus ....",
+    "gambar_url": null,
+    "opsi_a": "Berdasarkan pemerintah",
+    "opsi_b": "Berdasarkan hukum",
+    "opsi_c": "Mengacu pda kebutuhan",
+    "opsi_d": "Merujuk pada kepentingan",
+    "opsi_e": "Menuruti keinginan penguasa",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dalam penjelasan UUD 1945 dinyatakan bahwa “negara Indonesia berdasarkan atas hukum (“rechsstaat”) tidak berdasarkan atas kekuasaan belaka (“machsstaat”). Oleh karena itu, negara dalam menjalankan aktivitasnya harus berdasarkan hukum.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "berdasarkan atas hukum",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Makna langsung prinsip rechtsstaat."
+        },
+        {
+          "frasa": "tidak berdasarkan atas kekuasaan belaka",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Menolak paham negara kekuasaan (machtsstaat)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pemerintah hanyalah penyelenggara negara yang juga tunduk pada hukum."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Konsekuensi langsung dari prinsip rechtsstaat adalah seluruh aktivitas negara harus berdasar hukum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kebutuhan praktis tidak boleh melanggar aturan hukum yang berlaku."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kepentingan penguasa/kelompok bukan dasar legitimasi negara hukum."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menuruti keinginan penguasa adalah ciri negara kekuasaan (machtsstaat), kebalikan dari rechtsstaat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Rechtsstaat = negara berdasar hukum; Machtsstaat = negara berdasar kekuasaan belaka.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0261",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Segala Sesuatu permasalahan yang terjadi dan menyangkut pidana harus diselesaikan secara hukum, hal ini sesuai dengan pasal … UUD 1945.",
+    "gambar_url": null,
+    "opsi_a": "2",
+    "opsi_b": "3",
+    "opsi_c": "1",
+    "opsi_d": "5",
+    "opsi_e": "4",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pasal 1 ayat 3 “NYegara Indonesia adalah negara hukum “.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "diselesaikan secara hukum",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada pasal UUD 1945 yang menegaskan Indonesia sebagai negara hukum."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 2 UUD 1945 mengatur tentang keanggotaan dan persidangan MPR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 3 UUD 1945 mengatur tentang kewenangan MPR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 1 ayat (3) UUD 1945 menyatakan 'Negara Indonesia adalah negara hukum', sehingga segala perkara pidana diselesaikan menurut hukum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 5 UUD 1945 mengatur hak Presiden mengajukan RUU dan menetapkan Peraturan Pemerintah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 4 UUD 1945 mengatur kekuasaan pemerintahan Presiden."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Setiap soal tentang 'Indonesia negara hukum' atau penyelesaian perkara wajib berdasar hukum mengacu ke Pasal 1 ayat (3) UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0263",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lembaga yang menjalankan pemerin-tahan daerah dan melaksanakan tugas mengatur rumah tangga daerah nya saat Indonesia baru merdeka adalah…",
+    "gambar_url": null,
+    "opsi_a": "Komite Nasional Indonesia Daerah",
+    "opsi_b": "Komite Nasional Indonesia Merdeka",
+    "opsi_c": "Komite Nasional Perbantuan Daerah",
+    "opsi_d": "Komite Daerah",
+    "opsi_e": "Komite Daerah Perbantuan Nasional",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kalau di pusat ada Komite Nasional Indonesia Pusat (KNIP), untuk daerah dibentuklah Komite Nasional Indonesia Daerah.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengatur rumah tangga daerah nya saat Indonesia baru merdeka",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Lembaga daerah bentukan PPKI/awal kemerdekaan sejajar KNIP di pusat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada awal kemerdekaan, bersama KNIP di pusat dibentuk Komite Nasional Indonesia Daerah (KNID) untuk menjalankan pemerintahan daerah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Nama resmi lembaga bukan Komite Nasional Indonesia Merdeka."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah 'Perbantuan Daerah' bukan nama resmi lembaga awal kemerdekaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Terlalu singkat dan tidak sesuai nama historis resmi KNID."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah rekaan yang membalik urutan kata Komite Nasional Indonesia Daerah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasangan lembaga awal kemerdekaan (Agustus 1945): Pusat = KNIP (Komite Nasional Indonesia Pusat), Daerah = KNID (Komite Nasional Indonesia Daerah).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0264",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Negara yang mengakui kedaulatan Negara Republik Indonesia yang pertama kali adalah …",
+    "gambar_url": null,
+    "opsi_a": "Jepang",
+    "opsi_b": "India",
+    "opsi_c": "Thailand",
+    "opsi_d": "Amerika Serikat",
+    "opsi_e": "Mesir",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pengakuan kedaulatan diawali oleh perjanjian kerjasama antara Indonesia dan Mesir.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengakui kedaulatan Negara Republik Indonesia yang pertama kali",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pengakuan kedaulatan secara de jure dan de facto pertama oleh negara sahabat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jepang adalah pihak yang menyerah kepada Sekutu saat Indonesia memproklamasikan kemerdekaan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "India aktif mendukung diplomasi RI (misalnya Konferensi New Delhi 1949), tetapi bukan negara pertama yang mengakui kedaulatan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Thailand bukan negara pertama yang mengakui kemerdekaan/kedaulatan RI."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amerika Serikat baru menekan Belanda secara diplomatik pada fase akhir revolusi fisik."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mesir adalah negara pertama yang mengakui kedaulatan Indonesia (de facto 22 Maret 1946 dan de jure melalui perjanjian 10 Juni 1947)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Negara Arab/Timur Tengah pelopor pengakuan kedaulatan RI: Mesir (pertama), disusul Suriah, Lebanon, Irak, dan Arab Saudi.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0265",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Nama raja kerajaan Ternate-Tidore adalah sebagai berikut, kecuali T...",
+    "gambar_url": null,
+    "opsi_a": "Pangeran Nuku",
+    "opsi_b": "Zainal Abidin",
+    "opsi_c": "Sultan Baabullah",
+    "opsi_d": "Sultan Agung",
+    "opsi_e": "Sultan Hairun",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Nama raja kerajaan Ternate-Tidore adalah Zainal Abidin, Sultan Baabullah, Sultan Hairun, HPangeran Nuku, Sultan Mansur.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "raja kerajaan Ternate-Tidore",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kesultanan Islam di Maluku."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari tokoh yang bukan raja Ternate-Tidore."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pangeran Nuku adalah Sultan Tidore yang gigih melawan VOC Belanda."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sultan Zainal Abidin adalah raja Ternate yang memeluk Islam pertama secara resmi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sultan Baabullah adalah raja Ternate yang berhasil mengusir Portugis dari Maluku."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sultan Agung (Hanyokrokusumo) adalah raja Kesultanan Mataram Islam di Jawa, bukan Ternate-Tidore."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sultan Hairun adalah raja Ternate (ayah Sultan Baabullah) yang gigih menentang Portugis."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Raja terkenal Ternate-Tidore: Zainal Abidin, Sultan Hairun, Sultan Baabullah, Pangeran Nuku. Sultan Agung = Mataram Islam.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0266",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Tiga tuntutan rakyat (Tritura) disampaikan oleh …",
+    "gambar_url": null,
+    "opsi_a": "Indische Partij",
+    "opsi_b": "KAMI",
+    "opsi_c": "Jong Celebes",
+    "opsi_d": "Tiga Serangkai",
+    "opsi_e": "Jong Java",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tiga tuntutan kepada pemerintah yang diserukan para mahasiswa yang tergabung dalam Kesatuan Aksi Mahasiswa Indonesia (KAMI) disampaikan oleh Tritura. Isinya adalah bubarkan PKI dan ormasnya, perombakan kabinet Dwikora, dan turunkan harga.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tiga tuntutan rakyat (Tritura)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Aksi demonstrasi mahasiswa Januari 1966 menuntut pembubaran PKI, perombakan kabinet, dan penurunan harga."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Indische Partij adalah organisasi pergerakan nasional pada masa kolonial Belanda (1912)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tritura diserukan oleh para mahasiswa yang tergabung dalam KAMI (Kesatuan Aksi Mahasiswa Indonesia) pada Januari 1966."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jong Celebes adalah organisasi pemuda daerah pada era Sumpah Pemuda (1928)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tiga Serangkai (Douwes Dekker, Tjipto Mangoenkoesoemo, Ki Hajar Dewantara) adalah pendiri Indische Partij."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jong Java adalah organisasi pemuda Jawa pada masa pergerakan nasional (1915–1928)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Tritura (1966) -> KAMI (Kesatuan Aksi Mahasiswa Indonesia). Isi: bubarkan PKI, rombak kabinet Dwikora, turunkan harga.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0267",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "APBN ditetapkan dengan persetujuan …",
+    "gambar_url": null,
+    "opsi_a": "DPR",
+    "opsi_b": "Presiden",
+    "opsi_c": "MA",
+    "opsi_d": "MPR",
+    "opsi_e": "Kejaksaan Agung",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Anggaran Pendapatan dan Belanja Negara atau disingkat APBN, adalah rencana keuangan Ntahunan pemerintahan Negara Indonesia yang disetujui oleh Dewan Perwakilan Rakyat. APBN berisi daftar sistematis dan terperinci yang memuat rencana penerimaan dan pengeluaran Negara selama satu tahun anggaran (1 Januari – 31 Desember). APBN, I Perubahan APBN dan Pertaggungjawaban APBN setiap tahun ditetapkan dengan Undang- Undang.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "APBN ditetapkan dengan persetujuan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Merujuk pada Pasal 23 ayat (2) UUD 1945 tentang pembahasan RAPBN."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 23 ayat (2) UUD 1945, RUU APBN diajukan Presiden untuk dibahas bersama DPR dengan memperhatikan pertimbangan DPD."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden adalah pihak yang mengajukan rancangan APBN untuk mendapat persetujuan DPR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Agung (MA) adalah lembaga yudikatif yang tidak memiliki kewenangan legislasi anggaran."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak bertugas menyetujui RUU APBN tahunan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kejaksaan Agung adalah aparat penegak hukum di bawah eksekutif, bukan lembaga anggaran."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Fungsi anggaran (budgeting) merupakan kewenangan konstitusional DPR (Pasal 20A & Pasal 23 UUD 1945).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0268",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "GadjahMada yang terkenaldengansumpahPalapanyaberasaldarikerajaan …",
+    "gambar_url": null,
+    "opsi_a": "Singosari",
+    "opsi_b": "Majapahit",
+    "opsi_c": "SamuderaPasai",
+    "opsi_d": "Kutai",
+    "opsi_e": "Sriwijaya",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Gadjah Mada merupakan seorang patih dari kerajaan yang dipimpin oleh raja Hayam Wuruk yakni kerajaan majapahit.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "GadjahMada",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mahapatih Amangkubhumi pengucap Sumpah Palapa."
+        },
+        {
+          "frasa": "sumpahPalapanya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Sumpah penyatuan Nusantara pada masa Kerajaan Majapahit."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerajaan Singasari dipimpin dinasti Ken Arok hingga Kertanegara, sebelum era Majapahit."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Gajah Mada adalah Mahapatih Kerajaan Majapahit yang mengucap Sumpah Palapa untuk menyatukan Nusantara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Samudra Pasai adalah kesultanan Islam di Aceh."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kutai adalah kerajaan Hindu tertua di Kalimantan Timur (Raja Mulawarman)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sriwijaya adalah kerajaan maritim Buddha di Sumatra (Raja Balaputradewa)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasangan tokoh Nusantara: Gajah Mada + Hayam Wuruk + Sumpah Palapa = Kerajaan Majapahit.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0269",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Bila Presiden dan Wakil Presiden mangkat dalam waktu bersamaan, maka tugas kenegaraan digantikan oleh …",
+    "gambar_url": null,
+    "opsi_a": "Ketua MPR",
+    "opsi_b": "Menteri dalam Negeri",
+    "opsi_c": "Menteri Dalam Negeri, Menteri Luar Negeri, Menteri Pertahanan",
+    "opsi_d": "Menteri Luar Negeri",
+    "opsi_e": "Menteri Pertahanan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sesuai dengan pasal 8 ayat 3 UUD 19945, “Jika Presiden dan Wakil PresidenA mangkat, berhenti, diberhentikan, atau tidak dapat melakukan kewajibannya dalam masa jabatannya secara bersamaan, pelaksana tugas kepresidenan adalah Menteri Luar Negeri, Menteri Dalam Negeri dan Menteri Pertahanan secara Bersama-sama.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Presiden dan Wakil Presiden mangkat dalam waktu bersamaan",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Kondisi kekosongan ganda pimpinan negara menurut Pasal 8 ayat (3) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ketua MPR bertugas memimpin sidang MPR untuk memilih Presiden dan Wapres baru, bukan menjadi pelaksana tugas kepresidenan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak lengkap; pelaksana tugas kepresidenan berbentuk triumvirat tiga menteri."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 8 ayat (3) UUD 1945 menunjuk Menteri Luar Negeri, Menteri Dalam Negeri, dan Menteri Pertahanan secara bersama-sama sebagai pelaksana tugas kepresidenan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hanya menyebut satu dari tiga menteri yang ditetapkan UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hanya menyebut satu dari tiga menteri yang ditetapkan konstitusi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Triumvirat Pasal 8 ayat (3) UUD 1945: Menlu + Mendagri + Menhan (maksimal 30 hari hingga MPR bersidang).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0270",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut Ini yang merupaan tugas dan wewenang Makamah Agung adalah …",
+    "gambar_url": null,
+    "opsi_a": "Memeriksa dan memutus permohonan di tingkat banding",
+    "opsi_b": "Memeriksa dan memutus permohonan peninjauan kembali putusan yang belum memperoleh status hokum tetap",
+    "opsi_c": "Memberikan nasihat kepada presiden dalam pemberian dan penolakan abolisi",
+    "opsi_d": "Menguji secara material terhadap peraturan perundang-undanga di atas undang-undang",
+    "opsi_e": "Memberikan pertimbangan dalam bidang hukum kepada lembaga tinggi NegaraA",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diminta ataupun tidak, MA dapat memberikan pertimbangan dalam bidang hukum kepada lembaga tinggi Negara.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tugas dan wewenang Makamah Agung",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kewenangan yudikatif Mahkamah Agung berdasarkan UUD 1945 dan UU Mahkamah Agung."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memeriksa permohonan di tingkat banding adalah wewenang Pengadilan Tinggi, sedangkan MA di tingkat kasasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Peninjauan kembali (PK) dilakukan terhadap putusan pengadilan yang telah memperoleh kekuatan hukum tetap, bukan yang belum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pertimbangan pemberian abolisi dan amnesti diberikan oleh DPR (Pasal 14 ayat 2), sedangkan MA untuk grasi dan rehabilitasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "MA berwenang menguji peraturan perundang-undangan di bawah undang-undang terhadap undang-undang, bukan di atas undang-undang."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan UU Mahkamah Agung, MA berwenang memberikan pertimbangan dalam bidang hukum (baik diminta maupun tidak) kepada lembaga tinggi negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Cek kata jebakan pada wewenang MA: Kasasi (bukan banding), uji peraturan DI BAWAH UU (bukan di atas UU), PK untuk putusan INKRACHT.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0271",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pemisahan kekuasaan pada tiga lembaga yang berbeda (legislatif, yudikatif, eksekutif) disebut …",
+    "gambar_url": null,
+    "opsi_a": "Trias Politika",
+    "opsi_b": "Triumvirat",
+    "opsi_c": "Magnum Opus",
+    "opsi_d": "Monarki",
+    "opsi_e": "Tirani",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemisahan kekuasaan pada 3 lembaga yang berbeda (legislative, yudikatif, eksekutif) disebut Trias politika.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemisahan kekuasaan pada tiga lembaga yang berbeda",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Doktrin Montesquieu tentang pembagian kekuasaan legislatif, eksekutif, dan yudikatif."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Trias Politika adalah konsep pemisahan kekuasaan negara menjadi tiga cabang: legislatif, eksekutif, dan yudikatif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Triumvirat adalah pemerintahan yang dipimpin oleh tiga orang penguasa bersama."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Magnum opus berarti karya besar atau mahakarya terbaik seseorang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Monarki adalah bentuk pemerintahan yang dipimpin oleh raja atau ratu."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tirani adalah kekuasaan sewenang-wenang oleh seorang penguasa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Trias Politika (Montesquieu): Legislatif (pembuat UU), Eksekutif (pelaksana UU), Yudikatif (pengawas/pengadil).",
+      "perlu_review_manual": false
+    }
+  }
+]

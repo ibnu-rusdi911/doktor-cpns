@@ -1,0 +1,1402 @@
+[
+  {
+    "id_soal": "TWK-1533",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Dalam proses perumusan konstitusi Indonesia, tokoh yang pertama kali mengusulkan agar Bhinneka Tunggal Ika dijadikan semboyan sesanti negara adalah...",
+    "gambar_url": null,
+    "opsi_a": "Ir. Soekarno",
+    "opsi_b": "Drs. Mohammad Hatta",
+    "opsi_c": "Sultan Hamid I",
+    "opsi_d": "Sultan Hamid II",
+    "opsi_e": "Muhammad Yamin",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pertama kali mengusulkan agar Bhinneka Tunggal Ika dijadikan semboyan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Anggota Panitia Lencana Negara yang mengusulkan kalimat Bhinneka Tunggal Ika dari Kakawin Sutasoma adalah Muhammad Yamin."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ir. Soekarno berperan menyempurnakan dan meresmikan rancangan akhir lambang negara Garuda Pancasila."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Drs. Mohammad Hatta merupakan Wakil Presiden dan Perdana Menteri RIS saat peresmian lambang negara, bukan pengusul semboyan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengecoh urutan nama gelar sultan; tokoh yang merancang lambang Garuda adalah Sultan Hamid II, bukan pengusul semboyan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sultan Hamid II adalah perancang lambang Garuda Pancasila, sedangkan pengusul semboyan Bhinneka Tunggal Ika adalah Muhammad Yamin."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Muhammad Yamin merupakan tokoh yang pertama kali mengusulkan kalimat Bhinneka Tunggal Ika dari Kakawin Sutasoma untuk dijadikan semboyan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pengusul semboyan Bhinneka Tunggal Ika = Muhammad Yamin; perancang lambang Garuda Pancasila = Sultan Hamid II.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1534",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Ungkapan Bhinneka Tunggal Ika merupakan ungkapan peninggalan dari Kerajaan...",
+    "gambar_url": null,
+    "opsi_a": "Majapahit",
+    "opsi_b": "Sriwijaya",
+    "opsi_c": "Mataram",
+    "opsi_d": "Cirebon",
+    "opsi_e": "Bali",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Ungkapan Bhinneka Tunggal Ika",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kutipan dari Kakawin Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ungkapan Bhinneka Tunggal Ika berasal dari Kakawin Sutasoma karya Mpu Tantular yang ditulis pada masa Kerajaan Majapahit."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerajaan Sriwijaya adalah kerajaan maritim bercorak Buddha di Sumatra, bukan asal penulisan Kakawin Sutasoma."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerajaan Mataram (baik Kuno maupun Islam) tidak melahirkan karya Kakawin Sutasoma."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kesultanan Cirebon adalah kerajaan Islam di Jawa Barat pada abad ke-15/16, bukan asal semboyan Sutasoma."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerajaan Bali melestarikan naskah lontar Jawa Kuno, tetapi Kakawin Sutasoma berasal dari Kerajaan Majapahit."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bhinneka Tunggal Ika = Kakawin Sutasoma = Mpu Tantular = Kerajaan Majapahit.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1535",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sumpah Pemuda diikrarkan pertama kali di gedung milik...",
+    "gambar_url": null,
+    "opsi_a": "Laksamana Muda Tadhesi Maeda",
+    "opsi_b": "Drs. Mohammad Hatta",
+    "opsi_c": "Sie Kok Liong",
+    "opsi_d": "Otto Bauer",
+    "opsi_e": "AM Tambunan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Sumpah Pemuda diikrarkan pertama kali di gedung milik",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kongres Pemuda II sesi penutupan (28 Oktober 1928) berlangsung di Indonesische Clubgebouw, gedung milik Sie Kok Liong."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rumah Laksamana Muda Tadashi Maeda di Jalan Imam Bonjol No. 1 merupakan tempat perumusan teks Proklamasi Kemerdekaan 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Drs. Mohammad Hatta adalah tokoh pergerakan di Belanda (Perhimpunan Indonesia) dan Proklamator, bukan pemilik gedung Kongres Pemuda II."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sumpah Pemuda pada 28 Oktober 1928 diikrarkan di gedung Indonesische Clubgebouw (Jl. Kramat Raya No. 106) milik Sie Kok Liong."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Otto Bauer adalah pemikir sosialis asal Austria yang teorinya tentang bangsa sering dikutip dalam kajian kebangsaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "A.M. Tambunan adalah tokoh Kristen Indonesia yang aktif dalam perjuangan kemerdekaan dan parlemen, bukan pemilik gedung Sumpah Pemuda."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Gedung Sumpah Pemuda (Kramat Raya 106) = Indonesische Clubgebouw milik Sie Kok Liong.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1536",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Bhinneka Tunggal Ika telah dirumuskan sebagai semboyan NKRI. Dalam hal ini ke-bhinneka-an yang dimaksud dapat pula berarti...",
+    "gambar_url": null,
+    "opsi_a": "Realitas social",
+    "opsi_b": "Cita-cita kebangsaan",
+    "opsi_c": "Jembatan emas",
+    "opsi_d": "Merdeka",
+    "opsi_e": "Berdaulat",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ke-bhinneka-an yang dimaksud",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ke-bhinneka-an (keberagaman) adalah realitas sosial bangsa Indonesia, sedangkan ke-tunggal-ika-an adalah cita-cita kebangsaan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam semboyan Bhinneka Tunggal Ika, ke-bhinneka-an (keberagaman suku, agama, budaya) merupakan realitas sosial yang nyata ada di Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Cita-cita kebangsaan merujuk pada ke-tunggal-ika-an (persatuan), bukan ke-bhinneka-an."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jembatan emas adalah ungkapan Soekarno tentang kemerdekaan sebagai sarana menuju masyarakat adil dan makmur."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merdeka adalah status kedaulatan politik suatu negara, bukan padanan makna ke-bhinneka-an."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berdaulat merujuk pada kekuasaan tertinggi negara, bukan makna keberagaman."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dikotomi Bhinneka Tunggal Ika: ke-bhinneka-an = realitas sosial (fakta); ke-tunggal-ika-an = cita-cita kebangsaan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1537",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pada sidang PPKI tanggal 18 Agustus 1945, selain menetapkan UUD 1945, juga dilakukan …",
+    "gambar_url": null,
+    "opsi_a": "Pembubaran panitia Sembilan",
+    "opsi_b": "Pengesahan susunan cabinet",
+    "opsi_c": "Pemilihan penanggung jawab dasar Negara",
+    "opsi_d": "Pembubaran PPKI",
+    "opsi_e": "Pemilihan Presiden dan wakil presiden",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sidang PPKI tanggal 18 Agustus 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tiga hasil Sidang I PPKI (18 Agustus 1945): mengesahkan UUD 1945, memilih Presiden & Wapres, dan membentuk KNIP."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Panitia Sembilan telah menyelesaikan tugasnya pada 22 Juni 1945 saat menghasilkan Piagam Jakarta."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembentukan kabinet pertama dibahas pada sidang-sidang PPKI berikutnya dan ditetapkan awal September 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada agenda pemilihan penanggung jawab dasar negara dalam sidang PPKI."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PPKI baru dibubarkan pada 29 Agustus 1945 bersamaan dengan pelantikan KNIP."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Selain mengesahkan UUD 1945, Sidang PPKI 18 Agustus 1945 memilih Ir. Soekarno sebagai Presiden dan Drs. Mohammad Hatta sebagai Wakil Presiden."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "3 Keputusan Sidang I PPKI (18 Agustus 1945): (1) Sahkan UUD 1945, (2) Pilih Presiden & Wapres, (3) Bentuk KNIP.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1538",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Sebelum secara resmi disahkan pada Tahun 1945 sebagai dasar filsafat negara, unsur-unsur Pancasila telah dimiliki dan telah melekat pada Bangsa Indonesia sebagai asas dalam adat- istiadat, kebudayaan dan religius yang terangkum pada",
+    "gambar_url": null,
+    "opsi_a": "Mo Limo",
+    "opsi_b": "Sutasoma",
+    "opsi_c": "Tripitaka",
+    "opsi_d": "Gotong Royong",
+    "opsi_e": "Undang-undang",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "asas dalam adat- istiadat, kebudayaan dan religius",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dalam tradisi ajaran moral Jawa (Sunan Ampel) yang menjadi bagian akar budaya lokal, dikenal falsafah Mo Limo."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mo Limo (pantangan lima perbuatan tercela) merupakan salah satu ungkapan asas moral adat, budaya, dan religius yang mengakar di masyarakat sebelum Pancasila disahkan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sutasoma adalah judul kitab kakawin karya Mpu Tantular yang memuat istilah Bhinneka Tunggal Ika."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tripitaka adalah kitab suci agama Buddha, bukan rangkuman adat-istiadat Nusantara secara umum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Gotong royong adalah nilai kerja sama sosial yang merupakan perasan Pancasila (Ekasilanya Soekarno), namun bukan istilah rangkuman asas religius-moral seperti Mo Limo dalam konteks soal ini."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Undang-undang adalah produk hukum tertulis modern, bukan asas adat-istiadat sebelum 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Akar nilai moral adat-budaya Nusantara pra-1945 dalam literatur TWK klasik sering merujuk pada Mo Limo.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1539",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pada 14 Juli 1945, Ir. Soekarno melaporkan hasil kerja terhadap BPUPKI berupa 3 hal, yaitu...",
+    "gambar_url": null,
+    "opsi_a": "Pernyataan Indonesia merdeka, pernyataan Jepang menyerah tanpa syarat, Pembukaan UUD",
+    "opsi_b": "Batang Tubuh UUD, Pernyataan Indonesia merdeka, pernyataan Jepang menyerah tanpa syarat",
+    "opsi_c": "Pernyataan Indonesia merdeka, Pembukaan UUD, Batang tubuh UUD",
+    "opsi_d": "Perubahan sila pertama Piagam Jakarta, Batang tubuh UUD, Pernyataan Jepang menyerah tanpa syarat",
+    "opsi_e": "Perubahan sila pertama pada Piagam Jakarta, Pembukaan UUD, Pernyataan Indonesia merdeka",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "14 Juli 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Laporan Panitia Perancang UUD yang diketuai Ir. Soekarno pada Sidang II BPUPKI menghasilkan 3 naskah pokok."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jepang baru menyerah tanpa syarat kepada Sekutu pada 15 Agustus 1945, bukan pada 14 Juli 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pernyataan Jepang menyerah tanpa syarat belum terjadi pada Juli 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada 14 Juli 1945, Ir. Soekarno selaku Ketua Panitia Perancang UUD melaporkan tiga hasil kerja kepada BPUPKI: Pernyataan Indonesia Merdeka, Pembukaan UUD, dan Batang Tubuh UUD."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perubahan sila pertama Piagam Jakarta terjadi pada 18 Agustus 1945 oleh PPKI, bukan 14 Juli 1945 oleh BPUPKI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perubahan sila pertama Piagam Jakarta dilakukan pada 18 Agustus 1945 dalam sidang PPKI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Laporan Soekarno di Sidang II BPUPKI (14 Juli 1945) = 3 hal: Pernyataan Indonesia Merdeka, Pembukaan UUD, Batang Tubuh UUD.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1540",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Hubungan antara dasar Negara dengan konstitusi adalah….",
+    "gambar_url": null,
+    "opsi_a": "Konstitusi merupakan sumber bagi dasar Negara",
+    "opsi_b": "Dasar Negara merupakan penjabaran konstitusi",
+    "opsi_c": "Konstitusi merupakan penjabaran dari dasar Negara",
+    "opsi_d": "Dasar Negara sama dengan konstitusi",
+    "opsi_e": "Dasar Negara tidak berhubungan dengan konstitusi",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Hubungan antara dasar Negara dengan konstitusi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dasar negara (Pancasila) bersifat fundamental dan dijabarkan ke dalam konstitusi (UUD 1945)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Terbalik; justru dasar negara merupakan sumber nilai bagi pembentukan konstitusi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Terbalik; bukan dasar negara yang menjabarkan konstitusi, melainkan konstitusi yang menjabarkan dasar negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Konstitusi (UUD 1945) merupakan penjabaran normatif dan yuridis dari cita-cita serta nilai-nilai yang terkandung dalam dasar negara (Pancasila)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Dasar negara adalah falsafah/norma dasar (Staatsfundamentalnorm), sedangkan konstitusi adalah hukum dasar tertulis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Dasar negara dan konstitusi memiliki hubungan kausalitas dan hierarkis yang sangat erat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hierarki norma: Dasar Negara (Pancasila) -> dijabarkan ke dalam -> Konstitusi (UUD 1945).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1541",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila merupakan penuntun dan pedoman bagi bangsa Indonesia dalam perjuangan mewujudkan cita-cita bangsa. Hal ini berarti pancasila berfungsi sebagai...",
+    "gambar_url": null,
+    "opsi_a": "Dasar Negara",
+    "opsi_b": "Pandangan hidup",
+    "opsi_c": "Jiwa dan kepribadian",
+    "opsi_d": "Sumber segala sumber hokum",
+    "opsi_e": "Ideologi Negara",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "penuntun dan pedoman bagi bangsa Indonesia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kata kunci 'penuntun/pedoman hidup/pegangan masyarakat dalam meraih cita-cita' = Pandangan Hidup Bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sebagai dasar negara, Pancasila menjadi fondasi penyelenggaraan pemerintahan dan tertib hukum negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sebagai pandangan hidup bangsa (way of life), Pancasila berfungsi sebagai penuntun dan pedoman sikap masyarakat Indonesia dalam mewujudkan cita-cita bersama."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sebagai jiwa dan kepribadian, Pancasila mencerminkan ciri khas karakter bangsa yang membedakannya dengan bangsa lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sumber segala sumber hukum merujuk pada kedudukan yuridis tertinggi Pancasila dalam tata hukum nasional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Ideologi negara merujuk pada sistem gagasan politik-kenegaraan untuk mencapai tujuan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Penuntun/pedoman tingkah laku masyarakat meraih cita-cita = Pancasila sebagai Pandangan Hidup Bangsa.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1542",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Apa maksud dari isi Pancasila bersifat khusus konkret ?",
+    "gambar_url": null,
+    "opsi_a": "Isi arti Pancasila dalam realisasi praktis di berbagai bidang kehidupan bersifat khusus, konkret dan dinamis",
+    "opsi_b": "Akar pengetahuan Pancasila adalah khusus dan nyata",
+    "opsi_c": "Hanya khusus diberlakukan di Indonesia saja",
+    "opsi_d": "Merupakan gabungan nilai-nilai luhur beberapa bangsa pilihan di dunia",
+    "opsi_e": "Merupakan keunikan yang nyata",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "isi Pancasila bersifat khusus konkret",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menurut Notonagoro, isi arti Pancasila terdiri atas umum universal, umum kolektif, dan khusus konkret (realisasi praktis)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut teori Notonagoro, isi arti Pancasila yang bersifat khusus konkret berarti perwujudan nyata Pancasila dalam realisasi praktis kehidupan sehari-hari yang dinamis sesuai kondisi ruang dan waktu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Akar pengetahuan Pancasila berkaitan dengan landasan epistemologis Pancasila, bukan makna isi arti khusus konkret."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pemberlakuan hanya di Indonesia merujuk pada sifat umum kolektif sebagai pedoman nasional Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pancasila digali dari nilai-nilai luhur bangsa Indonesia sendiri, bukan gabungan nilai bangsa lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Keunikan yang nyata terlalu umum dan tidak menjelaskan dimensi praksis-dinamis menurut Notonagoro."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Isi arti Pancasila (Notonagoro): Umum Universal (abstrak/inti) -> Umum Kolektif (negara Indonesia) -> Khusus Konkret (realisasi praktis & dinamis).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1543",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Dekrit presiden dikeluarkan pada tanggal...",
+    "gambar_url": null,
+    "opsi_a": "30 Mei 1949",
+    "opsi_b": "1 Juni 1949",
+    "opsi_c": "5 Juli 1949",
+    "opsi_d": "5 Juni 1959",
+    "opsi_e": "5 Juli 1959",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dekrit presiden dikeluarkan pada tanggal",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Dekrit Presiden Soekarno untuk kembali ke UUD 1945 dikeluarkan pada 5 Juli 1959."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 30 Mei 1949 tidak berkaitan dengan peristiwa Dekrit Presiden."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 1 Juni diperingati sebagai Hari Lahir Pancasila (1 Juni 1945)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 1949 keliru; Dekrit Presiden dikeluarkan sepuluh tahun kemudian pada 1959."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bulan Juni keliru; Dekrit Presiden dikeluarkan pada bulan Juli."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dekrit Presiden dikeluarkan oleh Presiden Soekarno pada tanggal 5 Juli 1959 untuk mengakhiri kemacetan Konstituante."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dekrit Presiden kembali ke UUD 1945 = 5 Juli 1959.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1544",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Salah satu isi Dekrit presiden adalah...",
+    "gambar_url": null,
+    "opsi_a": "Menggunakan UUD Tahun 1945 sebagai Undang-Undang Dasar",
+    "opsi_b": "Membubarkan Konstituante yang sudah dibentuk",
+    "opsi_c": "Agar anggota konstituante menyusun undang-undang dasar baru",
+    "opsi_d": "Menggunakan UUDS 1950 sebagai Undang-Undang Dasar",
+    "opsi_e": "Mendirikan Majelis Perwakilan Rakyat",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Salah satu isi Dekrit presiden",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Isi Dekrit Presiden 5 Juli 1959 mencakup pembubaran Konstituante sekaligus berlakunya kembali UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Salah satu diktum utama Dekrit Presiden 5 Juli 1959 adalah menetapkan berlakunya kembali UUD 1945 dan tidak berlakunya lagi UUDS 1950."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pembubaran Konstituante juga merupakan diktum resmi pertama dalam Dekrit Presiden 5 Juli 1959, sehingga terdapat dua jawaban benar yang membuat soal ini perlu review."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dekrit Presiden justru membubarkan Konstituante karena gagal menyusun UUD baru."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dekrit Presiden justru menyatakan tidak berlakunya lagi UUDS 1950."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dekrit Presiden memerintahkan pembentukan MPRS dan DPAS dalam waktu sesingkat-singkatnya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena dua pilihan jawaban (memberlakukan UUD 1945 dan membubarkan Konstituante) sama-sama merupakan isi resmi Dekrit Presiden 5 Juli 1959.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1545",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemegang kekuasaan tertinggi dalam ketatanegaraan RI adalah...",
+    "gambar_url": null,
+    "opsi_a": "Presiden",
+    "opsi_b": "DPR dan MPR",
+    "opsi_c": "MPR",
+    "opsi_d": "Mandataris Majelis Permusyawaratan Rakyat",
+    "opsi_e": "MK",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemegang kekuasaan tertinggi dalam ketatanegaraan RI",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Konsep MPR sebagai lembaga tertinggi negara berlaku sebelum amandemen UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden adalah pemegang kekuasaan pemerintahan (eksekutif) menurut UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR adalah lembaga legislatif yang kedudukannya sejajar dengan lembaga tinggi negara lainnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengacu pada teks UUD 1945 sebelum amandemen (sebagai sumber soal klasik), MPR merupakan pelaksana sepenuhnya kedaulatan rakyat dan lembaga tertinggi negara; perlu review karena pasca-amandemen kedaulatan berada di tangan rakyat tanpa lembaga tertinggi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mandataris MPR adalah sebutan bagi Presiden dalam sistem ketatanegaraan pra-amandemen."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MK adalah pemegang kekuasaan kehakiman di bidang pengujian konstitusionalitas undang-undang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena status MPR sebagai pemegang kekuasaan tertinggi sudah tidak berlaku sejak Amandemen UUD 1945 (Pasal 1 ayat 2).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1546",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Menurut UUD 1945, tugas MPR adalah...",
+    "gambar_url": null,
+    "opsi_a": "Menetapkan UUD dan garis-garis besar haluan negara, memilih Presiden dan Wakil Presiden, dan mengubah UUD",
+    "opsi_b": "Menetapkan UUD, melaksanakan UUD secara murni dan konsekuen, dan memberikan persetujuan kepada Presiden dalam membuat UU",
+    "opsi_c": "Memberikan persetujuan kepada Presiden dalam membuat UU",
+    "opsi_d": "Melaksanakan UUD secara murni dan konsekuen, menjalankan kekuasaan pemerintahan",
+    "opsi_e": "Melakukan perubahan terhadap UUD 1945 tanpa harus menggunakan Referendum",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Menurut UUD 1945, tugas MPR adalah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Opsi kunci masih memuat GBHN dan pemilihan Presiden oleh MPR (aturan sebelum Amandemen UUD 1945)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai UUD 1945 pra-amandemen, MPR bertugas menetapkan UUD dan GBHN serta memilih Presiden dan Wakil Presiden; perlu review karena pasca-amandemen MPR tidak lagi menetapkan GBHN maupun memilih Presiden secara langsung."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memberikan persetujuan dalam membuat UU adalah wewenang DPR bersama Presiden."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Persetujuan rancangan undang-undang adalah fungsi legislasi DPR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menjalankan kekuasaan pemerintahan adalah tugas Presiden selaku kepala pemerintahan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR berwenang mengubah dan menetapkan UUD sesuai tata cara Pasal 37 UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena materi soal masih mengacu pada wewenang MPR pra-amandemen (GBHN dan pemilihan Presiden oleh MPR).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1547",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lembaga negara yang berwenang mengusulkan pengangkatan hakim agung adalah…",
+    "gambar_url": null,
+    "opsi_a": "MK",
+    "opsi_b": "MA",
+    "opsi_c": "KPU",
+    "opsi_d": "KY",
+    "opsi_e": "BPK",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengusulkan pengangkatan hakim agung",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pasal 24B Ayat (1) UUD 1945: Komisi Yudisial (KY) berwenang mengusulkan pengangkatan hakim agung."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MK (Mahkamah Konstitusi) berwenang menguji UU terhadap UUD, memutus sengketa kewenangan lembaga negara, pembubaran parpol, dan sengketa pemilu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MA (Mahkamah Agung) adalah lembaga peradilan tertinggi tempat hakim agung bertugas, bukan pengusulnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KPU adalah lembaga penyelenggara pemilihan umum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 24B Ayat (1) UUD 1945, Komisi Yudisial (KY) berwenang mengusulkan pengangkatan hakim agung kepada DPR untuk mendapat persetujuan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BPK bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pengusul calon hakim agung = KY (Pasal 24B); pemberi persetujuan = DPR; yang menetapkan = Presiden.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1548",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemerintah daerah tingkat I adalah..",
+    "gambar_url": null,
+    "opsi_a": "Negara",
+    "opsi_b": "Provinsi",
+    "opsi_c": "Kabupaten/Kotamadya",
+    "opsi_d": "Kecamatan",
+    "opsi_e": "Desa/Kelurahan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemerintah daerah tingkat I",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Dalam struktur pemerintahan daerah Indonesia (UU Pemda lama maupun pembagian otonomi), Dati I adalah Provinsi dan Dati II adalah Kabupaten/Kota."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Negara berada pada tingkat pemerintahan pusat (nasional)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pemerintah Daerah Tingkat I (Dati I) merujuk pada tingkat Provinsi yang dipimpin oleh Gubernur."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabupaten/Kotamadya merupakan Pemerintah Daerah Tingkat II (Dati II)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kecamatan adalah perangkat daerah kabupaten/kota sebagai wilayah administratif camat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Desa/Kelurahan adalah satuan pemerintahan terendah di bawah kecamatan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hierarki daerah: Tingkat I = Provinsi; Tingkat II = Kabupaten/Kota.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1549",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Melakukan pemeriksaan dan pengawasan terhadap keuangan negara, adalah fungsi BPK sebagai fungsi …",
+    "gambar_url": null,
+    "opsi_a": "Legislatif",
+    "opsi_b": "Yudikatif",
+    "opsi_c": "Eksekutif",
+    "opsi_d": "Rekomendatif",
+    "opsi_e": "Operatif",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pemeriksaan dan pengawasan terhadap keuangan negara, adalah fungsi BPK",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tiga fungsi BPK: operatif (pemeriksaan/pengawasan keuangan), yudikatif (tuntutan perbendaharaan), rekomendatif (saran perbaikan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fungsi legislatif merupakan kewenangan lembaga pembentuk undang-undang (DPR)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fungsi yudikatif BPK berkaitan dengan kewenangan menuntut perbendaharaan dan ganti rugi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fungsi eksekutif adalah kewenangan menjalankan pemerintahan (Presiden)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fungsi rekomendatif BPK adalah memberikan saran/pertimbangan perbaikan pengelolaan keuangan kepada pemerintah dan DPR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Fungsi operatif BPK adalah melaksanakan pemeriksaan, pengawasan, dan penyelidikan atas penguasaan serta pengelolaan keuangan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "3 Fungsi BPK: Operatif (periksa/awasi keuangan), Yudikatif (tuntutan ganti rugi), Rekomendatif (beri saran).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1550",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Memutus perkara tingkat kasasi adalah tugas dan wewenang dari…",
+    "gambar_url": null,
+    "opsi_a": "KY",
+    "opsi_b": "MK",
+    "opsi_c": "MA",
+    "opsi_d": "Presiden",
+    "opsi_e": "MPR",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Memutus perkara tingkat kasasi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pasal 24A Ayat (1) UUD 1945: Mahkamah Agung (MA) berwenang mengadili pada tingkat kasasi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KY bertugas mengusulkan hakim agung serta menjaga kehormatan, keluhuran martabat, dan perilaku hakim."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MK memutus perkara konstitusi pada tingkat pertama dan terakhir yang putusannya bersifat final."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 24A Ayat (1) UUD 1945, Mahkamah Agung (MA) berwenang mengadili dan memutus perkara pada tingkat kasasi serta menguji peraturan di bawah undang-undang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden berwenang memberi grasi dan rehabilitasi (dengan pertimbangan MA), bukan memutus perkara kasasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR adalah lembaga permusyawaratan yang berwenang mengubah UUD serta melantik dan memberhentikan Presiden/Wapres."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kasasi + Uji peraturan di bawah UU = MA (Pasal 24A); Uji UU terhadap UUD = MK (Pasal 24C).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1551",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Rakyat Indonesia sepakat kembali dari Republik Indonesia Serikat ke bentuk negara kesatuan pada tanggal...",
+    "gambar_url": null,
+    "opsi_a": "16 Agustus 1949",
+    "opsi_b": "17 Agustus 1949",
+    "opsi_c": "18 Agustus 1949",
+    "opsi_d": "17 Agustus 1950",
+    "opsi_e": "18 Agustus 1950",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kembali dari Republik Indonesia Serikat ke bentuk negara kesatuan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "NKRI kembali terbentuk menggantikan RIS dengan berlakunya UUDS 1950 pada 17 Agustus 1950."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tahun 1949 adalah masa menjelang KMB dan pembentukan RIS, bukan pembubaran RIS."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pada 17 Agustus 1949 Indonesia masih memperingati HUT ke-4 RI sebelum KMB."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 18 Agustus 1949 tidak berkaitan dengan pembubaran RIS."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada tanggal 17 Agustus 1950, Republik Indonesia Serikat (RIS) resmi dibubarkan dan Indonesia kembali ke bentuk Negara Kesatuan Republik Indonesia (NKRI) berdasarkan UUDS 1950."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 18 Agustus 1950 keliru satu hari; pengumuman resmi kembali ke NKRI dilakukan bertepatan dengan HUT ke-5 RI pada 17 Agustus 1950."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "RIS berdiri = 27 Desember 1949; RIS bubar kembali ke NKRI (UUDS 1950) = 17 Agustus 1950.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1552",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dasar berdirinya Bangsa Indonesia dalam negara kesatuan adalah...",
+    "gambar_url": null,
+    "opsi_a": "Devide et impera",
+    "opsi_b": "Mosi Integral Natsir",
+    "opsi_c": "UUD 1945",
+    "opsi_d": "UUDS 1945",
+    "opsi_e": "Pembukaan UUD 1945",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dasar berdirinya Bangsa Indonesia dalam negara kesatuan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pembukaan UUD 1945 memuat tujuan, cita-cita, dan dasar negara berdirinya NKRI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Devide et impera adalah politik pecah belah yang diterapkan kolonial Belanda."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mosi Integral Natsir adalah usulan parlemen RIS (April 1950) untuk menyatukan kembali negara-negara bagian ke dalam NKRI, bukan dasar berdirinya bangsa sejak 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "UUD 1945 secara keseluruhan adalah konstitusi, sedangkan pokok kaidah fundamental berdirinya negara terdapat khusus dalam Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UUDS 1945 tidak pernah ada dalam sejarah ketatanegaraan Indonesia (yang ada adalah UUDS 1950)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pembukaan UUD 1945 merupakan pokok kaidah negara yang fundamental (Staatsfundamentalnorm) yang menjadi dasar berdirinya bangsa Indonesia dalam Negara Kesatuan Republik Indonesia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pokok kaidah fundamental dasar berdirinya NKRI = Pembukaan UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1553",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Soeharto resmi menyatakan dirinya berhenti dari jabatannya sebagai presiden pada tanggal…",
+    "gambar_url": null,
+    "opsi_a": "19 Mei 1998",
+    "opsi_b": "20 Mei 1998",
+    "opsi_c": "21 Mei 1998",
+    "opsi_d": "22 Mei 1998",
+    "opsi_e": "23 Mei 1998",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Soeharto resmi menyatakan dirinya berhenti dari jabatannya",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pengunduran diri Presiden Soeharto menandai berakhirnya Orde Baru dan dimulainya Era Reformasi pada 21 Mei 1998."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 19 Mei 1998 adalah saat Soeharto mengundang tokoh-tokoh masyarakat dan mengumumkan rencana Komite Reformasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 20 Mei 1998 adalah puncak aksi mahasiswa di Gedung DPR/MPR sebelum pengunduran diri keesokan harinya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Presiden Soeharto resmi membacakan pernyataan berhenti dari jabatannya di Istana Merdeka pada tanggal 21 Mei 1998 dan digantikan oleh B.J. Habibie."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 22 Mei 1998 adalah saat Presiden B.J. Habibie melantik Kabinet Reformasi Pembangunan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 23 Mei 1998 sudah memasuki hari ketiga kepemimpinan Presiden B.J. Habibie."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Lengsernya Soeharto & awal Reformasi = 21 Mei 1998.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1554",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu peristiwa penting yang terjadi pada tahun 1999 di Indonesia adalah…",
+    "gambar_url": null,
+    "opsi_a": "Lepasnya Timor Timur dari Indonesia menjadi negara Merdeka",
+    "opsi_b": "Indonesia kembali menjadi anggota PBB",
+    "opsi_c": "Tewasnya mahasiswa Trisakti pada kerusuhan",
+    "opsi_d": "Kembalinya Irian Barat",
+    "opsi_e": "Mulainya era Orde Baru",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "peristiwa penting yang terjadi pada tahun 1999",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Jajak pendapat (referendum) Agustus 1999 berujung pada lepasnya Timor Timur dari NKRI pada tahun 1999."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada tahun 1999 dilaksanakan jajak pendapat di Timor Timur (30 Agustus 1999) yang disahkan MPR pada Oktober 1999 sehingga Timor Timur memisahkan diri dari Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Indonesia kembali menjadi anggota PBB terjadi pada tanggal 28 September 1966."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tragedi penembakan mahasiswa Trisakti terjadi pada tanggal 12 Mei 1998."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kembalinya Irian Barat (melalui Pepera dan penyerahan UNTEA) terjadi pada dekade 1960-an (1963/1969)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Era Orde Baru dimulai pada tahun 1966 (pasca-Supersemar)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Peristiwa 1999 = Referendum & lepasnya Timor Timur (Timor Leste); Trisakti & Reformasi = 1998.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1555",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Nama pemimpin Revolusi Vietnam yang juga pernah menjabat sebagi Presiden Vietnam periode 1890-1969 adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Ton Duc Thang",
+    "opsi_b": "Truong Chinh",
+    "opsi_c": "Ho Chi Minh",
+    "opsi_d": "Tran Duc Luong",
+    "opsi_e": "Nguyen Minh Triet",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pemimpin Revolusi Vietnam",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tokoh pemimpin revolusi kemerdekaan Vietnam adalah Ho Chi Minh, namun rentang 1890-1969 pada soal adalah tahun hidupnya, bukan masa jabatan presiden."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ton Duc Thang adalah Presiden Vietnam Utara/Vietnam kedua setelah wafatnya Ho Chi Minh (1969–1980)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Truong Chinh adalah tokoh komunis Vietnam yang menjabat Ketua Dewan Negara pada 1981–1987."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ho Chi Minh adalah pemimpin Revolusi Vietnam dan Presiden Vietnam Utara (1945–1969); perlu review karena soal keliru menuliskan tahun lahir-wafat (1890–1969) sebagai masa jabatan presiden."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tran Duc Luong adalah Presiden Vietnam periode 1997–2006."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nguyen Minh Triet adalah Presiden Vietnam periode 2006–2011."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena penulisan 'periode 1890-1969' pada soal keliru mencampuradukkan tahun lahir-wafat Ho Chi Minh dengan masa jabatan presiden (1945–1969).",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1556",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pakta Warsana merupakan sebuah aliansi yang bertujuan mengorganisasikan diri terhadap kemungkinan ancaman dari aliansi NATO. Beberapa anggota Pakta Warsana adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Amerika Serikat, Inggris, Kanada",
+    "opsi_b": "Perancis, Italia, Jerman",
+    "opsi_c": "Uni Soviet, Jerman Timur, Polandia",
+    "opsi_d": "Indonesia, Mesir, Yugoslavia",
+    "opsi_e": "Mesir, Afrika Selatan, Irak",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "anggota Pakta Warsana adalah",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pakta Warsawa (1955–1991) adalah aliansi militer Blok Timur pimpinan Uni Soviet dan negara satelit Eropa Timur."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amerika Serikat, Inggris, dan Kanada adalah anggota pendiri aliansi Blok Barat (NATO)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Prancis, Italia, dan Jerman Barat termasuk anggota Blok Barat (NATO)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Uni Soviet, Jerman Timur, dan Polandia merupakan negara-negara Blok Timur yang tergabung dalam aliansi militer Pakta Warsawa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Indonesia, Mesir, dan Yugoslavia adalah negara-negara pelopor Gerakan Non-Blok (GNB)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mesir, Afrika Selatan, dan Irak bukan anggota pakta pertahanan Blok Timur di Eropa tersebut."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perang Dingin: NATO (Blok Barat: AS, Inggris, Prancis) vs Pakta Warsawa (Blok Timur: Uni Soviet, Jerman Timur, Polandia).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1558",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Seorang anak yang lahir di negara penganut paham kewarganegaraan Ius Soli memiliki Ibu yang berasal dari negara penganut paham kewarganegaraan Ius Sanguinis, maka status kewarganegaraan anak tersebut adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Apatride atau memiliki kewarganegaraan ganda",
+    "opsi_b": "Bipatride atau tidak memiliki kewarganegaraan",
+    "opsi_c": "Apatide atau tidak memiliki kewarganegaraan",
+    "opsi_d": "Bipatride atau memiliki kewarganegaraan ganda",
+    "opsi_e": "Zeropatride atau tanpa kewarganegaraan",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "lahir di negara penganut paham kewarganegaraan Ius Soli",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Mendapat kewarganegaraan tempat lahir (Ius Soli) sekaligus kewarganegaraan ibunya (Ius Sanguinis) menghasilkan dua kewarganegaraan (Bipatride)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Apatride berarti tidak memiliki kewarganegaraan sama sekali, bertentangan dengan definisi kewarganegaraan ganda."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Bipatride berarti berkewarganegaraan ganda, bukan tidak memiliki kewarganegaraan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Apatride terjadi jika anak lahir di negara Ius Sanguinis dari orang tua bernegara Ius Soli."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena memperoleh kewarganegaraan berdasarkan tempat lahir (Ius Soli) dan sekaligus berdasarkan keturunan ibu (Ius Sanguinis), anak tersebut berstatus Bipatride (kewarganegaraan ganda)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Zeropatride bukan istilah hukum kewarganegaraan yang baku."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Lahir di Ius Soli + Ortu Ius Sanguinis = dapat 2 kewarganegaraan (Bipatride); Lahir di Ius Sanguinis + Ortu Ius Soli = tanpa kewarganegaraan (Apatride).",
+      "perlu_review_manual": false
+    }
+  }
+]

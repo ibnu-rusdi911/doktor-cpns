@@ -1,0 +1,1402 @@
+[
+  {
+    "id_soal": "TWK-1475",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Seorang tokoh pergerakan nasional yang semula merupakan tokoh lokal kemudain menjadi tokoh nasional pertama adalah",
+    "gambar_url": null,
+    "opsi_a": "Dr. Wahidin Soedirohoesodo",
+    "opsi_b": "Dr. Soetomo",
+    "opsi_c": "Ir. Soekarno",
+    "opsi_d": "Drs. Moh Hatta",
+    "opsi_e": "Sutan Syahrir",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "semula merupakan tokoh lokal kemudain menjadi tokoh nasional pertama",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "dr. Wahidin Sudirohusodo yang menggagas dana pelajar (studiefonds) lintas daerah hingga melahirkan Budi Utomo 1908."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "dr. Wahidin Sudirohusodo mengawali kiprah di tingkat lokal Yogyakarta lalu berkeliling Jawa menggagas persatuan dan dana pendidikan nasional yang memicu berdirinya Budi Utomo."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dr. Soetomo adalah pendiri sekaligus ketua Budi Utomo, sedangkan tokoh perintis gagasan sebelumnya adalah dr. Wahidin Sudirohusodo."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ir. Soekarno muncul pada generasi pergerakan nasional periode berikutnya (dekade 1920-an)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Drs. Mohammad Hatta aktif memimpin Perhimpunan Indonesia di Belanda pada dekade 1920-an."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sutan Syahrir merupakan tokoh pergerakan nasional generasi tahun 1930-an dan Perdana Menteri pertama RI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perintis gagasan kebangkitan nasional pertama (tokoh lokal ke nasional) = dr. Wahidin Sudirohusodo.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1476",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Dalam Pembukaan UUD 1945, Pancasila dilihat dari proses terjadinya merupakan",
+    "gambar_url": null,
+    "opsi_a": "Pandangan hidup bangsa Indonesia",
+    "opsi_b": "Pedoman hidup Bangsa Indonesia",
+    "opsi_c": "Filsafat hidup Bangsa Indonesia",
+    "opsi_d": "Perjanjian luhur Bangsa Indonesia",
+    "opsi_e": "Kepribadian Bangsa Indonesia",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dilihat dari proses terjadinya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kesepakatan bersama para pendiri bangsa pada 18 Agustus 1945 (Perjanjian Luhur)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pandangan hidup bangsa merujuk pada fungsi Pancasila sebagai pedoman hidup sehari-hari."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pedoman hidup bangsa memiliki makna serupa dengan pandangan hidup."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Filsafat hidup berkaitan dengan hakikat nilai ontologis, epistemologis, dan aksiologis Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dilihat dari proses terjadinya melalui musyawarah dan pengesahan PPKI pada 18 Agustus 1945, Pancasila merupakan perjanjian luhur bangsa Indonesia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepribadian bangsa merujuk pada ciri khas sikap dan mentalitas bangsa Indonesia yang membedakannya dengan bangsa lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pancasila dilihat dari proses terjadinya/kesepakatan pendiri bangsa = Perjanjian Luhur Bangsa Indonesia.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1477",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Ir. Soekarno pernah membacakan inti sari Nilai dari Pancasila di depan konstitusi Amerika dan PBB kemudian menyarankan agar",
+    "gambar_url": null,
+    "opsi_a": "Pancasila dijadikan Dasar bukan hanya di Indonesia tapi juga di seluruh dunia",
+    "opsi_b": "Pancasila hanyalah berhak dipakai di Indonesia saja",
+    "opsi_c": "Pancasila merupakan satu kesatuan dari perbedaan",
+    "opsi_d": "Markas PBB pantasnya di Indonesia",
+    "opsi_e": "Markas PBB pantasnya di Kongo",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "inti sari Nilai dari Pancasila di depan konstitusi Amerika dan PBB",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pidato Bung Karno 'To Build the World Anew' di Sidang Umum PBB tanggal 30 September 1960."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam pidatonya di Sidang Umum PBB (1960), Presiden Soekarno menawarkan nilai-nilai Pancasila sebagai dasar moral dan perdamaian dunia, bukan hanya bagi Indonesia."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Justru bertentangan dengan gagasan Bung Karno yang memandang nilai kemanusiaan dan keadilan Pancasila relevan secara universal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pernyataan tersebut benar sebagai sifat internal Pancasila, tetapi bukan saran utama yang disampaikan Bung Karno di forum PBB."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bukan usulan pemindahan markas PBB ke Indonesia (dalam pidatonya Soekarno sempat menyinggung pemindahan markas PBB dari AS ke negara netral seperti Swiss/Jenewa atau Asia/Afrika)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kongo saat itu sedang dilanda krisis politik/militer, bukan usulan lokasi markas PBB oleh Soekarno."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pidato Soekarno di PBB ('To Build the World Anew', 1960) = menawarkan Pancasila sebagai nilai universal bagi tata dunia baru yang damai.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1478",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Secara etimologis, kata filsafat berasal dari bahasa Yunani yang berasal dari kata philosdan Sophia. Perpaduan kata tersebut mengandung arti",
+    "gambar_url": null,
+    "opsi_a": "Cinta kebijaksanaan",
+    "opsi_b": "Teman dari kebijakan",
+    "opsi_c": "Kumpulan orang bijaksana",
+    "opsi_d": "Pemikiran yang selalu menginginkan kebijakan",
+    "opsi_e": "Cinta keadilan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "philosdan Sophia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Etimologi filsafat dari bahasa Yunani: philos/philein (cinta) dan sophia (kebijaksanaan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara etimologis, filsafat (philosophia) berasal dari kata 'philos' (cinta) dan 'sophia' (kebijaksanaan/kearifan), yang berarti cinta kebijaksanaan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mengganti 'kebijaksanaan' dengan 'kebijakan' (policy) dan menerjemahkan 'philos' sebagai 'teman'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Filsafat bukan berarti kumpulan orang bijaksana."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mengaburkan arti etimologis 'cinta kebijaksanaan' dengan kata 'kebijakan'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kata 'sophia' berarti kebijaksanaan, bukan keadilan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Etimologi Filsafat (Yunani) = Philos (cinta) + Sophia (kebijaksanaan) -> Cinta Kebijaksanaan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1479",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila mempunyai nlai-nilai yang dapat berubah sesuai dengan keadaan dan perkembangan zaman. Pernyataan tersebut menunjukkan bahwa Pancasila juga memiliki nilai",
+    "gambar_url": null,
+    "opsi_a": "Fundamental",
+    "opsi_b": "Instrumental",
+    "opsi_c": "Material",
+    "opsi_d": "Spiritual",
+    "opsi_e": "Filsafat",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dapat berubah sesuai dengan keadaan dan perkembangan zaman",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tingkatan nilai instrumental Pancasila (UUD, UU, peraturan) yang bersifat dinamis menjabarkan nilai dasar."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nilai fundamental (nilai dasar) bersifat tetap dan tidak berubah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Nilai instrumental adalah penjabaran dari nilai dasar dalam bentuk norma hukum, kebijakan, dan lembaga yang dapat berubah/menyesuaikan perkembangan zaman."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nilai material merujuk pada klasifikasi nilai jasmani menurut Notonagoro, bukan tingkatan nilai ideologi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nilai spiritual merujuk pada nilai kerohanian, bukan penjabaran dinamis ideologi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Filsafat bukan nama tingkatan nilai yang berubah mengikuti zaman."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "3 Tingkatan Nilai Pancasila: Nilai Dasar (tetap) -> Nilai Instrumental (dinamis dalam UU/kebijakan) -> Nilai Praksis (perwujudan nyata).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1480",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Makna Pancasila sebagai paradigma pembangunan adalah",
+    "gambar_url": null,
+    "opsi_a": "Nilai-nilai dasar Pancasila secara normatif menjadi dasar segenap aspek pembangunan nasional yang dijalankan di Indonesia",
+    "opsi_b": "Pembangunan dapat dilandaskan pada satu sila saja",
+    "opsi_c": "Tujuan pembangunan yang hendak dicapai boleh bertentangan dengan nilai-nilai Pancasila",
+    "opsi_d": "Nilai-nilai dasar Pancasila hanya sebagai simbol dalam pelaksanaan pembangunan nasional",
+    "opsi_e": "Yang menjadi dasar dalam pelaksanaan pembangunan adalah nilai-nilai instrumental yaitu hasil penjabaran dari nilai-nilai dasar Pancasila",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila sebagai paradigma pembangunan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pancasila dijadikan kerangka pikir, sumber nilai, dan tolok ukur seluruh aspek pembangunan nasional."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pancasila sebagai paradigma pembangunan berarti nilai-nilai dasar Pancasila secara normatif menjadi dasar, arah, dan tolok ukur segenap aspek pembangunan nasional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pancasila adalah satu kesatuan organis yang utuh, tidak dapat dijalankan hanya berdasarkan satu sila saja."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tujuan pembangunan nasional tidak boleh bertentangan dengan nilai-nilai Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pancasila bukan sekadar simbol seremonial, melainkan pedoman normatif dan operasional pembangunan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Landasan normatif utama pembangunan tetap bersumber dari nilai-nilai dasar Pancasila, baru dijabarkan ke dalam nilai instrumental."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pancasila sebagai Paradigma Pembangunan = nilai dasar Pancasila menjadi kerangka acuan dan tolok ukur seluruh bidang pembangunan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1481",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pancasila merupakan sistem nilai ideal yang dicita-citakan memberi arah dan tujuan yang diyakini dan akan diwujudkan dalam kehidupan berbangsa dan bernegara. Hal itu merupakan fungsi Pancasila sebagai",
+    "gambar_url": null,
+    "opsi_a": "Pandangan hidup bangsa",
+    "opsi_b": "Ideologi nasional",
+    "opsi_c": "Dasar Negara",
+    "opsi_d": "Falsafah Negara",
+    "opsi_e": "Ideologi terbuka",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "sistem nilai ideal yang dicita-citakan memberi arah dan tujuan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Fungsi Pancasila sebagai Ideologi Nasional yang memuat cita-cita kolektif bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pandangan hidup berfokus pada pegangan sikap dan perilaku sehari-hari, sedangkan sistem nilai ideal yang memberi arah cita-cita bernegara adalah ideologi nasional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sebagai ideologi nasional, Pancasila merupakan sistem nilai ideal yang dicita-citakan dan memberi arah serta tujuan dalam kehidupan berbangsa dan bernegara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dasar negara berfokus pada fondasi yuridis penyelenggaraan pemerintahan dan tertib hukum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Falsafah negara menekankan perenungan hakikat kebenaran dan dasar pemikiran bernegara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Ideologi terbuka menjelaskan sifat keluwesan Pancasila dalam merespons perkembangan zaman."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sistem nilai ideal + arah & tujuan yang dicita-citakan bangsa = Ideologi Nasional.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1482",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pembukaan Undang-Undang Dasar 1945 awalnya merupakan...",
+    "gambar_url": null,
+    "opsi_a": "Piagam Jakarta",
+    "opsi_b": "Pidato Soekarno",
+    "opsi_c": "Pidato Drs. Mohammad Hatta",
+    "opsi_d": "Penjabaran Pancasila",
+    "opsi_e": "Gentlemen’s Agreement",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pembukaan Undang-Undang Dasar 1945 awalnya merupakan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Rancangan mukadimah dari Panitia Sembilan 22 Juni 1945 yang disahkan menjadi Pembukaan UUD 1945 dengan perubahan sila pertama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Naskah Pembukaan UUD 1945 pada awalnya merupakan rancangan mukadimah yang dirumuskan Panitia Sembilan dan dikenal sebagai Piagam Jakarta (22 Juni 1945)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pidato Soekarno 1 Juni 1945 adalah penyampaian konsep dasar negara Pancasila, bukan naskah awal Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pidato Mohammad Hatta bukan merupakan naskah Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penjabaran Pancasila adalah batang tubuh/pasal-pasal UUD 1945, bukan asal naskah Pembukaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Gentlemen's Agreement adalah sebutan untuk sifat kesepakatan politik di balik Piagam Jakarta, sedangkan dokumen resminya bernama Piagam Jakarta."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Asal naskah Pembukaan UUD 1945 = Piagam Jakarta (22 Juni 1945).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1483",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pada periode Undang-Undang Dasar 1945, sistem pemerintahannya...",
+    "gambar_url": null,
+    "opsi_a": "Sistem pemerintahan konstitusional",
+    "opsi_b": "Sistem pemerintahan kedaulatan rakyat",
+    "opsi_c": "Sistem pemerintahan presidensiil",
+    "opsi_d": "Sistem pemerintahan yang sesuai Undang-Undang Dasar 1945",
+    "opsi_e": "Sistem pemerintahan yang diadaptasi dari Pemerintah Jepang",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "periode Undang-Undang Dasar 1945, sistem pemerintahannya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menurut UUD 1945, Indonesia menganut sistem pemerintahan presidensial (Presiden sebagai kepala negara sekaligus kepala pemerintahan)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pemerintahan konstitusional merupakan prinsip umum pembatasan kekuasaan oleh UUD, bukan klasifikasi sistem pemerintahan presidensial/parlementer."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kedaulatan rakyat adalah asas pemegang kekuasaan tertinggi, bukan nama sistem pemerintahan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan UUD 1945, Indonesia menganut sistem pemerintahan presidensial di mana Presiden bertindak sebagai kepala negara sekaligus kepala pemerintahan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Kalimat bersifat sirkular tanpa menyebutkan jenis sistem pemerintahannya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sistem pemerintahan dalam UUD 1945 tidak diadaptasi dari sistem kekaisaran Jepang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sistem pemerintahan menurut UUD 1945 = Presidensial; menurut Konstitusi RIS & UUDS 1950 = Parlementer.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1484",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dalam rentang tanggal 27 Desember 1949 sampai tanggal 17 Agustus 1950, merupakan periode...",
+    "gambar_url": null,
+    "opsi_a": "Undang-Undang Dasar 1945",
+    "opsi_b": "Undang-Undang Dasar Sementara 1950",
+    "opsi_c": "Undang-Undang Dasar Negara Republik Indonesia 1945",
+    "opsi_d": "Konstitusi Republik Indonesia Serikat",
+    "opsi_e": "Masa transisi Kemerdekaan Indonesia",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "27 Desember 1949 sampai tanggal 17 Agustus 1950",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Masa berlakunya Konstitusi Republik Indonesia Serikat (RIS) pasca-KMB hingga kembali ke NKRI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UUD 1945 periode pertama berlaku pada 18 Agustus 1945 – 27 Desember 1949."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UUDS 1950 berlaku pada 17 Agustus 1950 – 5 Juli 1959."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UUD NRI 1945 berlaku kembali sejak Dekrit Presiden 5 Juli 1959."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rentang tanggal 27 Desember 1949 hingga 17 Agustus 1950 merupakan periode berlakunya Konstitusi Republik Indonesia Serikat (RIS)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah masa transisi kemerdekaan tidak merujuk secara spesifik pada konstitusi yang berlaku saat itu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Periodisasi Konstitusi RI: UUD 1945 (1945–1949) -> Konstitusi RIS (27 Des 1949 – 17 Ags 1950) -> UUDS 1950 (17 Ags 1950 – 5 Jul 1959) -> UUD 1945 (1959–sekarang).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1485",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kondisi dimana Republik Indonesia dipecah menjadi negara-negara bagian terjadi pada periode...",
+    "gambar_url": null,
+    "opsi_a": "Undang-Undang Dasar 1945",
+    "opsi_b": "Undang-Undang Dasar Sementara 1950",
+    "opsi_c": "Undang-Undang Dasar Negara Republik Indonesia 1945",
+    "opsi_d": "Konstitusi Republik Indonesia Serikat",
+    "opsi_e": "Masa transisi Kemerdekaan Indonesia",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "dipecah menjadi negara-negara bagian",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Bentuk negara serikat/federal pada periode berlakunya Konstitusi RIS (1949–1950)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pada periode UUD 1945, Indonesia berbentuk negara kesatuan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pada periode UUDS 1950, Indonesia kembali menjadi Negara Kesatuan Republik Indonesia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UUD NRI 1945 menegaskan bentuk negara kesatuan (Pasal 1 Ayat 1)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pada periode berlakunya Konstitusi RIS (27 Desember 1949 – 17 Agustus 1950), Indonesia berbentuk negara serikat/federal yang terdiri atas negara-negara bagian."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tidak menunjuk nama konstitusi yang mengatur bentuk negara serikat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Indonesia berbentuk negara serikat / memiliki negara bagian = Periode Konstitusi RIS (1949–1950).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1486",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Preambule adalah bagian dari UUD",
+    "gambar_url": null,
+    "opsi_a": "Pembukaan",
+    "opsi_b": "Batang Tubuh",
+    "opsi_c": "Aturan Peralihan",
+    "opsi_d": "Aturan Tambahan",
+    "opsi_e": "Pasal-Pasal",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Preambule",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Istilah bahasa asing untuk bagian Pembukaan (Mukadimah) dalam UUD."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Preambule adalah istilah serapan/asing yang berarti bagian Pembukaan dari Undang-Undang Dasar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Batang Tubuh merupakan bagian isi UUD yang memuat pasal-pasal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Aturan Peralihan adalah ketentuan penutup mengenai masa transisi berlakunya UUD."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Aturan Tambahan adalah ketentuan penutup setelah Aturan Peralihan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal-pasal adalah unit ketentuan di dalam Batang Tubuh UUD."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Preambule / Mukadimah = Pembukaan UUD 1945.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1487",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Ir. Soekarno dan Drs. Mohammad Hatta terpilih menjadi Presiden dan Wakil Presiden pada tanggal...",
+    "gambar_url": null,
+    "opsi_a": "6 Agustus 1945",
+    "opsi_b": "9 Agustus 1945",
+    "opsi_c": "17 Agustus 1945",
+    "opsi_d": "18 Agustus 1945",
+    "opsi_e": "24 Agustus 1945",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "terpilih menjadi Presiden dan Wakil Presiden pada tanggal",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Pemilihan Soekarno dan Hatta secara aklamasi atas usul Otto Iskandardinata dalam Sidang I PPKI tanggal 18 Agustus 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 6 Agustus 1945 adalah peristiwa pengeboman Hiroshima oleh Sekutu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 9 Agustus 1945 adalah pengeboman Nagasaki serta pemanggilan Soekarno, Hatta, dan Radjiman ke Dalat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 17 Agustus 1945 adalah pembacaan Proklamasi Kemerdekaan RI, sehari sebelum pemilihan Presiden dan Wapres."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ir. Soekarno dan Drs. Mohammad Hatta dipilih sebagai Presiden dan Wakil Presiden RI pertama pada Sidang I PPKI tanggal 18 Agustus 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tanggal 24 Agustus 1945 bukan tanggal pemilihan Presiden dan Wakil Presiden pertama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sidang I PPKI (18 Agustus 1945) = Sahkan UUD 1945 + Pilih Soekarno-Hatta + Bentuk KNIP.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1489",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Mpu Tantular merupakan sastrawan yang menulis kitab Sutasoma di abad ke 14 pada masa kerajaan ...",
+    "gambar_url": null,
+    "opsi_a": "Singosari",
+    "opsi_b": "Majapahit",
+    "opsi_c": "Sriwijaya",
+    "opsi_d": "Demak",
+    "opsi_e": "Kediri",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Mpu Tantular merupakan sastrawan yang menulis kitab Sutasoma",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pujangga besar Kerajaan Majapahit pada masa pemerintahan Raja Hayam Wuruk (abad ke-14)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerajaan Singasari berdiri pada abad ke-13 sebelum masa Mpu Tantular."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mpu Tantular adalah pujangga Kerajaan Majapahit pada abad ke-14 (masa Hayam Wuruk) yang menulis Kakawin Sutasoma, sumber semboyan Bhinneka Tunggal Ika."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sriwijaya merupakan kerajaan maritim di Sumatra yang berjaya pada abad ke-7 hingga ke-12."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kesultanan Demak merupakan kerajaan Islam pertama di Jawa pada akhir abad ke-15 hingga abad ke-16."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kerajaan Kediri berjaya pada abad ke-11 hingga awal abad ke-13 (pujangganya antara lain Mpu Sedah dan Mpu Panuluh)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Mpu Tantular (Kakawin Sutasoma -> Bhinneka Tunggal Ika) & Mpu Prapanca (Negarakertagama) = Pujangga Kerajaan Majapahit.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1490",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Bangsa Indonesia dalam konteks bentuk negara kesatuan, berarti di bawah ini kecuali...",
+    "gambar_url": null,
+    "opsi_a": "Kekayaan alam dan budaya antardaerah diseragamkan dalam struktur NKRI",
+    "opsi_b": "Bentuk NKRI diselenggarakan dengan jaminan otonomi yang seluas-luasnya kepada daerah- daerah",
+    "opsi_c": "Jaminan otonomi kepada daerah-daerah untuk berkembang sesuai dengan potensi dan kekayaan yang dimilikinya masing-masing",
+    "opsi_d": "Otonomi daerah dilaksanakan dengan dorongan, dukungan, dan bantuan yang diberikan Pemerintah Pusat",
+    "opsi_e": "Memungkinkan tumbuh dan berkembangnya keragaman antardaerah di seluruh tanah air",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bentuk negara kesatuan, berarti di bawah ini kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Prinsip NKRI dengan otonomi daerah seluas-luasnya (desentralisasi) yang menghormati keragaman daerah, bukan penyeragaman."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "NKRI justru menghormati dan memelihara keragaman budaya serta kekhususan potensi daerah melalui otonomi daerah, bukan menyeragamkan kekayaan alam dan budaya antardaerah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sesuai Pasal 18 Ayat (5) UUD 1945, pemerintah daerah menjalankan otonomi seluas-luasnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Otonomi daerah memang bertujuan memberdayakan daerah sesuai potensi masing-masing."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pemerintah pusat tetap memberikan pembinaan, dukungan, dan bantuan dalam kerangka NKRI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sistem desentralisasi NKRI menjaga dan mengembangkan keragaman antardaerah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "NKRI (Pasal 18 UUD 1945) = Negara Kesatuan dengan otonomi daerah seluas-luasnya, menghargai keragaman (anti-penyeragaman).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1491",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Negara merupakan Organisasi terbesar yang terdiri dari..",
+    "gambar_url": null,
+    "opsi_a": "Wilayah, Rakyat dan Badan Hukum yang mengatur",
+    "opsi_b": "Wilayah, Rakyat dan Sumber Daya Alam",
+    "opsi_c": "Rakyat, Lingkungan, dan Presiden",
+    "opsi_d": "Tentara, Polisi, dan Wilayah",
+    "opsi_e": "Wilayah, Polisi dan Tentara",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Negara merupakan Organisasi terbesar yang terdiri dari",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tiga unsur konstitutif berdirinya negara menurut Konvensi Montevideo 1933: wilayah, rakyat, dan pemerintah yang berdaulat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Unsur mutlak (konstitutif) terbentuknya negara adalah adanya wilayah tertentu, rakyat, dan pemerintahan/badan hukum yang mengatur dan berdaulat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Sumber daya alam bukan unsur konstitutif berdirinya negara tanpa adanya pemerintahan yang berdaulat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak semua negara dipimpin Presiden dan 'lingkungan' bukan unsur hukum ketatanegaraan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tentara dan polisi merupakan alat pertahanan/keamanan, bukan unsur konstitutif primer terbentuknya negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak mencantumkan rakyat sebagai unsur utama negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Unsur Konstitutif Negara: (1) Wilayah, (2) Rakyat, (3) Pemerintah berdaulat; Unsur Deklaratif: Pengakuan negara lain.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1492",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Indonesia menganut system Negara berdasarkan teori Trias Politica oleh Montesquieu yakni..",
+    "gambar_url": null,
+    "opsi_a": "Eksekutif (Presiden), Legislatif (MPR, DPR, DPRD), dan Yudikatif (Mahkamah Konstitusi)",
+    "opsi_b": "Dedukatif (Lembaga Pendidikan), Integratif (Lembaga Pelayanan), dan Yudikatif (Mahkamah Konstitusi)",
+    "opsi_c": "Eksekutif (Presiden), Dedukatif (Lembaga Pendidikan), dan Integratif (Lembaga Pelayanan)",
+    "opsi_d": "Dedukatif (Lembaga Pendidikan), Integratif (Lembaga Pelayanan), dan Eksekutif (Presiden)",
+    "opsi_e": "Legislatif (MPR, DPR, DPRD), Dedukatif (Lembaga Pendidikan), dan Integratif (Lembaga Pelayanan)",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "teori Trias Politica oleh Montesquieu",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tiga cabang kekuasaan negara: Eksekutif, Legislatif, dan Yudikatif."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut teori Trias Politica Montesquieu, kekuasaan negara dibagi menjadi tiga: Eksekutif (pelaksana pemerintahan), Legislatif (pembuat undang-undang), dan Yudikatif (penegak hukum/kehakiman)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Istilah 'Dedukatif' dan 'Integratif' tidak dikenal dalam teori Trias Politica Montesquieu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memasukkan istilah fiktif 'Dedukatif' dan 'Integratif'."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memasukkan istilah fiktif 'Dedukatif' dan 'Integratif'."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memasukkan istilah fiktif 'Dedukatif' dan 'Integratif'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Trias Politica (Montesquieu) = Eksekutif + Legislatif + Yudikatif.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1493",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Indonesia Pemerintahannya terpusat di satu wilayah dikarenakan. .",
+    "gambar_url": null,
+    "opsi_a": "Indonesia menganut system Negara Kesatuan",
+    "opsi_b": "Indonesia menganut system Negara Federal-Parlementer",
+    "opsi_c": "Indonesia menganut system Negara Maritim",
+    "opsi_d": "Indonesia menganut system Negara Monarkhi Konstitusional",
+    "opsi_e": "Indonesia menganut system Negara Kerajaan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemerintahannya terpusat di satu wilayah",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ciri negara kesatuan (unitaris) yang memiliki satu pemerintahan pusat berdaulat atas seluruh wilayah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Indonesia memiliki pemerintahan pusat tunggal yang membawahi daerah otonom karena menganut bentuk Negara Kesatuan (Pasal 1 Ayat 1 UUD 1945)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Indonesia bukan negara federal dan tidak menganut sistem parlementer."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Negara maritim merujuk pada kondisi geografis kelautan, bukan sistem pemusatan kekuasaan pemerintahan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Indonesia adalah negara republik, bukan monarki konstitusional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Indonesia berbentuk republik, bukan kerajaan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Kedaulatan tunggal dengan satu pemerintah pusat = Negara Kesatuan (Pasal 1 Ayat 1 UUD 1945).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1494",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemerintah Daerah Tingkat II adalah…",
+    "gambar_url": null,
+    "opsi_a": "Negara",
+    "opsi_b": "Provinsi",
+    "opsi_c": "Kabupaten/Kotamadya",
+    "opsi_d": "Kecamatan",
+    "opsi_e": "Desa/Kelurahan",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemerintah Daerah Tingkat II",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pembagian wilayah administratif daerah otonom era UU No. 5 Tahun 1974: Tingkat I = Provinsi, Tingkat II = Kabupaten/Kotamadya."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Negara merupakan entitas pemerintahan pusat tertinggi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Provinsi merupakan sebutan untuk Daerah Tingkat I, bukan Tingkat II."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam sistem pemerintahan daerah (UU No. 5 Tahun 1974), Daerah Tingkat II adalah Kabupaten dan Kotamadya (kini Kabupaten dan Kota)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kecamatan merupakan perangkat wilayah administratif di bawah Kabupaten/Kota."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Desa atau kelurahan adalah kesatuan masyarakat hukum/wilayah di tingkat paling bawah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dati I = Provinsi; Dati II = Kabupaten / Kotamadya (Kota).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1495",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "DPRD I adalah lembaga perwakilan rakyat daerah yang berkedudukan di…",
+    "gambar_url": null,
+    "opsi_a": "Negara",
+    "opsi_b": "Provinsi",
+    "opsi_c": "Kabupaten/Kotamadya",
+    "opsi_d": "Kecamatan",
+    "opsi_e": "Desa/Kelurahan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "DPRD I adalah lembaga perwakilan rakyat daerah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "DPRD Tingkat I berkedudukan di Provinsi, sedangkan yang berkedudukan di tingkat nasional/negara adalah DPR RI."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun keliru secara tata negara karena DPRD Tingkat I berkedudukan di tingkat Provinsi, bukan tingkat Negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Secara resmi dan hukum tata negara, DPRD Tingkat I (DPRD Provinsi) berkedudukan di Provinsi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kabupaten/Kotamadya merupakan kedudukan bagi DPRD Tingkat II."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada lembaga DPRD di tingkat Kecamatan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada lembaga DPRD di tingkat Desa/Kelurahan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal ('Negara') salah; DPRD I berkedudukan di Provinsi.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1496",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sebuah Negara haruslah memiliki suatu Dasar yang fundamental karena..",
+    "gambar_url": null,
+    "opsi_a": "Negara merupakan Organisasi terbesar",
+    "opsi_b": "Negara adalah suatu tatanan masyarakat yang sangat besar",
+    "opsi_c": "Tujuan didirikannya sebuah Negara adalah untuk mensejahterakan penghuninya dalam aspek kehidupan apapun",
+    "opsi_d": "Peraturan yang dibuat untuk mengatur Publik",
+    "opsi_e": "Kebijakan yang dibuat berdasarkan keputusan bersama",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dasar yang fundamental",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Fungsi dasar negara sebagai pedoman penyelenggaraan negara untuk mencapai tujuan kesejahteraan rakyat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sekadar menyebut ukuran organisasi tanpa menjelaskan fungsi dasar negara bagi warga negaranya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hanya menyatakan sifat sosiologis masyarakat, bukan alasan perlunya dasar fundamental negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Suatu negara membutuhkan dasar fundamental (filosofis dan konstitusional) agar seluruh kebijakan terarah untuk melindungi dan menyejahterakan rakyatnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Peraturan publik merupakan instrumen turunan setelah adanya dasar negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kebijakan bersama hanyalah mekanisme operasional, bukan landasan filosofis tujuan bernegara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Urgensi dasar negara = memberikan arah tujuan bernegara demi keadilan dan kesejahteraan seluruh rakyat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1497",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemerintahan Pusat bertugas untuk. .",
+    "gambar_url": null,
+    "opsi_a": "Membuat suatu kebijakan yang berlaku untuk Pemerintahan Daerah dan Masyarakat",
+    "opsi_b": "Untuk menciptakan sebuah tatanan baru",
+    "opsi_c": "Untuk memenuhi Syarat sebagai Penghuni Dunia Internasional",
+    "opsi_d": "Untuk melindungi dan memberikan Kesejahteraan bagi Penghuni suatu Negara tersebut",
+    "opsi_e": "Tujuan didirikannya sebuah Negara adalah untuk mensejahterakan penghuninya dalam aspek kehidupan apapun",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemerintahan Pusat bertugas",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Peran pemerintah pusat dalam menetapkan kebijakan nasional yang mengikat pemerintah daerah dan masyarakat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam sistem pemerintahan, pemerintah pusat bertugas merumuskan dan menetapkan kebijakan publik berskala nasional yang berlaku bagi pemerintah daerah dan seluruh masyarakat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Kalimat terlalu abstrak dan tidak menjelaskan tugas spesifik pemerintah pusat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tugas pemerintah pusat tidak terbatas hanya sebagai syarat pengakuan dunia internasional."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Perlindungan dan kesejahteraan adalah tujuan umum negara, sedangkan tugas operasional pemerintah pusat adalah menetapkan kebijakan yang berlaku nasional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merupakan pernyataan tujuan berdirinya negara, bukan tugas spesifik pemerintah pusat dalam hubungan pusat–daerah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Fungsi Pemerintah Pusat = menetapkan kebijakan nasional serta membina dan mengoordinasikan penyelenggaraan pemerintahan daerah.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1501",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pendirian Pemerintah Darurat Republik Indonesia terjadi pada tanggal...",
+    "gambar_url": null,
+    "opsi_a": "8 Desember 1947",
+    "opsi_b": "19 Desember 1947",
+    "opsi_c": "22 Desember 1947",
+    "opsi_d": "19 Desember 1948",
+    "opsi_e": "22 Desember 1948",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemerintah Darurat Republik Indonesia",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "PDRI dibentuk di Sumatra Barat pada 22 Desember 1948 dipimpin Sjafruddin Prawiranegara pasca-Agresi Militer Belanda II."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Desember 1947 terjadi sebelum Agresi Militer Belanda II (1948)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun 1947 keliru; agresi militer kedua dan penangkapan pimpinan RI terjadi pada Desember 1948."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 22 Desember benar, tetapi tahunnya bukan 1947 melainkan 1948."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal 19 Desember 1948 adalah hari dimulainya Agresi Militer Belanda II (penyerangan Yogyakarta), bukan tanggal resmi pembentukan PDRI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pemerintah Darurat Republik Indonesia (PDRI) resmi dibentuk pada 22 Desember 1948 di Bukittinggi/Halaban di bawah pimpinan Sjafruddin Prawiranegara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Agresi Militer Belanda II = 19 Desember 1948 -> Mandat Presiden & pembentukan PDRI (Sjafruddin Prawiranegara) = 22 Desember 1948.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1502",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Revolusi perancis pada 1789, merupakan suatu gerakan sosial yang bertujuan untuk membebaskan diri dari kesewenang - wenangan Raja Perancis saat itu, yaitu ...",
+    "gambar_url": null,
+    "opsi_a": "Raja Louis XVI",
+    "opsi_b": "Maximilien Francois",
+    "opsi_c": "Napoleon Bonaparte",
+    "opsi_d": "Hugues Capet",
+    "opsi_e": "Philip Dieudunne",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Revolusi perancis pada 1789",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Revolusi terhadap monarki absolut Raja Louis XVI pada tahun 1789."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Secara historis, Raja Louis XVI adalah raja Prancis yang berkuasa dan digulingkan dalam Revolusi Prancis tahun 1789."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Maximilien Robespierre adalah tokoh pemimpin revolusioner (kaum Jacobin), bukan raja Prancis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Napoleon Bonaparte berkuasa setelah Revolusi Prancis berakhir (Konsulat dan Kekaisaran Prancis)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun keliru fatal secara sejarah karena Hugues Capet hidup pada abad ke-10 (987 M), bukan raja saat Revolusi Prancis 1789 (Louis XVI)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Philip II (Dieudonné) adalah raja Prancis abad ke-12–13, jauh sebelum Revolusi Prancis 1789."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal ('Hugues Capet') salah secara kronologi sejarah; raja saat Revolusi Prancis 1789 adalah Louis XVI.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1503",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Organisasi regional yang mencangkup konsep upaya kolektif atar-pemerintah untuk memperkuat pembangunan ekonomi dan sosial negara-negara anggotanya di wilayah Asia- Pasific dengan fokus utama pengembangan sumber daya manusia disebut ...",
+    "gambar_url": null,
+    "opsi_a": "APEC",
+    "opsi_b": "OPEC",
+    "opsi_c": "Colombo Plan",
+    "opsi_d": "AFTA",
+    "opsi_e": "IMF",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pengembangan sumber daya manusia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Fokus pengembangan SDM dengan definisi 'upaya kolektif antarpemerintah di Asia-Pasifik' merujuk pada Colombo Plan, bukan APEC."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun redaksi definisi pada soal secara harfiah merupakan deskripsi resmi Colombo Plan, bukan APEC yang berfokus pada liberalisasi perdagangan dan investasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "OPEC adalah organisasi negara-negara pengekspor minyak bumi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Colombo Plan secara resmi mendefinisikan dirinya sebagai upaya kolektif antarpemerintah untuk pembangunan ekonomi-sosial di Asia-Pasifik dengan fokus utama pengembangan SDM."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "AFTA adalah kawasan perdagangan bebas di lingkup ASEAN."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "IMF adalah lembaga keuangan moneter internasional, bukan forum pengembangan SDM regional Asia-Pasifik."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal ('APEC') tidak sesuai dengan definisi harfiah Colombo Plan pada badan soal.",
+      "perlu_review_manual": true
+    }
+  }
+]

@@ -1,0 +1,1417 @@
+[
+  {
+    "id_soal": "TWK-0299",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Rancangan undang-undang (RUU) yang boleh diusulkan oleh DPD yaitu RUU yang menyangkut ...",
+    "gambar_url": null,
+    "opsi_a": "Hubungan luar negeri",
+    "opsi_b": "Pertahanan dan keamanan",
+    "opsi_c": "Pengangkatan pejabat daerah",
+    "opsi_d": "Peraturan pemeritah pusat",
+    "opsi_e": "Otonomi daerah",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Karena DPD merupakan keterwakilan kepentingan daerah maka RUU yang bisa diajukan adalah otonomi daerah.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "diusulkan oleh DPD",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kewenangan legislasi DPD menurut Pasal 22D ayat (1) UUD 1945 terbatas pada isu kedaerahan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hubungan luar negeri adalah urusan absolut pemerintah pusat, bukan ranah usulan DPD."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pertahanan dan keamanan merupakan urusan pemerintahan absolut pusat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengangkatan pejabat daerah bukan materi RUU yang menjadi kewenangan khusus DPD."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Peraturan Pemerintah ditetapkan oleh Presiden, bukan rancangan undang-undang usulan DPD."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 22D ayat (1) UUD 1945, DPD dapat mengajukan RUU yang berkaitan dengan otonomi daerah, hubungan pusat-daerah, dan pengelolaan SDA daerah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Materi RUU kewenangan DPD (Pasal 22D): otonomi daerah, hubungan pusat-daerah, pembentukan/pemekaran daerah, SDA, dan perimbangan keuangan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0300",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Dalam pasal 5 ayat (1) UUD 1945, presiden berhak mengajukan rancangan undangundang kepada ...",
+    "gambar_url": null,
+    "opsi_a": "Presiden",
+    "opsi_b": "MA",
+    "opsi_c": "DPR",
+    "opsi_d": "MK",
+    "opsi_e": "BPK",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Presiden menyampaikan RUU pun harus kepada DPR sebagai lembaga yang membentuk undang-undang (legislatif).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 5 ayat (1) UUD 1945",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Hak Presiden mengajukan RUU kepada lembaga legislatif."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Presiden tidak mungkin mengajukan RUU kepada dirinya sendiri."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Agung (MA) adalah lembaga yudikatif, bukan pembentuk undang-undang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pasal 5 ayat (1) UUD 1945 menyatakan Presiden berhak mengajukan rancangan undang-undang kepada Dewan Perwakilan Rakyat (DPR)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi (MK) berwenang menguji UU terhadap UUD, bukan menerima pengajuan RUU."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "BPK bertugas memeriksa pengelolaan dan tanggung jawab keuangan negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 5 ayat (1) = Presiden ajukan RUU ke DPR; Pasal 20 ayat (1) = DPR memegang kekuasaan membentuk UU.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0301",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dalam kehidupan bermasyarakat, berbangsa, dan bernegara sebenarnya sudah ada Nperaturan yang wajib ditaati, tetapi masih banyak anggota masyarakat yang melanggarnya karena ...",
+    "gambar_url": null,
+    "opsi_a": "Masih rendahnya kesadaran hidup masyarakat",
+    "opsi_b": "Para tokoh masyarakat tidak memberi keteladanan",
+    "opsi_c": "Tingkat pemahaman terhadap peraturan masih rendah",
+    "opsi_d": "Tingkat pendidikan masyarakat belum memahami",
+    "opsi_e": "Belum ada undang-undang yang mengatur hukuman",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu penyebab besarnya tingkat pelanggaran adalah karena masih rendahnya kesadaran hidup masyarakat",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "masih banyak anggota masyarakat yang melanggarnya",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Akar masalah kepatuhan hukum meskipun aturan tertulis sudah tersedia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rendahnya kesadaran hukum dan budaya taat aturan di masyarakat menjadi penyebab utama pelanggaran meski aturan sudah ada."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menyalahkan seluruh tokoh masyarakat terlalu menyamaratakan dan bukan akar utama kesadaran individu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Banyak pelanggar sebenarnya tahu aturannya (misalnya rambu lalu lintas), tetapi tetap melanggar karena kurang kesadaran."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pendidikan formal tidak otomatis berbanding lurus dengan kepatuhan jika kesadaran hukum rendah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pertanyaan sudah menegaskan bahwa peraturan yang wajib ditaati sebenarnya sudah ada."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Dalam soal sosiologi hukum TWK, faktor internal penentu ketaatan aturan adalah 'kesadaran hukum masyarakat'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0302",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dalam rangka mewujudkan lembaga peradilan dan penegak hukum ya ng mandiri dan bebas dari pengaruh penguasa maupun pihak lain, maka dibentuklah ...",
+    "gambar_url": null,
+    "opsi_a": "Mahkamah Agung",
+    "opsi_b": "Mahkamah Konstitusi",
+    "opsi_c": "Komisi Yudisial",
+    "opsi_d": "Pengadilan Ad Hoc",
+    "opsi_e": "Pengadilan Tata Usaha Negara",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dibentuknya Komisi Yudisial adalah mewujudkan lembaga peradilan dan penegak hukum yang mandiri dan bebas dari pengaruh penguasa maupun pihak lain",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mandiri dan bebas dari pengaruh penguasa maupun pihak lain",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tujuan pembentukan Komisi Yudisial untuk menjaga kemandirian, kehormatan, dan keluhuran martabat hakim."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Agung adalah puncak peradilan kasasi, bukan lembaga pengawas etik eksternal yang dibentuk pasca-amandemen."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi berfungsi mengawal konstitusi (judicial review, sengketa pemilu, dll.)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Komisi Yudisial (KY) dibentuk untuk menjaga dan menegakkan kehormatan, keluhuran martabat, serta perilaku hakim agar peradilan mandiri."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengadilan Ad Hoc adalah pengadilan sementara untuk kasus tertentu (seperti HAM berat)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PTUN memeriksa sengketa tata usaha negara antara warga/badan hukum dengan pejabat TUN."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Lembaga pengawal kemandirian & perilaku hakim (Pasal 24B UUD 1945) = Komisi Yudisial (KY).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0303",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lingkungan pertama dan paling utama dalam pengembangan kesadaran hukum di masyarakat adalah lingkungan ...",
+    "gambar_url": null,
+    "opsi_a": "Sekolah",
+    "opsi_b": "Keluarga",
+    "opsi_c": "Masyarakat",
+    "opsi_d": "RT/ RW",
+    "opsi_e": "Teman sebaya",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Keluarga merupakan lingkungan pertama diluar diri manusia untuk belajar tentang segala hal, termasuk membangun kesadaran hukum.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lingkungan pertama dan paling utama",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Agen sosialisasi primer dalam menanamkan nilai, norma, dan kesadaran hukum."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sekolah merupakan lingkungan sosialisasi sekunder setelah anak tumbuh."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Keluarga adalah lingkungan sosialisasi pertama dan utama tempat individu belajar nilai, disiplin, dan kesadaran hukum sejak dini."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Masyarakat luas adalah lingkungan sosialisasi lanjutan setelah keluarga."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "RT/RW merupakan lingkup sosialisasi lingkungan tetangga, bukan yang paling pertama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teman sebaya merupakan agen sosialisasi sekunder saat individu mulai bergaul di luar rumah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Agen sosialisasi primer (pertama dan utama) untuk nilai, moral, dan hukum selalu Keluarga.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0304",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Tata urutan perundang-undangan yang benar menurut TAP MPR No. III Tahun 2000 adalah …",
+    "gambar_url": null,
+    "opsi_a": "UUD 1945- TAP MPR- UU – PERPU-PP-PERDA- Kepres",
+    "opsi_b": "UUD 1945- TAP MAPR- UU – PERPU- PP- Kepres- PERDA",
+    "opsi_c": "UUD 1945- TAP MPR- UU – Kepres- PERPU- PP- PERDA",
+    "opsi_d": "TAP MPR- UYUD 1945 – PERPU-PP-Kepres-PERDA",
+    "opsi_e": "UUD 1945- UU – PERPU- TAP MPR-PP- Kepres- PERDA",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tata urutan Perundang-undangan RI menurut TAP MPR No. III Tahun 2000: o UUD 1945 o TAP MPR RI o Undang-undang. o PERPU o Peraturan Pemerintah (PP) o Keputusan Presiden o Peraturan Daerah (PERDA)",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "TAP MPR No. III Tahun 2000",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Hierarki peraturan perundang-undangan era awal reformasi sebelum UU No. 10/2004 dan UU No. 12/2011."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Posisi Perda dan Keppres tertukar di akhir urutan (seharusnya Keppres di atas Perda)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Urutan resmi TAP MPR No. III/MPR/2000: UUD 1945 -> TAP MPR -> UU -> Perpu -> PP -> Keppres -> Perda."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menempatkan Keppres di atas Perpu dan PP adalah keliru secara hierarki."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menempatkan TAP MPR di atas UUD 1945 dan menghilangkan UU adalah salah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menempatkan UU dan Perpu di atas TAP MPR menyalahi TAP MPR No. III/2000."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perbedaan khas TAP MPR III/2000 vs UU 12/2011: di TAP MPR III/2000, Perpu berdiri sendiri di bawah UU dan masih ada Keppres sebelum Perda.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0305",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Sistem demokrasi dimana rakyat secara langsung mengemukakan kehendaknya dalam suatu rapat yang dihadiri seluruh rakyatnya merupakan sistem demokrasi …",
+    "gambar_url": null,
+    "opsi_a": "Tidak Langsung",
+    "opsi_b": "Langsung",
+    "opsi_c": "Referendum",
+    "opsi_d": "Liberal",
+    "opsi_e": "Parlementer",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Demokrasi langsung adalah demokrasiL dimana rakyat secara langsung mengemukakan kehendaknya dalam suatu rapat yang dihadiri seluruh masyarakat.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "rakyat secara langsung mengemukakan kehendaknya dalam suatu rapat",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ciri demokrasi langsung (seperti praktik di Yunani Kuno)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi tidak langsung menyalurkan kehendak rakyat melalui lembaga perwakilan/parlemen."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Demokrasi langsung melibatkan seluruh rakyat secara langsung dalam pengambilan keputusan tanpa perantara wakil."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Referendum adalah mekanisme pemungutan suara atas suatu UU/kebijakan tertentu, bukan rapat seluruh rakyat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi liberal adalah klasifikasi berdasarkan paham/ideologi, bukan cara penyaluran kehendak."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Parlementer merujuk pada sistem hubungan eksekutif-legislatif."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Penyaluran kehendak rakyat: tanpa wakil (Demokrasi Langsung) vs melalui parlemen/DPR (Demokrasi Tidak Langsung/Perwakilan).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0306",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu ciri negara demokratis adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Rakyat berada dalam suatu pengawasan",
+    "opsi_b": "Diselenggarakannya pemilihan umum secara rutin dan berkala",
+    "opsi_c": "Kekuasaan negara berada di satu tangan",
+    "opsi_d": "Tidak pernah dilakukan pemilihan umum",
+    "opsi_e": "Memiliki presiden dan perdana menteri",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diselenggarakannya pemilihan umum secara rutin dan berkala merupakan salah satu ciri negara demokratis/ negara yang menganut sistem demokrasi.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "ciri negara demokratis",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Indikator utama negara demokrasi modern adalah pergantian kekuasaan melalui pemilu berkala."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rakyat dalam pengawasan ketat merupakan ciri negara otoriter/polisi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pemilihan umum yang bebas, jujur, adil, serta rutin dan berkala merupakan pilar utama negara demokratis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kekuasaan di satu tangan adalah ciri sistem otokrasi/diktator."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ketiadaan pemilu menunjukkan sistem non-demokratis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memiliki presiden dan perdana menteri adalah ciri sistem semipresidensial, bukan syarat mutlak demokrasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Syarat mutlak negara demokrasi: pemilu berkala, perlindungan HAM, supremasi hukum, dan kebebasan pers/berpendapat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0307",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Berikut Ini merupakan prinsip-prinsip Demokrasi Pancasila, kecuali …",
+    "gambar_url": null,
+    "opsi_a": "Musyawarah untuk mufakat",
+    "opsi_b": "Mewujudkan keadilan sosial",
+    "opsi_c": "Membina Persatuan Nasional",
+    "opsi_d": "Menjunjung cita-cita individu setiap rakyat",
+    "opsi_e": "Kebebasan yang bertangung jawab",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menjunjung cita-cita individu setiap rakyat bukan merupakan prinsip demokrasi pancasila.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "prinsip-prinsip Demokrasi Pancasila",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Berlandaskan musyawarah, persatuan, keadilan sosial, dan kebebasan bertanggung jawab."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari nilai yang bertentangan (individualisme/liberalisme)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Musyawarah untuk mufakat merupakan prinsip utama Demokrasi Pancasila."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Mewujudkan keadilan sosial merupakan prinsip Demokrasi Pancasila."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Membina persatuan nasional merupakan prinsip Demokrasi Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menjunjung tinggi cita-cita individu di atas kepentingan bersama merupakan ciri individualisme/liberalisme, bukan Demokrasi Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kebebasan yang bertanggung jawab merupakan prinsip Demokrasi Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal 'kecuali' tentang Demokrasi Pancasila, cari opsi yang berbau individualisme, kebebasan mutlak, atau dominasi mayoritas.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0308",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Salah satu akibat yang dapat dirasakan oleh seluruh bangsa Indonesia sebagai akibat penyebaran agama Islam yaitu ....",
+    "gambar_url": null,
+    "opsi_a": "Pelestarian kesenian",
+    "opsi_b": "Perkembangan kebudayaan",
+    "opsi_c": "Penggunaan bahasa Melayu",
+    "opsi_d": "Mempertebal rasa kesukuan",
+    "opsi_e": "Mempercepat proses integrasi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penyebaran islam di Nusantara salah satu carannya adalah melibatkan kebudayaan yang lahir dari suku-suku. Maka bersatunya keagamaan dan adat-istiadat ini mampu mempertebal rasa kesukuan.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "akibat penyebaran agama Islam",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Dampak akulturasi budaya Islam dan adat istiadat suku-suku di Nusantara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pelestarian kesenian terjadi, namun soal merujuk pada dampak sosial-kultural sesuai pembahasan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Perkembangan kebudayaan terlalu umum dibanding fokus pembahasan soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Bahasa Melayu memang berkembang sebagai lingua franca, tetapi bukan jawaban yang dimaksud pada kunci soal ini."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai pembahasan soal, penyebaran Islam berakulturasi dengan budaya suku-suku setempat sehingga memperkuat identitas dan rasa kesukuan yang berpadu dengan nilai keagamaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Integrasi nasional modern baru terbentuk pada abad ke-20 melalui pergerakan nasional."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perhatikan konteks akulturasi Islam di Nusantara yang menyatu dengan adat-istiadat lokal tiap daerah.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0309",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Maulana Ibrahim lebih dikenal dengan nama …",
+    "gambar_url": null,
+    "opsi_a": "Sunan Gresik",
+    "opsi_b": "Sunan Kalijaga",
+    "opsi_c": "Sunan Kudus",
+    "opsi_d": "Sunan Ampel",
+    "opsi_e": "Sunan Giri",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sunan Klaijaga: Raden Said. Sunan Kudus: Jaffar Shadiq. Sunan Muria: Raden Umar Said. Sunan Giri: Raden Paku.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Maulana Ibrahim",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Maulana Malik Ibrahim, wali tertua dalam Walisongo."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Maulana Malik Ibrahim dikenal dengan sebutan Sunan Gresik karena berdakwah dan dimakamkan di Gresik, Jawa Timur."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sunan Kalijaga adalah nama lain dari Raden Mas Said."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sunan Kudus adalah nama lain dari Ja'far Shadiq."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sunan Ampel adalah nama lain dari Raden Rahmat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sunan Giri adalah nama lain dari Raden Paku (Muhammad Ainul Yaqin)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Nama asli Walisongo: Sunan Gresik (Maulana Malik Ibrahim), Sunan Ampel (Raden Rahmat), Sunan Giri (Raden Paku), Sunan Kalijaga (Raden Said).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0310",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kelompok Negara-negara maju yang megadakan pertemuan ekonomi dan politik yang dihadiri oleh pejabat dan kepala Negara lain adalah…",
+    "gambar_url": null,
+    "opsi_a": "Non Blok",
+    "opsi_b": "NATO",
+    "opsi_c": "G20",
+    "opsi_d": "G8",
+    "opsi_e": "PBB",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "G8 (singkatan dari Group of Eight) adalah koalisi delapan negara termaju di dunia: Perancis, Jerman, Italia, Jepang, Britania Raya, Amerika Serikat (G6, 1975), Kanada (G7, 1976) dan Rusia (tidak ikut dalam seluruh acara), serta Uni Eropa. Peristiwa terpenting dalam G8 adalah pertemuan ekonomi dan politik tahuan yang dihadiri para kepala Negara dan pejabat-pejabat internasional.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kelompok Negara-negara maju yang megadakan pertemuan ekonomi dan politik",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Koalisi negara industri maju (AS, Inggris, Prancis, Jerman, Italia, Jepang, Kanada, dan Rusia pada masa G8)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Gerakan Non-Blok adalah organisasi negara-negara berkembang yang tidak memihak blok Barat maupun Timur."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "NATO adalah pakta pertahanan militer Atlantik Utara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "G20 beranggotakan negara maju dan negara berkembang utama (seperti Indonesia), bukan khusus negara maju saja."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "G8 (Group of Eight) adalah forum pertemuan ekonomi dan politik tahunan kelompok negara-negara industri termaju di dunia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PBB adalah organisasi internasional universal yang mencakup hampir seluruh negara di dunia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan G7/G8 (khusus negara industri maju) dengan G20 (negara maju + negara ekonomi berkembang utama seperti Indonesia).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0371",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Penerbangan komersial nasional pertama pada masa kemerdekaan dikelola oleh Garuda Indonesia. Perusahaan ini memulai penerbangan dengan menggunakan bendera Garuda Indonesia Airways pada 26 Januari 1949. Pesawat pertama yang digunakan adalah sebuah pesawat DC-3 sumbangan masyarakat Aceh yang diberi nama….",
+    "gambar_url": null,
+    "opsi_a": "Cut Nyak Dien",
+    "opsi_b": "Seulawah",
+    "opsi_c": "Serambi Mekah",
+    "opsi_d": "Ulee Balang",
+    "opsi_e": "Bugong Jeumpa",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada 26 Januari 1949 ditetapkan sebagai hari jadi maskapai penerbangan ini. Pada saat itu nama maskapai ini adalah Indonesia Airways. Pesawat pertama mereka bernama Seulawah atau Gunung Emas, yang diambil dari nama gunung terkenal di Aceh. Dana untuk membeli pesawat ini didapatkan dari sumbangan rakyat Aceh, pesawat tersebut dibeli seharga 120.000 dolar malaya yang sama dengan 20 kg emas.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pesawat DC-3 sumbangan masyarakat Aceh",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Pesawat pertama RI-001 yang dibeli dari sumbangan emas rakyat Aceh pada 1948."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Cut Nyak Dien adalah nama pahlawan nasional perempuan dari Aceh, bukan nama pesawat DC-3 pertama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pesawat DC-3 sumbangan rakyat Aceh diberi nama 'Seulawah' (RI-001), yang berarti Gunung Emas."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Serambi Mekah adalah julukan bagi wilayah Aceh."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ulee Balang adalah gelar kepala pemerintahan adat di Aceh pada masa kesultanan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bungong Jeumpa adalah nama lagu daerah dan bunga khas Aceh."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "RI-001 Seulawah = pesawat pertama Indonesia hasil sumbangan rakyat Aceh (1948/1949).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0372",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kebijakan Landrente yang diterapkan Raffles pada masa pemerintahannya di Indonesia (1811-1816), ternyata mengalami kesulitan karena rakyat Indonesia…. CPNSONLINE INDONESIA TWK - 21",
+    "gambar_url": null,
+    "opsi_a": "Tidak mau membayar",
+    "opsi_b": "Tidak dapat baca tulis",
+    "opsi_c": "Tidak mau menyewakan Tanahnya",
+    "opsi_d": "Belum mengenal jenis tanaman ekspor",
+    "opsi_e": "Belum mengenal sistem ekonomi uang dengan baik",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sebab-Sebab kegagalan perapan kebijakan Landrente yang diterapkan Raffles Antara lain :",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Kebijakan Landrente yang diterapkan Raffles",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sistem sewa tanah (1811–1816) yang mewajibkan petani membayar pajak dengan uang tunai."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kesulitannya bukan semata penolakan membayar, melainkan ketidakmampuan membayar dalam bentuk uang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Buta huruf bukan kendala utama sistem ekonomi sewa tanah secara langsung."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dalam sistem landrente, pemerintah kolonial yang mengklaim kepemilikan tanah sehingga rakyat wajib menyewa, bukan sebaliknya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengenalan tanaman ekspor secara masif adalah ciri Sistem Tanam Paksa (Cultuurstelsel) Van den Bosch, bukan landrente Raffles."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sistem landrente menuntut pembayaran sewa tanah dengan uang tunai, sementara masyarakat Indonesia saat itu masih terbiasa dengan sistem barter/natura dan belum mengenal ekonomi uang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Penyebab utama gagalnya Landrente Raffles: rakyat belum mengenal sistem uang, feodalisme masih kuat, dan kurangnya pegawai pemungut pajak.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0374",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pada masa pemerintahan Sultan Iskandar Tani (1637-1642) buku-buku karya Hamzah Fansuri diperintahkan untuk dibakar di wilayah Kerajaan Aceh karena …",
+    "gambar_url": null,
+    "opsi_a": "Buku-buku tersebut memanipulasi ajaran Islam",
+    "opsi_b": "Aliran yang dianut ulama tersebut banyak dipengaruhi ajaran agama Hindu",
+    "opsi_c": "Isi buku tersebut dianggap sudah ketinggalan zaman",
+    "opsi_d": "Sultan Aceh akan melakukan revisi isi buku-buku tersebut",
+    "opsi_e": "Ajaran-ajarannya dianggap sesat",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemikiran Hamzah Fansuri mengenai tasawuf yang dituangkan dalam beberapa karya bukunya dianggap sesat dan menyesatkan sehingga pada saat itu buku-bukunya dibakar.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "buku-buku karya Hamzah Fansuri diperintahkan untuk dibakar",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Konflik paham tasawuf wujudiyah Hamzah Fansuri dengan ulama istana Nuruddin ar-Raniri pada masa Sultan Iskandar Tsani."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah teknis yang digunakan pihak kesultanan saat itu adalah dianggap sesat/menyimpang dalam akidah tasawuf, bukan memanipulasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Polemiknya berkaitan dengan paham tasawuf wujudiyah/wahdatul wujud dalam Islam, bukan pengaruh agama Hindu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pembakaran buku bukan karena alasan ketinggalan zaman."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tujuan pembakaran adalah pemusnahan ajaran yang ditolak, bukan untuk merevisi buku."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Ajaran tasawuf wujudiyah Hamzah Fansuri dan Syamsuddin as-Sumatrani dinilai sesat oleh ulama istana (Nuruddin ar-Raniri) sehingga Sultan Iskandar Tsani memerintahkan pembakarannya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sejarah Aceh abad ke-17: Sultan Iskandar Tsani + Nuruddin ar-Raniri membakar kitab wujudiyah Hamzah Fansuri karena dianggap sesat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0375",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Langkah yang dilakukan Raja Kertanegara dari Singasari dalam mengembangkan wilayahnya adalah…",
+    "gambar_url": null,
+    "opsi_a": "Menyerahkan kekuasaannya kepada putra mahkota",
+    "opsi_b": "Bekerja sama dengan Kediri",
+    "opsi_c": "Melakukan ekspedisi Pamalayu",
+    "opsi_d": "Bekerja sama dengan Sriwijaya",
+    "opsi_e": "Membagi kerajaannya menjadi Panjalu dan Kediri",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu langkah Raja Kertanegara dalam mengembangkan wilayah Singasari sehingga mencapai puncak kejayaan, yaitu melakukan Ekspedisi Pamalayu tahun 1275 dan tahun 1286 M. tujuannya untuk menguasai Kerajaan Melayu serta melemahkan posisi Kerajaan Sriwijaya di Selat Malaka.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Raja Kertanegara dari Singasari dalam mengembangkan wilayahnya",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Politik perluasan pengaruh Cakrawala Mandala Dwipantara untuk membendung ekspansi Mongol."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kertanegara tidak menyerahkan kekuasaan; ia gugur saat serangan Jayakatwang dari Gelang-Gelang/Kediri."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kediri justru menjadi saingan yang pada akhirnya menyerang Singasari di bawah pimpinan Jayakatwang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Raja Kertanegara melancarkan Ekspedisi Pamalayu (1275 M) untuk menjalin aliansi dan menanamkan pengaruh di Sumatra serta melemahkan Sriwijaya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ekspedisi Pamalayu justru bertujuan menguasai jalur Selat Malaka dan melemahkan dominasi Sriwijaya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembagian kerajaan menjadi Janggala dan Panjalu (Kediri) dilakukan oleh Raja Airlangga dari Medang Kamulan, bukan Kertanegara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasangan tokoh Singasari: Kertanegara = Ekspedisi Pamalayu (1275 M) & Cakrawala Mandala Dwipantara.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0376",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Kehidupan masyarakat masa neolithik di Indonesia berbeda dengan kehidupan masa sebelumnya. Hal tersebut ditandai oleh kebiasaan…",
+    "gambar_url": null,
+    "opsi_a": "Berburu dan membuat alat-alat dari batu",
+    "opsi_b": "Berburu dan bertempat tinggal di dalam gua-gua CPNSONLINE INDONESIA TWK - 24",
+    "opsi_c": "Bercocok tanam dan membuat alat-alat dari logam",
+    "opsi_d": "Bercocok tanam dan membuat sarcopagus",
+    "opsi_e": "Bercocok tanam dan bertempat tinggal menetap",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada masa neolithikum terjadi revolusi peradaban, yakni perubahan cara hidup manusia, dari pola berburu dan meramu makanan menjadi bercocok tanam. Akibat cara hidup bercocok tanam, manusia mulai meninggalkan cara hidup nomaden (berpindah tempat) yang berubah menjadi sedenter (bertempat tinggal menetap).",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "masa neolithik",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Zaman batu muda yang ditandai revolusi kebudayaan dari food gathering ke food producing."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berburu dan meramu dengan alat batu kasar adalah ciri zaman paleolithikum."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berburu dan tinggal di gua (abris sous roche) adalah ciri zaman mesolithikum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembuatan alat dari logam terjadi pada masa perundagian (zaman logam), bukan neolithikum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sarkofagus adalah peninggalan tradisi megalithikum (batu besar), bukan ciri utama cara hidup neolithikum."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Masa neolithikum ditandai perubahan besar menjadi manusia penghasil makanan (bercocok tanam) dan hidup menetap (sedenter)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Periodisasi praaksara: Paleolithikum (berburu-nomaden), Mesolithikum (gua-kjokkenmoddinger), Neolithikum (bercocok tanam-menetap), Megalithikum (bangunan batu besar).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0377",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di bawah ini ada beberapa faktor eksternal yang memengaruhi corak pergerakan nasional Indonesia, kecuali….",
+    "gambar_url": null,
+    "opsi_a": "Revolusi Cina yang dipelopori Dr.Sun Yat Sen",
+    "opsi_b": "Gerakan Turki Muda yang dipelopori Mustafa kemal Pasha",
+    "opsi_c": "Gerakan Nasional Filipina di bawah pimpinan Yose Rizal",
+    "opsi_d": "Gerakan Nasional di India di bawah pimpinan Mahatma Gandhi",
+    "opsi_e": "Revolusi kaum Bolsyevik di Rusia CPNSONLINE INDONESIA TWK - 25",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Revolusi kaum Bolsyevik di Rusia bukan faktor yang memengaruhi corak pergerakan nasional Indonesia karena kaum Bolsyevik adalah kaum komunis pimpinan Lenin yang memberontak pada pemerintahan Rusia pada masa Tsar Nicolas II pada tanggal 1 Oktober 1917. Kekaisaran jatuh ke tangan Partai Bolsyevik.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "faktor eksternal yang memengaruhi corak pergerakan nasional Indonesia",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kebangkitan nasionalisme di negara-negara Asia dan kemerdekaan bangsa terjajah."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari opsi yang dikecualikan sesuai konteks soal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Revolusi Tiongkok (Sun Yat Sen) menginspirasi pergerakan nasional Indonesia dengan ajaran San Min Chu I."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Gerakan Turki Muda (Mustafa Kemal Pasha) menjadi faktor eksternal kebangkitan nasionalisme di Asia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Gerakan Nasional Filipina (Jose Rizal) menginspirasi perjuangan kemerdekaan dari kolonialisme."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Gerakan Nasional India (Mahatma Gandhi) dengan ajaran swadeshi dan ahimsa banyak menginspirasi tokoh Indonesia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai kunci dan pembahasan soal, Revolusi Bolshevik di Rusia (1917) dikecualikan dari daftar faktor utama corak nasionalisme kebangkitan Asia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Faktor eksternal klasik pergerakan nasional: Kemenangan Jepang atas Rusia (1905), Revolusi Tiongkok, Turki Muda, Filipina, dan India.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0378",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Nasionalisme merupakan sebuah paham yang bersifat positif dan sesuai dengan Pancasila. Namun, apabila dalam pelaksanaannya tidak memperhatikan keseimbangan antara hak dan kewajiban maka akan timbul nasionalisme ektrem. Nasionalisme ekstrem yang mengajarkan seseorang untuk mencintai bangsa dan negaranya sendiri dengan cara mengagungkan bangsa sendiri dan merendahkan bangsa lain dinamakan…",
+    "gambar_url": null,
+    "opsi_a": "Fasisme",
+    "opsi_b": "Rasisme",
+    "opsi_c": "Radikalisme",
+    "opsi_d": "Chauvinisme",
+    "opsi_e": "Marxisme Nasionalisme ekstrem yang mengajarkan seseorang untuk mencintai bangsa dan negaranya sendiri dengan cara mengagungkan bangsa sendiri dan merendahkan bangsa lain dinamakan chauvinisme.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "mengagungkan bangsa sendiri dan merendahkan bangsa lain",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi baku dari chauvinisme (nasionalisme sempit)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fasisme adalah ideologi politik otoriter ultranasionalis yang mengutamakan kekuasaan total negara dan pemimpin."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rasisme adalah diskriminasi atau prasangka berdasarkan ras atau warna kulit."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Radikalisme adalah paham yang menghendaki perubahan sosial/politik secara drastis hingga ke akar-akarnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Chauvinisme adalah paham cinta tanah air secara berlebihan dengan mengagung-agungkan bangsa sendiri serta memandang rendah bangsa lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Marxisme adalah paham sosialis-komunis yang berfokus pada perjuangan kelas ekonomi, bukan pengagungan bangsa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Bedakan istilah ekstrem: Chauvinisme (mengagungkan bangsa sendiri, merendahkan bangsa lain) vs Etnosentrisme (mengagungkan suku/budaya sendiri) vs Primordialisme (ikatan asal-usul sempit).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0379",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Dalam rangka membina rasa nasionalisme dikalangan masyarakat Indonesia hendaknya dilakukan dengan menghindari hal-hal dibawah ini, kecuali…",
+    "gambar_url": null,
+    "opsi_a": "Patriotisme",
+    "opsi_b": "Primordialisme",
+    "opsi_c": "Chauvinisme",
+    "opsi_d": "Ekstrimisme",
+    "opsi_e": "Etnosentris Dalam rangka membina rasa nasionalisme dikalangan masyarakat",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Indonesia hendaknya dilakukan dengan menghindari hal-hal seperti berikut: Primordialisme Chauvinisme Ekstrimisme Etnosentris",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "membina rasa nasionalisme",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sikap positif yang harus ditumbuhkan vs paham negatif yang harus dihindari."
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari nilai positif yang justru harus dikembangkan, bukan dihindari."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Patriotisme adalah sikap cinta tanah air dan rela berkorban yang justru harus ditumbuhkan dalam membina nasionalisme, bukan dihindari."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Primordialisme (kesetiaan berlebihan pada ikatan suku/daerah) harus dihindari karena menghambat persatuan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Chauvinisme (mengagungkan bangsa secara sempit) harus dihindari karena bertentangan dengan kemanusiaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Ekstremisme harus dihindari karena mengancam keutuhan dan kerukunan bangsa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Etnosentrisme (menganggap budaya sukunya paling unggul) harus dihindari dalam masyarakat majemuk."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pada soal 'hal yang dihindari, kecuali', pilih satu-satunya sikap positif (Patriotisme/Nasionalisme/Toleransi).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0380",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Fasisme adalah paham golongan nasionalis esktrem yang menganjurkan pemerintahan otoriter. Perbedaan besar antara Fasisme dengan Nasionalisme terletak pada…",
+    "gambar_url": null,
+    "opsi_a": "Orang yang menganut Fasisme menggunakan paksaan agar masyarakat mencintai bangsa dan negaranya sedangkan Nasionalisme menumbuhkan kesadaran masyarakat untuk mencintai bangsa dan negaranya",
+    "opsi_b": "Orang dengan paham Fasisme dianggap sebagai orang yang memiliki toleransi keberagaman rendah dibandingkan dengan seorang nasionalis",
+    "opsi_c": "Fasisme mengajarkan cara memerangi radikalisme, sedangkan Nasionalisme mengajarkan bagaimana mencintai bangsa dengan menunjukkan toleransi",
+    "opsi_d": "Cara pandang fasisme yang lebih mengarah ke disintegrasi nasional daripada nasionalisme itu sendiri",
+    "opsi_e": "Penganut Fasisme mengagungkan pemimpin dan kebijakan-kebijakannya, nasionalisme mengagungkan apa yang Bangsa dan negara miliki terlepas dari siapapun pemimpinnya",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Perbedaan besar antara Fasisme dengan Nasionalisme terletak pada Orang yang menganut Fasisme menggunakan paksaan agar masyarakat mencintai bangsa dan negaranya sedangkan Nasionalisme menumbuhkan kesadaran masyarakat untuk mencintai bangsa dan negaranya",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Perbedaan besar antara Fasisme dengan Nasionalisme",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Membandingkan cara menumbuhkan kecintaan pada negara: paksaan otoriter vs kesadaran sukarela."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Fasisme memaksakan kepatuhan dan cinta negara secara otoriter/koersif, sedangkan Nasionalisme menumbuhkan kesadaran dan kecintaan secara wajar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Rendahnya toleransi adalah dampak sikap fasis, bukan pembeda mekanisme dasar antara fasisme dan nasionalisme."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Fasisme justru bersifat ekstrem/radikal, bukan memerangi radikalisme."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Fasisme menekankan persatuan semu yang dipaksakan secara totaliter, bukan sekadar disintegrasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pemujaan pemimpin memang ciri fasisme, tetapi opsi paling tepat menyoroti perbedaan mendasar paksaan vs kesadaran."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Inti pembeda Fasisme vs Nasionalisme: Paksaan/Otoriter vs Kesadaran/Sukarela.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0381",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Semboyan Bhinneka Tunggal Ika sering digunakan untuk menggambarkan persatuan dan kesatuan Bangsa Indonesia yang terdiri atas beraneka ragam budaya, suku, ras, bahasa daerah, kepercayaan maupun agama. Salah satu prinsip Bhineka Tunggal Ika adalah bersifat konvergen yang bermakna…",
+    "gambar_url": null,
+    "opsi_a": "Tidak kaku dan tidak semu",
+    "opsi_b": "Tidak memaksakan kehendak yang merusak persatuan",
+    "opsi_c": "Tidak merusak eksistensi dari unsur-unsur persamaan dan perbedaan pada setiap suku, agama, dan ras",
+    "opsi_d": "Semua masyarakat harus memiliki rasa persaudaraan yang erat dan hidup berdampingan satu sama lain",
+    "opsi_e": "Apabila terjadi permasalahan akibat dari keanekaragaman maka harus dicari titik temunya yang dapat membuat segala macam bentuk kepentingan menjadi satu",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu prinsip Bhineka Tunggal Ika adalah bersifat konvergen yang bermakna apabila terjadi permasalahan akibat dari keanekaragaman maka harus dicari titik temunya yang dapat membuat segala macam bentuk kepentingan menjadi satu",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bersifat konvergen",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Salah satu prinsip Bhinneka Tunggal Ika: perbedaan diarahkan menuju titik temu dan kesepakatan bersama."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merupakan ciri sifat terbuka/dinamis, bukan definisi spesifik dari konvergen."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Lebih merujuk pada prinsip tidak sektarian atau inklusif/toleran."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merupakan penjelasan prinsip tidak merusak eksistensi (non-sektarian/inklusif)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menggambarkan tujuan hidup rukun, belum menjelaskan makna konvergensi (menuju satu titik temu)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Konvergen berarti berbagai perbedaan dan kepentingan akibat keanekaragaman diarahkan untuk mencari titik temu demi persatuan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Prinsip Bhinneka Tunggal Ika: Konvergen (mencari titik temu), Inklusif (terbuka), Non-sektarian (tidak merasa paling benar), Common Denominator (nilai bersama).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0382",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Seseorang haruslah menganggap bahwa dirinya sedang berada di dalam suatu populasi yang luas, sehingga dia tidak melihat dirinya lebih baik dari yang lain. Sikap tersebut merupakan cerminan sebagai warga ber-Bhineka Tunggal Ika dalam implementasinya yaitu…",
+    "gambar_url": null,
+    "opsi_a": "Perilaku Eksklusif",
+    "opsi_b": "Perilaku Inklusif",
+    "opsi_c": "Tidak egois",
+    "opsi_d": "Penuh kasih sayang",
+    "opsi_e": "Rela berkorban",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Seseorang haruslah menganggap bahwa dirinya sedang berada di dalam suatu populasi yang luas, sehingga dia tidak melihat dirinya lebih baik dari yang lain. Sikap tersebut merupakan cerminan sebagai warga ber-Bhineka Tunggal Ika dalam implementasinya yaitu perilaku inklusif.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak melihat dirinya lebih baik dari yang lain",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ciri sikap inklusif yang terbuka dan menghargai kesetaraan antarwarga."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perilaku eksklusif adalah sikap menutup diri dan merasa kelompoknya lebih unggul dari yang lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Perilaku inklusif berarti bersikap terbuka, memandang diri sejajar dalam populasi yang luas, dan tidak merasa lebih baik dari orang lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tidak egois adalah sifat umum, bukan istilah prinsip implementasi Bhinneka Tunggal Ika."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penuh kasih sayang tidak merujuk secara spesifik pada konsep posisi diri dalam keberagaman."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rela berkorban adalah wujud patriotisme/bela negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Prinsip implementasi Bhinneka Tunggal Ika: Inklusif (terbuka, setara) vs Eksklusif (tertutup, merasa superior).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0383",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Di negara India Nasionalisme bersumber seperti yang diamalkan oleh pengikut partai BJP bersumber dari agama Hindu. Dalam hal ini, Nasionalisme di negara tersebut didasarkan pada…",
+    "gambar_url": null,
+    "opsi_a": "Budaya",
+    "opsi_b": "Etnis",
+    "opsi_c": "Agama",
+    "opsi_d": "Dimensi macro",
+    "opsi_e": "Dimensi micro",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Di negara India Nasionalisme bersumber seperti yang diamalkan oleh pengikut partaiBJP bersumber dari agama Hindu. Dalam hal ini, Nasionalisme di negara tersebut didasarkan pada agama.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "bersumber dari agama Hindu",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Contoh nasionalisme religius yang berakar pada keyakinan agama tertentu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sumber pengikat yang disebutkan secara eksplisit pada soal adalah agama Hindu, bukan budaya umum."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nasionalisme etnis bersumber dari kesamaan suku/ras, bukan agama."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Teks soal secara tegas menyebutkan sumber nasionalisme partai BJP tersebut berasal dari agama Hindu (nasionalisme agama)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dimensi makro berkaitan dengan cakupan luas negara/global, bukan jenis sumber ikatan ideologis."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dimensi mikro berkaitan dengan cakupan individu/komunitas kecil, bukan sumber ikatan agama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Jenis nasionalisme berdasar sumbernya: kewarganegaraan (sipil), etnis, budaya, dan agama.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-0384",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Berdasarkan pengalaman sejarah,Pancasila sebagai dasar negara ternyata tetap tegak walaupun mengalami berbagai cobaan.Adapun kekuatannya terletak pada…",
+    "gambar_url": null,
+    "opsi_a": "Aparatur Sipil Negara yang menjaga tata tertib",
+    "opsi_b": "Kekuatan TNI dan aparatur negara lainnya",
+    "opsi_c": "Keyakinan bangsa Indonesia akan kebenaran Pancasila",
+    "opsi_d": "Sistem prtahanan negara yang kuat dan saling berintegrasi",
+    "opsi_e": "Posisi negara yang terdiri dari pulau-pulau yang terpisah oleh laut",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Berdasarkan pengalaman sejarah,Pancasila sebagai dasar negara ternyata tetap tegak walaupun mengalami berbagai cobaan.Adapun kekuatannya terletak pada keyakinan bangsa Indonesia akan kebenaran Pancasila.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila sebagai dasar negara ternyata tetap tegak",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Ketahanan ideologi Pancasila menghadapi berbagai pemberontakan dan rongrongan sepanjang sejarah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "ASN menjalankan birokrasi dan pelayanan publik, bukan sumber utama keteguhan filosofis Pancasila."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kekuatan TNI adalah alat pertahanan fisik, sedangkan daya tahan ideologi terletak pada keyakinan seluruh bangsa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Kesaktian dan keteguhan Pancasila terutama bersumber dari keyakinan dan kesetiaan bangsa Indonesia terhadap kebenaran nilai-nilainya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sistem pertahanan menjaga kedaulatan wilayah, sedangkan kekuatan ideologi berakar pada kesadaran rakyat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kondisi geografis kepulauan adalah faktor wilayah, bukan alasan keteguhan ideologi Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Ketahanan ideologi Pancasila bertumpu pada keyakinan seluruh rakyat Indonesia akan kebenaran dan kesesuaian nilainya dengan jati diri bangsa.",
+      "perlu_review_manual": false
+    }
+  }
+]

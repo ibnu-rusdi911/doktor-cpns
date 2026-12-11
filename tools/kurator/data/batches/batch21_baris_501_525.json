@@ -1,0 +1,1417 @@
+[
+  {
+    "id_soal": "TWK-1186",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Agak berbeda dengan sistem demokrasi modern, cara pengambilan keputusan yang dilakukan oleh demokrasi langsung di masa Yunani kuno menggunakan…",
+    "gambar_url": null,
+    "opsi_a": "Pengambilan suara",
+    "opsi_b": "Dengar pendapat",
+    "opsi_c": "Voting",
+    "opsi_d": "Referendum",
+    "opsi_e": "Bertukar saran",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Di dalam demokrasi langsung setiap suara yang diberikan oleh rakyat memiliki fungsi yang sangat vital bagi pemerintahan. Hal ini disebabkan jumlah masyarakat yang masih sedikit dan terjangkau untuk melakukan voting secara langsung.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "demokrasi langsung di masa Yunani kuno",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Bentuk demokrasi langsung di polis Athena ketika jumlah warga masih terbatas."
+        },
+        {
+          "frasa": "cara pengambilan keputusan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Mekanisme pemungutan suara secara langsung oleh seluruh warga yang memenuhi syarat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengambilan suara merupakan istilah umum, sedangkan istilah spesifik yang digunakan pada kunci soal adalah voting."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dengar pendapat adalah forum penyerapan aspirasi dalam demokrasi perwakilan modern, bukan mekanisme keputusan langsung Yunani kuno."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam demokrasi langsung Yunani kuno, rakyat berkumpul langsung dan mengambil keputusan melalui pemungutan suara (voting)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Referendum adalah pemungutan suara rakyat terhadap kebijakan atau konstitusi tertentu dalam negara modern."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bertukar saran hanyalah diskusi informal, bukan mekanisme formal pengambilan keputusan politik."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Demokrasi langsung Yunani kuno = warga berkumpul di majelis rakyat dan mengambil keputusan melalui voting langsung.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1187",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Peraturan yang dianggap sebagai suara hati manusia. perilaku baik kebenaran dan keadilan, disebut ...",
+    "gambar_url": null,
+    "opsi_a": "Norma Agama",
+    "opsi_b": "Norma Kesusilaan",
+    "opsi_c": "Norma Kesopanan",
+    "opsi_d": "Norma Keadilan Teknis",
+    "opsi_e": "Norma Hukum Soekarno",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Norma Kesusilaan yaitu norma atau berdasarkan hukum. (B) peraturan yang dianggap sebagai suara",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "suara hati manusia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Ciri khas norma kesusilaan yang bersumber dari hati nurani individu."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Norma agama bersumber dari wahyu Tuhan dan kitab suci, bukan semata suara hati nurani."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Norma kesusilaan adalah peraturan hidup yang bersumber dari suara hati nurani manusia mengenai baik dan buruk."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Norma kesopanan bersumber dari tata pergaulan dan kebiasaan masyarakat setempat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah pada pilihan ini tidak baku dan terindikasi mengalami korup teks OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pilihan ini tercampur teks OCR nama tokoh ('Soekarno') sehingga tidak valid sebagai jenis norma."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena sebagian pilihan jawaban mengalami korup teks OCR, meski konsep suara hati merujuk pada norma kesusilaan.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1188",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Monarkisme merupakan paham kerajaan merupakan sumber utama dari kesejahteraan negaranya. Negara menerapkan ideologi ini adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Amerika Serikat",
+    "opsi_b": "Australia",
+    "opsi_c": "Brunei Darussalam",
+    "opsi_d": "Rusia 7. Rancangan lambang negara karya Sultan",
+    "opsi_e": "Jerman Hamid II akhirnya disetujui oleh Presiden",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Monarkisme merupakan paham kerajaan merupakan sumber utama dari kesejahteraan negaranya. Saat ini masih diselenggarakan pemilu sebanyak 11 kali. ada banyak negara yang (B) paham monarki diantaranya adalah Brunei Darussalam, Arab Saudi lainnya. Jadi pusat kekuasaan tertinggi adalah raja yang memerintah dan Daerah. (A) segenap keturunannya.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Monarkisme",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Sistem pemerintahan kerajaan yang dipimpin oleh raja atau sultan."
+        },
+        {
+          "frasa": "Negara menerapkan ideologi ini",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Menentukan negara monarki di antara pilihan yang tersedia."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Amerika Serikat menganut sistem republik presidensial, bukan monarki."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Australia adalah monarki konstitusional Persemakmuran, tetapi sistem ideologi pemerintahannya berbasis demokrasi parlementer."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Brunei Darussalam merupakan negara kesultanan (monarki absolut) yang menempatkan raja/sultan sebagai kepala negara sekaligus kepala pemerintahan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rusia berbentuk republik semi-presidensial dan teks pilihannya tercampur soal lain mengenai lambang negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jerman berbentuk republik parlementer dan teks pilihannya tercampur potongan soal Sultan Hamid II."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena dua pilihan jawaban tercampur teks OCR soal lain tentang rancangan lambang negara.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1190",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri, merupakan nilai yang terkandung dalam sila ... BAGIAN PERTAMA",
+    "gambar_url": null,
+    "opsi_a": "Pertama Aturan hidup tentang",
+    "opsi_b": "Kedua dan buruk berdasarkan",
+    "opsi_c": "Ketiga",
+    "opsi_d": "Keempat",
+    "opsi_e": "Kelima",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri, merupakan nilai yang terkandung dalam Pancasila Dewan Perwakilan Rakyat. APBN berisi sila kelima.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Butir pengamalan sila kelima Pancasila tentang kemandirian dan keadilan sosial."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila pertama berkaitan dengan ketuhanan dan toleransi beragama; teks pilihan ini juga tercampur fragmen OCR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila kedua berkaitan dengan kemanusiaan yang adil dan beradab; teks pilihan ini juga tercampur fragmen OCR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila ketiga berfokus pada persatuan bangsa dan cinta tanah air."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sila keempat berfokus pada musyawarah mufakat dan demokrasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memberi pertolongan kepada orang lain agar dapat berdiri sendiri merupakan salah satu butir pengamalan sila kelima Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pertanyaan dan dua pilihan pertama mengandung teks OCR yang tercampur dari bagian dokumen lain.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1191",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Tanggal 10 Januari 1950 dibentuk Panitia yang ditugaskan Presiden untuk merencanakan, meran- cang dan merumuskan gambar lambang dimana negara, yang dinamakan ...",
+    "gambar_url": null,
+    "opsi_a": "Panitia Delapan yang",
+    "opsi_b": "Panitia Sembilan",
+    "opsi_c": "Panitia Lencana Negara Soekano pada tanggal 10 Februari 1950 dan diresmikan pemakaiannya dalam ... A. Sidang PBB B. Konferensi Asia-Afrika C. Sidang Kabinet RIS",
+    "opsi_d": "Kraton Kadriyah Pontianak",
+    "opsi_e": "Konferensi Meja Bundar",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tanggal 10 Januari 1950 dibentuk Panitia Teknis dengan nama Panitia pengeluaran Negara selama satu tahun Negara di bawah koordinator Negara Zonder Porto Folio Sultan Hamid II yang ditugaskan Presiden untuk merencanakan, merancang ditetapkan dengan Undang-Undang. (A) merumuskan gambar lambang negara.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Tanggal 10 Januari 1950",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tanggal pembentukan panitia perumus lambang negara Indonesia."
+        },
+        {
+          "frasa": "merumuskan gambar lambang",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Tugas utama Panitia Lencana Negara yang diketuai Sultan Hamid II."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Panitia Delapan dibentuk pada masa BPUPKI untuk menampung usulan dasar negara, bukan merancang lambang negara 1950."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Panitia Sembilan dibentuk pada 1945 untuk merumuskan Piagam Jakarta."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Panitia yang dibentuk pada 10 Januari 1950 untuk merancang lambang negara adalah Panitia Lencana Negara, meski teks pilihannya tercampur soal berikutnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Keraton Kadriyah Pontianak adalah kesultanan asal Sultan Hamid II, bukan nama panitia perancang lambang negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konferensi Meja Bundar adalah perundingan pengakuan kedaulatan Indonesia tahun 1949."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pilihan jawaban kunci dan badan pertanyaan tercampur teks OCR soal berikutnya.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1195",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Negara yang mengakui kedaulatan wewenang Makamah Agung adalah … Negara Republik Indonesia yang pertama kali adalah …",
+    "gambar_url": null,
+    "opsi_a": "Jepang",
+    "opsi_b": "Memeriksa dan memutus permohonan B. India",
+    "opsi_c": "Thailand",
+    "opsi_d": "Amerika Serikat tetap",
+    "opsi_e": "Mesir C. Memberikan nasihat kepada presiden",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pengakuan kedaulatan diawali oleh perjanjian kerjasama antara Indonesia raja kerajaan Ternate-Tidore adalah Zainal Abidin, Sultan Baabullah, Sultan Hairun, Pangeran Nuku, Sultan Mansur. (D) Usaha",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Negara yang mengakui kedaulatan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Fragmen pertanyaan tentang pengakuan kedaulatan RI yang tercampur pertanyaan wewenang Mahkamah Agung."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Jepang tidak termasuk negara pertama yang mengakui kedaulatan RI secara de jure."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pilihan ini mencampur wewenang Mahkamah Agung dengan negara India akibat kesalahan pemindaian OCR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Thailand bukan negara pertama yang mengakui kedaulatan Republik Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun tidak konsisten secara substansi karena soal mencampur dua pertanyaan dan secara historis negara pertama yang mengakui RI adalah Mesir."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Secara historis Mesir adalah negara pertama yang mengakui kedaulatan RI, tetapi teks pilihannya tercampur wewenang lembaga negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena soal menggabungkan dua pertanyaan berbeda akibat OCR dua kolom dan kunci jawaban pada data asal keliru secara historis.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1198",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut Ini yang merupaan tugas dan",
+    "gambar_url": null,
+    "opsi_a": "Memeriksa dan memutus permohonan di tingkat banding peninjauan kembali putusan yang belum memperoleh status hokum dalam pemberian dan penolakan",
+    "opsi_b": "Triumvirat",
+    "opsi_c": "Magnum Opus",
+    "opsi_d": "Monarki",
+    "opsi_e": "Tirani",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diminta ataupun tidak, memberikan pertimbangan dalam bidang hukum kepada lembaga tinggi (E) direncanakan",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Berikut Ini yang merupaan tugas dan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Teks pertanyaan terpotong sehingga tidak menjelaskan lembaga atau konsep yang ditanyakan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi potongan kalimat tentang wewenang kasasi/peninjauan kembali Mahkamah Agung yang tidak selaras dengan pilihan lainnya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Triumvirat adalah pemerintahan tiga serangkai, tidak relevan dengan pokok kalimat soal yang terpotong."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Magnum Opus berarti karya agung, tidak berkaitan dengan tugas lembaga negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Monarki adalah bentuk pemerintahan kerajaan, tidak sesuai dengan potongan kalimat soal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun soal rusak/terpotong dan tidak memiliki kesesuaian konteks dengan seluruh pilihan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena redaksi soal terpotong dan pilihan jawaban berasal dari dua soal yang berbeda.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1199",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Hukum yang mengatur hubungan antara negara dengan alat-alat perlengkapannya atau hubungan antara negara warga negara, termasuk dalam....",
+    "gambar_url": null,
+    "opsi_a": "Hukum privat",
+    "opsi_b": "Penetapan B. Hukum pidana 1945",
+    "opsi_c": "Hukum perdata C. Pembentukan Badan Komite Nasional",
+    "opsi_d": "Hukum administrasi negara sebagai pembantu presiden",
+    "opsi_e": "Hukum Publik D. Penetapan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Hukum yang mengatur hubungan antara negara dengan alat-alat perlengkapannya atau hubungan antara negara warga negara, termasuk dalam privat.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "hubungan antara negara dengan alat-alat perlengkapannya",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Definisi hukum publik (hukum tata negara/administrasi negara), bukan hukum privat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun bertentangan dengan ilmu hukum karena hukum yang mengatur hubungan negara dan warganya adalah hukum publik."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur antara penetapan 1945 dan hukum pidana akibat OCR dua kolom."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hukum perdata mengatur hubungan antarindividu, dan teksnya tercampur fragmen Badan Komite Nasional."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hukum administrasi negara adalah bagian dari hukum publik, tetapi teksnya tercampur fragmen pembantu presiden."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hukum Publik adalah jawaban yang seharusnya tepat secara keilmuan untuk definisi pada soal, namun teksnya tercampur fragmen OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal berlawanan dengan definisi hukum publik dan pilihan jawaban tercampur OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1200",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut ini lembaga Negara dipilih langsung oleh rakyat adalah..",
+    "gambar_url": null,
+    "opsi_a": "Anggota DPR",
+    "opsi_b": "Anggota DPD",
+    "opsi_c": "Presiden",
+    "opsi_d": "Wakil Presiden",
+    "opsi_e": "Anggota BPK",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Anggota BPK dipilih oleh pertimbangan DPD.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "lembaga Negara dipilih langsung oleh rakyat",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Redaksi soal kehilangan kata negasi 'kecuali' sehingga membalik maksud pertanyaan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Anggota DPR dipilih langsung oleh rakyat melalui pemilihan umum legislatif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Anggota DPD dipilih langsung oleh rakyat di setiap provinsi melalui pemilu."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Presiden dipilih secara langsung oleh rakyat melalui pemilu presiden sejak amandemen UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Wakil Presiden dipilih langsung oleh rakyat dalam satu pasangan bersama Presiden."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Anggota BPK tidak dipilih langsung oleh rakyat, melainkan dipilih oleh DPR dengan memperhatikan pertimbangan DPD (soal kehilangan kata 'kecuali')."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pertanyaan kehilangan kata 'kecuali': empat pilihan lain dipilih langsung oleh rakyat, sedangkan anggota BPK dipilih oleh DPR dengan pertimbangan DPD.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1201",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di antara negara-negara berikut ini, yang menerapkan pemerintahan referendum adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Swiss",
+    "opsi_b": "Inggris",
+    "opsi_c": "Italia",
+    "opsi_d": "Belanda",
+    "opsi_e": "Belgia",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Swiss menganut sistem pemerintahan referendum (parlementer dan presidensil) yang berarti diketuai oleh presiden dan parlemen. Referendum berasal dari kata refer (mengembalikan) yang pelaksanaan pemerintahan dikembalikan / diawasi oleh masyarakatnya. Di Swiss, parlemen sepenuhnya mengatur pemerintahan dalam negara, dan mereka selalu berusaha mencapai keseimbangan dinamika di antara badan legislatif",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pemerintahan referendum",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Sistem pemerintahan campuran parlementer-presidensial dengan pengawasan langsung rakyat melalui referendum."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Swiss merupakan negara yang terkenal menerapkan sistem pemerintahan referendum (direktorial) di mana rakyat berperan langsung mengawasi kebijakan parlemen."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Inggris menerapkan sistem pemerintahan parlementer dengan kepala negara monarki konstitusional."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Italia menerapkan sistem pemerintahan republik parlementer."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Belanda menerapkan sistem pemerintahan monarki konstitusional parlementer."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Belgia menerapkan sistem pemerintahan monarki konstitusional parlementer federal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sistem pemerintahan referendum (pengawasan langsung rakyat terhadap parlemen dan eksekutif kolegial) = Swiss.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1202",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lembaga kehakiman yang berwenang dan memutus permohonan banding adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Komisi Yudisial",
+    "opsi_b": "Pengadilan Tinggi",
+    "opsi_c": "Pengadilan Negeri",
+    "opsi_d": "Mahkamah Agung",
+    "opsi_e": "Mahkamah Konstitusi",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pengadilan Tinggi adalah tingkat banding, yaitu pengadilan  Perkebunan tebu di Jawa Tengah dan memeriksa kembali perkara yang Jawa Timur. Luar diputuskan pengadilan negeri. Tempat dan kedudukan pengadilan tinggi di ibukota provinsi. (B) Paradigma Pembangunan MA dapat adalah suatu model, pola yang merupakan sistem berfikir sebagai upaya Negara. mewujudkan perubahan yang sesuai dengan cita-cita keh",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "berwenang dan memutus permohonan banding",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tugas peradilan tingkat banding di lingkungan peradilan umum, meski kata 'memeriksa' hilang dari kalimat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Komisi Yudisial berwenang mengusulkan pengangkatan hakim agung dan menjaga martabat hakim, bukan memutus perkara banding."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pengadilan Tinggi adalah pengadilan tingkat banding yang memeriksa dan memutus perkara yang telah diputus oleh Pengadilan Negeri."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengadilan Negeri adalah pengadilan tingkat pertama untuk memeriksa dan memutus perkara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Agung berwenang memutus permohonan kasasi dan peninjauan kembali pada tingkat terakhir."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi berwenang menguji undang-undang terhadap UUD 1945 serta sengketa pemilu dan lembaga negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena redaksi soal kehilangan kata kerja 'memeriksa' dan pembahasan dasar tercampur teks OCR materi lain.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1205",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dari bacaan diatas, bahwa seorang guru dapat memberikan les tambahan asalkan ...",
+    "gambar_url": null,
+    "opsi_a": "Mendapatkan banyak",
+    "opsi_b": "Tidak mengajar di sekolah",
+    "opsi_c": "Memberi tambahan siswanya yang kurang",
+    "opsi_d": "Meningkatkan popularitas",
+    "opsi_e": "Meningkatkan terbaik di sekolah",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bacaan pada soal menjelaskan sebaiknya les tambahan dilakukan hanya untuk meningkatkan kualitas siswa yang Harga/liter minyak = 600.000/75 kurang.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Dari bacaan diatas",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Soal merujuk pada teks bacaan yang tidak disertakan dalam data soal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pilihan terpotong dan tidak menunjukkan tujuan edukatif les tambahan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bertentangan dengan peran guru yang seharusnya tetap mengajar di sekolah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal untuk membantu siswa yang masih kurang, namun wacana pendukungnya hilang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Meningkatkan popularitas bukan tujuan etis pemberian les tambahan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Frasa tidak lengkap dan tidak sesuai dengan kebutuhan membantu siswa yang tertinggal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena wacana bacaan yang menjadi rujukan soal tidak tersedia pada data.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1206",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Kata atau istilah Pancasila berasal dari bahasa ...",
+    "gambar_url": null,
+    "opsi_a": "Melayu",
+    "opsi_b": "Sanskerta",
+    "opsi_c": "Bugis",
+    "opsi_d": "Jawa",
+    "opsi_e": "Latin",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kata atau istilah Pancasila berasal dari handayani. (C) bahasa Sanskerta yaitu Panca berarti Lima dan Sila yang berarti Dasar atau Asas. Secara harfiah, pancasila itu diartikan sebagai dasar yang memiliki penyebar agama. (A) lima unsur.",
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "istilah Pancasila berasal dari bahasa",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Asal etimologis kata Panca (lima) dan Sila (dasar/asas)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bahasa Melayu bukan asal kata etimologis Pancasila."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Istilah Pancasila berasal dari bahasa Sanskerta, yakni 'panca' yang berarti lima dan 'sila' yang berarti dasar atau prinsip."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bahasa Bugis merupakan bahasa daerah di Sulawesi Selatan, bukan asal istilah Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Istilah Pancasila memang dipakai dalam karya sastra Jawa Kuno (Negarakertagama/Sutasoma), tetapi akar bahasanya adalah Sanskerta."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Bahasa Latin bukan asal kata istilah Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Etimologi Pancasila: berasal dari bahasa Sanskerta ('panca' = lima, 'sila' = dasar/asas).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1207",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Ajaran yang berasal dari merupakan ideologi ...",
+    "gambar_url": null,
+    "opsi_a": "Komunisme",
+    "opsi_b": "Sosialisme",
+    "opsi_c": "Fasisme",
+    "opsi_d": "Nasionalisme",
+    "opsi_e": "Kapitalisme",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Adam Smith atau yang juga dikenal sebagai Bapak Ilmu Ekonomi merupakan tokoh dari Ideologi Kapitalisme. (E) BPUPKI yang pertama di gedung ‘Chuo",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Ajaran yang berasal dari merupakan ideologi",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat soal terpotong dan kehilangan nama tokoh (Adam Smith) yang dirujuk."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Komunisme berakar dari ajaran Karl Marx dan Friedrich Engels."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sosialisme menekankan kepemilikan bersama/negara atas alat produksi, bukan ajaran pasar bebas Adam Smith."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Fasisme menekankan otoritarianisme negara dan ultranasionalisme."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Nasionalisme berfokus pada kesetiaan terhadap bangsa dan negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan pembahasan, tokoh yang dimaksud adalah Adam Smith yang ajarannya menjadi dasar ideologi kapitalisme, meski nama tokohnya hilang di soal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena nama tokoh ('Adam Smith') hilang dari badan soal akibat pemotongan teks OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1209",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Norma Kesopanan adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Peraturan yang dianggap sebagai suara hati manusia. Adam Smith",
+    "opsi_b": "Peraturan yang dibuat oleh penguasa Negara / lembaga adat.",
+    "opsi_c": "Peraturan yang dibuat oleh agama dan adat.",
+    "opsi_d": "Peraturan yang diciptakan Tuhan bersumber dari kitab suci.",
+    "opsi_e": "Peraturan yang dibuat oleh keluarga secara turun temurun.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Norma Kesopanan adalah yang dibuat oleh agama dan adat.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Norma Kesopanan adalah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Menanyakan definisi norma kesopanan yang bersumber dari pergaulan masyarakat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Suara hati manusia adalah definisi norma kesusilaan, ditambah teks pilihan ini tercampur nama 'Adam Smith'."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Peraturan oleh penguasa negara merujuk pada norma hukum."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun definisinya keliru karena norma kesopanan bersumber dari pergaulan masyarakat, bukan ajaran agama."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Peraturan dari Tuhan dalam kitab suci merupakan definisi norma agama."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kebiasaan keluarga turun-temurun terlalu sempit untuk mendefinisikan norma kesopanan secara umum."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal mendefinisikan norma kesopanan secara keliru dan salah satu pilihan tercampur teks OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1210",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Alasan kembalinya pada adalah sebagai ...",
+    "gambar_url": null,
+    "opsi_a": "Konstitusi pertama yang berlaku",
+    "opsi_b": "Warisan nenek moyang",
+    "opsi_c": "Konstitusi menjaga bangsa",
+    "opsi_d": "Konstitusi yang paling baik saat ini",
+    "opsi_e": "Konstitusi yang cocok untuk Indonesia B. Jawa Tengah",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Alasan kembalinya pada UUD untuk: adalah bahwa UUD 1945 dianggap sebagai Konstitusi yang dianggap mampu menjaga kesatuan dan persatuan Republik IndonesiaTahun 1945. bangsa.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Alasan kembalinya pada",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Kalimat soal terpotong dan kehilangan frasa 'UUD 1945' sebagai objek yang dirujuk."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "UUD 1945 memang konstitusi pertama, tetapi bukan alasan substantif kembali ke UUD 1945 melalui Dekrit Presiden 1959."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UUD 1945 adalah hasil rumusan BPUPKI/PPKI, bukan sekadar warisan nenek moyang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban yang merujuk pada fungsi konstitusi menjaga persatuan bangsa, namun redaksi soal dan pilihannya terpotong OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Klaim konstitusi paling baik bersifat normatif dan tidak menjelaskan konteks historis Dekrit 1959."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan tercampur fragmen lokasi ('B. Jawa Tengah') akibat korup OCR."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena redaksi soal dan pilihan jawaban mengalami pemotongan serta pencampuran teks OCR.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1211",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Lahirnya surat perintah (supersemar) masa ...",
+    "gambar_url": null,
+    "opsi_a": "Orde lama",
+    "opsi_b": "Orde baru",
+    "opsi_c": "Pembangunan",
+    "opsi_d": "Reformasi",
+    "opsi_e": "Serikat adalah ciri uutama dari …",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Lahirnya surat perintah 11 Maret lembaga negara yang kewenangannya (supersemar) dianggap sebagai masa Orde baru. (B) Indonesia Tahun 1945.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Lahirnya surat perintah (supersemar)",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Surat Perintah 11 Maret 1966 yang menandai tonggak lahirnya masa Orde Baru."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Orde Lama berakhir seiring peralihan kekuasaan pasca-Supersemar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Supersemar pada 11 Maret 1966 menandai dimulainya pemerintahan Orde Baru, meski angka tanggal '11 Maret' hilang pada soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pembangunan merupakan agenda utama Orde Baru, bukan nama era sejarah ketatanegaraan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Era Reformasi dimulai pada tahun 1998 setelah berakhirnya Orde Baru."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pilihan ini tercampur potongan kalimat soal lain ('adalah ciri uutama dari ...')."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena teks soal terpotong ('11 Maret' hilang) dan pilihan terakhir tercampur teks OCR soal lain.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1212",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Di dalam kehidupan, seorang pemimpin",
+    "gambar_url": null,
+    "opsi_a": "Negara hukum yang baik harus",
+    "opsi_b": "Pemerintah demokrasi bawahannya untuk",
+    "opsi_c": "Negara republik agar berani mengambil keputusan yang kreatif dan sanggup",
+    "opsi_d": "Demokrasi Pancasila",
+    "opsi_e": "Bhinneka Tunggal Ika menyesuaikan diri",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Arti tut wuri handayani (dari 3) Memutus pembubaran partai politik, dan seorang guru harus bias memberikan dorongan dan arahan), pemilihan umum mangun karsa (di tengah (C) murid, guru harus menciptakan prakarsa dan ide), dan ing ngarsa sung tulada (di depan, seorang pendidik harus memberi atas kebijaksanaan pemerintah dipegang teladan atau contoh tindakan yang baik), pertanyaan di atas adalah tut ",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "seorang pemimpin",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Fragmen kalimat terpotong yang tercampur antara prinsip kepemimpinan Ki Hajar Dewantara dan bentuk negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks mencampur konsep Negara hukum dengan fragmen kalimat kepemimpinan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks mencampur Pemerintah demokrasi dengan fragmen 'bawahannya untuk'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun redaksi sepenuhnya rusak akibat penggabungan dua kolom OCR antara Tut Wuri Handayani dan Negara Hukum."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Demokrasi Pancasila berasal dari soal sebelah yang masuk ke daftar pilihan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mencampur semboyan Bhinneka Tunggal Ika dengan fragmen kalimat 'menyesuaikan diri'."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena soal dan seluruh pilihan jawaban rusak berat akibat pencampuran teks OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1213",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Membina persatuan dan kesatuan Tunggal Ika mengandung makna bahwa…",
+    "gambar_url": null,
+    "opsi_a": "Dalam bergaul harus dapat",
+    "opsi_b": "Kebudayaan daerah harus terus dilestarikan",
+    "opsi_c": "Dalam pergaulan tidak boleh membedakan suku",
+    "opsi_d": "Kebudayaan negaraan negara lain tergantikan budaya lain C. Sehat jasmani dan rohani",
+    "opsi_e": "Keanekaragaman tak mungkin dipersatukan E. Didukung oleh mayoritas partai politik",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Membina persatuan dan kesatuan dihubungkan dengan semboyan Bhineka hukum dalam pergaulan tidak boleh membedakan suku.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Membina persatuan dan kesatuan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Frasa inti persatuan dalam Bhinneka Tunggal Ika yang tercampur teks OCR."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Kalimat pilihan terpotong ('Dalam bergaul harus dapat')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pelestarian budaya daerah memang penting, tetapi tidak secara spesifik menjelaskan sikap tidak membedakan suku dalam pergaulan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam pergaulan tidak boleh membedakan suku merupakan wujud pembinaan persatuan dan kesatuan sesuai Bhinneka Tunggal Ika, meski soal dan pilihan lain tercampur OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kalimat rusak dan tercampur syarat calon ('Sehat jasmani dan rohani') dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mengandung pernyataan salah tentang keanekaragaman dan tercampur fragmen soal politik."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pertanyaan dan beberapa pilihan tercampur teks OCR soal syarat jabatan publik.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1215",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berikut ini merupakan ciri-ciri UUD Amandemen – UUD Orba – UUD kabinet presidensil, kecuali … 1945",
+    "gambar_url": null,
+    "opsi_a": "Penyelenggara",
+    "opsi_b": "Menteri dibentuk oleh presiden",
+    "opsi_c": "Kekuasaan parlemen",
+    "opsi_d": "Presiden tidak berada di pengawasan langsung parlemen",
+    "opsi_e": "Setiap menteri bertanggung dari yang lain adalah ... pada parlemen A. Undang-undang B. Keputusan MPR",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kabinet presidensial adalah suatu Kabinet dimana pertanggungjawaban oleh presiden. Presiden merangkap jabatan sebagai perdana menteri sehingga pada menteri tidak bertanggung jawab kepada parlemen/DPR melainkan kepada presiden.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "kabinet presidensil, kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Menanyakan pengecualian ciri kabinet presidensial, namun tercampur teks urutan UUD."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pilihan hanya berisi satu kata terpotong ('Penyelenggara')."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menteri diangkat oleh presiden memang merupakan ciri sistem presidensial."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pilihan terpotong ('Kekuasaan parlemen') tanpa konteks kalimat utuh."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Presiden tidak bertanggung jawab langsung kepada parlemen adalah ciri sistem presidensial."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menteri bertanggung jawab pada parlemen adalah ciri sistem parlementer (bukan presidensial), namun teksnya tercampur fragmen soal hierarki peraturan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena teks pertanyaan dan pilihan jawaban tercampur OCR dua kolom antara materi UUD dan kabinet presidensial.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1216",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut ini bukan merupakan pemerintah mengandung makna bahwa… daerah, yaitu …",
+    "gambar_url": null,
+    "opsi_a": "Ciri kedaerahan tidak boleh ada dalam A. Gubernur pergaulan di masyarakat",
+    "opsi_b": "Walikota B. Adanya bermacam-macam suku dan",
+    "opsi_c": "DPRD adat istiadat tak perlu dirisaukan C. Dimuarakan pada kesatuan",
+    "opsi_d": "Bangsa kebhinnekaan sebagai kekayaan",
+    "opsi_e": "Keberadaan dan keanekaragaman tidak menghalangi persatuan mempertimbangkan pertimbangan dari …",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemerintah Daerah adalah penyelenggara Pemerintah Daerahh yang terdiri dari Gubernur, Bupati, Walikota, dan perangkat daerah.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pemerintah",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Fragmen soal mengenai unsur pemerintah daerah yang tercampur teks Bhinneka Tunggal Ika."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks mencampur potongan soal pergaulan masyarakat dengan unsur Gubernur."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Teks mencampur unsur Walikota dengan potongan soal keberagaman suku."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "DPRD bukan bagian dari eksekutif pemerintah daerah (melainkan unsur penyelenggara pemerintahan daerah/legislatif daerah), tetapi seluruh pilihan tercampur OCR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi potongan teks soal Bhinneka Tunggal Ika yang tidak berkaitan dengan struktur pemda."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi potongan kalimat persatuan dan frasa soal pertimbangan lembaga negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pertanyaan dan seluruh pilihan jawaban tercampur OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1217",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Berikut ini yang bukan merupakan",
+    "gambar_url": null,
+    "opsi_a": "Anda boleh mengebut, hanya jangan perlengkapan federal yang terdapat di jalan ini dalam bentuk pemerintahan Negara RIS",
+    "opsi_b": "Anda boleh ngebut, jangan hanya di adalah… jalan ini saja A. Presiden",
+    "opsi_c": "Anda boleh ngebut, di jalan ini saja B. Menteri",
+    "opsi_d": "Anda boleh ngebut, hanya di jalan ini C. Senat",
+    "opsi_e": "Anda hanya boleh ngebut, di jalan ini D. DPR saja E. DPA",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Yang bukan merupakan perlengkapan federal yang terdapat dalam pemerintahan Negara RIS adalah DPA. (D)",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Berikut ini yang bukan merupakan",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Teks soal terpotong; kelanjutannya mengenai perlengkapan federal RIS masuk ke dalam pilihan jawaban."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kalimat soal Bahasa Indonesia tentang rambu lalu lintas bercampur sisa pertanyaan Negara RIS."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi variasi kalimat soal Bahasa Indonesia bercampur pilihan Presiden."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi variasi kalimat soal Bahasa Indonesia bercampur pilihan Menteri."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi variasi kalimat soal Bahasa Indonesia bercampur pilihan Senat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan pembahasan, DPA bukan perlengkapan federal Negara RIS, tetapi teks pilihan jawaban tercampur penuh dengan soal Bahasa Indonesia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena teks soal terpotong dan seluruh pilihan tercampur OCR dua kolom dengan soal Bahasa Indonesia.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1218",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Contoh pelaksanaan politik luar negeri kata bermakna umum adalah ... yang bebas dan aktif berdasarkan",
+    "gambar_url": null,
+    "opsi_a": "Ia memetik gitarnya dengan sangat pancasila adalah… cepat dan lincah A. Mengirim pasukan perdamaian ke",
+    "opsi_b": "Olahraga secara teratur sangat baik wilayah konflik buat kesehatan jantung B. Ikut campur dan memihak salah satu",
+    "opsi_c": "Pak Karman memiliki hobi bersepeda blok",
+    "opsi_d": "Peternakan ayam milik Pak Khaerul C. Organisasi ekonomi yang Eropa berkembang sangat pesat sentris",
+    "opsi_e": "Ia menjual seluruh perkebunan D. Menghimpun Negara sepaham dan sawitnya setelah ayahnya meninggal. se-ideologi E. Memberikan bantuan senjata kepada",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Mengirim pasukan perdamaian wilayah konflik adalah defertilisasi = keadaan tidak subur pelaksanaan (kurang pupuk). (B) bebas dan aktif berdasarkan pancasila.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "politik luar negeri",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan tentang contoh politik luar negeri bebas aktif yang tercampur soal kata bermakna umum."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Di dalam teks pilihan ini terdapat jawaban 'Mengirim pasukan perdamaian ke wilayah konflik', namun bercampur dengan kalimat soal kata bermakna umum."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kalimat olahraga bercampur pilihan memihak salah satu blok yang bertentangan dengan prinsip bebas aktif."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kalimat hobi bersepeda bercampur pilihan organisasi ekonomi Eropa sentris."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kalimat peternakan ayam bercampur pilihan menghimpun negara se-ideologi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kalimat perkebunan sawit bercampur pilihan bantuan senjata."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena seluruh soal dan pilihan jawaban mengalami pencampuran OCR dua kolom.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1219",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pemindahan lokasi industry dari suatu",
+    "gambar_url": null,
+    "opsi_a": "Transmigrasi",
+    "opsi_b": "Di pasar ibu membeli sayur dan buah Negara maju ke Negara berkembang",
+    "opsi_c": "Ban mobil itu meledak atau dari Negara satu ke Negara lainnya",
+    "opsi_d": "Gelandangan itu memungut sisa-sisa disebut … makan daari tempat sampah",
+    "opsi_e": "Ia membacakan adiknya puisi tentang B. Relokasi hari kemerdekaan C. Emigrasi D. Urbanisasi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemindahan lokasi industry adalah King of pop. (A) Negara maju ke Negara atau dari Negara satu ke Negara lainnya disertasi. Syarat menjadi sarjana adalah disebut Relokasi. (B) membuat skripsi.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemindahan lokasi industry",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Istilah geografi ekonomi untuk pemindahan lokasi industri (relokasi) yang teksnya terpotong ke pilihan lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Transmigrasi adalah perpindahan penduduk antarpulau untuk pemerataan demografi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pilihan ini mencampur kalimat pasar dengan sambungan pertanyaan 'Negara maju ke Negara berkembang'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pilihan ini mencampur kalimat ban meledak dengan lanjutan pertanyaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun isinya kalimat tidak relevan ('Gelandangan itu...') sedangkan 'Relokasi' yang benar justru bergeser akibat OCR."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memuat istilah 'Relokasi' yang seharusnya tepat untuk pemindahan industri, namun bercampur kalimat puisi dan pilihan emigrasi/urbanisasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena soal dan pilihan tercampur OCR dua kolom serta kunci jawaban pada data asal menunjuk teks yang keliru.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1220",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Yang merupakan raja dari kerajaan",
+    "gambar_url": null,
+    "opsi_a": "Ken Arok",
+    "opsi_b": "Kan-tor Mataram lama adalah ...",
+    "opsi_c": "Li-ur",
+    "opsi_d": "Sin-ar B. Anusapati",
+    "opsi_e": "San-tan C. Sanjaya D. Tohjaya E. Ranggawuni",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Yang merupakan raja dari kerajaan Mataram lama adalah Sanjaya.",
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "raja dari kerajaan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pertanyaan tentang raja Kerajaan Mataram Lama yang tercampur soal pemenggalan suku kata."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ken Arok adalah pendiri sekaligus raja pertama Kerajaan Singasari, bukan Mataram Lama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi contoh pemenggalan kata ('Kan-tor') bercampur sambungan pertanyaan 'Mataram lama adalah ...'."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun isinya kata 'Li-ur' karena jawaban yang benar ('Sanjaya') tergeser ke teks OCR pada pilihan terakhir."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi contoh kata 'Sin-ar' bercampur nama raja Singasari Anusapati."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memuat nama Raja Sanjaya (pendiri Kerajaan Mataram Kuno) yang bercampur teks pemenggalan kata dan nama raja Singasari."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena soal dan pilihan tercampur OCR dua kolom dengan soal pemenggalan suku kata.",
+      "perlu_review_manual": true
+    }
+  }
+]

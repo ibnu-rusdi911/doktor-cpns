@@ -1,0 +1,1422 @@
+[
+  {
+    "id_soal": "TWK-1254",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Komponen utama dalam sistem pertahanan negara Republik Indonesia adalah ……",
+    "gambar_url": null,
+    "opsi_a": "Rakyat Polri",
+    "opsi_b": "Pemerintah",
+    "opsi_c": "TNI",
+    "opsi_d": "Polri",
+    "opsi_e": "Hansip",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Komponen utama",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Unsur inti pertahanan negara dalam Sishankamrata (UU No. 3 Tahun 2002)."
+        },
+        {
+          "frasa": "sistem pertahanan negara",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Pembagian peran TNI (pertahanan) dan Polri (keamanan/kamtibmas)."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rakyat merupakan komponen cadangan dan pendukung, sedangkan Polri bertugas di bidang keamanan dan ketertiban masyarakat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pemerintah adalah penyelenggara kebijakan pertahanan negara, bukan komponen utama tempur."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 30 Ayat (2) UUD 1945 dan UU Pertahanan Negara, TNI adalah komponen utama dalam sistem pertahanan negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Polri berperan sebagai alat negara yang menjaga keamanan dan ketertiban masyarakat serta penegakan hukum."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hansip termasuk komponen pendukung/perlindungan masyarakat, bukan komponen utama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Sishankamrata (Pasal 30 UUD 1945): Komponen utama pertahanan = TNI; keamanan/kamtibmas = Polri; komponen cadangan/pendukung = rakyat.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1255",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pihak yang berwenang dan bertanggung jawab atas pengerahan kekuatan Tentara Nasional Indonesia adalah ……",
+    "gambar_url": null,
+    "opsi_a": "Kepala Staf Angkatan",
+    "opsi_b": "Panglima ABRI",
+    "opsi_c": "Kodam",
+    "opsi_d": "Menhankam",
+    "opsi_e": "Presiden",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pengerahan kekuatan Tentara Nasional Indonesia",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kewenangan pengerahan kekuatan TNI berada di tangan Presiden sebagai pemegang kekuasaan tertinggi atas angkatan bersenjata."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kepala Staf Angkatan memimpin pembinaan matra masing-masing, bukan pemegang otoritas pengerahan kekuatan nasional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Panglima TNI memimpin operasional harian TNI di bawah otoritas Presiden."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun keliru secara konstitusional karena Kodam adalah komando kewilayahan AD, bukan pemegang wewenang pengerahan TNI."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menteri Pertahanan mengurusi kebijakan pertahanan, bukan pengerahan komando tempur secara langsung."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Sesuai Pasal 10 UUD 1945 dan UU TNI, Presiden adalah pihak yang berwenang dan bertanggung jawab atas pengerahan kekuatan TNI."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena kunci jawaban pada data asal ('Kodam') keliru secara ketatanegaraan; wewenang pengerahan TNI ada pada Presiden.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1256",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Dalam memberikan amnesti dan abolisi Presiden memperhatikan pertimbangan ……",
+    "gambar_url": null,
+    "opsi_a": "MPR",
+    "opsi_b": "DPR",
+    "opsi_c": "MA",
+    "opsi_d": "DPA",
+    "opsi_e": "Hakim Agung",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "amnesti dan abolisi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Hak prerogatif Presiden Pasal 14 Ayat (2) UUD 1945 yang memerlukan pertimbangan lembaga legislatif."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR berwenang mengubah UUD serta melantik Presiden/Wakil Presiden, bukan pemberi pertimbangan amnesti dan abolisi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 14 Ayat (2) UUD 1945, Presiden memberi amnesti dan abolisi dengan memperhatikan pertimbangan DPR."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mahkamah Agung (MA) memberikan pertimbangan untuk grasi dan rehabilitasi (Pasal 14 Ayat 1), bukan amnesti dan abolisi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPA telah dihapuskan melalui amandemen keempat UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hakim Agung adalah pejabat peradilan di MA, bukan lembaga pemberi pertimbangan amnesti."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pasal 14 UUD 1945: Grasi & Rehabilitasi -> pertimbangan MA; Amnesti & Abolisi -> pertimbangan DPR.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1257",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berdasarkan UUD 1945 pasal 14 ayat 1 hasil amandemen, Presiden memberi grasi dan rehabilitasi memperhatikan pertimbangan……",
+    "gambar_url": null,
+    "opsi_a": "MPR",
+    "opsi_b": "DPR",
+    "opsi_c": "MA",
+    "opsi_d": "DPA",
+    "opsi_e": "Hakim Agung",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pasal 14 ayat 1",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Ketentuan konstitusional mengenai pemberian grasi dan rehabilitasi oleh Presiden."
+        },
+        {
+          "frasa": "grasi dan rehabilitasi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Hak prerogatif yudisial Presiden yang melibatkan pertimbangan peradilan tertinggi."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak terlibat dalam proses pemberian grasi dan rehabilitasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "DPR memberikan pertimbangan untuk amnesti dan abolisi (Pasal 14 Ayat 2), bukan grasi dan rehabilitasi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 14 Ayat (1) UUD 1945, Presiden memberi grasi dan rehabilitasi dengan memperhatikan pertimbangan Mahkamah Agung (MA)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dewan Pertimbangan Agung (DPA) telah dihapuskan pasca-amandemen UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pertimbangan diberikan secara kelembagaan oleh Mahkamah Agung, bukan Hakim Agung secara perorangan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Grasi & Rehabilitasi (Pasal 14 Ayat 1) = pertimbangan MA; Amnesti & Abolisi (Pasal 14 Ayat 2) = pertimbangan DPR.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1258",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pihak yang berhak untuk melakukan peradilan kasasi dalam sistem peradilan di negara RI adalah ……",
+    "gambar_url": null,
+    "opsi_a": "DPA",
+    "opsi_b": "Badan Peradilan",
+    "opsi_c": "Mahkamah Militer",
+    "opsi_d": "Mahkamah Agung",
+    "opsi_e": "Peradilan Tinggi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "peradilan kasasi",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Upaya hukum tingkat tertinggi atas putusan pengadilan banding dalam sistem peradilan di bawah MA."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPA adalah lembaga pertimbangan era sebelum amandemen, bukan lembaga peradilan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Badan peradilan terlalu umum dan mencakup peradilan tingkat pertama maupun banding."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Peradilan militer hanya mengadili tindak pidana prajurit TNI pada tingkat pertama/banding."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 24A Ayat (1) UUD 1945, Mahkamah Agung berwenang mengadili pada tingkat kasasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Peradilan Tinggi merupakan pengadilan tingkat banding, bukan tingkat kasasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Hierarki peradilan: Tingkat pertama (PN/PA/PTUN) -> Banding (PT) -> Kasasi & Peninjauan Kembali (Mahkamah Agung).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1259",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Jika presiden dan wakil presiden mangkat, berhenti, diberhentikan atau tidak dapat melaksanakan kewajibannya dalam masa jabatan secara bersamaan, maka pelaksanaan tugas kepresidenan adalah ……",
+    "gambar_url": null,
+    "opsi_a": "Ketua MPR, Ketua DPR",
+    "opsi_b": "Ketua MPE, Ketua DPR dan para Menteri",
+    "opsi_c": "MA dan Menteri Dalam Negeri",
+    "opsi_d": "MA, Jaksa Agung dan para Menteri",
+    "opsi_e": "Menteri Dalam Negeri, Menteri Luar Negeri dan Menteri Pertahanan",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "secara bersamaan",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Kondisi kekosongan jabatan Presiden dan Wakil Presiden secara serentak (Pasal 8 Ayat 3 UUD 1945)."
+        },
+        {
+          "frasa": "pelaksanaan tugas kepresidenan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Triumvirat tiga menteri pelaksana tugas kepresidenan sementara sebelum MPR memilih pengganti."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pimpinan MPR dan DPR tidak menjalankan tugas eksekutif kepresidenan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UUD 1945 tidak menugaskan Ketua MPR/DPR sebagai pelaksana tugas kepresidenan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Agung merupakan kekuasaan yudikatif yang terpisah dari pelaksana tugas eksekutif."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MA dan Jaksa Agung tidak termasuk triumvirat pelaksana tugas kepresidenan dalam UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 8 Ayat (3) UUD 1945, jika Presiden dan Wakil Presiden berhalangan tetap secara bersamaan, pelaksana tugas kepresidenan adalah Mendagri, Menlu, dan Menhan secara bersama-sama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Presiden & Wapres kosong bersamaan (Pasal 8 Ayat 3) = Triumvirat: Mendagri + Menlu + Menhan (maksimal 30 hari MPR bersidang).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1260",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pengangkatan dan pemberhentian anggota Komisi Yudisial dilakukan oleh Presiden dengan persetujuan…",
+    "gambar_url": null,
+    "opsi_a": "MA MPR",
+    "opsi_b": "DPA",
+    "opsi_c": "DPR",
+    "opsi_d": "MPR",
+    "opsi_e": "Hakim Agung",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "anggota Komisi Yudisial",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mekanisme pengisian jabatan anggota KY dalam Pasal 24B Ayat (3) UUD 1945."
+        },
+        {
+          "frasa": "dengan persetujuan",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Lembaga legislatif yang memberikan persetujuan atas pengangkatan dan pemberhentian anggota KY oleh Presiden."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MA dan MPR bukan pihak yang memberikan persetujuan pengangkatan anggota KY."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPA sudah dihapuskan dari struktur ketatanegaraan Indonesia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan Pasal 24B Ayat (3) UUD 1945, anggota Komisi Yudisial diangkat dan diberhentikan oleh Presiden dengan persetujuan DPR."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "MPR tidak berwenang memberikan persetujuan pengangkatan anggota KY."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hakim Agung adalah objek pengawasan perilaku oleh KY, bukan pihak yang menyetujui pengangkatannya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Anggota KY (Pasal 24B Ayat 3): diangkat dan diberhentikan oleh Presiden dengan persetujuan DPR.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1261",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "1. Negara menghendaki persatuan 2. Negara hendak mewujudkan keadilansosial bagi seluruh rakyat 3. Negara yang berkedaulatan rakyat 4. Negara Beketuhanan Yang Maha Esa. Urutan empat pokok pikiran yang terkandung dalam pembukaan UUD 1945 adalah ...",
+    "gambar_url": null,
+    "opsi_a": "1,2,3,4",
+    "opsi_b": "1,2,3,4",
+    "opsi_c": "4,3,2,1",
+    "opsi_d": "1,3,2,4",
+    "opsi_e": "1,2,4,3",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "empat pokok pikiran yang terkandung dalam pembukaan UUD 1945",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Urutan empat pokok pikiran Pembukaan UUD 1945: Persatuan, Keadilan Sosial, Kedaulatan Rakyat, Ketuhanan YME."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Urutan 1, 2, 3, 4 sudah tepat menggambarkan keempat pokok pikiran Pembukaan UUD 1945, namun terdapat pilihan lain yang bernilai sama persis."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Memiliki teks urutan '1,2,3,4' yang identik/duplikat dengan pilihan kunci sehingga soal bermasalah secara teknis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Urutan terbalik dan tidak sesuai dengan sistematika Penjelasan UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menukar urutan keadilan sosial dengan kedaulatan rakyat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menukar urutan kedaulatan rakyat dengan Ketuhanan Yang Maha Esa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena terdapat dua pilihan jawaban yang identik ('1,2,3,4').",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1262",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Tata urutan perundang- undangan menurut TAP MPR No III/ MPR/ 2000 adalah",
+    "gambar_url": null,
+    "opsi_a": "UU Perpu, Peraturan Pemerintah,,Keppres, Peraturan Daerah",
+    "opsi_b": "UUD 1945, TAP MPR, Peraturan Pemerintah, Undang- Undang, UU Perpu,Keppres, Peraturan Daerah",
+    "opsi_c": "UUD 1945, TAP MPR, Peraturan Pemerintah, Undang- Undang, Kepres, UU Perpu, Peraturan Daerah",
+    "opsi_d": "UUD 1945, TAP MPR,UU Perpu, Undang- Undang, Peraturan Pemerintah,Keppres, Peraturan Daerah",
+    "opsi_e": "UUD 1945, TAP MPR, Peraturan Pemerintah, Undang- Undang, UU Perpu,, Keppres, Peraturan Daerah",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "TAP MPR No III/ MPR/ 2000",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Tata urutan peraturan perundang-undangan: UUD 1945, TAP MPR, UU, Perpu, PP, Keppres, Perda."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun teksnya terpotong di awal sehingga kehilangan UUD 1945 dan TAP MPR."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menempatkan Peraturan Pemerintah di atas Undang-Undang dan Perpu, yang keliru secara hierarki."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menempatkan PP dan Keppres di atas Perpu, tidak sesuai TAP MPR No. III/MPR/2000."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menempatkan Perpu di atas Undang-Undang, padahal dalam TAP MPR III/2000 UU berada di urutan ke-3 dan Perpu ke-4."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menempatkan Peraturan Pemerintah di atas Undang-Undang dan Perpu."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena teks pilihan kunci terpotong di bagian awal sehingga susunan tata urutan tidak lengkap.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1263",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pada tanggal 22 Juni 1945 Panitia Sembilan mengadakan sidang dan menghasilkan keputusan yang lebih dikenal Piagam Jakarta (Jakarta Charter), istilah ini dimunculkan oleh :",
+    "gambar_url": null,
+    "opsi_a": "Ir. Soekarno",
+    "opsi_b": "Mr. Moh Yamin",
+    "opsi_c": "Muhamad Hatta",
+    "opsi_d": "Radjiman Wideodiningrat",
+    "opsi_e": "K.H Mansur",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Piagam Jakarta (Jakarta Charter), istilah ini dimunculkan oleh",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Tokoh yang menamai rumusan Panitia Sembilan tanggal 22 Juni 1945 sebagai Piagam Jakarta."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Ir. Soekarno adalah Ketua Panitia Sembilan sekaligus pencetus istilah Pancasila, bukan penama Piagam Jakarta."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Istilah Piagam Jakarta (Jakarta Charter) pertama kali dimunculkan oleh Mr. Muhammad Yamin untuk menamai naskah mukadimah hasil sidang Panitia Sembilan 22 Juni 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mohammad Hatta adalah Wakil Ketua Panitia Sembilan yang berperan dalam perubahan sila pertama pada 18 Agustus 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "dr. Radjiman Wedyodiningrat merupakan Ketua BPUPKI, bukan pengusul istilah Piagam Jakarta."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "K.H. Mas Mansur merupakan salah satu tokoh Empat Serangkai dan anggota BPUPKI, bukan pencetus nama Piagam Jakarta."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Panitia Sembilan (22 Juni 1945): diketuai Soekarno, istilah 'Piagam Jakarta' dicetuskan oleh Mr. Moh. Yamin.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1264",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Pemilihan ketua dan wakil ketua Mahkamah Agung sebagaimana diatur dalam UUD 1945 dilakukan...",
+    "gambar_url": null,
+    "opsi_a": "Presiden",
+    "opsi_b": "Presiden dengan persetujuan DPA",
+    "opsi_c": "Presiden dengan persetujuan MA",
+    "opsi_d": "Presiden dengan persetujuan DPR",
+    "opsi_e": "Hakim Agung",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pemilihan ketua dan wakil ketua Mahkamah Agung",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Mekanisme internal pemilihan pimpinan MA sesuai Pasal 24A Ayat (4) UUD 1945."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden tidak memilih Ketua dan Wakil Ketua MA demi menjaga independensi kekuasaan kehakiman."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPA sudah dihapus dan Presiden tidak memilih pimpinan MA."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Presiden hanya mengesahkan/meresmikan, bukan memilih pimpinan MA dengan persetujuan MA."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "DPR memberikan persetujuan atas calon Hakim Agung usulan KY, bukan memilih Ketua dan Wakil Ketua MA."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sesuai Pasal 24A Ayat (4) UUD 1945, Ketua dan Wakil Ketua Mahkamah Agung dipilih dari dan oleh para Hakim Agung."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Calon Hakim Agung = diusulkan KY, disetujui DPR, ditetapkan Presiden; Ketua & Wakil Ketua MA = dipilih dari dan oleh Hakim Agung.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1265",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Dari tinjauan historis palaksanaan demokrasi terpimpin di Indonesia dilakukan dengan cara sebagai berikut ;",
+    "gambar_url": null,
+    "opsi_a": "merangkul golongan komunis",
+    "opsi_b": "merangkul angkatan udara",
+    "opsi_c": "menyingkirkan Masyumi dan PSI",
+    "opsi_d": "merangkul Muhammadiyah",
+    "opsi_e": "merangkul angkatan darat",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "palaksanaan demokrasi terpimpin",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Politik Nasakom (Nasionalis, Agama, Komunis) pada masa Demokrasi Terpimpin 1959–1965."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara historis, pelaksanaan Demokrasi Terpimpin ditandai oleh konsep Nasakom yang merangkul golongan komunis (PKI) sebagai kekuatan politik utama di sisi Presiden."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kedekatan dengan Angkatan Udara bukanlah ciri kebijakan politik ideologis utama Demokrasi Terpimpin seperti Nasakom."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pembubaran Masyumi dan PSI memang terjadi tahun 1960, namun corak utama sistem politik Demokrasi Terpimpin adalah merangkul PKI dalam poros Nasakom."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Muhammadiyah bukan poros politik kekuasaan utama yang dirangkul dalam skema Nasakom."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Angkatan Darat justru kerap berseberangan secara politik dengan PKI pada masa Demokrasi Terpimpin."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Demokrasi Terpimpin (1959–1965) = poros Nasakom, PKI dirangkul dalam konstelasi kekuasaan.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1266",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Penyelesaian konflik RI- GAM dilakukan perundingan yang dimediatori asing, dilaksanakan di .....",
+    "gambar_url": null,
+    "opsi_a": "Washington DC, AS",
+    "opsi_b": "London Inggris",
+    "opsi_c": "Helsinky, Finlandia",
+    "opsi_d": "Swedia",
+    "opsi_e": "Austria",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "konflik RI- GAM",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Perundingan damai antara Pemerintah RI dan Gerakan Aceh Merdeka tahun 2005."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Washington DC bukan lokasi penandatanganan nota kesepahaman damai RI–GAM."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "London bukan tempat perundingan damai RI–GAM."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Perundingan damai RI–GAM yang dimediasi Crisis Management Initiative (CMI) berlangsung dan menghasilkan MoU Helsinki di Helsinki, Finlandia pada 15 Agustus 2005."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Swedia hanya menjadi tempat tinggal pimpinan GAM di pengasingan, bukan lokasi perundingan MoU 2005."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Austria bukan tempat perundingan damai RI–GAM."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perundingan damai RI–GAM (15 Agustus 2005) = MoU Helsinki di Finlandia.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1268",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Diukur dari garis pangkal laut terluar, Zona Ekonomi Ekslusif Indonesia ditatapkan selebar.....",
+    "gambar_url": null,
+    "opsi_a": "350 mil laut",
+    "opsi_b": "300 mil laut",
+    "opsi_c": "200 mil laut",
+    "opsi_d": "20 mil laut",
+    "opsi_e": "12 mil laut",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Zona Ekonomi Ekslusif Indonesia",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Lebar ZEE Indonesia ditetapkan sejauh 200 mil laut dari garis pangkal."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Batas 350 mil laut merupakan batas maksimal klaim landas kontinen tertentu dalam UNCLOS, bukan ZEE."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Angka 300 mil laut bukan batas zona maritim yang diatur hukum laut internasional."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Zona Ekonomi Eksklusif (ZEE) Indonesia ditetapkan selebar 200 mil laut diukur dari garis pangkal laut wilayah Indonesia."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Angka 20 mil laut bukan batas resmi zona maritim (zona tambahan adalah 24 mil laut)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Lebar 12 mil laut merupakan batas laut teritorial, bukan ZEE."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Batas wilayah laut Indonesia: Teritorial = 12 mil laut, Zona Tambahan = 24 mil laut, ZEE = 200 mil laut.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1269",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Pulau Nusakambangan disamping sebagai pusat lembaga pemasyarakatan memiliki potensi wisata yang sangat indah. Pulai Nusa kambangan terletak pada....",
+    "gambar_url": null,
+    "opsi_a": "7º47 LS dan 109º BT",
+    "opsi_b": "5º40 LS dan 110º BT",
+    "opsi_c": "5º40 LS dan 115°BT",
+    "opsi_d": "6 ° LS dan 110° BT",
+    "opsi_e": "6°5 LS dan 110° BT",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Pulau Nusakambangan",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Koordinat geografis Pulau Nusakambangan di pesisir selatan Cilacap, Jawa Tengah."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara astronomis, Pulau Nusakambangan terletak di selatan Jawa Tengah pada koordinat sekitar 7°47' LS dan 109° BT."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Lintang 5°40' LS berada jauh di sebelah utara garis pantai selatan Jawa (sekitar wilayah Laut Jawa/Banten utara)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Koordinat 5°40' LS dan 115° BT berada di sekitar perairan utara Bali/Laut Jawa bagian timur."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Koordinat 6° LS dan 110° BT berada di perairan utara Jawa Tengah/Jepara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Koordinat 6°5' LS dan 110° BT berada di sebelah utara Pulau Jawa."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Pulau Nusakambangan di selatan Cilacap, Jawa Tengah = koordinat 7°47' LS dan 109° BT.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1271",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Bantuan Langsung Tunai ( BLT ) yang disalurkan pemerintah kepada rakyat miskin bertujuan untuk.",
+    "gambar_url": null,
+    "opsi_a": "Memberantas masalah kemiskinan",
+    "opsi_b": "Meringankan beban ekonomi masyarakat kaibat kenaikan harga BBM",
+    "opsi_c": "Mensubsidi rakyat secara langsung",
+    "opsi_d": "Meminimalisir resistansi dalam masyarakat terhadap kenaikan harga BBM",
+    "opsi_e": "Mengatasi dampak krisis ekonomi",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Bantuan Langsung Tunai ( BLT )",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Program kompensasi sosial pemerintah saat penyesuaian subsidi bahan bakar minyak."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "BLT bersifat bantuan tunai sementara untuk daya beli, bukan program struktural pemberantasan kemiskinan secara menyeluruh."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tujuan utama penyaluran BLT oleh pemerintah adalah meringankan beban ekonomi masyarakat miskin akibat dampak kenaikan harga BBM."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Mensubsidi rakyat secara langsung hanya menjelaskan mekanisme penyaluran, bukan tujuan sosial-ekonominya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Meminimalisir resistansi politik bukanlah tujuan substantif kesejahteraan masyarakat miskin."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Mengatasi dampak krisis ekonomi terlalu luas dibanding konteks kompensasi kenaikan harga BBM."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "BLT BBM = jaring pengaman sosial untuk meringankan beban ekonomi masyarakat miskin akibat kenaikan harga BBM.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1272",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Susunan kebijakan Pemerintah Daerah Otonom Menurut UU no 22 Th 1999 terdiri dari....",
+    "gambar_url": null,
+    "opsi_a": "Kepala Daerah, Ketua DPRD, dinas –dinas",
+    "opsi_b": "Kepala Daerah, Ketua DPRD, Badan Eksekutif Daerah",
+    "opsi_c": "Kepala Daerah dan dinas – dinas",
+    "opsi_d": "Kepala Daerah dan Muspida",
+    "opsi_e": "Kepala Daerah dan DPRD",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "UU no 22 Th 1999",
+          "peran": "angka_atau_syarat",
+          "catatan_singkat": "Undang-Undang Pemerintahan Daerah pertama era Reformasi yang mengatur susunan Pemda Otonom."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dinas-dinas merupakan perangkat daerah pelaksana, sedangkan unsur pimpinan pemerintahan daerah otonom menurut UU 22/1999 adalah Kepala Daerah dan DPRD."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "UU No. 22 Tahun 1999 tidak menggunakan istilah Badan Eksekutif Daerah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak mencantumkan DPRD sebagai unsur perwakilan rakyat daerah dalam susunan pemerintahan daerah otonom."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Muspida adalah forum koordinasi pimpinan daerah, bukan susunan formal pemerintah daerah otonom."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Menurut Pasal 14 UU No. 22 Tahun 1999, di daerah dibentuk DPRD sebagai badan legislatif daerah dan Pemerintah Daerah sebagai badan eksekutif daerah (Kepala Daerah dan perangkatnya)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Menurut UU No. 22 Tahun 1999, penyelenggara pemerintahan daerah otonom terdiri dari Kepala Daerah dan DPRD.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1273",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Ada pun tujuan dari bela negara. Di bawah ini yang bukan tujuan diadakan bela negara yaitu…",
+    "gambar_url": null,
+    "opsi_a": "Melestarikan budaya bangsa sesuai dengan nilai-nilai pancasila dan UUD 1945",
+    "opsi_b": "Melatih kecepatan, ketangkasan, ketepatan individu dalam melaksanakan kegiatan",
+    "opsi_c": "Mempertahankan kelangsungan hidup bangsa dan negara",
+    "opsi_d": "Menjaga identitas dan integritas bangsa/ negara",
+    "opsi_e": "Berbuat yang terbaik bagi bangsa dan negara Yang tujuan diadakan bela negara yaitu melatih kecepatan, ketangkasan, ketepatan individu dalam melaksanakan kegiatan.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "yang bukan tujuan diadakan bela negara",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Mencari pernyataan yang tidak termasuk tujuan bela negara."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Melestarikan budaya bangsa sesuai Pancasila dan UUD 1945 termasuk bagian dari tujuan bela negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Melatih kecepatan, ketangkasan, dan ketepatan individu merupakan tujuan latihan ketangkasan/olahraga, bukan tujuan bela negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Mempertahankan kelangsungan hidup bangsa dan negara merupakan tujuan utama bela negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menjaga identitas dan integritas bangsa/negara termasuk tujuan bela negara."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berbuat terbaik bagi bangsa adalah tujuan bela negara, tetapi teks pilihannya bocor memuat kalimat pembahasan kunci."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pilihan terakhir mengalami kebocoran teks kunci/pembahasan pada data asal.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1274",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Makna dari pembukaan UUD 1945 alinea pertama adalah…",
+    "gambar_url": null,
+    "opsi_a": "Momentum kemerdekaan",
+    "opsi_b": "Bangsa Indonesia menentang adanya penjajahan",
+    "opsi_c": "Kemerdekaan harus diisi oleh program pembangunan",
+    "opsi_d": "Kemerdekaan adalah tujuan akhir dari sebuah negara yang dijajah",
+    "opsi_e": "Bangsa Indonesia mengakui dan percaya adanya Tuhan Yang Maha Esa Makna dari pembukaan UUD 1945 alinea pertama adalah Bangsa Indonesia menentang adanya penjajahan.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pembukaan UUD 1945 alinea pertama",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Alinea pertama menegaskan kemerdekaan adalah hak segala bangsa dan penjajahan harus dihapuskan."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Momentum kemerdekaan merupakan makna alinea kedua Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Alinea pertama Pembukaan UUD 1945 menegaskan dalil objektif dan subjektif bahwa bangsa Indonesia menentang segala bentuk penjajahan di atas dunia."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pengisian kemerdekaan melalui pembangunan tujuan negara tercantum pada alinea keempat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kemerdekaan bukanlah tujuan akhir, melainkan pintu gerbang menuju negara merdeka, bersatu, berdaulat, adil, dan makmur (alinea kedua)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pengakuan atas rahmat Tuhan adalah makna alinea ketiga, dan teks pilihannya bocor memuat kalimat pembahasan kunci."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pilihan terakhir mengalami kebocoran teks pembahasan kunci jawaban.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1278",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Pedoman penghayatan dan pengamalan pancasila di bawah ini yang sesuai dengan pengamalan sila keempat adalah… Pedoman penghayatan dan pengamalan pancasila yang sesuai dengan pengamalan sila keempat adalah Keputusan yang diambil harusdapat dipertanggungjawabkan secara moral kepada Tuhan Yang Maha Esa, menjunjung tinggi harkat dan martabat manusia, nilai-nilaikebenaran dan keadilan mengutamakan persatuan dan kesatuan demi kepentingan bersama. Dalam suatu kelompok masyarakat terkadang mereka menolak adanya program pelayanan yang dilakukan oleh pemerintah, hal ini disebabkan mereka menganggap bahwa apa yang mereka miliki sudah cukup baik sehingga tidak 12 perlu menerima hal baru dan tidak mungkin berubah. Pernyataan tersebut merupakan faktor penghambat perubahan TWK budaya yaitu ....",
+    "gambar_url": null,
+    "opsi_a": "Kurangnya interaksi dengan masyarakat lain",
+    "opsi_b": "Perkembangan ilmu pengetahuan yang lambat",
+    "opsi_c": "Terlalu menganggungkan tradisi",
+    "opsi_d": "Permasalahan yang disebabkan karena pemberi inovasi dari luar",
+    "opsi_e": "Masyarakat hidup terisolasi Faktor penghambat perubahan budaya sesuai paragraf tersebut adalah kurangnya interaksi dengan masyarakat lain. Berita palsu tentang penyebab tenggelamnya KRI Nanggala-402 di perairan Bali banyak dijumpai di media sosial. Salah satunya menyebutkan bahwa tenggelamnya kapal selam buatan Jerman itu akibat tembakan rudal kapal selam kelas nuklir Prancis SSN Emeraude. Agar lebih meyakinkan, pembuat hoax menyebut informasi itu didapat dari 13 intelijen Jerman. TWK Menyebarkan berita hoax adalah penyimpangan dari sila… A. Pertama B. Kedua C. Ketiga D. Keempat E. kelima Menyebarkan berita hoax adalah penyimpangan dari sila kedua, sebab menyebarkan berita palsu merupakan pelanggaran terhadapan HAM dan dapat menjatuhkan martabat orang lain. Ritual bersih-bersih klenteng dilaksanakan pihak kelenteng Sam Po Khong. Puluhan patung dan peralatan di dalam ruang sembahyang dikeluarkan untuk dibersihkan. Pembersihan tersebut diikuti oleh masyarakat lintas agama mulai 14 suster gereja, banser hingga TNI Polri. Masyarakat membina kerukunan hidup diantara sesama umat beragama. Hal TWK ini merupakan nilai Pancasila sila berlambang… A. Kepala banteng B. Pohon beringin C. Rantai D. Bintang E. Padi dan kapas Masyarakat membina kerukunan hidup diantara sesama umat beragama. Hal ini merupakan nilai Pancasila sila pertama yang berlambang bintang. Eksploitasi besar-besaran terhadap sumber daya alam Indonesia yang dilakukan oleh perusahaan asing telah 15 mengakibatkan kerusakan alam yang masif. Hal tersebut dilakukan demi menguntungkan sebagian kelompok saja. TWK Hal ini tentunya sangat bertentangan dengan pancasila khsusnya sila… A. 1 B. 2 Eksploitasi besar-besaran terhadap sumber daya alam Indonesia yang dilakukan oleh perusahaan asing telah 15 mengakibatkan kerusakan alam yang masif. Hal tersebut dilakukan demi menguntungkan sebagian kelompok saja.Hal TWK ini tentunya sangat bertentangan dengan pancasila khsusnya sila… C. 3 D. 4 E. 5 Eksploitasi besar-besaran terhadap sumber daya alam Indonesia sangat bertentangan dengan pancasila sila kelima. Perdagangan orang sudah terjadi sejak lama dan masih berlangsung sampai saat ini. Pada masa pandemi COVID-19 16 tahun 2020, perdagangan orang mengalami kenaikan kasus menjadi 400 kasus, padahal pada tahun 2019 berjumlah TWK 213 kasus. Kasus tersebut sangat menyimpang sebab tidak sesuai dengan… A. sila 1 B. sila 2 C. sila 3 D. sila 4 E. sila 5 Perdagangan manusia sudah terjadi sejak lama dan masih berlangsung tidak sesuai dengan sila kedua, sebab melanggar nilai-nilai kemanusiaan. Bandung - Massa aksi buruh dari berbagai serikat kerja mulai berdatangan ke Gedung Sate Bandung. Massa aksi datang untuk menyampaikan aspirasi dalam memperingati hari buruh atau May Day. Pada Sabtu (1/5/2021) pukul 10.55 WIB, massa sudah berbaris di depan Gedung Sate Bandung, Jalan Diponegoro, Kota Bandung. Mengenakan seragam serikat kerjanya, mereka kompak berbaris dengan jarak yang lebar. Mereka pun tetap memperhatikan protokol kesehatan dengan memakai masker dan juga menjaga jarak. Bahkan 17 koordinator menggunakan pengeras suara terus mengingatkan massa untuk tetap menjaga protokol kesehatan. TWK Aksi di atas dilakukan demi menjaga nilai pancasila khususnya sila ke… A. 1 B. 2 C. 3 D. 4 Bandung - Massa aksi buruh dari berbagai serikat kerja mulai berdatangan ke Gedung Sate Bandung. Massa aksi datang untuk menyampaikan aspirasi dalam memperingati hari buruh atau May Day. Pada Sabtu (1/5/2021) pukul 10.55 WIB, massa sudah berbaris di depan Gedung Sate Bandung, Jalan Diponegoro, Kota Bandung. Mengenakan seragam serikat kerjanya, mereka kompak berbaris dengan jarak yang lebar. Mereka pun tetap memperhatikan protokol kesehatan dengan memakai masker dan juga menjaga jarak. Bahkan 17 koordinator menggunakan pengeras suara terus mengingatkan massa untuk tetap menjaga protokol kesehatan. TWK Aksi di atas dilakukan demi menjaga nilai pancasila khususnya sila ke… E. 5 Aksi tersebut sesuai dengan nilai pancasila sila kedua, menjunjung tinggi nilai kemanusiaan dengan cara mematuhi protokol kesehatan satu sama lain agar tidak saling menularkan virus. 18 Setiap negara memiliki sifat tidak tetap dan harus mengalami perubahan. Oleh karena itu, harus dikembangkan pola TWK pemerintahan yang relatif tahan terhadap gejolak yang akan datang. Hal ini disebut dengan… A. Kompleksitas B. Keragaman C. Dinamika D. Integritas E. Pluralitas Setiap negara memiliki sifat tidak tetap dan harus mengalami perubahan. Oleh karena itu, harus dikembangkan pola pemerintahan yang relatif tahan terhadap gejolak yang akan datang. Hal ini disebut dengan dinamika. Di Yayasan galuh, jumlah pasien usia remaja justru mendominasi, mulai dari remaja putus sekolah, remaja yang 19 masih sekolah, remaja yang tidak diurusi keluarga, hingga remaja yang memiliki obsesi tinggi, tetapi tidak TWK kesampaian. Kalimat inti dari kalimat tersebut adalah ... A. Mulai remaja putus sekolah sampai remaja obsesi tinggi ada di Yayasan Galuh B. Yayasan Galuh didominasikan oleh berbagai masalah remaja C. Obsesi remaja tidak kesampaian D. Pasien usia remaja memiliki obsesi tinggi E. Jumlah pasien usia remaja mendominasi Di Yayasan galuh, jumlah pasien usia remaja justru mendominasi, mulai dari remaja putus sekolah, remaja yangmasih 19 sekolah, remaja yang tidak diurusi keluarga, hingga remaja yang memiliki obsesi tinggi, tetapi tidakkesampaian. TWK Kalimat inti dari kalimat tersebut adalah ... Kalimat inti dari kalimat tersebut adalah jumlah pasien usia remaja mendominasi. PT Akses memiliki komitmen untuk selalu menangangi risiko-risiko yang berkaitan dengan keselamatan bekerja. Langkah pertama untuk mencapai prestasi kerja tanpa cacat adalah dengan memastikan tingkat motivasi dan partisipasi karyawan yang tinggi dalam mencegah terjadinya kecelakaan. Di samping itu, karyawan harus mengecek dan membenahi adanya kerusakan. PT Akses yakin bahwa penciptaan lingkungan kerja yang aman dapat memberikan kinerja yang baik. Dengan bantuan teknologi baru, PT Akses terus berupaya membuat kegiatan operasionalnya lebih aman, sehat, dan ramah lingkungan. Di PT Akses, kesempurnaan dalam masalah keselamatan, 20 kesehatan, dan perlindungan lingkungan merupakan unsur inti yang diterapkan sebagai budaya organisasi. TWK Simpulan teks tersebut yang paling tepat adalah…. A. Lingkungan kerja yang aman akan menghasilkan kinerja yang baik B. PT Akses sangat peduli terhadap keselamatan kerja karyawan C. PT Akses menetapkan dua langkah untuk mencapai prestasi kerja D. Teknologi baru dapat membuat kegiatan di PT Akses lebih aman E. Motivasi dan partisipasi karyawan PT Akses ditingkatkan Simpulan teks tersebut yang paling tepat adalah PT Akses sangat peduli terhadap keselamatan kerja karyawan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "pengamalan sila keempat",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Judul soal awal tentang sila keempat, namun badan teks tercampur belasan soal dan pembahasan lain."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Merujuk pada salah satu jawaban soal sosiologi di dalam teks gabungan, bukan soal sila keempat di awal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Tercatat sebagai kunci jawaban pada data asal, namun badan pertanyaan berisi tumpukan soal nomor 12–20 beserta pembahasannya sehingga tidak koheren."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi pilihan jawaban dari fragmen soal faktor penghambat perubahan budaya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi pilihan jawaban dari fragmen soal perubahan budaya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Teks pilihan mencampur jawaban dengan seluruh rangkaian soal nomor 13 hingga 20 akibat kesalahan ekstraksi PDF."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena teks pertanyaan dan pilihan jawaban memuat tumpukan banyak soal dan pembahasan dari ekstraksi PDF.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1279",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Kalimat manakah yang menggunakan tanda baca yang benar yaitu…",
+    "gambar_url": null,
+    "opsi_a": "Prof, Dr, Jaelani Jusuf S.H.",
+    "opsi_b": "Dr, Jaelani Jusuf, S.H.",
+    "opsi_c": "Prof, Dr. Jaelani Jusuf, SH.",
+    "opsi_d": "Dr. Jaelani Jusuf, S.H.",
+    "opsi_e": "Dr., Jaelani Amin SH Kalimat yang menggunakan tanda baca yang benar yaitu Prof. Dr. Jaelani Jusuf, S.H.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tanda baca yang benar",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Penulisan gelar akademik dan tanda baca koma serta titik sesuai PUEBI/EYD."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Salah karena menggunakan koma setelah singkatan gelar dan tidak memberi koma sebelum gelar belakang."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Salah karena menggunakan koma setelah 'Dr' alih-alih tanda titik."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Salah karena menggunakan koma setelah 'Prof' dan tidak memberi titik di antara S dan H."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penulisan 'Dr. Jaelani Jusuf, S.H.' sudah tepat secara EYD, namun pilihan terakhir memuat bocoran pembahasan yang menyebut gelar berbeda ('Prof. Dr. Jaelani Jusuf, S.H.')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Salah tanda baca ('Dr.,' dan 'SH' tanpa titik) serta mengandung kebocoran kalimat pembahasan yang tidak konsisten dengan kunci."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pilihan terakhir membocorkan kalimat pembahasan yang berbeda dengan pilihan kunci.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1280",
+    "subtes": "TWK",
+    "topik_2026": "Wawasan Kebangsaan Umum",
+    "pertanyaan": "Penggunaan tanda baca koma (,) di bawah ini yang tepat yaitu…",
+    "gambar_url": null,
+    "opsi_a": "Jadi, keputusan itu perlu ditinjau kembali",
+    "opsi_b": "Pemilik \"Restoran Bunda\", Ahmad, sakit keras",
+    "opsi_c": "Alat pengusir tikus itu berfungsi dengan baik, sehingga rumah kami menjadi bersih dari tikus",
+    "opsi_d": "Bila tahap pertama dan kedua telah dilakukan, baru tahap ketiga terakhir dapat dilakukan",
+    "opsi_e": "Rivaldo tidak setuju dengan keputusan pelatihnya, tetapi ia diam saja Penggunaan tanda baca koma (,) yang tepat yaitu alat pengusir tikus itu berfungsi dengan baik, sehingga rumah kami menjadi bersih dari tikus. (1) Peserta Perubahaan Inti Rakyat (PIR) kelapa sawit, di desa Suka Makmur bukan hanya memerlukan rumah yang layak huni. (2) Mereka tahu betul arti rumah yang sehat dan indah. (3) Untuk bisa memilih rumah, mereka sebaiknya melakukan arisan di antara kelompok tani. (4) Sekarang di desa yang ditempati tahun 1986 itu telah berdiri\" 2200 rumah permanen dengan ukuran rata-rata 12 x 14 meter. (5) Dua puluh anggota kelompok tani Bunga Kantil memiliki 23 rumah baru dan permanen. TWK Kalimat yang berisi fakta terdapat pada nomor… A. 1 dan 2 B. 1 dan 3 C. 3 dan 4 D. 3 dan 5 E. 4 dan 5 Kalimat yang berisi fakta terdapat pada nomor 4 dan 5. 24 Salah satu wujud akulturasi budaya pra Hindu-Buddha dengan budaya Hindu-Buddha di bidang pemerintahan TWK adalah… A. Terjalinnya hubungan diplomatik antara kerajaan di India-Nusantara B. Terjadinya pemilihan untuk menentukan seseorang menjadi raja C. Berkembangnya sistem musyawarah di dalam istana 24 Salah satu wujud akulturasi budaya pra Hindu-Buddha dengan budaya Hindu-Buddha di bidang pemerintahan TWK adalah… D. Lahirnya sistem kerajaan di Nusantara E. Kepala suku sebagai pimpinan kelompok Salah satu wujud akulturasi budaya pra Hindu - Buddha dengan budaya Hindu - Buddha di bidang pemerintahan adalah lahirnya sistem kerajaan di Nusantara. Perkembangan teknologi komunikasi dan informasi serta pesatnya pertumbuhan pandangan satu dunia-satu 25 kebudayaan yang dibawa oleh globalisasi membuat kesenian tradisional di Indonesia perlahan-lahan mulai tersingkir. TWK Salah satu cara yang dapat dilakukan untuk memperkenalkan potensi budaya di era globalisasi adalah..... A. Menyaksikan film laskar pelangi B. Membaca karya-karya sastra Indonesia C. Mendengarkan music-musik pop Indonesia D. Menarikan tarian-tarian daerah Indonesia E. Mempromosikan tarian-tarian daerah Indonesia Salah satu cara yang dapat dilakukan untuk memperkenalkan potensi budaya di era globalisasi adalah mempromosikan tarian-tarian daerah Indonesia. Peristiwa Rengasdengklok merupakan peristiwa penculikan Soekarno dan Bung Hatta ke Rengasdengklok yang terjadi pada tanggal 16 Agustus 1945. Penculikan tersebut dilakukan oleh kalangan pemuda dalam rangka mempercepat pelaksanaan proklamasi kemerdekaan Indonesia. Peristiwa ini dilatarbelakangi adanya perbedaan sikap antara kalangan tua dan pemuda tentang kapan prokalamsi dilaknakan. Tujuan dari peristiwa teresebut adalah untuk mengamankan Soekarno-Hatta agar tidak terpengaruh oleh Jepang dan proklamasi kemerdekaan segera dilakanakan. 26 Dari deskripsi tersebut dapat disimpulkan bahwa sejarah menunjukkan sejarah sebagai peristiwa yang telah terjadi TWK pada lampau, karena.... A. Peristiwa sejarah ditempatkan sebagai fakta, kejadian dan kenytaan yang benar- benar terjadi pada masa lampau B. Peristiwa merupakan rekonstruksi peristiwa sejarah yang dialami bangsa indonesia untuk bangkit dari penjajah C. Peristiwa masa lalu yang dikisahkan kembali melalui sebuah penulisan karya sejarah D. Peristiwa yang terjadi pada saat itu disebabkan karena adanya peristiwa yang terjadi sebelumnya. E. Sejarah merupakan kumpulan peristiwa masa lalu yang direkonstruksikan sesuai jamanya Peristiwa Rengasdengklok merupakan peristiwa penculikan Soekarno dan Bung Hatta ke Rengasdengklok yangterjadi pada tanggal 16 Agustus 1945. Penculikan tersebut dilakukan oleh kalangan pemuda dalam rangkamempercepat pelaksanaan proklamasi kemerdekaan Indonesia. Peristiwa ini dilatarbelakangi adanya perbedaan sikapantara kalangan tua dan pemuda tentang kapan prokalamsi dilaknakan. Tujuan dari peristiwa teresebut adalah untuk mengamankan Soekarno-Hatta agar tidak terpengaruh oleh Jepang dan proklamasi kemerdekaan segera dilakanakan. 26 Dari deskripsi tersebut dapat disimpulkan bahwa sejarah menunjukkan sejarah sebagai peristiwa yang telah terjadi TWK pada lampau, karena.... Sejarah menunjukkan sejarah sebagai peristiwa yang telah terjadi pada lampau, karena peristiwa sejarah ditempatkan sebagai fakta, kejadian dan kenytaan yang benar- benar terjadi pada masa lampau. Perkembangan ekonomi pada masa Demokrasi Terpimpin, Presiden Soekarno menerapkan sistem ekonomi terpimpin. Dalam hal ini presiden langsung terjun dan mengatur perekonomian. Dalam rangka meningkatkan aktivitas perekonomian Presiden Soekarno menempuh beberapa langkah. Salah satu langkah tersebut adalah melaksanakan pembangunan nasional. Dalam pelaksaanaan pembangunan nasioanl diperlukan modal dan tenaga ahli. Untuk menyelesaikan msalah tersebut Presiden menyampaikan Deklarasi ekonomi (Dekon). Tujuan dari Dekon adalah 27 menciptakan ekonomi yang bersifat demokrasi bebas dari imperialisme. Pada pelaksanaannya Dekon tidak mengatasi TWK kemrosotan ekonomi bahkan malah memberatkan rakyat. Program ini dianggap gagal, karena… . A. Pendapatan perkapita masyarakat masih belum sesuai standar B. Semua program pemerintah pada saat itu untuk kepentingan politik C. Kehidupan masyarakat pada umumnya masih di bawah taraf hidup D. Masih ada campr tangan pihak asing yang ingin mengusai perekonomian E. Tidak ada ukuran yang obyektif untuk menilai suatu usaha dan hasil usaha Pada pelaksanaannya Dekon tidak mengatasi kemrosotan ekonomi bahkan malah memberatkan rakyat. Program ini dianggap gagal, karena tidak ada ukuran yang obyektif untuk menilai suatu usaha dan hasil usaha. ASEAN adalah organisasi regional bangsa-bangsa Asia Tenggara yang bergerak di bidang ekonomi, geopolitik dan budaya. Dalam kegiatan ASEAN tersebut Indonesia mampu memainkan peran sebagai pemimpin Asia Tenggara, terutama pada masa pemerintahan Presiden Soeharto. Indonesia memiliki peranan yang cukup penting di dalam perkembangan ASEAN, di mana Indonesia merupakan salah satu penentu arah perkembangan organisasi tersebut. Contoh peran Indonesia dalam ASEAN menjadi penengah saat terjadinya konflik antara Kamboja dan Vietnam tahun 28 1987. Konflik ini dapat diselesaikan melalui Konferensi Paris tahun 1991 di mana kedua negara menyepakati adanya TWK perjanjian damai. Dari deskripsi tersebut dapat disimpulkan bahwa Indonesia.... A. Dapat menyelesaikan permasalahan ASEAN tanpa bantuan B. Dapat menyelesaikan konflik yang terjadi di berbagai dunia C. Mampu menciptakan perdamaian di kawasan Asia Tenggara D. Bekerjasama dengan negara lain dalam mewujudkan kesejahteran ASEAN adalah organisasi regional bangsa-bangsa Asia Tenggara yang bergerak di bidang ekonomi, geopolitik dan budaya. Dalam kegiatan ASEAN tersebut Indonesia mampu memainkan peran sebagai pemimpin Asia Tenggara, terutama pada masa pemerintahan Presiden Soeharto. Indonesia memiliki peranan yang cukup penting di dalam perkembangan ASEAN, di mana Indonesia merupakan salah satu penentu arah perkembangan organisasi tersebut. Contoh peran Indonesia dalam ASEAN menjadi penengah saat terjadinya konflik antara Kamboja dan Vietnam tahun 28 1987. Konflik ini dapat diselesaikan melalui Konferensi Paris tahun 1991 di mana kedua negara menyepakati adanya TWK perjanjian damai. Dari deskripsi tersebut dapat disimpulkan bahwa Indonesia.... E. Mampu mewujudkan suatu stabilatas nasional melalui keadilan Dari deskripsi tersebut dapat disimpulkan bahwa Indonesia mampu menciptakan perdamaian di kawasan Asia Tenggara. 29 Penggusuran pedagang kaki lima (PKL) oleh petugas satpol PP di pinggiran kota besar merupakan bentuk dari TWK integrasi…. A. Fungsional B. Koersif C. Normatif D. Ideologi E. Sosial Penggusuran pedagang kaki lima (PKL) oleh petugas satpol PP di pinggiran kota besar merupakan bentuk dari integrasi koersif, bersifat memaksa. 30 Hubungan antara manusia dan masyarakatnya adalah terciptanya keselarasan, keserasian, dan keseimbanganyang TWK berarti ... A. Meletakan kepentingan umum diatas kepentingan pribadi B. Melepaskan kepentingan umum dan mengutamakan kepentingan golongan C. Mengutamakan kepentingan umum dan mendahulukan kepentingan pribadi dan golongan D. Melepaskan diri demi kepentingan umum dan meletakkan kepentingan pribadi sebagai urutan pertama E. Memperlakukan dengan sama antara kepentingan umum dan kepentingan pribadi Hubungan antara manusia dan masyarakatnya adalah terciptanya keselarasan, keserasian, dan keseimbangan yang berarti meletakan kepentingan umum diatas kepentingan pribadi.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Penggunaan tanda baca koma (,)",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Kaidah penggunaan tanda koma setelah kata penghubung antarkalimat."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penulisan 'Jadi, keputusan itu perlu ditinjau kembali' tepat sesuai kaidah koma setelah konjungsi antarkalimat, namun data soal tercemar tumpukan soal lain dan pembahasan yang bertentangan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Penggunaan tanda petik pada nama restoran kurang tepat dalam konteks aposisi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Konjungsi intrakalimat 'sehingga' tidak didahului tanda koma menurut kaidah PUEBI/EYD."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Penulisan koma di antara anak kalimat yang mendahului induk kalimat sebenarnya juga benar secara tata bahasa, namun kalimatnya kurang efektif ('ketiga terakhir')."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Penggunaan koma sebelum 'tetapi' sebenarnya benar, namun teks pilihan ini tercampur penuh dengan soal nomor 23–30 dan pembahasan yang keliru."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Perlu review manual karena pilihan terakhir memuat tumpukan soal nomor 23–30 serta pembahasan yang tidak sesuai kaidah EYD.",
+      "perlu_review_manual": true
+    }
+  },
+  {
+    "id_soal": "TWK-1281",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Perbedaan isi Piagam Jakarta dengan Pembukaan UUD 1945 adalah",
+    "gambar_url": null,
+    "opsi_a": "Perbedaan pandangan mengenai sistem sosial Indonesia",
+    "opsi_b": "Perbedaan pandangan mengenai sistem politik Indonesia",
+    "opsi_c": "Pada Piagam Jakarta disebutkan adanya kewajiban menjalankan syari’at Islam bagi pemeluknya sedangkan pada UUD 1945 tidak",
+    "opsi_d": "Pada Pembukaan UUD 1945 disebutkan lima Sila secara utuh",
+    "opsi_e": "Pada Piagam Jakarta sila ke empat berbunyi penegakan musyawarah/demokrasi.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Perbedaan isi Piagam Jakarta dengan Pembukaan UUD 1945",
+          "peran": "indikator_skor_tinggi",
+          "catatan_singkat": "Perubahan tujuh kata pada sila pertama tanggal 18 Agustus 1945 demi persatuan bangsa."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tidak ada perbedaan pandangan sistem sosial antara Piagam Jakarta dan Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Sistem politik negara tetap sama, yang berubah adalah rumusan sila pertama."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Perbedaan utama terletak pada tujuh kata 'dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya' dalam Piagam Jakarta yang diubah menjadi 'Ketuhanan Yang Maha Esa' pada Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Baik Piagam Jakarta maupun Pembukaan UUD 1945 sama-sama memuat kelima sila Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Perbedaan utama bukan terletak pada sila keempat, melainkan pada rumusan sila pertama."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Piagam Jakarta (22 Juni 1945) vs Pembukaan UUD 1945 (18 Ags 1945) = penghapusan 7 kata sila pertama menjadi 'Ketuhanan Yang Maha Esa'.",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1282",
+    "subtes": "TWK",
+    "topik_2026": "Pancasila & Ideologi Negara",
+    "pertanyaan": "Rumusan Pancasila yang terdapat dalam konstitusi RIS juga tercantum sama persis dalam..",
+    "gambar_url": null,
+    "opsi_a": "UUDS 1950. Berlaku tanggal 17 Agustus 1950- 5 Juli 1959",
+    "opsi_b": "UUD 1950. Berlaku tanggal 17 Agustus 1950- 5 Juli 1959",
+    "opsi_c": "UUD 1950. Berlaku tanggal 17 Agustus 1945- 5 Juli 1959",
+    "opsi_d": "UUDS 1950. Berlaku tanggal 18 Agustus 1950- 5 Juli 1960",
+    "opsi_e": "Pembukaan UUD 1945",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "Rumusan Pancasila yang terdapat dalam konstitusi RIS",
+          "peran": "konteks_inti",
+          "catatan_singkat": "Rumusan Pancasila versi Mukadimah Konstitusi RIS 1949 dan Mukadimah UUDS 1950."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Rumusan Pancasila dalam Mukadimah Konstitusi RIS tercantum sama persis dalam Mukadimah UUDS 1950 yang berlaku 17 Agustus 1950 sampai 5 Juli 1959."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menyebut UUD 1950 alih-alih UUDS 1950 (Undang-Undang Dasar Sementara 1950)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Tahun berlaku tertulis keliru dimulai dari 17 Agustus 1945 dan menyebut UUD 1950."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Tanggal mulai dan berakhirnya UUDS 1950 tertulis keliru (seharusnya 17 Agustus 1950–5 Juli 1959)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Rumusan Pancasila dalam Pembukaan UUD 1945 berbeda redaksi dengan rumusan dalam Konstitusi RIS dan UUDS 1950."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Rumusan Pancasila dalam Konstitusi RIS (1949) sama persis dengan UUDS 1950 (berlaku 17 Agustus 1950 – 5 Juli 1959).",
+      "perlu_review_manual": false
+    }
+  },
+  {
+    "id_soal": "TWK-1283",
+    "subtes": "TWK",
+    "topik_2026": "UUD 1945 & Tata Negara",
+    "pertanyaan": "Berikut ini yang tidak termasuk dalam isi Dekrit Presiden 5 Juli 1959 adalah",
+    "gambar_url": null,
+    "opsi_a": "Bubarkan Konstituante",
+    "opsi_b": "Pembentukan Dewan Penasihat Presiden",
+    "opsi_c": "Tidak berlakunya UUDS 1950",
+    "opsi_d": "Dibentuknya MPRS dan DPAS dalam waktu sesingkat-singkatnya",
+    "opsi_e": "Menetapkan berlakunya kembali UUD 1945",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "xray_json": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak termasuk dalam isi Dekrit Presiden 5 Juli 1959",
+          "peran": "jebakan_negasi_atau_dikotomi",
+          "catatan_singkat": "Tiga diktum Dekrit Presiden 5 Juli 1959: bubarkan Konstituante, kembali ke UUD 1945 (UUDS 1950 tidak berlaku), bentuk MPRS & DPAS."
+        }
+      ],
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pembubaran Konstituante merupakan diktum pertama Dekrit Presiden 5 Juli 1959."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Pembentukan Dewan Penasihat Presiden tidak termasuk dalam isi Dekrit Presiden 5 Juli 1959 (yang dibentuk adalah MPRS dan DPAS)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tidak berlakunya lagi UUDS 1950 merupakan bagian dari diktum kedua Dekrit Presiden 5 Juli 1959."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Pembentukan MPRS dan DPAS dalam waktu sesingkat-singkatnya adalah diktum ketiga Dekrit Presiden 5 Juli 1959."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menetapkan berlakunya kembali UUD 1945 merupakan bagian dari diktum kedua Dekrit Presiden 5 Juli 1959."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null,
+      "pola_prediksi": "Isi Dekrit Presiden 5 Juli 1959: (1) Bubarkan Konstituante, (2) Kembali ke UUD 1945 & UUDS 1950 tidak berlaku, (3) Bentuk MPRS & DPAS.",
+      "perlu_review_manual": false
+    }
+  }
+]

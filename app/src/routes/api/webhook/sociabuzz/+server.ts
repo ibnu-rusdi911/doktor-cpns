@@ -121,9 +121,13 @@ export const POST: RequestHandler = async ({ request, platform, url }) => {
 		.trim()
 		.slice(0, 100);
 
-	const txId =
-		String(payload.id ?? payload.transaction_id ?? data.id ?? data.transaction_id ?? '').trim() ||
-		`sb_${(await sha256Hex(`${email}:${amountIdr}:${rawText}`)).slice(0, 24)}`;
+	// SociaBuzz dapat mengirim field `id` yang sama lintas transaksi (termasuk sama dengan Test Notifikasi).
+	// Gabungkan `id` + `created_at` + `email` + `amountIdr` + `message` agar tetap idempoten untuk retry
+	// event yang sama, namun tidak pernah bertabrakan antar transaksi berbeda.
+	const rawId = String(payload.id ?? payload.transaction_id ?? data.id ?? data.transaction_id ?? '').trim();
+	const createdAt = String(payload.created_at ?? data.created_at ?? '').trim();
+	const txFingerprint = await sha256Hex(`${rawId}|${createdAt}|${email}|${amountIdr}|${message}`);
+	const txId = rawId ? `sb_${rawId}_${txFingerprint.slice(0, 16)}` : `sb_${txFingerprint.slice(0, 24)}`;
 
 	console.info('[sociabuzz] Webhook diterima', {
 		txId,

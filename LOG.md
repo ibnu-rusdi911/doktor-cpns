@@ -245,3 +245,8 @@
   - `app/src/routes/terms/+page.svelte`: nominal minimum supporter sekarang dinamis dari `SUPPORTER_MIN_AMOUNT`.
   - `app/src/routes/api/webhook/sociabuzz/+server.ts`: tambah log `[sociabuzz] Webhook diproses` berisi `txId`, `email`, `amountIdr`, `insertedRows`, `totalSupported`, `minAmount`, dan `upgraded`.
 - **Verifikasi:** `npm --prefix app run check` lolos (0 error, 0 warning).
+
+## 2026-12-11 — Fix Root Cause Tabrakan `tx_id` Webhook SociaBuzz (`id: 2348633204`)
+- **Root cause (terbukti dari Cloudflare Logs):** SociaBuzz mengirim `"id": "2348633204"` yang sama antara *Test Notifikasi* (`jessica@example.com`) dan transaksi asli (`choirulanamnasrudin@gmail.com`), sehingga `INSERT OR IGNORE INTO supporter_payments` selalu bentrok Primary Key (`insertedRows: 0`, `totalSupported: 0`).
+- **Perbaikan (`app/src/routes/api/webhook/sociabuzz/+server.ts`):** `txId` kini dibentuk sebagai `sb_${rawId}_${sha256(rawId|createdAt|email|amountIdr|message).slice(0,16)}` sehingga tetap idempoten untuk retry webhook yang sama, tapi unik untuk setiap transaksi berbeda.
+- **Verifikasi:** `npm --prefix app run check` lolos (0 error, 0 warning).

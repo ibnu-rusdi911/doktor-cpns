@@ -161,7 +161,7 @@ export async function claimPendingSupporterTier(
 	db: D1Database,
 	userId: string,
 	email: string,
-	minAmount = 10000
+	minAmount = 1000
 ): Promise<boolean> {
 	const normalized = email.trim().toLowerCase();
 	const row = await db

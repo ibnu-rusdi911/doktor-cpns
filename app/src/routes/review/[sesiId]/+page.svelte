@@ -1,4 +1,5 @@
 <script lang="ts">
+	import ShareScoreCard from '$lib/components/ShareScoreCard.svelte';
 	import XRayHighlighter from '$lib/components/XRayHighlighter.svelte';
 	import XRayPanel from '$lib/components/XRayPanel.svelte';
 	import { DISTRACTOR_META, PASSING_GRADES_2026 } from '$lib/types/skd';
@@ -33,6 +34,22 @@
 			return { subtes: s, count, score, pg, isFull, projected, passed, delta: evalScore - pg };
 		});
 	});
+
+	const allPassed = $derived(
+		subtesStats.filter((s) => s.count > 0).length > 0 &&
+			subtesStats.filter((s) => s.count > 0).every((s) => s.passed)
+	);
+
+	const shareMetrics = $derived(
+		subtesStats
+			.filter((s) => s.count > 0)
+			.map((s) => ({
+				label: s.subtes,
+				value: String(s.score),
+				sub: s.isFull ? `PG ${s.pg} (${s.passed ? 'Lulus' : 'Belum'})` : `Proyeksi ${s.projected}`,
+				passed: s.passed
+			}))
+	);
 </script>
 
 <div class="space-y-6">
@@ -88,6 +105,18 @@
 			{/each}
 		</div>
 	</div>
+
+	<!-- Share Hasil Simulasi ke Socmed -->
+	<ShareScoreCard
+		mode="simulasi"
+		title="Bagikan Nilai Simulasi CAT ke WA / IG Story!"
+		headlineLabel="Total Skor Simulasi SKD"
+		headlineValue={String(totalScore)}
+		statusText={allPassed ? 'LULUS PASSING GRADE 2026' : 'TERUS LATIHAN • KEJAR PASSING GRADE'}
+		statusPassed={allPassed}
+		metrics={shareMetrics}
+		userName={data.user?.nama ?? null}
+	/>
 
 	<!-- Number Selector -->
 	<div class="flex flex-wrap gap-2">

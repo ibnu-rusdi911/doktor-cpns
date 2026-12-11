@@ -1,9 +1,12 @@
 import type { DistractorType, SoalRow, Subtes } from '$lib/types/skd';
 
 const KV_SOAL_CACHE_KEY = 'verified_soal_bank_v1';
+const MEMORY_CACHE_TTL_MS = 60_000; // L1 in-isolate cache 60 dtk (hemat D1/KV saat trafik ramai)
+
+let memorySoalCache: { data: SoalRow[]; expiresAt: number } | null = null;
 
 /**
- * Ambil seluruh soal terverifikasi (menggunakan KV cache bila tersedia agar hemat D1 reads).
+ * Ambil seluruh soal terverifikasi (L1 in-memory 60s -> L2 KV cache -> L3 D1).
  */
 export async function getVerifiedSoalBank(
 	db: D1Database,
@@ -12,35 +15,45 @@ export async function getVerifiedSoalBank(
 ): Promise<SoalRow[]> {
 	let allSoal: SoalRow[] | null = null;
 
-	// Cek cepat jumlah soal verified di D1 (1 row read) agar cache KV otomatis segar saat ada seed baru
-	const countRow = await db
-		.prepare("SELECT COUNT(*) AS total FROM soal_skd WHERE status_kurasi = 'verified'")
-		.first<{ total: number }>();
-	const dbTotal = Number(countRow?.total ?? 0);
-
-	if (kv && dbTotal > 0) {
-		try {
-			const cached = await kv.get<SoalRow[]>(KV_SOAL_CACHE_KEY, 'json');
-			if (cached && cached.length === dbTotal) {
-				allSoal = cached;
-			}
-		} catch {
-			// Fallback to D1 if KV unavailable locally
-		}
+	if (memorySoalCache && Date.now() < memorySoalCache.expiresAt) {
+		allSoal = memorySoalCache.data;
 	}
 
 	if (!allSoal) {
-		const { results } = await db
-			.prepare("SELECT * FROM soal_skd WHERE status_kurasi = 'verified' ORDER BY id_soal ASC")
-			.all<SoalRow>();
-		allSoal = results ?? [];
+		// Cek jumlah soal verified di D1 agar cache KV otomatis segar saat ada seed baru
+		const countRow = await db
+			.prepare("SELECT COUNT(*) AS total FROM soal_skd WHERE status_kurasi = 'verified'")
+			.first<{ total: number }>();
+		const dbTotal = Number(countRow?.total ?? 0);
 
-		if (kv && allSoal.length > 0) {
+		if (kv && dbTotal > 0) {
 			try {
-				await kv.put(KV_SOAL_CACHE_KEY, JSON.stringify(allSoal), { expirationTtl: 3600 });
+				const cached = await kv.get<SoalRow[]>(KV_SOAL_CACHE_KEY, 'json');
+				if (cached && cached.length === dbTotal) {
+					allSoal = cached;
+				}
 			} catch {
-				// Ignore KV write errors in local dev
+				// Fallback to D1 if KV unavailable locally
 			}
+		}
+
+		if (!allSoal) {
+			const { results } = await db
+				.prepare("SELECT * FROM soal_skd WHERE status_kurasi = 'verified' ORDER BY id_soal ASC")
+				.all<SoalRow>();
+			allSoal = results ?? [];
+
+			if (kv && allSoal.length > 0) {
+				try {
+					await kv.put(KV_SOAL_CACHE_KEY, JSON.stringify(allSoal), { expirationTtl: 3600 });
+				} catch {
+					// Ignore KV write errors in local dev
+				}
+			}
+		}
+
+		if (allSoal.length > 0) {
+			memorySoalCache = { data: allSoal, expiresAt: Date.now() + MEMORY_CACHE_TTL_MS };
 		}
 	}
 
@@ -114,6 +127,21 @@ export async function getBookmarkedSoalIds(db: D1Database, userId: string): Prom
 		.prepare('SELECT id_soal FROM bookmarks WHERE user_id = ? ORDER BY dibuat_pada DESC')
 		.bind(userId)
 		.all<{ id_soal: string }>();
+	return (results ?? []).map((r) => r.id_soal);
+}
+
+export async function getAnsweredSoalIds(
+	db: D1Database,
+	userId: string,
+	resetAt?: string | null
+): Promise<string[]> {
+	const query = resetAt
+		? 'SELECT DISTINCT id_soal FROM riwayat_jawaban WHERE user_id = ? AND dijawab_pada >= ?'
+		: 'SELECT DISTINCT id_soal FROM riwayat_jawaban WHERE user_id = ?';
+	const stmt = resetAt
+		? db.prepare(query).bind(userId, resetAt)
+		: db.prepare(query).bind(userId);
+	const { results } = await stmt.all<{ id_soal: string }>();
 	return (results ?? []).map((r) => r.id_soal);
 }
 

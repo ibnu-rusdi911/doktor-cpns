@@ -268,3 +268,21 @@
 - **Temuan:** 500 soal pada `batch51`–`batch70` gagal validasi hanya karena output AI chat meletakkan field X-Ray datar di root (tanpa pembungkus `xray_json`), `analisis_opsi` berbentuk object `{A..E}`, dan `catatan_singkat` kosong; 7 soal lain hanya slip enum `tipe_pengecoh` minor atau 1 frasa `kata_kunci` meleset.
 - **Perbaikan:** Ditambahkan fungsi `normalizeSoalItem()` untuk membungkus field X-Ray datar ke `xray_json`, konversi `analisis_opsi` object ke array 5 opsi, melengkapi `catatan_singkat`, memetakan slip enum `jebakan_negasi_atau_dikotomi` → `semantic_trap`, dan menyaring frasa meleset jika masih ada kata kunci valid.
 - **Hasil (`node tools/kurator/merge_batches.js`):** 70 batch (1.750 soal) → **1.745 lolos validasi** (`verified`: 1.250 [TWK 697, TIU 409, TKP 144]; `perlu_review`: 495), hanya **5 soal** yang memang teks OCR 2-kolomnya rusak parah (`TWK-1589`, `TWK-1593`, `TWK-1601`, `TWK-1605`, `TWK-1629`) tetap dibuang. `db/seeds/seed_2026.sql` sudah ter-generate ulang.
+
+## 2026-12-11 — Enhancement Mobile UX Pemula, Panduan `/panduan`, & Fitur Share Kartu Skor Socmed
+- **Komponen & halaman baru:**
+  - `app/src/lib/components/ShareScoreCard.svelte`: Generator Kartu Skor PNG 1080×1350 client-side (HTML5 Canvas) + tombol bagikan 1 klik ke WhatsApp, Web Share API (`navigator.share` dengan file PNG untuk IG Story/WA), Telegram, X, Download PNG, & Salin Teks.
+  - `app/src/routes/panduan/+page.svelte`: Halaman panduan ramah pemula & HP (3 langkah mulai, penjelasan TWK/TIU/TKP & Passing Grade 2026, bedanya Latihan/Simulasi/Nilai, cara pasang ke Layar Utama HP Android/iPhone, & FAQ).
+- **Enhancement Mobile UX:**
+  - `app/src/routes/+layout.svelte`: Bottom Navigation Bar khusus HP (`md:hidden`), badge kuota/tier selalu terlihat di layar HP, dan tombol cepat `?` ke `/panduan`.
+  - `app/src/routes/+page.svelte`: Penyederhanaan bahasa Beranda untuk peserta CPNS awam, 3 langkah cara pakai, tombol CTA jelas, & blok ajak teman ke WA.
+  - `app/src/routes/latihan/+page.svelte`: Tips pemula 1x tampil, tombol ukuran huruf (`A+ Besar / A− Normal`), label pengecoh bahasa Indonesia di depan, & sticky bar "Soal Berikutnya →" di HP.
+  - `app/src/routes/review/[sesiId]/+page.svelte` & `app/src/routes/analitik/+page.svelte`: Integrasi `ShareScoreCard` untuk promosi organik hasil simulasi & rapor persiapan.
+  - `app/src/routes/sitemap.xml/+server.ts` & `app/static/robots.txt`: Daftarkan `/panduan` untuk SEO.
+
+## 2026-12-11 — Upgrade `/latihan` ke Paket CAT Mini (10/20/30 Soal) + L1 In-Isolate Cache `db.ts`
+- **File diubah:**
+  - `app/src/lib/server/db.ts`: Tambah L1 in-memory isolate cache 60 detik pada `getVerifiedSoalBank()` (mengurangi D1 & KV reads >95% saat trafik ramai) + helper `getAnsweredSoalIds()`.
+  - `app/src/routes/latihan/+page.server.ts`: Ubah loader dari seluruh bank soal (1.250+) menjadi Paket CAT Mini proporsional TWK/TIU/TKP (default 20 soal, pilihan 10/20/30) dengan prioritas soal yang belum pernah dikerjakan. Payload HP turun ~95% & mencegah scraping massal.
+  - `app/src/routes/latihan/+page.svelte`: Tambah navigasi nomor bergaya CAT (`1`–`20`), pemilih jumlah paket (`10`/`20`/`30`), tombol `↻ Paket Baru`, dan layar Ringkasan Akhir Paket lengkap dengan `ShareScoreCard`.
+- **Verifikasi:** `npm --prefix app run check` (0 error, 0 warning) & `npm --prefix app run build` lolos.

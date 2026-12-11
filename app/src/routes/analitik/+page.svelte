@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { invalidateAll } from '$app/navigation';
+	import ShareScoreCard from '$lib/components/ShareScoreCard.svelte';
 	import { DISTRACTOR_META } from '$lib/types/skd';
 
 	let { data } = $props();
@@ -151,6 +152,27 @@
 				<div class="mt-1 text-xs text-slate-500 dark:text-slate-400">Target CAT BKN: ≤ 54 detik/soal</div>
 			</div>
 		</div>
+
+		<!-- Share Rapor Persiapan -->
+		<ShareScoreCard
+			mode="analitik"
+			title="Bagikan Rapor Persiapan CPNS 2026-mu!"
+			headlineLabel="Akurasi Kunci / Skor 5"
+			headlineValue={`${akurasi}%`}
+			statusText={akurasi >= 75 ? 'SIAP TEMPUR SKD 2026' : 'SEDANG PROGRES LATIHAN'}
+			statusPassed={akurasi >= 75}
+			metrics={[
+				{ label: 'Soal Dijawab', value: String(a.totalDijawab), sub: `${a.totalBenarAtauSkor5} tepat` },
+				{ label: 'Akurasi', value: `${akurasi}%`, sub: 'Target ≥ 80%', passed: akurasi >= 75 },
+				{
+					label: 'Pace TIU',
+					value: a.rataDurasiTiu !== null ? `${a.rataDurasiTiu}s` : '—',
+					sub: 'Target ≤ 54 dtk',
+					passed: a.rataDurasiTiu !== null ? a.rataDurasiTiu <= 54 : undefined
+				}
+			]}
+			userName={data.user?.nama ?? null}
+		/>
 
 		<!-- Top Distractor Traps -->
 		<div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs md:p-6 dark:border-slate-800 dark:bg-[#121820]">

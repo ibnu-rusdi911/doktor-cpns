@@ -1,4 +1,6 @@
 <script lang="ts">
+	import ShareScoreCard from '$lib/components/ShareScoreCard.svelte';
+
 	let { data } = $props();
 </script>
 
@@ -11,34 +13,34 @@
 				SKD CPNS 2026 • PermenPANRB 18/2026
 			</div>
 
-			<h1 class="text-3xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-[42px] lg:leading-[1.12] dark:text-white">
-				Diagnosa pola pengecoh CAT sebelum hari ujian.
+			<h1 class="text-2xl font-extrabold tracking-tight text-slate-900 sm:text-4xl lg:text-[42px] lg:leading-[1.12] dark:text-white">
+				Latihan SKD CPNS 2026 & bedah jebakan soal sebelum hari ujian.
 			</h1>
 
 			<p class="max-w-xl text-sm leading-relaxed text-slate-600 md:text-[15px] dark:text-slate-300">
-				<strong>Doktor CPNS</strong> membedah cara berpikir pembuat soal BKN langsung di dalam teks—mulai dari
-				penyorotan kata kunci TWK, <em>Jalur Kilat</em> TIU (target ≤ 54 detik), hingga kalibrasi skor 5 TKP
-				anti-<em>faking good</em>.
+				<strong>Doktor CPNS</strong> membantu kamu paham alasan di balik setiap kunci jawaban—lengkap
+				dengan <strong>sorotan kata kunci TWK</strong>, <strong>trik cepat TIU</strong> (target ≤ 54 detik),
+				dan <strong>penjelasan skor 1–5 TKP</strong>.
 			</p>
 
-			<div class="flex flex-wrap items-center gap-3 pt-1">
+			<div class="flex flex-wrap items-center gap-2.5 pt-1 sm:gap-3">
 				<a
 					href="/latihan"
-					class="rounded-xl bg-slate-900 px-5 py-3 text-sm font-bold text-white transition hover:bg-slate-800 dark:bg-teal-500 dark:text-slate-950 dark:hover:bg-teal-400"
+					class="w-full rounded-xl bg-slate-900 px-5 py-3 text-center text-sm font-bold text-white transition hover:bg-slate-800 sm:w-auto dark:bg-teal-500 dark:text-slate-950 dark:hover:bg-teal-400"
 				>
-					Mulai Latihan X-Ray
+					{data.user ? 'Mulai Latihan X-Ray' : 'Coba 10 Soal Gratis (Tanpa Daftar)'}
 				</a>
 				<a
 					href="/simulasi"
-					class="rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-bold text-slate-800 transition hover:border-slate-400 hover:bg-slate-50 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-600 dark:hover:bg-slate-800"
+					class="flex-1 rounded-xl border border-slate-300 bg-white px-4 py-3 text-center text-sm font-bold text-slate-800 transition hover:border-slate-400 hover:bg-slate-50 sm:flex-none sm:px-5 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 dark:hover:border-slate-600 dark:hover:bg-slate-800"
 				>
 					Simulasi CAT
 				</a>
 				<a
-					href="/analitik"
-					class="px-2 py-2 text-sm font-semibold text-teal-700 underline-offset-4 hover:underline dark:text-teal-400"
+					href="/panduan"
+					class="flex-1 rounded-xl border border-teal-200 bg-teal-50 px-4 py-3 text-center text-sm font-bold text-teal-800 transition hover:bg-teal-100 sm:flex-none dark:border-teal-500/30 dark:bg-teal-500/10 dark:text-teal-300"
 				>
-					Lihat Diagnosa →
+					Panduan Pemula
 				</a>
 			</div>
 
@@ -155,30 +157,33 @@
 		</a>
 	</section>
 
-	<!-- Methodology 3-Column Strip -->
+	<!-- Cara Pakai 3 Langkah (Ramah Pemula) -->
 	<section class="grid gap-4 md:grid-cols-3">
 		<div class="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-[#121820]">
-			<div class="font-mono text-xs font-bold text-teal-700 dark:text-teal-400">01 / BEDAH POLA</div>
-			<h2 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white">Taksonomi 10 Pengecoh Resmi</h2>
+			<div class="font-mono text-xs font-bold text-teal-700 dark:text-teal-400">LANGKAH 1 • LANGSUNG COBA</div>
+			<h2 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white">Jawab Soal TWK, TIU, atau TKP</h2>
 			<p class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-				Setiap opsi A–E dilabeli berdasarkan rekayasa psikometri: <em>Semantic Trap, Role Mismatch, Partial-Rule Match</em>, hingga <em>Heroik Melanggar SOP</em>.
+				Langsung coba 10 soal gratis tanpa daftar. Mau kuota 110 soal/hari gratis? Cukup login 1 klik pakai akun Google.
 			</p>
 		</div>
 
 		<div class="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-[#121820]">
-			<div class="font-mono text-xs font-bold text-teal-700 dark:text-teal-400">02 / ANTI-MITOS</div>
-			<h2 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white">Pengacakan Ganda CAT BKN</h2>
+			<div class="font-mono text-xs font-bold text-teal-700 dark:text-teal-400">LANGKAH 2 • BEDAH JEBAKAN</div>
+			<h2 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white">Lihat Kata Kunci & Trik Cepat</h2>
 			<p class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-				Urutan soal dan posisi opsi A–E diacak di setiap sesi sambil tetap memetakan kunci & analisis X-Ray secara persis mengikuti tampilan layarmu.
+				Setiap selesai menjawab, sistem menyorot kata kunci di soal, membongkar kenapa opsi lain menjebak, dan memberi trik cepat TIU.
 			</p>
 		</div>
 
 		<div class="rounded-xl border border-slate-200 bg-white p-5 dark:border-slate-800 dark:bg-[#121820]">
-			<div class="font-mono text-xs font-bold text-teal-700 dark:text-teal-400">03 / DIAGNOSA</div>
-			<h2 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white">Rekam Medis Kelemahanmu</h2>
+			<div class="font-mono text-xs font-bold text-teal-700 dark:text-teal-400">LANGKAH 3 • CEK NILAI & SHARE</div>
+			<h2 class="mt-1.5 text-sm font-bold text-slate-900 dark:text-white">Ulangi Soal Salah & Bagikan Skor</h2>
 			<p class="mt-1.5 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-				Bukan cuma skor akhir—Doktor CPNS mencatat jenis jebakan yang paling sering menjatuhkan nilaimu dan kecepatan pengerjaan TIU terhadap target 54 detik.
+				Pantau kelemahanmu di menu <strong>Nilai / Diagnosa</strong>, latih ulang soal yang salah, dan bagikan kartu skor tryout ke WhatsApp atau IG Story.
 			</p>
 		</div>
 	</section>
+
+	<!-- Viral Share Strip -->
+	<ShareScoreCard mode="invite" title="Punya Teman Pejuang CPNS 2026? Ajak Latihan Bareng!" compact />
 </div>

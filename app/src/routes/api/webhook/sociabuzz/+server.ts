@@ -16,7 +16,7 @@ function timingSafeEqual(a: string, b: string): boolean {
  * Webhook Callback dari SociaBuzz TRIBE.
  * Mendeteksi email supporter & nominal >= Rp 10.000 untuk mengaktifkan Akun Bebas (`tier = 'supporter'`).
  */
-export const POST: RequestHandler = async ({ request, platform }) => {
+export const POST: RequestHandler = async ({ request, platform, url }) => {
 	const db = platform?.env?.DB;
 	const expectedToken = platform?.env?.SOCIABUZZ_WEBHOOK_TOKEN;
 
@@ -36,10 +36,15 @@ export const POST: RequestHandler = async ({ request, platform }) => {
 		return json({ error: 'Payload JSON tidak valid.' }, { status: 400 });
 	}
 
-	// Verifikasi token dari header resmi SociaBuzz atau field body `token`
+	// Verifikasi token dari semua variasi header SociaBuzz, query ?token=..., atau field body `token`
+	const authHeader = request.headers.get('authorization') || '';
+	const bearerToken = authHeader.toLowerCase().startsWith('bearer ') ? authHeader.slice(7).trim() : '';
 	const receivedToken =
+		request.headers.get('x-sociabuzz-token') ||
 		request.headers.get('x-sociabuzz-webhook-token') ||
 		request.headers.get('x-webhook-token') ||
+		bearerToken ||
+		url.searchParams.get('token') ||
 		String(payload.token ?? '');
 
 	if (!receivedToken || !timingSafeEqual(receivedToken.trim(), expectedToken.trim())) {

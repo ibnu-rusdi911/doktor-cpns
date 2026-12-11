@@ -213,3 +213,12 @@
 ### [2026-12-11 20:03 WIB] — Inisialisasi Git & Sinkronisasi ke GitHub (`ibnu-rusdi911/doktor-cpns`)
 - **Stage:** Source Control / Backup
 - **Perubahan:** Inisialisasi repository Git (`main`), menambahkan remote `origin` (`git@github.com:ibnu-rusdi911/doktor-cpns.git`), verifikasi `.gitignore` mengecualikan `.env` dan `app/.dev.vars`, serta membuat initial commit.
+
+### [2026-12-11 20:10 WIB] — Fix Header Token SociaBuzz Webhook (`x-sociabuzz-token` & `?token=`)
+- **Stage:** Hotfix / Production Integration
+- **Masalah:** Test Notifikasi SociaBuzz mengembalikan `401 Unauthorized` karena header/parameter token SociaBuzz menggunakan `x-sociabuzz-token` / query `?token=...`.
+- **Perubahan:** Memperluas pembacaan token di `app/src/routes/api/webhook/sociabuzz/+server.ts` untuk mendukung `x-sociabuzz-token`, `x-sociabuzz-webhook-token`, `x-webhook-token`, `Authorization: Bearer`, `url.searchParams.get('token')`, dan `payload.token`.
+
+### [2026-12-11 20:20 WIB] — Tambah Link "Dukung via SociaBuzz" di Footer
+- **Stage:** UI Polish
+- **Perubahan:** Menambahkan link `Dukung via SociaBuzz ↗` (menggunakan `data.sociabuzzUrl`) pada footer global di `app/src/routes/+layout.svelte`.

@@ -186,6 +186,14 @@
 				<a href="/paket" class="hover:text-teal-700 dark:hover:text-teal-400">Paket</a>
 				<a href="/privacy" class="hover:text-teal-700 dark:hover:text-teal-400">Kebijakan Privasi</a>
 				<a href="/terms" class="hover:text-teal-700 dark:hover:text-teal-400">Syarat & Ketentuan</a>
+				<a
+					href={data.sociabuzzUrl}
+					target="_blank"
+					rel="noopener noreferrer"
+					class="font-semibold text-teal-700 hover:underline dark:text-teal-400"
+				>
+					Dukung via SociaBuzz ↗
+				</a>
 			</div>
 		</div>
 	</footer>

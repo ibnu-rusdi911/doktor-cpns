@@ -286,3 +286,11 @@
   - `app/src/routes/latihan/+page.server.ts`: Ubah loader dari seluruh bank soal (1.250+) menjadi Paket CAT Mini proporsional TWK/TIU/TKP (default 20 soal, pilihan 10/20/30) dengan prioritas soal yang belum pernah dikerjakan. Payload HP turun ~95% & mencegah scraping massal.
   - `app/src/routes/latihan/+page.svelte`: Tambah navigasi nomor bergaya CAT (`1`–`20`), pemilih jumlah paket (`10`/`20`/`30`), tombol `↻ Paket Baru`, dan layar Ringkasan Akhir Paket lengkap dengan `ShareScoreCard`.
 - **Verifikasi:** `npm --prefix app run check` (0 error, 0 warning) & `npm --prefix app run build` lolos.
+
+## 2026-12-12 — Merge Lengkap 113 Batch (2.822 Soal) + Dukungan Alias `xray_pola`
+- **File diubah:** `tools/kurator/merge_batches.js`
+- **Perubahan:** Tambah fallback alias key `xray_pola` / `xray` ke `xray_json` untuk menyelamatkan 172 soal pada `batch107`–`batch113`.
+- **Hasil (`node tools/kurator/merge_batches.js`):** 113 batch (`2.822` soal unik) → **2.816 lolos validasi (99,79%)** di `db/seeds/seed_2026.sql`:
+  - **`verified` (langsung aktif di aplikasi):** **1.938 soal** (TWK: 783, TIU: 423, TKP: 732)
+  - **`perlu_review`:** 878 soal
+  - **Gagal (OCR rusak / slip peran):** 6 soal

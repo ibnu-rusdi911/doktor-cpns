@@ -318,5 +318,75 @@
         "perlu_review_manual": true
       }
     }
+  },
+  {
+    "id_soal": "TWK-2037",
+    "source_file": "batch107_baris_2651_2675.json",
+    "errors": [
+      "peran kata_kunci tidak valid: semantic_trap"
+    ],
+    "warnings": [],
+    "item": {
+      "id_soal": "TWK-2037",
+      "subtes": "TWK",
+      "topik_2026": "Pilar Negara",
+      "pertanyaan": "Sidang resmi kedua BPUPKI dilaksanakan perubahan adalah sila ke ... . | pada tanggal ... . |",
+      "gambar_url": null,
+      "opsi_a": "5 | | | | ------------------- | ----- | --- | --- | |",
+      "opsi_b": "10–12 Juli 1945 |",
+      "opsi_c": "3 | | | |",
+      "opsi_d": "10–16 Juli 1945 |",
+      "opsi_e": "1 | | |",
+      "kunci_jawaban": "E",
+      "bobot_tkp_json": null,
+      "pembahasan_dasar": "Sidang resmi kedua BPUPKI dilaksanakan KH. Wachid Hasyim, KH. Kahar Muzakar, H. pada tanggal 10–17 Juli 1945 . Agoes Salim, dan R. Abikusno Tjokrosoejoso.",
+      "catatan_review": "Batang soal menggabungkan pertanyaan tanggal sidang kedua BPUPKI dengan perubahan sila Piagam Jakarta; kunci jawaban merujuk pada sila ke-1.",
+      "status_kurasi": "perlu_review",
+      "xray_json": {
+        "kata_kunci": [
+          {
+            "frasa": "Sidang resmi kedua BPUPKI",
+            "peran": "konteks_inti",
+            "catatan_singkat": "Konteks utama penentu arah jawaban"
+          },
+          {
+            "frasa": "pada tanggal",
+            "peran": "semantic_trap",
+            "catatan_singkat": "Kata kunci analisis soal"
+          }
+        ],
+        "pola_prediksi": "Soal menanyakan tanggal pelaksanaan sidang resmi kedua BPUPKI (10–17 Juli 1945), tetapi batang soal dan pilihan jawaban tercampur dengan soal perubahan sila Piagam Jakarta.",
+        "analisis_opsi": [
+          {
+            "opsi": "A",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "Berisi angka sila dari soal Piagam Jakarta beserta garis tabel markdown yang rusak."
+          },
+          {
+            "opsi": "B",
+            "tipe_pengecoh": "true_but_irrelevant",
+            "alasan": "Menyebutkan rentang tanggal yang lebih pendek dari jadwal resmi sidang kedua BPUPKI (10–17 Juli 1945)."
+          },
+          {
+            "opsi": "C",
+            "tipe_pengecoh": "role_mismatch",
+            "alasan": "Berisi angka sila dari soal berbeda sehingga tidak menjawab pertanyaan tanggal sidang."
+          },
+          {
+            "opsi": "D",
+            "tipe_pengecoh": "true_but_irrelevant",
+            "alasan": "Rentang tanggal tidak lengkap hingga penutupan sidang kedua BPUPKI pada 17 Juli 1945."
+          },
+          {
+            "opsi": "E",
+            "tipe_pengecoh": "kunci_terbaik",
+            "alasan": "Mengikuti kunci jawaban dataset berupa angka sila ke-1 yang merujuk pada soal perubahan Piagam Jakarta yang tercampur di batang soal."
+          }
+        ],
+        "jalur_kilat_tiu": null,
+        "kalibrasi_tkp": null,
+        "perlu_review_manual": true
+      }
+    }
   }
 ]

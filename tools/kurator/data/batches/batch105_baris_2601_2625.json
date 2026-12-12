@@ -1,0 +1,1218 @@
+[
+  {
+    "id_soal": "TWK-1914",
+    "subtes": "TWK",
+    "topik_2026": "Integritas",
+    "pertanyaan": "Seorang oknum staf HRD perusahaan menawarkan bantuan kepada Ratna untuk bisa diterima menjadi karyawan di tempat tersebut dengan cara memberikan dana dengan jumlah tertentu. Sikap yang menunjukkan integritas Ratna dalam menanggapi tawaran tersebut adalah ...",
+    "gambar_url": null,
+    "opsi_a": "mempertimbangkan terlebihdahulu segala sesuatu nya",
+    "opsi_b": "menolaknya karena ingin diterima dengan cara yang sah",
+    "opsi_c": "mencoba terlebihdahulu dengan cara resmi sebelum melalui cara seperti itu",
+    "opsi_d": "meminta pertimbangan orangtua dan pihak-pihak yang lebih berpengalaman",
+    "opsi_e": "menerima tawaran tersebut, sebab itu merupakan tawaran yang sulit untuk didapatkan TOPIK PILAR NEGARA.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sikap yang menunjukkan integritas Ratna dalam menanggapi tawaran tersebut adalah menolaknya karena ingin diterima dengan cara yang sah. Sikap ini menunjukkan bahwa Ratna memiliki integritas dengan mengutamakan nilai kejujuran dalam mengikuti proses seleksi yang telah ditentukan oleh perusahaan. Pilihan A&Dt idak tepat karena mempertimbangkan tidak berarti menolak, tapi justru membuka kemungkinan untuk tetap menerima tawaran tersebut. Pilihan Ct i",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Integritas antikorupsi dan antisup: menolak tegas tawaran masuk kerja lewat jalur suap karena ingin diterima secara sah (perlu review manual karena judul bab 'TOPIK PILAR NEGARA.' ikut terbawa di akhir salah satu opsi).",
+    "kata_kunci": [
+      {
+        "frasa": "memberikan dana dengan jumlah tertentu",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Mempertimbangkan tawaran suap menunjukkan keraguan prinsip integritas."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menolak tegas dan memilih jalur seleksi yang sah mencerminkan nilai integritas kejujuran dan keadilan."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Membuka peluang menempuh jalur suap sebagai cadangan tetap melanggar integritas."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Meminta pertimbangan atas praktik penyuapan menandakan ketidaktegasan sikap antikorupsi."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Menerima suap melanggar etika dan hukum; terdapat sisa teks judul 'TOPIK PILAR NEGARA.' di akhir."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1915",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Sidang Pertama BPUPKI yang berlangsung pada tanggal 29 Mei–1 Juni 1945 menghasilkan beberapa poin penting, KECUALI ... .",
+    "gambar_url": null,
+    "opsi_a": "usulan rumusan dasar negara",
+    "opsi_b": "penetapan nama Pancasila sebagai dasar negara",
+    "opsi_c": "membentuk rancangan undang-undang dasar(UUD)",
+    "opsi_d": "menampung usulan rumusan dasar negara dari para anggota sidang BPUPKI",
+    "opsi_e": "membentuk panitia sembilan untuk membahas dan merumuskan dasar negara",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "BPUPKI melakukan sidang sebanyak dua kali yaitu pada tanggal 29 Mei–1 Juni 1945 dan 10–17 Juli 1945.Sidang Pertama BPUPKI menghasilkan beberapa poin penting, diantaranya. ● Membentuk panitia sembilan untuk membahas dan merumuskan dasar negara ● Menampung usulan rumusan dasar negara dari para anggota sidang BPUPKI ● Penetapan nama Pancasila sebagai dasar negara ● Usulan rumusan dasar negara Pilihan A, C, D, dan E tidak tepat karena informasi terse",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kronologi sidang BPUPKI: Sidang I (29 Mei–1 Juni 1945) membahas dasar negara dan membentuk Panitia Sembilan, sedangkan perancangan UUD baru dibahas pada Sidang II (10–17 Juli 1945).",
+    "kata_kunci": [
+      {
+        "frasa": "Sidang Pertama BPUPKI",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "KECUALI",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Usulan rumusan dasar negara oleh Moh. Yamin, Soepomo, dan Soekarno terjadi pada Sidang I BPUPKI."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Istilah Pancasila diperkenalkan Ir. Soekarno pada pidato 1 Juni 1945 di Sidang I BPUPKI."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Penyusunan rancangan UUD baru dilakukan pada Sidang Kedua BPUPKI (Juli 1945), bukan pada Sidang Pertama."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Sidang I memang menampung berbagai usulan dasar negara dari para anggota BPUPKI."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Panitia Kecil/Panitia Sembilan dibentuk setelah berakhirnya Sidang I untuk merumuskan dasar negara."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1916",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Saat ini masih banyak unit usaha baik tingkat perusahaan maupun perorangan yang belum taat pajak, meskipun diberikan keringanan dengan kebijakan amnesti pajak. Mulai dari pemilik kendaraan sampai pemilik bangunan mewah yang berharga miliaran rupiah. Hal tersebut menunjukkan ke tidak patuh an pada kewajiban sebagai warga negara sesuai dengan dengan ketentuan UUD NRI Tahun 1945, yaitu ... .",
+    "gambar_url": null,
+    "opsi_a": "Pasal 23 A",
+    "opsi_b": "Pasal 24 A",
+    "opsi_c": "Pasal 27 ayat(3)",
+    "opsi_d": "Pasal 30 ayat(1)",
+    "opsi_e": "Pasal 31 ayat(2)",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pasal 23 A UUD NRI Tahun 1945 menyatakan ‘Pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang’. Pajak bersifat memaksa, jadi apabila seseorang tidak melaksanakan kewajibannya dalam membayar pajak maka terdapat sanksi yang sudah diatur di dalam undang-undang. Pilihan B, C, D, dan Et idak tepat karena pasal-pasal tersebut tidak menyebutkan perihal pajak.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pasal konstitusi tentang perpajakan: kewajiban pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dalam Pasal 23A UUD NRI 1945.",
+    "kata_kunci": [
+      {
+        "frasa": "belum taat pajak",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "UUD NRI Tahun 1945",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pasal 23A UUD 1945 menyatakan bahwa pajak dan pungutan lain yang bersifat memaksa untuk keperluan negara diatur dengan undang-undang."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Pasal 24A mengatur tentang wewenang dan hakim agung Mahkamah Agung."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Pasal 27 ayat (3) mengatur hak dan kewajiban warga negara dalam upaya pembelaan negara."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Pasal 30 ayat (1) mengatur hak dan kewajiban dalam usaha pertahanan dan keamanan negara."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Pasal 31 ayat (2) mengatur kewajiban mengikuti pendidikan dasar dan pembiayaannya oleh pemerintah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1917",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Perhatikan nama-nama tokoh berikut! 1)St.Takdir Alis ya hb ana 2)Mr.Amir Syarifuddin 3)Prof.Dr.Poerbatjaraka 4)Ki Hadjar Dewantara Tokoh yang terlibat dalam Kongres Bahasa Indonesia tahun 1938 ditujukan oleh nomor ... .",
+    "gambar_url": null,
+    "opsi_a": "1,2, dan 3",
+    "opsi_b": "1 dan 3",
+    "opsi_c": "2 dan 4",
+    "opsi_d": "4 saja",
+    "opsi_e": "semua benar",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tokoh yang terlibat dalam Kongres Bahasa Indonesia Itahun 1938 antara lain: 1)Prof.Dr.Poerbatjaraka: Ketua 2)Mr.Amir Syarifuddin: Anggota 3)Katja Sungkana Sumanang: Anggota 4)Mr.Muhammad Syah: Anggota 5)Sanusi Pane: Pembicara 6)Ki Hadjar Dewantara: Pembicara 7)H.B.Perdi: Pembicara 8)Mr.Muh.Yamin: Pembicara 9)Soekardjo Wirjopranoto: Pembicara 10)St.Takdir Alis ya hb ana: Pembicara 11)K.St.Pamoentjak: Pembicara 12)M.Tabrani: Pembicara Pilihan A, B,",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Tokoh Kongres Bahasa Indonesia I tahun 1938 di Solo: diprakarsai dan dihadiri para sastrawan serta tokoh pergerakan termasuk Sutan Takdir Alisjahbana, Amir Syarifuddin, Poerbatjaraka, dan Ki Hadjar Dewantara.",
+    "kata_kunci": [
+      {
+        "frasa": "Kongres Bahasa Indonesia tahun 1938",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Kurang lengkap karena Ki Hadjar Dewantara juga turut berperan dalam kongres tersebut."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Hanya menyebut dua tokoh padahal keempatnya terlibat."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Mengabaikan Sutan Takdir Alisjahbana dan Prof. Poerbatjaraka."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Hanya menyebut satu tokoh saja."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Keempat tokoh tersebut seluruhnya terlibat aktif dalam penyelenggaraan Kongres Bahasa Indonesia I tahun 1938 di Solo."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1918",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Latar belakang Presiden Sukarno mengeluarkan Dekret Presiden pada tanggal 5 Juli 1959 adalah ... .",
+    "gambar_url": null,
+    "opsi_a": "untuk meningkatkan stabilitas politik dan ekonomi",
+    "opsi_b": "masih banyaknya penyimpangan terhadap UUDS 1950",
+    "opsi_c": "pergantian kabinet yang begitu cepat dari waktu ke waktu",
+    "opsi_d": "UUD 1945 di rasa lebih sesuai dengan kepribadian bangsa Indonesia",
+    "opsi_e": "kegagalan konstituante dalam membuat UUD pengganti UUDS 1950",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Lahirnya Dekret Presiden 1959 dilatarbelakangi oleh kegagalan Konstituante dalam membuat UUD baru sebagai pengganti UUDS 1950. Anggota Konstituante mulai bersidang pada 10 November 1956, tetapi pada kenyataannya hingga tahun 1958 belum berhasil merumuskan UUD yang diharapkan. Pilihan A, B, C, dan D tidak tepat karena bukan merupakan latar belakang dikeluarkannya Dekret Presiden oleh Presiden Sukarno.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Latar belakang langsung Dekret Presiden 5 Juli 1959: kegagalan Badan Konstituante hasil Pemilu 1955 merumuskan UUD baru pengganti UUDS 1950.",
+    "kata_kunci": [
+      {
+        "frasa": "Dekret Presiden pada tanggal 5 Juli 1959",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Stabilitas politik-ekonomi adalah tujuan lanjutan, bukan pemicu konstitusional utama."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Ketidakpuasan terhadap UUDS 1950 melatarbelakangi pembentukan Konstituante, namun pemicu langsung dekret adalah kebuntuannya."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pergantian kabinet yang cepat merupakan gejala sistem parlementer Demokrasi Liberal, bukan pemicu langsung dekret."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Usulan kembali ke UUD 1945 memang diajukan pemerintah, namun gagal disepakati Konstituante."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kebuntuan dan kegagalan Konstituante menetapkan UUD baru menjadi alasan utama dikeluarkannya Dekret Presiden 5 Juli 1959."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1919",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Padanan istilah yang tepat dari pilihan berikut adalah ... .",
+    "gambar_url": null,
+    "opsi_a": "scroll: geser",
+    "opsi_b": "channel: saluran",
+    "opsi_c": "download: unggah",
+    "opsi_d": "browser: peramban",
+    "opsi_e": "netizen: pemengaruh TOPIK BELA NEGARA.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Padanan istilah yang tepat adalah browser yang memliki padanan kata peramban.Pilihan At idak tepat karena scroll memliki padanan kata gulir, bukan geser.Pilihan B tidak tepat karena channel memliki padanan kata saluran, bukan kan al.Pilihan Ct idak tepat karena download memliki padanan kata unduh, bukan unggah. Pilihan Et idak tepat karena netizen memiliki padanan kata warganet, bukan pemengaruh.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Padanan istilah asing dalam KBBI/PUEBI: 'browser' dipadankan tepat dengan 'peramban' (perlu review manual karena judul bab 'TOPIK BELA NEGARA.' ikut terbawa di akhir salah satu opsi).",
+    "kata_kunci": [
+      {
+        "frasa": "Padanan istilah yang tepat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Padanan baku untuk 'scroll' adalah 'gulir', bukan 'geser'."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "'Channel' umumnya dipadankan dengan 'kanal' dalam konteks digital/penyiaran."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "'Download' berarti 'unduh', sedangkan 'unggah' adalah padanan 'upload'."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "'Peramban' adalah padanan resmi KBBI untuk istilah teknologi informasi 'browser'."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "'Netizen' adalah 'warganet', sedangkan 'pemengaruh' adalah padanan 'influencer' (diikuti sisa teks 'TOPIK BELA NEGARA.')."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1920",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Bela negara adalah sebuah sikap, tekad dan tindakan yang dilakukan oleh warganegara.Hal ini adalah pengertian bela negara menurut ... .",
+    "gambar_url": null,
+    "opsi_a": "Sunarso",
+    "opsi_b": "Sutarman",
+    "opsi_c": "Chaidir Basrie",
+    "opsi_d": "Darji Darmodiharjo",
+    "opsi_e": "Purnomo Yusgiantoro",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bela negara menurut Chaidir Basrie adalah sebuah sikap, tekad dan tindakan yang dilakukan oleh warganegara. Tindakan tersebut dilakukan secara menyeluruh, terpadu teratur serta berkelanjutan dilandasi dengan rasa cinta kepada tanah air. Selain itu, juga terdapat sikap kesadaran bernegara Indonesia, kesadaran dalam berbangsa, kesakitan dan juga kesetiaan kepada Pancasila. Pilihan A tidak tepat karena bela negara menurut Sunarso adalah kemerdekaan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Definisi bela negara menurut tokoh: Chaidir Basrie menyatakan bahwa bela negara adalah sikap, tekad, dan tindakan warga negara yang teratur, menyeluruh, terpadu, dan berlanjut.",
+    "kata_kunci": [
+      {
+        "frasa": "sikap, tekad dan tindakan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Sunarso merumuskan bela negara sebagai tekad, sikap, dan perilaku warga negara yang dijiwai kecintaan kepada NKRI berdasarkan Pancasila dan UUD 1945."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Sutarman bukan tokoh pengutip definisi klasik tersebut dalam literatur PPKn/bela negara."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Chaidir Basrie mendefinisikan bela negara sebagai sikap, tekad, dan tindakan warga negara yang dilandasi cinta tanah air dan kesadaran berbangsa."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Darji Darmodiharjo dikenal sebagai pakar filsafat Pancasila, bukan pencetus definisi tersebut."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Purnomo Yusgiantoro merupakan Menteri Pertahanan periode 2009–2014."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1921",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Kong Jaing (bukan nama sebenarnya) merupakan sesepuh dan Guru Silat Beksi khas Betawi. Jika ditelisik darisisi bela negara, kegiatan yang ia jalankan merupakan contoh bela negara dalam hal ... .",
+    "gambar_url": null,
+    "opsi_a": "pelestarian alam",
+    "opsi_b": "melestarikan budaya",
+    "opsi_c": "belajar dengan rajin bagi para pelajar",
+    "opsi_d": "mencintai produk-produk dalam negeri",
+    "opsi_e": "taat akan hukum dan aturan-aturan negara",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Silat Beksi merupakan bagian dari budaya masyarakat Betawi dan menjadi bagian dari budaya khas Indonesia. Keberadaan Kong Jaing sebagai Guru Silat Beksi khas Betawi menunjukkan bela negara dalam melestarikan budaya. Contoh-contoh bela negara lainnya. - Belajar dengan rajin bagi para pelajar - Taat akan hukum dan aturan-aturan negara - Mencintai produk-produk dalam negeri Pilihan At idak tepat karena pelestarian alam tidak terkait dengan budaya Si",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Implementasi bela negara nonmiliter dalam bidang sosial budaya: melestarikan seni bela diri tradisional daerah (Silat Beksi) menjaga jati diri bangsa.",
+    "kata_kunci": [
+      {
+        "frasa": "Guru Silat Beksi khas Betawi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Silat Beksi merupakan warisan budaya masyarakat Betawi, bukan pelestarian ekosistem alam."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengajarkan dan menjaga kelestarian silat tradisional merupakan bentuk nyata bela negara di bidang pelestarian budaya."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Belajar rajin relevan bagi pelajar sekolah formal, bukan deskripsi aktivitas guru silat."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Mencintai produk dalam negeri berkaitan dengan bela negara bidang ekonomi."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Kepatuhan hukum lebih merujuk pada kesadaran tertib regulasi."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1922",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Fenomena manusia silver semakin meraja lela, baik di lampu per lintas an kota besar maupun pusat keramaian. Mirisnya, oknum manusia silver ini ada yang diisi oleh anak di bawah umur dan seringkali beraksi pada saat jam sekolah. Salah satu bentuk hak bela negara bagi warganegara Indonesia berdasarkan ilustrasi diatas adalah ...",
+    "gambar_url": null,
+    "opsi_a": "memperoleh pendidikan",
+    "opsi_b": "mempertahankan hak untuk hidup",
+    "opsi_c": "menjaga ketertiban masyarakat ibukota",
+    "opsi_d": "berpegang teguh pada pedoman Pancasila",
+    "opsi_e": "ikut serta dalam menjaga keamanan masyarakat",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bela negara merupakan hak dan kewajiban konstitusional warga negara Indonesia. Adapun yang termasuk hak adalah memperoleh pendidikan, karena hak adalah sesuatu yang bisa didapatkan oleh warga negara. Sedangkan kewajiban adalah hal yang harus dilakukan, seperti mempertahankan wilayah NKRI, menjaga ketertiban masyarakat pedesaan, berpegang teguh pada pedoman Pancasila, ikut serta dalam menjaga keamanan masyarakat. Pilihan B tidak tepat karena bukan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Keterkaitan hak warga negara dan bela negara: anak usia sekolah yang turun ke jalan saat jam belajar kehilangan hak fundamentalnya untuk memperoleh pendidikan (Pasal 31 UUD 1945).",
+    "kata_kunci": [
+      {
+        "frasa": "anak di bawah umur",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "pada saat jam sekolah",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Anak di bawah umur berhak memperoleh pendidikan agar dapat berkembang dan berkontribusi bagi bangsa dalam bela negara."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Hak hidup adalah hak dasar umum, sedangkan kasus spesifik menyoroti anak yang beraksi di jam sekolah."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Menjaga ketertiban ibu kota merupakan kewajiban aparat dan masyarakat luas, bukan hak anak dalam ilustrasi."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Berpegang pada Pancasila merupakan kewajiban ideologis, bukan hak yang dilanggar pada jam sekolah."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Menjaga keamanan masyarakat merupakan kewajiban warga, bukan hak pendidikan anak."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1923",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Banyak dari kalangan pelajar Indonesia yang mengenyam pendidikan di negara-negara maju. Bahkan ada yang menjukkan kemampuannya menjadi ilmuwan dan pembicara di acara-acara besar yang diadakan oleh PBB. Wujud bela negara yang dapat dilakukan pelajar tersebut adalah ...",
+    "gambar_url": null,
+    "opsi_a": "mengajari anak-anak di pedesaan",
+    "opsi_b": "mengembangkan ilmu pengetahuan",
+    "opsi_c": "memberikan sponsor kepada pelajar luar negeri",
+    "opsi_d": "mencari pekerjaan yang lebih baik diluar negeri",
+    "opsi_e": "memberikan informasi penting kepada para diplomat TOPIK NASIONALISME.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menurut Sutarman, bela negara nonfisik adalah bela negara yang dilakukan oleh warganegara yang tidak langsung maju perang dengan angkat senjata, tetapi dilaksanakan melalui pendidikan kewarganegaraan dan pengabdian sesuai dengan profesinya masing-masing. Wujud bela negara seorang pelajar di luar negeri adalah dengan mengembangkan ilmu pengetahuan. Pilihan At idak tepat karena konteks pertanyaan ya adalah peranan sebagai pelajar dan bukan guru. Pi",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Bela negara melalui pengabdian profesional keilmuan: mengembangkan ilmu pengetahuan untuk mengharumkan dan memajukan bangsa (perlu review manual karena judul 'TOPIK NASIONALISME.' bocor di akhir salah satu opsi).",
+    "kata_kunci": [
+      {
+        "frasa": "menjadi ilmuwan dan pembicara",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Mengajar di pedesaan merupakan bentuk pengabdian lain yang tidak secara langsung mencerminkan peran ilmuwan global pada teks."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengembangkan ilmu pengetahuan sesuai kapasitas keahlian merupakan wujud bela negara nonfisik yang paling relevan dengan narasi."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Memberi sponsor bukan peran utama pelajar/ilmuwan dalam teks."
+      },
+      "D": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Mencari keuntungan karier pribadi di luar negeri tidak otomatis menjadi wujud pengabdian bela negara."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Menyampaikan informasi kepada diplomat bukan peran ilmuwan pada teks (terdapat sisa judul 'TOPIK NASIONALISME.')."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1924",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Nasionalisme pancasila adalah pandangan atau paham kecintaan manusia Indonesia terhadap bangsa dan tanah airnya yang didasarkan pada nilai-nilai Pancasila. Semangat nasionalisme sejatinya tertuang dalam ideologi Pancasila yang menge rucut pada sila ke ... .",
+    "gambar_url": null,
+    "opsi_a": "satu",
+    "opsi_b": "dua",
+    "opsi_c": "tiga",
+    "opsi_d": "empat",
+    "opsi_e": "lima",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Semangat nasionalisme tertuang dalam sila ketiga Pancasila yaitu Persatuan Indonesia. Bentuk nilai persatuan adalah dengan berjiwa nasionalisme tinggi, menghargai keberagaman dan menghayati Bhineka Tunggal Ika. Pilihan A tidak tepat karena dalam sila pertama, warganegara Indonesia wajib mempercayai dan bertakwa pada Tuhanyang Maha Esa. Pilihan B tidak tepat karena dalam sila kedua, warga negara diminta untuk memahami bahwa setiap manusia memiliki",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Nasionalisme Pancasila: paham kebangsaan dan cinta tanah air Indonesia berpusat pada sila ketiga, Persatuan Indonesia.",
+    "kata_kunci": [
+      {
+        "frasa": "Nasionalisme pancasila",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Sila pertama berfokus pada nilai ketuhanan dan toleransi beragama."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Sila kedua berfokus pada nilai kemanusiaan universal."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sila ketiga (Persatuan Indonesia) menjadi inti paham nasionalisme, persatuan bangsa, dan cinta tanah air."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Sila keempat berfokus pada kedaulatan rakyat dan musyawarah."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Sila kelima berfokus pada keadilan sosial dan kesejahteraan rakyat."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1985",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Perumusan semboyan Bhinneka Tunggal Ika berisi tentang ... . pertama kali diprakarsai oleh ... .",
+    "gambar_url": null,
+    "opsi_a": "penghapusan semboyan Bhinneka",
+    "opsi_b": "penetapan semboyan Bhinneka Tunggal",
+    "opsi_c": "Empu Sendok Ika sebagai semboyan negara",
+    "opsi_d": "Gadjah Mada",
+    "opsi_e": "plural",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Perumusan Bhinneka Tunggal Ika diprakarsai oleh Empu Tantular dalam kitab Sutasoma.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan pemrakarsa semboyan Bhinneka Tunggal Ika bercampur dengan soal Lembaran Negara dan opsi tercampur teks.",
+    "kata_kunci": [
+      {
+        "frasa": "Perumusan semboyan Bhinneka Tunggal Ika",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Penghapusan semboyan bertentangan dengan sejarah penetapan lambang negara."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun kalimatnya merupakan potongan soal lain tentang isi peraturan dan terpotong OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur nama Empu Sendok dan sisa kalimat soal Lembaran Negara akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Gadjah Mada adalah mahapatih Majapahit, bukan pemrakarsa semboyan negara RI."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Plural merupakan istilah keberagaman dari soal kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1986",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Jumlah bahasa daerah yang ada di Indonesia",
+    "gambar_url": null,
+    "opsi_a": "600 bahasa daerah",
+    "opsi_b": "700 bahasa daerah",
+    "opsi_c": "kebudayaan melayu berkisar kurang lebih sebanyak ... .",
+    "opsi_d": "prinsip sosialisme",
+    "opsi_e": "prinsip humanisme",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Indonesia mempunyai bahasa daerah lebih",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan jumlah bahasa daerah di Indonesia (sekitar 700-an) terpasang dengan opsi prinsip dan kunci menunjuk 'prinsip humanisme'.",
+    "kata_kunci": [
+      {
+        "frasa": "Jumlah bahasa daerah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "600 bahasa daerah adalah salah satu pilihan angka jumlah bahasa."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "700 bahasa daerah (sekitar 718 menurut Kemendikbud) paling mendekati data jumlah bahasa daerah di Indonesia."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur teks kebudayaan melayu dan penggalan akhir pertanyaan akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Prinsip sosialisme berasal dari soal kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber ('prinsip humanisme'), meskipun tidak nyambung dengan pertanyaan jumlah bahasa daerah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1987",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Bhinneka Tunggal Ika mempunyai asas",
+    "gambar_url": null,
+    "opsi_a": "konvergen",
+    "opsi_b": "divergen",
+    "opsi_c": "tercerai berai terbuka, koeksistensi damai dan kebersamaan,",
+    "opsi_d": "semakin maju kesetaraan, tidak merasa yang paling benar,",
+    "opsi_e": "tidak ada lagi korupsi toleransi, dan musyawarah disertai dengan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bhinneka Tunggal Ika bersifat inklusif, dengan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Asas Bhinneka Tunggal Ika bersifat konvergen, bukan divergen (perlu review manual karena pertanyaan dan opsi tercampur teks lain akibat OCR dua kolom dan kunci menunjuk 'divergen').",
+    "kata_kunci": [
+      {
+        "frasa": "Bhinneka Tunggal Ika mempunyai asas",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Asas Bhinneka Tunggal Ika yang benar justru bersifat konvergen (menyatukan perbedaan), bukan divergen."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban sumber ('divergen'), meskipun secara konsep Bhinneka Tunggal Ika menganut asas konvergen."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat uraian sifat terbuka Bhinneka Tunggal Ika akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat kesetaraan akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat toleransi dan musyawarah akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1989",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Jika ditinjau dari konsep Bhinneka Tunggal",
+    "gambar_url": null,
+    "opsi_a": "nasionalisme",
+    "opsi_b": "sauvinisme",
+    "opsi_c": "partai politik Ika, kemajemukan yang ada di Indonesia pada",
+    "opsi_d": "baju daerah dasarnya akan menimbulkan ... .",
+    "opsi_e": "lagu daerah",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kemajemukan yang ada di Indonesia sifatnya",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kemajemukan dalam konsep Bhinneka Tunggal Ika melahirkan nasionalisme (perlu review manual karena opsi tercampur penggalan pertanyaan akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "konsep Bhinneka Tunggal",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kemajemukan bangsa Indonesia yang disatukan dalam Bhinneka Tunggal Ika menumbuhkan semangat nasionalisme."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Chauvinisme adalah paham kebangsaan sempit dan berlebihan yang merendahkan bangsa lain."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat pertanyaan kemajemukan akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan akhir kalimat pertanyaan akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Lagu daerah merupakan wujud keragaman budaya, bukan akibat konseptual yang ditanyakan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1990",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Adat istiadat dan budaya daerah yang ada di",
+    "gambar_url": null,
+    "opsi_a": "prinsip sosialisme",
+    "opsi_b": "kebudayaan nasional",
+    "opsi_c": "eksitensi",
+    "opsi_d": "II Tahun 1952 Indonesia merupakan akar dari ... .",
+    "opsi_e": "I Tahun 1953",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dalam kehidupan nyata, pertumbuhan pertama kalinya dikenal pada masa Majapahit nasionalisme di Indonesia berakar dari nilai- era kepemimpinan Wisnuwardhana. nilai adat istiadat dan kebudayaan yang ada.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Adat istiadat dan budaya daerah merupakan akar dari kebudayaan nasional (perlu review manual karena opsi tercampur soal Lembaran Negara akibat OCR dua kolom).",
+    "kata_kunci": [
+      {
+        "frasa": "Adat istiadat dan budaya daerah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Prinsip sosialisme berasal dari soal kolom sebelah."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai Pasal 32 UUD 1945 dan konsep Bhinneka Tunggal Ika, budaya daerah merupakan akar kebudayaan nasional."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Salah ketik kata 'eksistensi' dari soal kolom sebelah."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur nomor Lembaran Negara dan penggalan pertanyaan akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Nomor Lembaran Negara berasal dari soal kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1991",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Bhinneka Tunggal Ika mempunyai tujuan agar",
+    "gambar_url": null,
+    "opsi_a": "bersatu",
+    "opsi_b": "semakin jaya",
+    "opsi_c": "800 bahasa daerah bangsa Indonesia ... .",
+    "opsi_d": "900 bahasa daerah",
+    "opsi_e": "1.000 bahasa daerah",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bhinneka Tunggal Ika mempunyai tujuan agar dan eksklusif, hal ini berarti bahwa dalam bangsa Indonesia bersatu. kehidupan berbangsa dan bernegara tidak",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Tujuan Bhinneka Tunggal Ika adalah agar bangsa Indonesia bersatu (perlu review manual karena opsi tercampur angka jumlah bahasa daerah akibat OCR dua kolom).",
+    "kata_kunci": [
+      {
+        "frasa": "Bhinneka Tunggal Ika mempunyai tujuan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Semboyan Bhinneka Tunggal Ika bertujuan mempersatukan bangsa Indonesia di tengah keberagaman."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Semakin jaya bukan rumusan tujuan utama persatuan dalam semboyan tersebut."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur angka bahasa daerah dan penggalan pertanyaan akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal jumlah bahasa daerah kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal jumlah bahasa daerah kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1992",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Di bawah ini yang bukan merupakan bentuk penghargaan terhadap pihak lain yang ancaman militer adalah ... berbeda, ini berarti Bhinneka Tunggal Ika",
+    "gambar_url": null,
+    "opsi_a": "spionase mempunyai sifat ... .",
+    "opsi_b": "sabotase",
+    "opsi_c": "agresi",
+    "opsi_d": "blokade",
+    "opsi_e": "unjuk rasa",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ancaman militer merupakan suatu ancaman tidak mengakui harkat dan martabat pihak yang menggunakan kekuatan bersenjata lain. Bhinneka Tunggal Ika bersifat inklusif, yang terorganisasi dan dinilai mempunyai artinya golongan mayoritas dalam hidup kemampuan yang dapat membahayakan berbangsa dan bernegara tidak memaksakan kedaulatan dan keutuhan wilayah. Contoh kehendaknya pada golongan minoritas. ancaman militer adalah spionase, sabotase, agresi, dan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: dua pertanyaan berbeda (bentuk ancaman militer vs sifat Bhinneka Tunggal Ika) bercampur dan kunci menunjuk 'spionase'.",
+    "kata_kunci": [
+      {
+        "frasa": "ancaman militer",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber ('spionase'), meskipun spionase termasuk ancaman militer dan pertanyaan bercampur dua soal berbeda akibat OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Sabotase merupakan bentuk ancaman militer."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Agresi merupakan bentuk ancaman militer."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Blokade merupakan bentuk ancaman militer."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Unjuk rasa sebenarnya bukan ancaman militer, namun soal bercampur teks Bhinneka Tunggal Ika."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1993",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Bungong Jeumpa merupakan lagu daerah dari ... .",
+    "gambar_url": null,
+    "opsi_a": "suku di Indonesia adalah budaya",
+    "opsi_b": "Indonesia tak segan untuk menguasai",
+    "opsi_c": "Lampung",
+    "opsi_d": "Sumatra Utara negara asing",
+    "opsi_e": "Sumatra Barat",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bungong Jeumpa merupakan lagu daerah",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan asal daerah lagu Bungong Jeumpa (Aceh) tidak memiliki opsi Aceh dan tercampur teks soal lain.",
+    "kata_kunci": [
+      {
+        "frasa": "Bungong Jeumpa",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Teks terpotong dari soal keberagaman budaya kolom sebelah."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, meskipun isinya tidak berkaitan dengan asal daerah lagu Bungong Jeumpa (Aceh)."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Lampung bukan daerah asal lagu Bungong Jeumpa."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Sumatra Utara tercampur penggalan teks 'negara asing' akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Sumatra Barat bukan daerah asal lagu Bungong Jeumpa."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1994",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Berikut ini yang bukan merupakan wujud dari",
+    "gambar_url": null,
+    "opsi_a": "pertunjukan rakyat",
+    "opsi_b": "bahasa daerah",
+    "opsi_c": "I Tahun 1952",
+    "opsi_d": "menumbuhkan rasa persatuan dan keragaman Bhinneka Tunggal Ika bermacam- kesatuan macam adalah ... .",
+    "opsi_e": "menarik minat penjajah",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Wujud dari keragaman Bhinneka Tunggal dan tidak merasa yang paling benar. Ika bermacam-macam, yaitu pertunjukan rakyat, bahasa daerah, baju daerah, serta lagu",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan wujud keragaman Bhinneka Tunggal Ika tercampur opsi Lembaran Negara dan kunci menunjuk 'I Tahun 1952'.",
+    "kata_kunci": [
+      {
+        "frasa": "bukan merupakan wujud dari",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pertunjukan rakyat merupakan wujud keragaman budaya Indonesia."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Bahasa daerah merupakan wujud keragaman budaya Indonesia."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber ('I Tahun 1952'), meskipun berasal dari soal Lembaran Negara akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur tujuan persatuan dan penggalan pertanyaan akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Menarik minat penjajah bukan bagian dari keragaman budaya nasional."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1995",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Bhinneka termuat dalam Lembaran Negara",
+    "gambar_url": null,
+    "opsi_a": "I Tahun 1951",
+    "opsi_b": "II Tahun 1951",
+    "opsi_c": "sinkretisme Nomor ... .",
+    "opsi_d": "komunisme",
+    "opsi_e": "liberalisme",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bhinneka termuat dalam Lembaran Negara Bhinneka Tunggal Ika = berbeda-beda Nomor II Tahun 1951. tetapi tetap satu juga.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Ketentuan lambang negara dan semboyan Bhinneka Tunggal Ika dalam PP No. 66 Tahun 1951 dimuat dalam Lembaran Negara Tahun 1951 (perlu review manual karena pertanyaan terpotong dan opsi tercampur faham ideologi).",
+    "kata_kunci": [
+      {
+        "frasa": "Lembaran Negara",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "I Tahun 1951 bukan nomor Lembaran Negara PP No. 66 Tahun 1951."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Merujuk pada Lembaran Negara PP No. 66 Tahun 1951 tentang Lambang Negara (sesuai kunci sumber)."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur istilah sinkretisme dan penggalan kata 'Nomor ...' akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Komunisme berasal dari soal ideologi kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Liberalisme berasal dari soal ideologi kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1996",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Asas yang terkandung dalam Bhinneka",
+    "gambar_url": null,
+    "opsi_a": "agama",
+    "opsi_b": "menggunakan produk dalam negeri",
+    "opsi_c": "tidak melakukan hubungan dengan",
+    "opsi_d": "multikultural",
+    "opsi_e": "Indonesia merupakan negara kepulauan Tunggal Ika selalu mengakui adanya",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pluralistik dan multikulturalistik merupakan asas yang mengakui adanya kemajemukan bangsa ditinjau dari segi agama, keyakinan, suku, bangsa, adat budaya, keadaan daerah, dan ras.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan asas Bhinneka Tunggal Ika terpotong dan penggalan teks soal lain menempel pada opsi kunci.",
+    "kata_kunci": [
+      {
+        "frasa": "Asas yang terkandung dalam Bhinneka",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Agama hanya merupakan satu kata terpisah dari konteks kalimat."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal bela negara/cinta produk dalam negeri."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kalimat terpotong dari soal hubungan luar negeri."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Multikultural berkaitan dengan asas kemajemukan Bhinneka Tunggal Ika."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun teks opsi justru berisi penggalan soal negara kepulauan dan potongan pertanyaan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1997",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Indonesia merupakan negara kepulauan",
+    "gambar_url": null,
+    "opsi_a": "Satu Nusa Satu Bangsa terbesar dan terluas di dunia yang memiliki",
+    "opsi_b": "Gebyar-gebyar beraneka kebudayaan dan bahasa sehingga",
+    "opsi_c": "Ibu Kita Kartini untuk menyatukan secara keseluruhan",
+    "opsi_d": "Bagimu Negeri diperlukan sebuah ... .",
+    "opsi_e": "Syukur A. keinginan dan tekat untuk tidak",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Indonesia merupakan negara kepulauan tetap satu juga, semboyan Bhinneka Tunggal terbesar dan terluas di dunia yang memiliki Ika menumbuhkan semangat persatuan dan beraneka kebudayaan dan bahasa sehingga kesatuan bagi NKRI. untuk menyatukan secara keseluruhan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan upaya menyatukan negara kepulauan tercampur opsi judul lagu nasional dan potongan opsi lain.",
+    "kata_kunci": [
+      {
+        "frasa": "negara kepulauan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Judul lagu Satu Nusa Satu Bangsa berasal dari soal kolom sebelah."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Judul lagu Gebyar-gebyar berasal dari soal kolom sebelah."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Judul lagu Ibu Kita Kartini berasal dari soal kolom sebelah."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber ('Bagimu Negeri'), meskipun isinya judul lagu nasional dari soal lain akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur judul lagu Syukur dan penggalan opsi lain akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1998",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Asas pluralistik Bhinneka Tunggal Ika",
+    "gambar_url": null,
+    "opsi_a": "inklusif",
+    "opsi_b": "eksklusif negara tetangga",
+    "opsi_c": "membantu gerakan separatis di mendukung nilai di bawah ini, kecuali ... . Indonesia",
+    "opsi_d": "sering adanya klaim kebudayaan dari",
+    "opsi_e": "sering adanya klaim kepemilikan pulau",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Asas pluralistik Bhinneka Tunggal Ika sifat dan makna persatuan bangsa dan mendukung nilai-nilai inklusif, eksistensi, negara sehingga dapat menumbuhkan jiwa toleransi, serta kesetaraan. nasionalisme.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Asas pluralistik Bhinneka Tunggal Ika bersifat inklusif dan menolak eksklusivisme (perlu review manual karena sebagian opsi tercampur teks sengketa wilayah akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Asas pluralistik Bhinneka Tunggal Ika",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Inklusif (terbuka) merupakan nilai yang didukung oleh asas pluralistik Bhinneka Tunggal Ika."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sikap eksklusif (tertutup) bertentangan dengan asas pluralistik Bhinneka Tunggal Ika (terdapat sisa teks soal lain di opsi)."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal ancaman kedaulatan negara di kolom sebelah."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal sengketa budaya dengan negara tetangga."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal sengketa pulau di kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1999",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Sebagai bangsa yang majemuk maka dalam kehidupan di masyarakat kita harus saling menghormati dan bertoleransi tinggi. Sebab apabila egois atau memaksakan kehendak pribadi atau golongan akan dapat menimbulkan ... .",
+    "gambar_url": null,
+    "opsi_a": "kekacauan dalam masyarakat",
+    "opsi_b": "konflik komunal",
+    "opsi_c": "rusaknya kemajemukan bangsa",
+    "opsi_d": "putusnya tali persaudaraan",
+    "opsi_e": "runtuhnya kekeluargaan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sebagai bangsa yang majemuk maka dalam kehidupan di masyarakat kita harus saling menghormati dan bertoleransi tinggi. Sebab apabila egois atau memaksakan kehendak pribadi atau golongan akan dapat menimbulkan disintegrasi konflik komunal (konflik kedaerahan).",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pengelolaan kemajemukan masyarakat: sikap egois dan memaksakan kehendak pribadi/golongan di tengah masyarakat majemuk memicu konflik komunal antarkelompok.",
+    "kata_kunci": [
+      {
+        "frasa": "bangsa yang majemuk",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "memaksakan kehendak pribadi atau golongan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Kekacauan bersifat umum dan tidak sepresisi istilah sosiologis untuk benturan antarkelompok majemuk."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Konflik komunal secara tepat menggambarkan pertentangan antarkelompok sosial atau golongan dalam masyarakat majemuk."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Kemajemukan adalah kenyataan sosial, sedangkan yang timbul akibat pemaksaan kehendak adalah konflik."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Putusnya persaudaraan adalah dampak lanjutan, bukan istilah konflik antargolongan."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Runtuhnya kekeluargaan merupakan dampak moral, kurang spesifik dibanding konflik komunal."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  }
+]

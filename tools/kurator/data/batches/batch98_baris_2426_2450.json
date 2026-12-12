@@ -1,0 +1,1346 @@
+[
+  {
+    "id_soal": "TKP-1272",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Dalam bekerja saya sangat senang jika ...",
+    "gambar_url": null,
+    "opsi_a": "Tempat kerja saya mempunyai kondisi yang kondusif",
+    "opsi_b": "Apa yang saya lakukan mendapat penghargaan",
+    "opsi_c": "Mempunyai rekn kerja yang bisa tanggung bekerja sama",
+    "opsi_d": "Mempunyai pimpinan yang bisa mengerti bawahan",
+    "opsi_e": "Pendapatan yang saya dapatkan besar di luar wewenang saya, saya",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Lingkungan kerja kondusif sebagai penunjang produktivitas (perlu review manual karena sebagian opsi mengandung kebocoran teks OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Dalam bekerja saya sangat senang",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kondisi kerja kondusif mendukung efektivitas dan kenyamanan kerja seluruh tim (sesuai bobot 5 sumber)."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mendapat penghargaan (skor 4) berorientasi pada pengakuan eksternal."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Rekan yang dapat bekerja sama (skor 3) positif, namun teks opsi mengalami kerusakan OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menginginkan pimpinan yang mengerti bawahan berfokus pada harapan ke pihak lain."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Berorientasi pada pendapatan besar, dengan sisa teks soal lain yang bocor akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Mengutamakan lingkungan kerja yang kondusif untuk produktivitas.",
+      "jebakan_umum": "Beberapa opsi tercampur teks soal lain akibat kesalahan pemindaian OCR."
+    }
+  },
+  {
+    "id_soal": "TKP-1273",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Atasan meminta saya untuk melakukan pekerjaan yang cukup berat. Saya akan... sebuah rapat",
+    "gambar_url": null,
+    "opsi_a": "Menolak pekeerjaan tersebut",
+    "opsi_b": "Dengan terpaksa menerimanya",
+    "opsi_c": "Meminta waktu untuk mempertimbangkannya",
+    "opsi_d": "Tertarik untuk menyelesaikan ruangan pekerjaan tersebut",
+    "opsi_e": "Menerima pekerjaan tersebut dan kemudian menyerahkan pekerjaan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "D": 5,
+      "C": 4,
+      "E": 3,
+      "B": 2,
+      "A": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Antusiasme menerima tantangan kerja berat dari pimpinan (perlu review manual karena pertanyaan dan beberapa opsi tercampur artefak OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "pekerjaan yang cukup berat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menolak pekerjaan menunjukkan rendahnya kesediaan menghadapi tantangan."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menerima dengan terpaksa tidak mencerminkan etos kerja positif."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Meminta waktu mempertimbangkan (skor 4) menunjukkan kehati-hatian, tetapi kurang sigap."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan antusiasme dan kesiapan menyelesaikan tugas menantang (terdapat sisipan kata OCR pada opsi)."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menerima lalu menyerahkan ke orang lain (skor 3) melepas tanggung jawab utama."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Tertarik dan bersemangat menyelesaikan tugas berat yang diberikan atasan.",
+      "jebakan_umum": "Pertanyaan dan opsi mengandung sisipan kata acak hasil OCR dua kolom."
+    }
+  },
+  {
+    "id_soal": "TKP-1274",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Jika saya diterima menjadi PNS dan saya tak mempunyai uang maka saya… rat dan menuntut kemampuan tinggi,",
+    "gambar_url": null,
+    "opsi_a": "Mengundurkan mungkin",
+    "opsi_b": "Mencari bantuan atasan",
+    "opsi_c": "Melakukan kerja apapun asal bisa mendapat uang",
+    "opsi_d": "Mencari pinjaman lainnya",
+    "opsi_e": "Mencari sumbangan lembaga tuhkan banyak waktu",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "C": 5,
+      "E": 4,
+      "D": 3,
+      "B": 2,
+      "A": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kemandirian dan daya juang mencari penghasilan halal saat kesulitan dana (perlu review manual karena pertanyaan dan opsi rusak akibat OCR dua kolom).",
+    "kata_kunci": [
+      {
+        "frasa": "diterima menjadi PNS",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengundurkan diri berarti menyerah sebelum berikhtiar (teks terpotong OCR)."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mencari bantuan atasan membebani pimpinan dengan urusan finansial pribadi."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berusaha mandiri bekerja apa pun yang layak untuk bertahan tanpa mengandalkan utang atau belas kasihan."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mencari pinjaman (skor 3) menimbulkan beban utang baru."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mencari sumbangan lembaga (skor 4 pada sumber) bergantung pada bantuan luar dan mengandung artefak OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Berusaha bekerja mandiri demi mencukupi kebutuhan secara terhormat.",
+      "jebakan_umum": "Teks pertanyaan dan opsi terpotong serta bercampur dengan soal kolom sebelah."
+    }
+  },
+  {
+    "id_soal": "TKP-1275",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Anda adalah seorang sebuah perusahaan ritel. Anda mem hami bahwa atasan miliki potensi untuk ikut serta dalam perdagangan Internasional. Apa sikap Anda terhadap kondisi tersebut? (SOAL HOTS)",
+    "gambar_url": null,
+    "opsi_a": "Mengusulkan menge nai potensi tersebut dapat mengoptimalkan gangan.",
+    "opsi_b": "Tidak memberikan usulan atasan karena bukan wewenang saya.",
+    "opsi_c": "Saya tanyakan terlebih kepada rekan-rekan mengenai hal tersebut.",
+    "opsi_d": "Saya masih merasa kurang yakin terhadap potensi perusahaan.",
+    "opsi_e": "Membiarkan rekan lain yang mengusulkan.",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "C": 4,
+      "D": 3,
+      "B": 2,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Inisiatif strategis menyampaikan usulan pengembangan usaha kepada pimpinan (perlu review manual karena artefak OCR pada pertanyaan dan opsi).",
+    "kata_kunci": [
+      {
+        "frasa": "perdagangan Internasional",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Proaktif menyampaikan gagasan strategis untuk mengoptimalkan potensi perusahaan (kalimat terpotong OCR)."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menahan usulan karena merasa bukan wewenang membatasi kontribusi."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Bertanya ke rekan terlebih dahulu (skor 4) baik untuk validasi, namun menunda usulan langsung."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Merasa kurang yakin (skor 3) menghambat inisiatif."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Membiarkan rekan lain mengusulkan menunjukkan sikap pasif."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Berinisiatif mengusulkan pemanfaatan potensi perusahaan kepada atasan.",
+      "jebakan_umum": "Redaksi soal dan jawaban terpotong spasi serta huruf hilang akibat OCR."
+    }
+  },
+  {
+    "id_soal": "TKP-1276",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Jika Anda menghadapi tugas yang bediri sesegera sikap Anda…",
+    "gambar_url": null,
+    "opsi_a": "Menyuruh orang lain untuk menyelesaikan tugas tersebut",
+    "opsi_b": "Berusaha sedikit demi sedikit untuk menyelesaikannya walaupun ke teman mema kan banyak waktu",
+    "opsi_c": "Meminta bantuan teman untuk dari suatu menyelesaikannya",
+    "opsi_d": "Mencari solusi yang tidak membukaryawan dari",
+    "opsi_e": "Meninggalkan tugas begitu saja asambil mencari alasan untuk perusahaan Anda me-",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "B": 5,
+      "D": 4,
+      "C": 3,
+      "A": 2,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Ketekunan menyelesaikan tugas bertahap meski memakan waktu (perlu review manual karena pertanyaan dan opsi rusak berat akibat OCR dua kolom).",
+    "kata_kunci": [
+      {
+        "frasa": "menghadapi tugas",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menyuruh orang lain menyelesaikan tugas pribadi melanggar tanggung jawab."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tekun dan bertanggung jawab mengerjakan sedikit demi sedikit hingga tuntas (mengandung sisipan OCR)."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Meminta bantuan teman (skor 3) kurang menekankan usaha mandiri (teks tercampur OCR)."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mencari solusi (skor 4) positif, namun teks opsi terpotong parah oleh OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Meninggalkan tugas sambil mencari alasan menunjukkan ketidakbertanggungjawaban."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Tekun menyelesaikan tugas sedikit demi sedikit hingga tuntas.",
+      "jebakan_umum": "Banyak fragmen kalimat kolom lain masuk ke pertanyaan dan seluruh opsi."
+    }
+  },
+  {
+    "id_soal": "TKP-1277",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Ketua panitia kegiatan harus membuat laporan pertanggunggjawaban pada atasan. Jika Anda bertugas sebagai pada pimpinan ketua, maka … agar",
+    "gambar_url": null,
+    "opsi_a": "Menyerahkan tugas pembuatan per da- laporan pada anak buah.",
+    "opsi_b": "Saya dan rekan panitia lain pada bersama-sama menyusun laporan.",
+    "opsi_c": "Membuat laporan secara individu agar tidak terjadi kesalahan. dahulu",
+    "opsi_d": "Meminta sekretaris membuat lapor an tersebut.",
+    "opsi_e": "Membentuk tim khusus untuk membuat laporan dengan saya sebagai koordinator. saja, sampai ada",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "B": 5,
+      "E": 4,
+      "D": 3,
+      "A": 2,
+      "C": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kepemimpinan kolaboratif dalam menyusun laporan pertanggungjawaban (perlu review manual karena pertanyaan dan opsi mengandung sisipan teks OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "laporan pertanggunggjawaban",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menyerahkan sepenuhnya kepada anak buah melepas tanggung jawab pengawasan ketua."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menyusun laporan bersama rekan panitia mencerminkan kerja sama dan akuntabilitas tim."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengerjakan sendiri tidak memberdayakan panitia lain."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Meminta sekretaris membuat laporan (skor 3) terlalu membebankan pada satu peran."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Membentuk tim khusus dengan ketua sebagai koordinator (skor 4) kurang ringkas dan teksnya tercampur OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Menyusun laporan pertanggungjawaban secara bersama-sama dengan panitia lain.",
+      "jebakan_umum": "Sisipan kata acak hasil pemindaian OCR muncul di pertanyaan dan beberapa opsi."
+    }
+  },
+  {
+    "id_soal": "TKP-1278",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Saya berhasil mengatasi tantangan ka- D. rena …(SOAL HOTS)",
+    "gambar_url": null,
+    "opsi_a": "Nasib baik selalu ada saya",
+    "opsi_b": "Saya berani segala risikonya merasa sudah mengerjakan tugas Anda",
+    "opsi_c": "Selalu berada di zona nyaman saya",
+    "opsi_d": "Selalu mendapat teman dan lingkungan saya dalam bekerja. Sikap Anda kemudian",
+    "opsi_e": "Saya tidak pernah berputus asa …",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "E": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "A": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Ketangguhan dan pantang menyerah dalam mengatasi tantangan (perlu review manual karena pertanyaan dan opsi tercampur teks OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "mengatasi tantangan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengandalkan nasib baik menafikan usaha keras."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Berani mengambil risiko (skor 4) positif, namun teks opsi tercampur potongan kalimat lain."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Berada di zona nyaman (skor 3 pada sumber) justru bertentangan dengan keberhasilan menghadapi tantangan."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengandalkan faktor luar dan mengalami kebocoran teks soal lain."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sikap pantang menyerah menjadi kunci utama keberhasilan menaklukkan tantangan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Tidak pernah berputus asa saat menghadapi tantangan kerja.",
+      "jebakan_umum": "Kalimat pertanyaan dan opsi rusak oleh fragmen teks kolom sebelah."
+    }
+  },
+  {
+    "id_soal": "TKP-1279",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Seberapa sering Anda menuliskan rencana Anda secara spesifik dan ada batas waktunya?",
+    "gambar_url": null,
+    "opsi_a": "Saya selalu mencatat rencana saya secara detail agar pencapaiannya optimal",
+    "opsi_b": "Saya tidak pernah membuat peren canaan secara detail karena spontanitas adalah sifat saya",
+    "opsi_c": "Saat berpikir ulang, saya akan mengatur kembali pekerjaan saya satu anggota tim Anda, maka…",
+    "opsi_d": "Saya jarang saya secara terekam dalam pikiran saya bekerja sekuat tenaga",
+    "opsi_e": "Saya hanya saya secara umum",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "E": 4,
+      "C": 3,
+      "D": 2,
+      "B": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perencanaan kerja terstruktur dan terukur dengan batas waktu (perlu review manual karena tiga opsi mengandung kebocoran teks OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "menuliskan rencana Anda secara spesifik",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mencatat rencana secara detail dan terjadwal memastikan target tercapai optimal."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengandalkan spontanitas berisiko membuat target kerja meleset."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mengatur ulang saat berpikir (skor 3) kurang terstruktur dan mengalami kebocoran teks OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Jarang mencatat dan kalimat tercampur OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mencatat secara umum (skor 4) baik, namun kalah presisi dibanding perencanaan detail."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Selalu mencatat rencana secara detail agar pencapaian optimal.",
+      "jebakan_umum": "Opsi C, D, dan E terpotong dan tercampur teks soal lain akibat OCR."
+    }
+  },
+  {
+    "id_soal": "TKP-1280",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Dalam suatu tugas kelompok, Anda dengan baik, namun teman-teman bantuan dari Anda merasa Anda belum optimal",
+    "gambar_url": null,
+    "opsi_a": "Menyangkalnya",
+    "opsi_b": "Menerima dengan lapang dada dan memperbaiki kinerja saya",
+    "opsi_c": "Balas memarahi teman Anda karena bukan pekerjaan Anda saja yang kurang optimal",
+    "opsi_d": "Bersedih hati",
+    "opsi_e": "Menerima dengan berat hati daripada memperpanjang masalah saya membutuhkan untuk",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "B": 5,
+      "E": 4,
+      "D": 3,
+      "A": 2,
+      "C": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Keterbukaan terhadap kritik rekan tim: menerima masukan dengan lapang dada dan segera memperbaiki kinerja (perlu review manual karena kebocoran OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "tugas kelompok",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menyangkal kritik menutup ruang evaluasi diri."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dewasa dan profesional: menerima kritik dengan lapang dada lalu memperbaiki kinerja."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Membalas memarahi teman merusak kerja sama kelompok."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Bersedih hati (skor 3 pada sumber) tidak menghasilkan perbaikan kerja."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menerima dengan berat hati (skor 4) belum tulus dan diakhiri kebocoran teks OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Menerima masukan dengan lapang dada dan memperbaiki kinerja.",
+      "jebakan_umum": "Kalimat pertanyaan dan satu opsi tercampur teks soal lain akibat OCR."
+    }
+  },
+  {
+    "id_soal": "TKP-1281",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Respons saya ketika ditugaskan oleh pimpinan untuk menjadi notulen dalam rapat Badan Pertimbanan Jabatan dan meminta izin Kepangkatan adalah…",
+    "gambar_url": null,
+    "opsi_a": "Tidak akan membocorkan hasil keputusan karena bukan wewe- motor Anda tiba-tiba bannya bocor, panang saya",
+    "opsi_b": "Memberitahukan kepada anggota keluarga mengenai hasil keputus- an becak. Bagaimana sikap Anda?(SOan rapat",
+    "opsi_c": "Menghindari rekan yang membujuk untuk mengetahui hasil ra pat B.",
+    "opsi_d": "Saya akan menceritakan semua rekan saya hasil keputusan rapat jika mendapatkan imbalan",
+    "opsi_e": "Memberitahu sahabat saya kantor tentang hasil rapat",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "C": 4,
+      "B": 3,
+      "E": 2,
+      "D": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Integritas menjaga rahasia jabatan sebagai notulen rapat penting (perlu review manual karena pertanyaan dan opsi tercampur teks soal lain akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "menjadi notulen dalam rapat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menjaga kerahasiaan hasil keputusan rapat sesuai kewenangan (mengandung sisipan teks OCR ban bocor)."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Membocorkan hasil rapat kepada keluarga melanggar kode etik kerahasiaan (tercampur teks OCR)."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menghindari rekan yang membujuk (skor 4) menjaga rahasia, meski masih bernuansa menghindar."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Membocorkan demi imbalan merupakan pelanggaran integritas berat."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Memberitahu sahabat di kantor tetap melanggar kerahasiaan rapat."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Menjaga kerahasiaan hasil keputusan rapat dan tidak membocorkannya.",
+      "jebakan_umum": "Teks soal tentang ban bocor dan becak masuk ke tengah pertanyaan dan opsi akibat OCR."
+    }
+  },
+  {
+    "id_soal": "TKP-1282",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Dalam memberikan suatu saya dikenal sebagai orang yang… lewat",
+    "gambar_url": null,
+    "opsi_a": "Penyempurna sistem yang ada",
+    "opsi_b": "Penuh ide baru 15. Setelah bersusah payah, akhirnya divisi",
+    "opsi_c": "Memiliki gagasan rasional saya dapat menjuarai kompetisi yang",
+    "opsi_d": "Memberikan solusi terbaik diadakan oleh kantor saya tahun ini.",
+    "opsi_e": "Menempuh banyak risiko Untuk mempertahankan prestasi yang",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "D": 4,
+      "C": 3,
+      "B": 2,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Peran konstruktif sebagai penyempurna sistem kerja yang ada (perlu review manual karena pertanyaan dan hampir seluruh opsi tercampur teks soal nomor 15 akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "dikenal sebagai orang yang",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berperan menyempurnakan sistem yang berjalan agar makin efektif (sesuai skor 5 sumber)."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Penuh ide baru (teks tercampur potongan soal kompetisi kantor akibat OCR)."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Memiliki gagasan rasional (skor 3) baik, namun tercampur teks OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Memberikan solusi terbaik (skor 4) positif, tetapi juga tercampur fragmen OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menempuh banyak risiko tanpa arah jelas dan tercampur teks soal lain."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Dikenal sebagai penyempurna sistem yang ada.",
+      "jebakan_umum": "Kebocoran OCR dari soal nomor 15 menempel pada pertanyaan dan empat opsi."
+    }
+  },
+  {
+    "id_soal": "TKP-1283",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Saya ingin rekan-rekan kualitas diri saya yang…",
+    "gambar_url": null,
+    "opsi_a": "Disiplin dan penurut kemampuan",
+    "opsi_b": "Kreatif dan inovatif",
+    "opsi_c": "Mampu beradaptasi dan ramah",
+    "opsi_d": "Dapat memutuskan sendiri dan realistis",
+    "opsi_e": "Percaya diri dan mandiri bahan yang",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "B": 5,
+      "E": 4,
+      "D": 3,
+      "C": 2,
+      "A": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Citra diri profesional yang kreatif dan inovatif di mata rekan kerja (perlu review manual karena pertanyaan terpotong dan beberapa opsi bocor OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "kualitas diri saya",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Disiplin dan penurut terkesan pasif (mengandung sisipan kata OCR)."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menonjolkan kualitas kreatif dan inovatif yang memberi nilai tambah bagi tim."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Adaptif dan ramah adalah modal sosial dasar."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mampu memutuskan sendiri dan realistis (skor 3) berfokus pada kemandirian."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Percaya diri dan mandiri (skor 4) kuat secara personal, dengan sisa teks OCR di akhir."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Menampilkan kualitas diri sebagai pribadi kreatif dan inovatif.",
+      "jebakan_umum": "Kalimat soal terpotong dan ada sisa kata dari soal lain akibat OCR."
+    }
+  },
+  {
+    "id_soal": "TKP-1284",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Jika saya diperintah oleh atasan yang kurang berpengalaman dan kurang",
+    "gambar_url": null,
+    "opsi_a": "Tetap menjalankan perintahnya alasan sulit selama hal tersebut baik",
+    "opsi_b": "Merasa tidak perlu menaatinya.",
+    "opsi_c": "Melaksanakan perintahnya demengenal lebih ngan setengah hati",
+    "opsi_d": "Mengajukan keberatan pada pimpinan agar segera diganti den gan masih bisa atasan yang lain",
+    "opsi_e": "Bersama-sama dengan rekan kerja yang lain mengajukan petisi",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "C": 4,
+      "B": 3,
+      "E": 2,
+      "D": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Loyalitas proporsional terhadap atasan: tetap menjalankan perintah selama baik dan benar meski atasan kurang berpengalaman (perlu review manual karena teks terpotong/bocor OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "diperintah oleh atasan yang kurang berpengalaman",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menjaga etika hierarki dan profesionalisme selama perintah masih dalam koridor kebaikan (ada sisipan kata OCR)."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Merasa tidak perlu menaati (skor 3 pada sumber) melanggar tata tertib organisasi."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Melaksanakan setengah hati (skor 4 pada sumber) kurang profesional dan tercampur kata OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mengajukan keberatan agar atasan diganti terkesan tidak etis dan tercampur OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Menggalang petisi memicu konflik internal di kantor."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Tetap menjalankan perintah atasan dengan baik selama tidak menyimpang.",
+      "jebakan_umum": "Kalimat soal terpotong dan beberapa opsi mengandung sisipan kata acak OCR."
+    }
+  },
+  {
+    "id_soal": "TKP-1285",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Pada saat rapat penting, seorang rekan sekantor saya tiba-tiba merasa kesakit- men an dan menahannya dalam ruang rapat. Yang saya lakukan adalah… B.",
+    "gambar_url": null,
+    "opsi_a": "Membiarkan saja dan pura-pura tidak tahu",
+    "opsi_b": "Menyampaikan rapat tentang kondisi teman saya meminta rapat dihentikan sementara",
+    "opsi_c": "Mengajak rekan saya itu keluar dari ruangan untuk beristirahat",
+    "opsi_d": "Tidak konsen dalam mengikuti rapat karena ingin menolongnya",
+    "opsi_e": "Menunggu rapat selesai dan meno longnya",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "C": 5,
+      "B": 4,
+      "D": 3,
+      "E": 2,
+      "A": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Empati sigap tanpa mengganggu jalannya rapat: mengajak rekan yang sakit keluar ruangan untuk beristirahat (perlu review manual karena artefak OCR pada pertanyaan).",
+    "kata_kunci": [
+      {
+        "frasa": "rapat penting",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Membiarkan rekan kesakitan tidak menunjukkan kepedulian."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Meminta rapat dihentikan sementara (skor 4) menunjukkan kepedulian, namun menghentikan rapat penting kurang efisien jika rekan bisa dibantu keluar."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Solutif dan empatik: segera menolong rekan beristirahat di luar tanpa mengganggu keberlangsungan rapat."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Tidak fokus rapat (skor 3) tanpa tindakan nyata tidak membantu rekan maupun rapat."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menunggu rapat selesai berisiko memperburuk kondisi kesehatan rekan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Mengajak rekan yang sakit keluar ruangan untuk beristirahat agar tertolong tanpa menghentikan rapat.",
+      "jebakan_umum": "Pertanyaan mengandung potongan suku kata acak hasil pemindaian OCR."
+    }
+  },
+  {
+    "id_soal": "TWK-1648",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Sebagai noråma dasar, Pancasila mengandung makna bahwa nilainya bersifat ...",
+    "gambar_url": null,
+    "opsi_a": "Fleksibel",
+    "opsi_b": "Normatif",
+    "opsi_c": "Rigid",
+    "opsi_d": "Imperatif",
+    "opsi_e": "Semantik",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sebagai norma dasar, Pancasila mengandung makna bahwa nilainya bersifatmperatif (mengharuskan).",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Karakteristik Pancasila sebagai norma dasar (Grundnorm): nilainya bersifat imperatif, yakni mengikat dan memaksa seluruh warga serta penyelenggara negara untuk mematuhinya.",
+    "kata_kunci": [
+      {
+        "frasa": "Pancasila mengandung makna",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Fleksibel merujuk pada keluwesan penjabaran ideologi terbuka, bukan sifat mengikat norma dasar."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Normatif berarti memuat kaidah, namun kurang spesifik menegaskan daya paksa pelaksanaannya."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Rigid berarti kaku dan tidak luwes, bertentangan dengan sifat Pancasila sebagai ideologi terbuka."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Imperatif berarti bersifat memerintah dan mengikat secara mutlak sebagai norma dasar negara."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Semantik berkaitan dengan makna bahasa/konstitusi semantik, bukan sifat norma dasar Pancasila."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1649",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Suatu pemerintahan yang dilakukan oleh seluruh rakyat guna kepentingan seluruh rakyat disebut pemerintahan ...",
+    "gambar_url": null,
+    "opsi_a": "Tirani",
+    "opsi_b": "Monarki",
+    "opsi_c": "Oligarsi",
+    "opsi_d": "Aristokrasi",
+    "opsi_e": "Demokrasi",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemerintahan Demokrasi→ Suatu pemerintahan yang dilakukan oleh seluruh rakyat guna kepentingan seluruh rakyat.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Definisi bentuk pemerintahan klasik: pemerintahan dari rakyat, oleh rakyat, dan untuk kepentingan seluruh rakyat disebut demokrasi.",
+    "kata_kunci": [
+      {
+        "frasa": "oleh seluruh rakyat guna kepentingan seluruh rakyat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Tirani adalah pemerintahan sewenang-wenang oleh satu penguasa untuk kepentingan pribadi."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Monarki adalah pemerintahan yang dipimpin raja/ratu secara turun-temurun."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Oligarki adalah kekuasaan yang dipegang oleh segelintir elite untuk kepentingan kelompoknya."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Aristokrasi adalah pemerintahan oleh golongan bangsawan atau kaum terpandang."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Demokrasi menempatkan kedaulatan di tangan rakyat untuk kepentingan seluruh rakyat."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1650",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Syarat-syarat suatu konvensi dapat dinyatakan sebagai konstitusi tidak tertulis adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Tidak mengandung unsur yang melanggar pancasila",
+    "opsi_b": "Dipergunakan berulang– ulang dalam penyelenggaraan Negara",
+    "opsi_c": "Tidak bertentangan dengan UUD",
+    "opsi_d": "Memperhatikan pelaksanaan UUD.",
+    "opsi_e": "Dibuat oleh Presiden dan Lembaga Tinggi Negara lainnya",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Syarat-syarat konvensi adalahDiakui dan dipergunakan berulang – ulang dalam praktik penyelenggaraanY negara, Tidak bertentangan dengan UUD 1945, Memperhatikan pelaksanaan UUD 1945.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Syarat konvensi ketatanegaraan (perlu review manual karena kunci sumber mengarah pada pernyataan yang seharusnya menjadi pengecualian/'kecuali' — konvensi tidak dibuat secara tertulis oleh Presiden dan lembaga tinggi negara).",
+    "kata_kunci": [
+      {
+        "frasa": "konvensi dapat dinyatakan sebagai konstitusi tidak tertulis",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tidak melanggar Pancasila merupakan syarat kesesuaian nilai dasar dalam sistem hukum Indonesia."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Digunakan berulang-ulang dalam praktik penyelenggaraan negara justru merupakan ciri utama konvensi."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tidak bertentangan dengan UUD adalah syarat sah berlakunya konvensi ketatanegaraan."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Memperhatikan pelaksanaan UUD sejalan dengan fungsi konvensi sebagai pelengkap UUD."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai kunci sumber, namun secara substansi hukum tata negara pernyataan ini justru bertentangan dengan sifat konvensi (diduga kata 'kecuali' hilang pada soal)."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1651",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Kehadiran Budi Utomo pada tanggal 20 Mei 1908 menandai permulaan pergerakan nasional di Indonesia. Budi Utomo diketuai oleh ...",
+    "gambar_url": null,
+    "opsi_a": "Dr. Wahidin Sudirohusodo",
+    "opsi_b": "dr. Sutomo",
+    "opsi_c": "Ir. Soekarno",
+    "opsi_d": "H. Samanhudi",
+    "opsi_e": "Ali Sastroamijoyo",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Budi Utomo diketuai oleh dr. Sutomo.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sejarah pergerakan nasional: organisasi Budi Utomo (20 Mei 1908) diprakarsai oleh dr. Wahidin Sudirohusodo, sedangkan ketuanya adalah dr. Sutomo.",
+    "kata_kunci": [
+      {
+        "frasa": "Budi Utomo",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "diketuai oleh",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Dr. Wahidin Sudirohusodo adalah penggagas ide Budi Utomo, bukan ketua organisasinya."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "dr. Sutomo adalah ketua pertama organisasi Budi Utomo yang dibentuk mahasiswa STOVIA."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Ir. Soekarno adalah tokoh pendiri PNI (1927), bukan Budi Utomo."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "H. Samanhudi adalah pendiri Sarekat Dagang Islam (1911)."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Ali Sastroamijoyo adalah tokoh PNI dan Perdana Menteri era pascakemerdekaan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1652",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pembangunan ekonomi Indonesia yang berdasarkan Pancasila menganut system ekonomi ...",
+    "gambar_url": null,
+    "opsi_a": "Liberal",
+    "opsi_b": "Monopolidanpersainganbebas",
+    "opsi_c": "Yang tidakmengakuikepemilikanindividu",
+    "opsi_d": "BerdasarkanmoralitasKetuhanandankemanusiaan",
+    "opsi_e": "Yang disertaipenindasandalammencapaicita-citanya",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pembangunan ekonomi Indonesia yang berdasarkan Pancasila menganut system ekonomi yang berdasarkan moralitas Ketuhanan dan kemanusiaan.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sistem ekonomi Pancasila: pembangunan ekonomi nasional berlandaskan moralitas Ketuhanan, kemanusiaan, kekeluargaan, dan keadilan sosial.",
+    "kata_kunci": [
+      {
+        "frasa": "berdasarkan Pancasila",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Sistem ekonomi liberal mengutamakan mekanisme pasar bebas tanpa kendali moral negara."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Monopoli dan persaingan bebas bertentangan dengan asas kekeluargaan Pasal 33 UUD 1945."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Penghapusan kepemilikan individu merupakan ciri sistem ekonomi komunis/etatisme ekstrem."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Ekonomi Pancasila bertumpu pada moralitas Ketuhanan dan kemanusiaan yang adil bagi seluruh rakyat."
+      },
+      "E": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Penindasan bertentangan langsung dengan sila Kemanusiaan yang Adil dan Beradab."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1653",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Daerah penghasil Bauksit di Indonesia adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Bontang",
+    "opsi_b": "Pulau Buru",
+    "opsi_c": "Lapangan Arun",
+    "opsi_d": "Pulau Tarakan",
+    "opsi_e": "Pulau Bintan",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Daerah Penghasil Bauksit di Indonesia adalah Kijang, Pulau Bintan, Riau, Singkawang, Kalimantan Barat, dan Kalimantan Tengah.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Geografi sumber daya alam Indonesia: Pulau Bintan di Kepulauan Riau dikenal sebagai daerah penghasil bauksit utama di Indonesia.",
+    "kata_kunci": [
+      {
+        "frasa": "penghasil Bauksit",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Bontang terkenal sebagai pusat gas alam cair (LNG) dan batu bara di Kalimantan Timur."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Pulau Buru di Maluku lebih dikenal dengan potensi emas dan hasil hutan/pertanian."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Lapangan Arun di Aceh merupakan kawasan penghasil gas alam."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Pulau Tarakan di Kalimantan Utara dikenal sebagai penghasil minyak bumi."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pulau Bintan (Kepulauan Riau) merupakan sentra pertambangan bauksit klasik di Indonesia."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1654",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Tujuan pemerintah membentuk LPS dalam perbankan adalahA ...",
+    "gambar_url": null,
+    "opsi_a": "Menyehatkan bank yang mengalami kerugian",
+    "opsi_b": "Memberikan kucuran dana pada bank yang tidak sehat",
+    "opsi_c": "Menjamin semua simpanan nasabah di Indonesia",
+    "opsi_d": "Menjatuhkan sanksi pada bank yang tidak sehat",
+    "opsi_e": "Melaporkan transaksi bank yang mencurigakan pada pemerintah",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Lembaga Penjami Simpanan (LPS) adalah suatu lembaga independen yang berfungsi Hmenjamin simpanan nasabah perbankan di Indonesia. Badan ini dibentuk berdasarkan Undang-Undang RI No. 24 tentang Lembaga Penjamin Simpanan yang ditetapkan pada 22 September 2004.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Fungsi Lembaga Penjamin Simpanan (LPS) adalah menjamin simpanan nasabah bank; perlu review manual karena kunci sumber menunjuk tugas PPATK (pelaporan transaksi mencurigakan).",
+    "kata_kunci": [
+      {
+        "frasa": "membentuk LPS dalam perbankan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Menyehatkan bank merupakan peran penanganan bank gagal bersama otoritas terkait, bukan satu-satunya tujuan utama."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "LPS tidak sekadar mengucurkan dana cuma-cuma kepada bank tidak sehat."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Menjamin simpanan nasabah merupakan tugas utama LPS berdasarkan UU LPS, meski tidak dipilih sebagai kunci sumber."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Penjatuhan sanksi pengawasan perbankan merupakan kewenangan OJK/Bank Indonesia."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban sumber, meskipun secara faktual pelaporan transaksi mencurigakan adalah ranah PPATK, bukan LPS."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1655",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Salah satu kesepakatan Indonesia dengan negara G20 lain dalam KTT di Toronto kemarin adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Menuntaskan pemulihan ekonomi global",
+    "opsi_b": "Mempercepat perdagangan bebaOs",
+    "opsi_c": "Mengurangi emisi gas rumah kaca",
+    "opsi_d": "Pemberian dana bantuan kepada Negara miskin",
+    "opsi_e": "Memberikan bantuan program ekonomi kepada Negara G20 yang berkembang",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "KTT G20 menghasilkan kesepakatan bahwa Negara G20 harus menuntaskan pemulihan Iekonomi dan mencegah timbulnya krisis dunia baru.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Peran Indonesia dalam forum ekonomi global: KTT G20 Toronto (2010) berfokus pada penuntasan pemulihan ekonomi global pascakrisis keuangan.",
+    "kata_kunci": [
+      {
+        "frasa": "negara G20 lain dalam KTT di Toronto",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Agenda utama KTT G20 Toronto 2010 adalah menuntaskan pemulihan ekonomi global secara berkelanjutan dan seimbang."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Perdagangan bebas merupakan isu umum WTO/APEC, bukan fokus utama kesepakatan pemulihan krisis Toronto."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pengurangan emisi gas rumah kaca lebih menonjol dalam KTT perubahan iklim COP/UNFCCC."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Bantuan negara miskin bukan rumusan utama kesepakatan konsolidasi fiskal G20 Toronto."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Fokusnya adalah stabilitas pertumbuhan global dan konsolidasi fiskal, bukan bantuan khusus sesama anggota berkembang."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1656",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pancasila tidak mengenal fasisme sebab fasisme bertitik tolak pada ...",
+    "gambar_url": null,
+    "opsi_a": "Pemusatan pada beberapa orang",
+    "opsi_b": "Material modern dan individualism",
+    "opsi_c": "Mengutamakan individualism radikal",
+    "opsi_d": "Memaksakan praktik liberalism",
+    "opsi_e": "Pemusatan kekuasaan pada satu orang",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila tidak mengenal fasisme sebab fasisme bertitik tolak pada pemusatan kekuasaan pada satu orang/ dipimpin oleh seorang diktator.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Perbandingan ideologi dunia: Pancasila menolak fasisme karena fasisme berpusat pada kekuasaan tunggal yang otoriter pada satu pemimpin.",
+    "kata_kunci": [
+      {
+        "frasa": "Pancasila tidak mengenal fasisme",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Pemusatan pada beberapa orang lebih menggambarkan oligarki."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Materialisme modern dan individualisme merupakan ciri liberalisme-kapitalisme."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Individualisme radikal bertentangan dengan fasisme yang justru menundukkan individu pada negara."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Fasisme justru menolak praktik liberalisme demokratis."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Fasisme bertumpu pada pemusatan kekuasaan absolut di tangan satu pemimpin diktator."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1657",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Piagam Internasional yang memperkuat Proklamasi Kemerdekaan Republik Indonesia adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Bills of Right",
+    "opsi_b": "Atlantic Charter",
+    "opsi_c": "Magna Charta",
+    "opsi_d": "Perjanjian Versailles",
+    "opsi_e": "Persetujuan Wina",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Piagam Atlantik (Atlantik Charter),14 Agustus 1941 yang ditandatangani oleh Franklin I Delano Roosevelt (Presiden Amerika Serikat) dengan Winston Churcill (Perdana Mentri Inggris). Isi pokok dari piagam itu adalah sebagai berikut :  Tidak boleh ada perluasan daerah tanpa persetujuan dari penduduk asli.  Setiap bangsa berhak menentukan dan menetapkan bentuk pemerintahannya sendiri.  Setiap bangsa berhak mendapat kesempatan untuk bebas dari rasa",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Hubungan internasional dan hak penentuan nasib sendiri: Atlantic Charter (1941) mengakui hak setiap bangsa menentukan nasibnya sendiri sehingga memperkuat legitimasi Proklamasi RI.",
+    "kata_kunci": [
+      {
+        "frasa": "Piagam Internasional yang memperkuat Proklamasi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Bill of Rights adalah piagam hak asasi di Inggris (1689) atau Amerika Serikat."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Atlantic Charter memuat prinsip hak menentukan nasib sendiri (self-determination) yang menjadi landasan moral kemerdekaan bangsa terjajah."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Magna Charta (1215) adalah piagam pembatasan kekuasaan raja di Inggris."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Perjanjian Versailles (1919) adalah perjanjian damai pengakhiran Perang Dunia I."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Persetujuan Wina berkaitan dengan tata hubungan diplomatik atau penyelesaian Eropa pasca-Napoleon."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1658",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Jepang menyerah tanpa syarat kepada Sekutu pada tanggal ...",
+    "gambar_url": null,
+    "opsi_a": "13 Agustus 1945",
+    "opsi_b": "14 Agustus 1945",
+    "opsi_c": "15 Agustus 1945",
+    "opsi_d": "16 Agustus 1945",
+    "opsi_e": "17 Agustus 1945",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada 6 Agustus dan 9 Agustus, Amerika Serikat menjatuhkan bom atom di Hiroshima dan Nagasaki. Pada 9 Agustus, Uni Soviet melancarkan penyerbuan mendadak ke koloni Jepang di Manchuria (Manchukuo) yang mAelanggar Pakta Netralitas Soviet–Jepang. Kaisar Hirohito campur tangan setelah terjadi dua peristiwa mengejutkan tersebut, dan memerintahkan Dewan Penasihat Militer untuk menerima syarat-syarat yang ditawarkan Sekutu dalam Deklarasi Potsdam. Setela",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kronologi sekitar Proklamasi 1945: pengumuman menyerahnya Jepang tanpa syarat kepada Sekutu disiarkan Kaisar Hirohito pada 15 Agustus 1945.",
+    "kata_kunci": [
+      {
+        "frasa": "Jepang menyerah tanpa syarat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "13 Agustus 1945 masih berlangsung pembahasan internal militer dan kabinet Jepang."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "14 Agustus 1945 adalah saat pemerintah Jepang menyampaikan penerimaan Deklarasi Potsdam secara diplomatik sebelum pengumuman resmi."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "15 Agustus 1945 adalah tanggal pengumuman resmi menyerahnya Jepang kepada Sekutu yang memicu vakum kekuasaan di Indonesia."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "16 Agustus 1945 merupakan peristiwa Rengasdengklok."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "17 Agustus 1945 adalah hari Proklamasi Kemerdekaan Republik Indonesia."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  }
+]

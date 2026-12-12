@@ -1,0 +1,1422 @@
+[
+  {
+    "id_soal": "TWK-2036",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Perhatikan pernyataan berikut. ideologi kapitalis 1) Kesejahteraan rakyat",
+    "gambar_url": null,
+    "opsi_a": "1), 2), 3) |",
+    "opsi_b": "idealitas | | | |",
+    "opsi_c": "2), 3), 5) |",
+    "opsi_d": "liberalis | | | |",
+    "opsi_e": "Pancasila merupakan turunan dari 2) Internasional atau peri kemanusiaan ideologi sosialis 3) Keseimbangan lahir batin 4) Mufakat atau demokrasi",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Asas-asas dasar yang dikemukanan oleh Ir. 2) Peri kemanusiaan Soekarno adalah 3) Peri ketuhanan – Kebangsaan 4) Kerakyatan – Internasional atau peri kemanusiaan (2) 5) Kesejahteraan – Mufakat atau demokrasi (4) – Kesejahteraan sosial",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Perhatikan pernyataan berikut",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "Kesejahteraan rakyat",
+          "peran": "indikator_skor_tinggi"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan rincian asas dasar negara dari Ir. Soekarno, namun naskah pertanyaan dan butir pernyataan terpotong serta tercampur dengan fragmen soal lain sehingga perlu verifikasi ulang.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Kombinasi angka pernyataan tidak selaras karena daftar pernyataan di batang soal terpotong dan tercampur."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Memuat istilah dimensi ideologi (\"idealitas\") beserta karakter tabel kosong dari soal lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban yang tercatat pada dataset meskipun daftar pernyataan pada soal terfragmentasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Memuat istilah paham ideologi (\"liberalis\") dari soal berbeda."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi gabungan fragmen narasi ideologi dan sisa nomor pernyataan yang bukan merupakan pilihan kombinasi angka."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal tercampur fragmen ideologi kapitalis dan pernyataan terpotong; opsi memuat sisa tabel dan teks soal lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2037",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Sidang resmi kedua BPUPKI dilaksanakan perubahan adalah sila ke ... . | pada tanggal ... . |",
+    "gambar_url": null,
+    "opsi_a": "5 | | | | ------------------- | ----- | --- | --- | |",
+    "opsi_b": "10–12 Juli 1945 |",
+    "opsi_c": "3 | | | |",
+    "opsi_d": "10–16 Juli 1945 |",
+    "opsi_e": "1 | | |",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sidang resmi kedua BPUPKI dilaksanakan KH. Wachid Hasyim, KH. Kahar Muzakar, H. pada tanggal 10–17 Juli 1945 . Agoes Salim, dan R. Abikusno Tjokrosoejoso.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Sidang resmi kedua BPUPKI",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "pada tanggal",
+          "peran": "semantic_trap"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan tanggal pelaksanaan sidang resmi kedua BPUPKI (10–17 Juli 1945), tetapi batang soal dan pilihan jawaban tercampur dengan soal perubahan sila Piagam Jakarta.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi angka sila dari soal Piagam Jakarta beserta garis tabel markdown yang rusak."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menyebutkan rentang tanggal yang lebih pendek dari jadwal resmi sidang kedua BPUPKI (10–17 Juli 1945)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi angka sila dari soal berbeda sehingga tidak menjawab pertanyaan tanggal sidang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Rentang tanggal tidak lengkap hingga penutupan sidang kedua BPUPKI pada 17 Juli 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa angka sila ke-1 yang merujuk pada soal perubahan Piagam Jakarta yang tercampur di batang soal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal menggabungkan pertanyaan tanggal sidang kedua BPUPKI dengan perubahan sila Piagam Jakarta; kunci jawaban merujuk pada sila ke-1.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2040",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Makna Pancasila sebagai ideologi adalah ... .",
+    "gambar_url": null,
+    "opsi_a": "menuntaskan berbagai masukan tentang",
+    "opsi_b": "menuntuskan pertengkaran di antara | barat | | | | --------------------------------------- | ---------- | ---------- | ------------- | | anggota BPUPKI |",
+    "opsi_c": "suatu | pemikiran | yang memuat |",
+    "opsi_d": "Pancasila merupakan turunan dari",
+    "opsi_e": "3), 4), 5)",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila sebagai ideologi mengandung",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Makna Pancasila sebagai ideologi",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan makna Pancasila sebagai ideologi, namun kelima pilihan jawaban terpotong serta bercampur dengan garis tabel dan fragmen soal lain.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Fragmen kalimat mengenai penyelesaian masukan yang tidak utuh sebagai definisi ideologi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memuat narasi historis BPUPKI dan sisa tabel markdown yang tidak relevan dengan definisi ideologi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa fragmen definisi ideologi sebagai suatu pemikiran yang memuat nilai dan cita-cita."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Fragmen pernyataan keliru yang menyebut Pancasila sebagai turunan dari ideologi lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kombinasi nomor pernyataan dari soal tipe daftar pernyataan yang tercampur."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Opsi jawaban dan pembahasan dasar terpotong serta bercampur dengan fragmen tabel dan soal lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2042",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Di dalam Piagam Jakarta yang mengalami",
+    "gambar_url": null,
+    "opsi_a": "10–11 Juli 1945 |",
+    "opsi_b": "4 | | | |",
+    "opsi_c": "10–15 Juli 1945 |",
+    "opsi_d": "2 | | | |",
+    "opsi_e": "10–17 Juli 1945",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Rumusan dasar negara dalam Piagam Jakarta",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Piagam Jakarta",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong pada frasa \"Di dalam Piagam Jakarta yang mengalami\" dan pilihan jawabannya bercampur antara angka sila dan tanggal sidang BPUPKI.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi rentang tanggal sidang yang tidak menjawab pertanyaan mengenai perubahan sila di Piagam Jakarta."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menunjuk sila keempat yang bukan merupakan sila yang mengalami perubahan rumusan pada Piagam Jakarta."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi rentang tanggal dari soal sidang BPUPKI yang tercampur."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menunjuk sila kedua yang tetap sama antara Piagam Jakarta dan Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset yang berisi rentang tanggal 10–17 Juli 1945 akibat pertukaran teks antarsoal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pertanyaan terpotong sebelum menyebut perubahan sila pertama, sedangkan opsi dan kunci jawaban tertukar dengan soal tanggal sidang kedua BPUPKI.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2043",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pancasila dikategorikan dalam ideologi",
+    "gambar_url": null,
+    "opsi_a": "terbuka |",
+    "opsi_b": "merupakan cita-cita dan nilai-nilai yang | | | |",
+    "opsi_c": "ideologi yang antikomunis | | | |",
+    "opsi_d": "mengarah ke ideologi sosialis | | |",
+    "opsi_e": "bersama |",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila merupakan ideologi terbuka karena terdapat cita-cita dan nilai-nilai yang mendasar serta sifatnya tetap dan tidak berubah.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila dikategorikan dalam ideologi",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan alasan atau kategori Pancasila sebagai ideologi terbuka, tetapi kalimat pertanyaan terpotong dan pilihannya tercampur dengan karakter tabel kosong.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Hanya memuat kata \"terbuka\" tanpa penjelasan alasan kategori ideologi terbuka sebagaimana dibahas pada penjelasan dasar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset yang menjelaskan bahwa Pancasila memuat cita-cita dan nilai-nilai mendasar."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Merupakan penyederhanaan konsep ideologi terbuka hanya sebatas sikap antikomunis."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Pernyataan keliru karena Pancasila bukan ideologi sosialis melainkan ideologi terbuka berbasis nilai bangsa."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Fragmen kata tunggal tanpa konteks konseptual yang utuh."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kalimat pertanyaan terpotong dan pilihan jawaban mengandung karakter pemisah tabel yang rusak.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2044",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pancasila dirumuskan oleh ... .",
+    "gambar_url": null,
+    "opsi_a": "PPKI",
+    "opsi_b": "BPUPKI",
+    "opsi_c": "KNPI",
+    "opsi_d": "bentuk pemerintahan",
+    "opsi_e": "sistem pemerintahan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila dirumuskan oleh Badan Penyelidik",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila dirumuskan oleh",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan lembaga perumus dasar negara Pancasila (BPUPKI), namun sebagian pilihan pengecoh tercampur dengan materi sistem pemerintahan dan pembahasan dasar terpotong.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "PPKI bertugas mengesahkan UUD 1945 dan menetapkan presiden/wakil presiden setelah kemerdekaan, bukan merumuskan awal Pancasila."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "BPUPKI merupakan badan yang dibentuk untuk menyelidiki persiapan kemerdekaan sekaligus merumuskan dasar negara Pancasila."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "KNPI adalah organisasi kepemudaan yang tidak terkait dengan perumusan dasar negara pada masa kemerdekaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Frasa bentuk pemerintahan merupakan sisa teks dari soal ketatanegaraan lain yang tercampur."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Frasa sistem pemerintahan merupakan sisa teks dari soal lain yang tidak relevan dengan pertanyaan perumus Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Sebagian pilihan jawaban tercampur materi bentuk/sistem pemerintahan dari soal lain dan pembahasan dasar terpotong.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2045",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Berikut ini yang termasuk perilaku yang sesuai",
+    "gambar_url": null,
+    "opsi_a": "17 Agustus 1945 dengan sistem nilai dalam Pancasila adalah |",
+    "opsi_b": "18 Agustus 1945 | ... . | | | | ------------------- | --- | --- | --- |",
+    "opsi_c": "19 Agustus 1945",
+    "opsi_d": "subtantif",
+    "opsi_e": "komplementer",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu contoh perilaku yang sesuai dengan nilai dalam Pancasila adalah menjaga persatuan dan kesatuan tanpa membeda- bedakan suku, ras, dan agama.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "perilaku yang sesuai",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong sebelum menyebutkan nilai Pancasila, sedangkan pilihan jawabannya tercampur tanggal kemerdekaan dan istilah dimensi ideologi.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa teks tanggal 17 Agustus 1945 yang tergabung dengan lanjutan batang soal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi tanggal 18 Agustus 1945 dan garis tabel markdown yang tidak menjawab perilaku sesuai nilai Pancasila."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi tanggal 19 Agustus 1945 yang tidak relevan dengan topik perilaku Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi istilah \"subtantif\" yang merupakan fragmen dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Berisi istilah \"komplementer\" yang tidak menjelaskan contoh perilaku Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Teks pertanyaan terpotong dan masuk ke dalam pilihan pertama; opsi lainnya berisi tanggal proklamasi dan istilah yang tidak nyambung dengan pembahasan.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2046",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pancasila sebagai ideologi bersumber dari ... .",
+    "gambar_url": null,
+    "opsi_a": "nilai-nilai luhur kebudayaan yang dari sila sebelumnya tumbuh dan berkembang dalam",
+    "opsi_b": "pemikiran-pemikiran jenius para ahli filsafat",
+    "opsi_c": "realitas",
+    "opsi_d": "sila selanjutnya merupakan penjelmaan",
+    "opsi_e": "lima sila dalam Pancasila membentuk masyarakat Indonesia satu kesatuan secara utuh",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila sebagai ideologi bersumber pada nilai-nilai luhur kebudayaan yang tumbuh dan berkembang dalam masyarakat Indonesia.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Pancasila sebagai ideologi bersumber dari",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan sumber nilai Pancasila sebagai ideologi (nilai luhur kebudayaan masyarakat Indonesia), namun beberapa pilihan tercampur dengan materi sifat organis Pancasila.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset yang merujuk pada nilai-nilai luhur kebudayaan yang tumbuh dalam masyarakat meskipun kalimatnya tercampur fragmen lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pancasila tidak bersumber dari pemikiran individual para ahli filsafat semata, melainkan digali dari budaya bangsa."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hanya berupa kata \"realitas\" yang merupakan dimensi ideologi, bukan sumber nilai Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Fragmen kalimat mengenai penjelmaan sila merupakan potongan dari soal sifat organis Pancasila."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Fragmen kalimat mengenai kesatuan lima sila tercampur dengan kata masyarakat Indonesia."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pilihan jawaban tercampur dengan fragmen soal sifat organis Pancasila dan dimensi realitas.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2047",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Penjabaran Pancasila ke dalam norma-norma",
+    "gambar_url": null,
+    "opsi_a": "pertama atau aturan-aturan yang tersusun dalam",
+    "opsi_b": "kedua perundangan-undangan yang berlaku di",
+    "opsi_c": "ketiga Indonesia merupakan ideologi Pancasila",
+    "opsi_d": "keempat dalam dimensi ...",
+    "opsi_e": "kelima",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ideologi Pancasila dalam dimensi normatif berarti penjabaran Pancasila ke dalam norma- norma atau aturan-aturan yang tersusun dalam perundangan-undangan yang berlaku di Indonesia.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Penjabaran Pancasila ke dalam norma-norma",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong di tengah kalimat dan kelanjutannya justru masuk ke dalam kolom pilihan jawaban bersama urutan bilangan tingkat.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kata \"pertama\" yang digabung dengan lanjutan batang soal mengenai aturan yang tersusun."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa fragmen lanjutan batang soal mengenai perundang-undangan yang berlaku."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kata \"ketiga\" yang digabung dengan frasa ideologi Pancasila."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kata \"keempat\" yang digabung dengan penutup pertanyaan tentang dimensi ideologi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi kata \"kelima\" yang tidak menjawab dimensi normatif Pancasila."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pertanyaan terpotong dan sambungan kalimat soal masuk ke kolom opsi A sampai D; jawaban yang seharusnya (\"normatif\") tidak tersedia pada opsi.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2049",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Susunan sila dalam Pancasila bersifat organis, karena tuntutan tidak dikabulkan hal ini berarti ...",
+    "gambar_url": null,
+    "opsi_a": "sila selanjutnya merupakan penjelasan mengikuti golongan tertentu dari sila sebelumnya",
+    "opsi_b": "sila selanjutnya dijelaskan oleh sila",
+    "opsi_c": "memengaruhi masyarakat untuk",
+    "opsi_d": "bekerja menjadi TKI",
+    "opsi_e": "bersekolah di universitas ternama sebelumnya mancanegara",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila bersifat organis yang berarti lima sila Indonesia, dalam konteks ini sama dengan dalam Pancasila membentuk satu kesatuan pandangan hidup bangsa atau falsafah hidup secara utuh. bangsa.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "bersifat organis",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "tuntutan tidak dikabulkan",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan arti sifat organis susunan sila Pancasila, tetapi batang soal tersisipi frasa dari soal lain dan sebagian pilihan jawaban berisi fragmen bekerja/bersekolah.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menyebut penjelasan dari sila sebelumnya yang merupakan deskripsi sifat hierarkis-piramidal secara terbalik."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Membahas keterkaitan antar-sila namun terpotong sebelum kalimat selesai."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Fragmen kalimat yang terpotong dari soal lain mengenai pengaruh terhadap masyarakat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Fragmen pilihan mengenai bekerja menjadi TKI yang berasal dari soal berbeda."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset meskipun teks opsi berisi gabungan fragmen universitas mancanegara dan kata \"sebelumnya\"."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal dan seluruh opsi tercampur fragmen soal lain sehingga makna sifat organis Pancasila tidak tersaji utuh di opsi kunci.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2050",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Warga Negara Indonesia yang kurang mampu",
+    "gambar_url": null,
+    "opsi_a": "idealitas",
+    "opsi_b": "normatif",
+    "opsi_c": "gabungan dari ideologi barat mendapatkan perlindungan kesehatan dari",
+    "opsi_d": "turunan dari ideologi kapitalis negara berupa program Kartu Indonesia",
+    "opsi_e": "diambil dari nilai-nilai sosialis Sehat. Hal ini sesuai dengan penerapan Pancasila terutama sila ke ...",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kartu Indonesia Sehat untuk warga yang idealitas, normatif, dan realitas. kurang mampu merupakan penerapan dari Pancasila sila kelima, yaitu Keadilan sosial bagi",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Warga Negara Indonesia yang kurang mampu",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan penerapan sila Pancasila pada program Kartu Indonesia Sehat, tetapi lanjutan narasi soal masuk ke beberapa kolom pilihan jawaban dan pilihan yang tersedia diisi istilah dimensi ideologi.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merujuk pada dimensi idealitas ideologi yang tidak menjawab pertanyaan nomor sila Pancasila."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"normatif\") meskipun pembahasan dasar menunjuk pada sila kelima."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Merupakan gabungan fragmen ideologi barat dengan lanjutan narasi perlindungan kesehatan dari soal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Merupakan gabungan fragmen ideologi kapitalis dengan lanjutan narasi program Kartu Indonesia."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memuat akhir pertanyaan mengenai penerapan Pancasila sila ke berapa yang seharusnya berada di batang soal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Lanjutan pertanyaan masuk ke opsi C–E, sedangkan opsi A–B berisi dimensi ideologi dan kunci jawaban tidak sesuai dengan pembahasan sila ke-5.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2051",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Dalam bahasa Jepang BPUPKI disebut ... .",
+    "gambar_url": null,
+    "opsi_a": "Dokuritsu Junbi Inkai",
+    "opsi_b": "Ichibangase Yosio",
+    "opsi_c": "Cudancu Singgih",
+    "opsi_d": "Laksamana Maeda",
+    "opsi_e": "KH. Wachid Hasyim",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dalam bahasa Jepang BPUPKI disebut",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Dalam bahasa Jepang BPUPKI disebut",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan sebutan BPUPKI dalam bahasa Jepang (Dokuritsu Junbi Cosakai), namun istilah yang tepat tidak ada di pilihan dan kunci jawaban menunjuk pada nama tokoh.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Dokuritsu Junbi Inkai adalah sebutan bahasa Jepang untuk PPKI, bukan BPUPKI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"Ichibangase Yosio\"), padahal beliau adalah wakil ketua BPUPKI dari Jepang, bukan nama lembaganya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merujuk pada nama tokoh Cudanco Singgih yang terkait peristiwa Rengasdengklok."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merujuk pada nama perwira Jepang Laksamana Maeda yang memfasilitasi perumusan naskah proklamasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merujuk pada nama anggota Panitia Sembilan/BPUPKI dari unsur Islam."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Opsi jawaban benar (Dokuritsu Junbi Cosakai) tidak tersedia, kunci jawaban menunjuk nama tokoh, dan pembahasan dasar terpotong.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2052",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Perhatikan pernyataan berikut. manusia 1) Peri kebangsaan",
+    "gambar_url": null,
+    "opsi_a": "Ir. Soekarno terbagi bagi",
+    "opsi_b": "sebagai pedoman untuk kehidupan 2) Peri kemanusiaan bermasyarakat 3) Peri ketuhanan",
+    "opsi_c": "menjunjung tingkat kesejahteraan 4) Kerakyatan masyarakat 5) Kesejahteraan",
+    "opsi_d": "menjauhkan individu dari perbuatan Kelima gagasan dasar negara tersebut tercela diajukan oleh ... .",
+    "opsi_e": "menjadikan masyarakat yang majemuk",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Lima dasar negara yang disampaikan oleh",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Perhatikan pernyataan berikut",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "Peri kebangsaan",
+          "peran": "indikator_skor_tinggi"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan tokoh pengusul lima asas dasar negara, tetapi daftar lima pernyataan serta kalimat tanya terpecah masuk ke dalam beberapa kolom pilihan jawaban.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"Ir. Soekarno\") meskipun terdapat fragmen kata \"terbagi bagi\" dan pembahasan dasar terpotong."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi butir pernyataan nomor 2 dan 3 yang tercampur dengan fragmen kalimat pedoman bermasyarakat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi butir pernyataan nomor 4 dan 5 yang tercampur fragmen kesejahteraan masyarakat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memuat kalimat penutup pertanyaan mengenai siapa pengaju kelima gagasan dasar negara tersebut."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi fragmen narasi masyarakat majemuk dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Daftar pernyataan dan kalimat tanya masuk ke dalam opsi B–D serta tercampur fragmen soal lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2053",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Panitia Sembilan diketuai oleh ... .",
+    "gambar_url": null,
+    "opsi_a": "Ir. Soekarno keamanan negara",
+    "opsi_b": "Moh. Hatta",
+    "opsi_c": "rancangan pembentukan badan",
+    "opsi_d": "memilih presiden",
+    "opsi_e": "memilih menteri-menteri",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Panitia Sembilan diketuai oleh Ir. Soekarno",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Panitia Sembilan diketuai oleh",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan ketua Panitia Sembilan (Ir. Soekarno), namun kunci jawaban yang tercatat pada dataset menunjuk pada tugas memilih presiden.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menyebut Ir. Soekarno yang sebenarnya adalah ketua Panitia Sembilan, tetapi tergabung dengan fragmen \"keamanan negara\"."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Moh. Hatta menjabat sebagai wakil ketua Panitia Sembilan, bukan ketua."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi fragmen rancangan pembentukan badan keamanan dari soal sidang PPKI."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"memilih presiden\") yang merupakan hasil sidang PPKI dan tidak sesuai dengan pertanyaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi tugas memilih menteri-menteri yang bukan merupakan jawaban untuk pertanyaan nama ketua."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kunci jawaban dataset (\"memilih presiden\") keliru dan tidak sesuai dengan pembahasan dasar yang menyatakan Ir. Soekarno sebagai ketua Panitia Sembilan.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2054",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Sidang pertama BPUPKI membahas tentang",
+    "gambar_url": null,
+    "opsi_a": "anggota perlemen",
+    "opsi_b": "dasar negara C. bentuk negara",
+    "opsi_c": "voting ... .",
+    "opsi_d": "menunda sidang",
+    "opsi_e": "melakukan debat terbuka",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sidang resmi pertama BPUPKI dilaksanakan negara pada tanggal 18 Agustus 1945. pada tanggal 29 Mei–1 Juni 1945 yang",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Sidang pertama BPUPKI membahas tentang",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan agenda pembahasan sidang pertama BPUPKI (dasar negara), namun salah satu pilihan mengalami kebocoran label opsi berikutnya dan pembahasan dasar tercampur tanggal sidang PPKI.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pembentukan anggota parlemen bukan agenda pembahasan pada sidang pertama BPUPKI."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Memuat jawaban dasar negara yang menjadi fokus sidang pertama BPUPKI, namun teksnya bocor menggabungkan label pilihan berikutnya."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Voting adalah mekanisme pengambilan keputusan, bukan materi bahasan sidang, serta tercampur titik-titik akhir soal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menunda sidang bukan merupakan topik bahasan sidang pertama BPUPKI."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Debat terbuka merujuk pada metode forum, bukan pokok bahasan dasar negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Teks opsi B bocor menggabungkan dua pilihan (\"dasar negara C. bentuk negara\"), opsi C memuat tanda titik-titik soal, dan pembahasan dasar terpotong.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2056",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Sebuah sistem nilai yang berkembang dalam",
+    "gambar_url": null,
+    "opsi_a": "menjunjung harkat dan martabat",
+    "opsi_b": "Dr. Soepomo",
+    "opsi_c": "Muhamad Yamin",
+    "opsi_d": "AA. Maramis",
+    "opsi_e": "Hiroshima masyarakat mempunyai fungsi ... .",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sistem nilai yang berkembang dalam masyarakat mempunyai fungsi sebagai",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Sebuah sistem nilai",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong sebelum kalimat selesai dan pilihan jawabannya didominasi nama tokoh perumus dasar negara sehingga tidak selaras dengan pertanyaan fungsi sistem nilai.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa frasa menjunjung harkat dan martabat yang merupakan fragmen fungsi nilai."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menyebut nama Dr. Soepomo yang tidak menjawab pertanyaan mengenai fungsi sistem nilai."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menyebut nama Muhamad Yamin yang berasal dari soal pengusul dasar negara."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Menyebut nama AA. Maramis yang merupakan anggota Panitia Sembilan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menggabungkan kata \"Hiroshima\" dengan lanjutan akhir kalimat batang soal."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong dan kelanjutannya masuk ke opsi E, sementara opsi B–D berisi nama tokoh dari soal lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2057",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Berikut adalah yang diatur oleh hukum dasar bangsa Indonesia dan seluruh tumpah negara, kecuali ... . darah Indonesia.",
+    "gambar_url": null,
+    "opsi_a": "susunan organisasi suatu negara |",
+    "opsi_b": "| | |",
+    "opsi_c": "Negara Indonesia adalah negara yang negara berkedaulatan rakyat berdasarkan |",
+    "opsi_d": "menjaga | hubungan | horizontal | | | | | ------------ | --------- | ----------- | --- | --- | --- | kerakyatan dalam permusyawaratan antarbadan negara dan perwakilan. |",
+    "opsi_e": "membatasi | hak dan | kewajiban | | | | | -------------- | --------- | ---------- | ----------- | ---------- | ------------ | | | | |",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Hukum dasar negara mengatur: Ketuhan Yang Maha Esa menurut dasar – Susunan organisasi suatu negara. kemanusiaan yang adil dan beradab. – Membatasi tugas dan wewenang organ-",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "diatur oleh hukum dasar",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "kecuali",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal pengecualian mengenai hal yang diatur oleh hukum dasar negara, namun batang soal dan seluruh pilihannya tercampur teks Pembukaan UUD serta garis tabel markdown.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Susunan organisasi negara memang diatur dalam hukum dasar, disertai karakter garis tabel di akhir."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pilihan kosong yang hanya berisi pemisah tabel markdown."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi gabungan fragmen kedaulatan rakyat dan bunyi Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi gabungan fragmen hubungan horizontal antarbadan negara, tabel rusak, dan sila keempat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset meskipun teks opsi tercampur garis tabel markdown dan fragmen pembatasan hak serta kewajiban."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal dan kelima opsi rusak akibat ekstraksi tabel markdown serta tercampur kutipan Pembukaan UUD 1945.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2059",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Salah satu makna dari Pembukaan UUD 1945",
+    "gambar_url": null,
+    "opsi_a": "Pernyataan objektif Bangsa Indonesia",
+    "opsi_b": "2 ayat (1)",
+    "opsi_c": "1 ayat (2)",
+    "opsi_d": "2/3 jumlah anggota DPR alinea ketiga adalah ... .",
+    "opsi_e": "1/2 jumlah anggota MPR",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Makna pembukaan UUD 1945 alinea 3: bangsa Indonesia dan seluruh tumpah 1) Motivasi spiritual yang luhur bahwa darah Indonesia. kemerdekaan kita adalah berkat rahmat 2) Negara Indonesia hendak mewujudkan Allah Yang Maha Kuasa. keadilan sosial bagi seluruh rakyat 2) Keinginan yang didambakan Indonesia. oleh segenap bangsa Indonesia terhadap suatu kehidupan yang 17. \"Negara Indonesia merupakan negara berkesinambungan antara kehidupan hukum\", pernyat",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Pembukaan UUD 1945",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong sebelum menyebut alinea ketiga dan sebagian besar pilihan jawaban berisi pasal UUD serta kuorum anggota DPR/MPR.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Merujuk pada pernyataan objektif yang merupakan makna alinea pertama Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nomor pasal UUD 1945 yang tidak menjawab makna Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nomor pasal kedaulatan rakyat yang tidak relevan dengan pertanyaan makna alinea."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menggabungkan syarat kuorum 2/3 anggota DPR dengan akhir kalimat batang soal (\"alinea ketiga adalah ... .\")."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"1/2 jumlah anggota MPR\") yang berasal dari soal kuorum sidang, bukan makna alinea ketiga."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pertanyaan terpotong dan bersambung di opsi D; opsi B–E berisi pasal/kuorum dan kunci jawaban tidak sesuai dengan pembahasan makna alinea 3.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2060",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Segala peraturan perundang-undangan",
+    "gambar_url": null,
+    "opsi_a": "1 ayat (1)",
+    "opsi_b": "II yang ada masih tetap berlaku selama belum",
+    "opsi_c": "III diadakan yang baru menurut Undang-",
+    "opsi_d": "IV Undang Dasar ini. Pernyataan tersebut bunyi",
+    "opsi_e": "V dari ... .",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Isi dari aturan peralihan yaitu",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Segala peraturan perundang-undangan",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Bunyi Pasal I Aturan Peralihan UUD 1945 terpecah masuk ke beberapa kolom pilihan, sedangkan pilihan jawaban yang tersedia hanya berupa angka pasal.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"1 ayat (1)\") yang tidak merujuk pada Aturan Peralihan sebagaimana tertulis pada pembahasan dasar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menggabungkan angka Romawi II dengan penggalan kalimat Aturan Peralihan yang terpotong."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menggabungkan angka Romawi III dengan penggalan kalimat Aturan Peralihan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menggabungkan angka Romawi IV dengan kalimat penutup pertanyaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menggabungkan angka Romawi V dengan akhir kalimat tanya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Teks pertanyaan terpotong dan bersambung di opsi B–E; kunci jawaban (\"1 ayat (1)\") tidak cocok dengan pembahasan Aturan Peralihan.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2061",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Negara Indonesia ialah negara kesatuan yang",
+    "gambar_url": null,
+    "opsi_a": "akan membubarkan negara",
+    "opsi_b": "merupakan janji proklamasi",
+    "opsi_c": "Negara Indonesia terdiri banyak budaya.",
+    "opsi_d": "2 ayat (2) berbentuk republik tertuang dalam UUD 1945",
+    "opsi_e": "1 ayat (3) pasal . ...",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Negara Indonesia ialah negara kesatuan yang berbentuk republik tertuang dalam UUD 1945",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "negara kesatuan",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan pasal UUD 1945 tentang negara kesatuan berbentuk republik (Pasal 1 ayat (1)), namun pertanyaan terpecah ke beberapa kolom pilihan dan kunci jawaban justru menunjuk pernyataan budaya.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Fragmen kalimat mengenai pembubaran negara yang berasal dari soal larangan mengubah Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Fragmen kalimat mengenai janji proklamasi yang tidak menjawab nomor pasal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa pernyataan keberagaman budaya yang tidak menjawab pertanyaan pasal UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi nomor pasal 2 ayat (2) yang tergabung dengan lanjutan kalimat pertanyaan mengenai bentuk republik."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi nomor pasal 1 ayat (3) negara hukum yang tergabung dengan akhir kalimat pertanyaan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pertanyaan terpotong ke opsi D–E, opsi A–C berasal dari soal lain, dan kunci jawaban tidak sesuai dengan pembahasan dasar.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2062",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pada amandemen keempat UUD 1945",
+    "gambar_url": null,
+    "opsi_a": "Kementrian Negara",
+    "opsi_b": "Dewan Perwakilan Rakyat setahun",
+    "opsi_c": "Dewan Perwakilan Daerah",
+    "opsi_d": "DPR bersidang sedikitnya sekali dalam lembaga negara yang dihapus adalah . ... lima tahun",
+    "opsi_e": "DPR bersidang sedikitnya tiga kali dalam",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada amandemen keempat UUD 1945 kebebasan masyarakat dalam memelihara lembaga negara yang dihapus adalah Dewan dan mengembangkan nilai-nilai budayanya. Pertimbangan Agung.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "amandemen keempat UUD 1945",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan lembaga negara yang dihapus pada amandemen keempat UUD 1945 (Dewan Pertimbangan Agung), tetapi kalimat soal masuk ke salah satu pilihan dan kunci jawaban menunjuk masa sidang DPR.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Kementerian Negara tetap ada dan diatur dalam UUD 1945 pasca-amandemen."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dewan Perwakilan Rakyat tetap menjadi lembaga legislatif utama dan tidak dihapus."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dewan Perwakilan Daerah justru dibentuk melalui amandemen UUD 1945, bukan dihapus."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi aturan masa sidang DPR yang tergabung dengan lanjutan kalimat tanya mengenai lembaga yang dihapus."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset mengenai frekuensi sidang DPR yang tidak menjawab pertanyaan lembaga negara yang dihapus."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kalimat tanya masuk ke opsi D, opsi DPA tidak tersedia, dan kunci jawaban bertentangan dengan pembahasan dasar.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2063",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Untuk perubahan UUD dapat diajukan oleh",
+    "gambar_url": null,
+    "opsi_a": "1/3 jumlah anggota MPR",
+    "opsi_b": "Dewan perwakilan Rakyat sekurang-kurangnya . ...",
+    "opsi_c": "Mahkamah Konstitusi",
+    "opsi_d": "Hakim Agung",
+    "opsi_e": "Komisi Yudisial",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Untuk perubahan UUD dapat diajukan oleh pekerjaan dan penghidupan yang layak bagi sekurang-kurangnya 2/3 jumlah anggota kemanusiaan, terdapat dalam UUD 1945 pasal MPR yang hadir dalam sidang. Hal ini sesuai 27 ayat (2). dengan UUD 1945 pasal 37 ayat (3).",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "perubahan UUD",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan syarat pengajuan perubahan UUD 1945 menurut Pasal 37, namun batang soal terpotong ke salah satu pilihan dan beberapa pilihan lainnya berisi nama lembaga negara.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Secara substantif Pasal 37 ayat (1) UUD 1945 memang mensyaratkan usul perubahan diajukan oleh sekurang-kurangnya 1/3 jumlah anggota MPR, meskipun pembahasan dasar merujuk ayat (3)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menggabungkan nama Dewan Perwakilan Rakyat dengan akhir kalimat pertanyaan (\"sekurang-kurangnya . ...\")."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi tidak berwenang mengajukan usul perubahan UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hakim Agung merupakan pejabat peradilan di bawah Mahkamah Agung."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Komisi Yudisial berwenang mengusulkan pengangkatan hakim agung dan menjaga kehormatan hakim."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pertanyaan terpotong ke opsi B, opsi C–E berisi lembaga peradilan dari soal lain, dan pembahasan dasar mencampuradukkan ayat (1) dengan ayat (3) Pasal 37.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2066",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pembukaan UUD 1945 tidak boleh diubah",
+    "gambar_url": null,
+    "opsi_a": "1 ayat (1) oleh siapapun karena ... .",
+    "opsi_b": "2 ayat (1)",
+    "opsi_c": "warisan pahlawan bahasa daerah sebagai kekayaan budaya D. membatalkan Pancasila sebagai dasar nasional. negara",
+    "opsi_d": "Negara menghormati dan memelihara",
+    "opsi_e": "Negara memajukan kebudayaan nasional E. akan mengubah bentuk negara Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Mengubah isi Pembukaan UUD 1945 berarti membubaran negara yang diproklamasikan",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Pembukaan UUD 1945 tidak boleh diubah",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan alasan Pembukaan UUD 1945 tidak boleh diubah, namun sebagian pilihan mengalami kebocoran label berikutnya dan sebagian lainnya berisi nomor pasal.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi nomor pasal 1 ayat (1) yang digabung dengan akhir kalimat pertanyaan (\"oleh siapapun karena ... .\")."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi nomor pasal 2 ayat (1) yang tidak menjawab alasan larangan mengubah Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi fragmen warisan pahlawan dan bahasa daerah yang bocor menggabungkan label pilihan berikutnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa teks pasal pemeliharaan bahasa daerah akibat pergeseran kolom opsi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi bunyi Pasal 32 ayat (1) yang bocor menggabungkan label pilihan berikutnya mengenai perubahan bentuk negara."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Terdapat kebocoran label pilihan (D., E.) di dalam teks opsi serta pergeseran jawaban antarsoal Pasal 32 dan Pembukaan UUD 1945.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2067",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Setelah diamandemen, batang tubuh UUD dalam memelihara dan mengembangkan 1945 terdiri atas ... . nilai-nilai budayanya.",
+    "gambar_url": null,
+    "opsi_a": "16 bab, 37 pasal, 4 aturan peralihan, dan 2 ayat aturan tambahan",
+    "opsi_b": "30 ayat (2) 2 ayat aturan tambahan",
+    "opsi_c": "31 ayat (2)",
+    "opsi_d": "32 ayat (2) 3 ayat aturan tambahan",
+    "opsi_e": "17 bab, 36 pasal, 4 aturan peralihan, dan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Setelah diamandemen, batang tubuh UUD selama belum diadakan yang baru menurut 1945 terdiri atas 16 bab, 37 pasal, 3 aturan Undang-Undang Dasar ini“. peralihan, dan 2 ayat aturan tambahan. Pasal 2: “Semua lembaga negara yang ada",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Setelah diamandemen, batang tubuh UUD",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan struktur batang tubuh UUD 1945 setelah amandemen (16 bab, 37 pasal, 3 pasal aturan peralihan, 2 pasal aturan tambahan), tetapi batang soal dan opsi tercampur.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menyebut 4 aturan peralihan, padahal setelah amandemen UUD 1945 memiliki 3 pasal aturan peralihan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa potongan pasal 30 ayat (2) dan 2 ayat aturan tambahan akibat teks yang terpotong."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Hanya berisi nomor pasal 31 ayat (2) yang tidak menjawab struktur batang tubuh UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Berisi gabungan nomor pasal 32 ayat (2) dan 3 ayat aturan tambahan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menyebut jumlah bab dan pasal yang keliru (17 bab, 36 pasal) serta terpotong di akhir kalimat."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal tercampur kutipan Pasal 32 UUD 1945, opsi B–D tercampur nomor pasal, dan struktur jawaban yang tepat tidak utuh.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2069",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pembentukan pemerintah negara dengan",
+    "gambar_url": null,
+    "opsi_a": "Pembukaan UUD 1945",
+    "opsi_b": "Dekrit Presiden",
+    "opsi_c": "ke-3",
+    "opsi_d": "ke-4",
+    "opsi_e": "Pembahasan UUD 1945",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pembukaan UUD alinea keempat berisi melaksanakan ketentuan Undang-Undang pernyataan pembentukan pemerintah negara Dasar dan belum diadakan yang baru dengan berdasarkan Pancasila, tujuan negara, menurut Undang-Undang Dasar ini“. ketentuan diadakannya UUD, bentuk negara, Pasal 3: “Mahkamah konstitusi dibentuk dan dasar negara. selambat-lambatnya pada 17 Agustus 2003 dan sebelum dibentuk segala kewenangannya",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Pembentukan pemerintah negara",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong pada frasa \"Pembentukan pemerintah negara dengan\" dan kunci jawaban menunjuk pada angka \"ke-4\" tanpa konteks alinea yang lengkap di batang soal.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Merujuk pada Pembukaan UUD 1945 secara umum tanpa menyebutkan nomor alineanya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Dekrit Presiden merupakan ketetapan tahun 1959, bukan naskah pembentukan pemerintah negara tahun 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Menunjuk urutan ke-3, sedangkan pembentukan pemerintah negara termuat dalam alinea keempat Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"ke-4\") yang merujuk pada Pembukaan UUD 1945 alinea keempat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Pembahasan UUD 1945 merupakan proses sidang, bukan bagian naskah Pembukaan UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kalimat pertanyaan terpotong sebelum menyebut kata \"alinea\" dan pembahasan dasar tercampur kutipan Aturan Peralihan.",
+    "status_kurasi": "perlu_review"
+  }
+]

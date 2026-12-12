@@ -1,0 +1,1206 @@
+[
+  {
+    "id_soal": "TWK-2000",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Salah satu komponen dalam kesatuan majemuk tunggal adalah ... .",
+    "gambar_url": null,
+    "opsi_a": "kesatuan sejarah",
+    "opsi_b": "kesatuan divergen",
+    "opsi_c": "kesatuan eksklusif",
+    "opsi_d": "kesatuan inklusif",
+    "opsi_e": "kesatuan daerah",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu komponen dalam kesatuan majemuk tunggal adalah kesatuan sejarah.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Konsep Bhinneka Tunggal Ika sebagai kesatuan majemuk tunggal: mencakup kesatuan sejarah, nasib, kebudayaan, wilayah, dan asas kerohanian.",
+    "kata_kunci": [
+      {
+        "frasa": "kesatuan majemuk tunggal",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kesatuan sejarah adalah salah satu dari lima komponen kesatuan majemuk tunggal bangsa Indonesia (selain nasib, kebudayaan, wilayah, dan asas kerohanian)."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Divergen adalah sifat berpecah-belah, bertentangan dengan prinsip kesatuan."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Eksklusif bersifat tertutup dan memisahkan diri."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Inklusif merupakan sifat keterbukaan Bhinneka Tunggal Ika, bukan nama komponen kesatuan majemuk tunggal."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Istilah bakunya adalah kesatuan wilayah, bukan kesatuan daerah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2001",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Berikut ini merupakan ancaman terhadap membedakan suku, agama, dan ras semboyan Bhinneka Tunggal Ika yang berasal",
+    "gambar_url": null,
+    "opsi_a": "illegal fishing oleh warga negara lain di",
+    "opsi_b": "tekat yang kokoh dari luar, kecuali . ...",
+    "opsi_c": "jiwa nasionalisme",
+    "opsi_d": "dasar negara wilayah Indonesia",
+    "opsi_e": "semboyan B. banyaknya pertikaian antaragama",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ancaman terhadap semboyan Bhinneka Tunggal Ika yang berasal dari luar adalah membantu gerakan separatis di Indonesia, sering adanya klaim kebudayaan dari negara tetangga, sering adanya klaim kepemilikan pulau oleh negara tetangga, dan illegal fishing yang dilakukan oleh warga negara lain di wilayah Indonesia. Jadi, banyaknya pertikaian antargama bukan merupakan ancaman terhadap Bhinneka Tunggal Ika yang berasal dari luar.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan ancaman dari luar terhadap Bhinneka Tunggal Ika tercampur penggalan teks pertanyaan lain dan opsi acak.",
+    "kata_kunci": [
+      {
+        "frasa": "ancaman terhadap",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Illegal fishing oleh warga negara asing termasuk ancaman dari luar, terpotong di tengah."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, meskipun kalimatnya tercampur antara 'tekad yang kokoh' dan penggalan akhir pertanyaan 'dari luar, kecuali'."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Jiwa nasionalisme berasal dari soal kolom sebelah."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur dasar negara dan sisa kalimat opsi pertama akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur kata semboyan dan penggalan opsi soal pertikaian antaragama."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2002",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Semboyan Bhinneka Tunggal Ika pertama kali",
+    "gambar_url": null,
+    "opsi_a": "Sutasoma",
+    "opsi_b": "Mahabarata",
+    "opsi_c": "inklusif",
+    "opsi_d": "mengurangi impor barang dari luar tersurat dalam kitab ... . negeri",
+    "opsi_e": "memasarkan produk-produk negara lain",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Semboyan Bhinneka Tunggal Ika pertama kali tersurat dalam kitab Sutasoma.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Semboyan Bhinneka Tunggal Ika berasal dari kitab Sutasoma karya Mpu Tantular (perlu review manual karena tiga opsi terakhir tercampur teks soal lain akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Semboyan Bhinneka Tunggal Ika",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kakawin Sutasoma karya Mpu Tantular memuat kutipan 'Bhinneka Tunggal Ika tan hana dharma mangrwa'."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Mahabharata adalah wiracarita Hindu India, bukan sumber semboyan Bhinneka Tunggal Ika."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Inklusif berasal dari soal sifat Bhinneka Tunggal Ika kolom sebelah."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal ekonomi impor barang dan penggalan pertanyaan kitab Sutasoma akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal perdagangan luar negeri kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2003",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Kebudayaan daerah sangat penting untuk",
+    "gambar_url": null,
+    "opsi_a": "puncak kebudayaan nasional",
+    "opsi_b": "pulralistik",
+    "opsi_c": "Wisnuwardhana mendukung kebudayaan nasional, yakni",
+    "opsi_d": "Jayawardhana sebagai ...",
+    "opsi_e": "Tunggul Ametung",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kebudayaan daerah sangat penting dilestarikan, karena kebudayaan daerah merupakan unsur dari kebudayaan nasional.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan peran kebudayaan daerah mendukung kebudayaan nasional tercampur nama raja Singasari/Majapahit dan kunci menunjuk 'pulralistik'.",
+    "kata_kunci": [
+      {
+        "frasa": "Kebudayaan daerah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Puncak-puncak kebudayaan daerah merupakan unsur pembentuk kebudayaan nasional menurut Penjelasan Pasal 32 UUD 1945."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban sumber ('pulralistik'), meskipun merupakan salah ketik istilah 'pluralistik' dari soal lain."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur nama raja Wisnuwardhana dan penggalan pertanyaan akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Nama tokoh Jayawardhana berasal dari soal sejarah kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tunggul Ametung berasal dari soal sejarah Singasari kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2004",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pada zaman NKRI, semboyan Bhinneka",
+    "gambar_url": null,
+    "opsi_a": "keanekaragaman agama dan",
+    "opsi_b": "keanekaragaman suku dan pulau",
+    "opsi_c": "humanistik Tunggal Ika lebih ditekankan pada, kecuali ... .",
+    "opsi_d": "multikulturalistik",
+    "opsi_e": "multi etnis kepercayaan",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sebagai semboyan Negara Kesatuan Republik Indonesia, konsep Bhinneka Tunggal Ika bukan hanya perbedaan agama dan kepercayaan yang menjadi fokus, tapi pengertiannya lebih luas. Perbedaan suku, bangsa, budaya (adat istiadat), beda pulau, dan tentunya agama dan kepercayaan yang menuju persatuan dan kesatuan Nusantara juga menjadi fokus.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan penekanan Bhinneka Tunggal Ika pada zaman NKRI tercampur soal sifat asas dan kalimat pertanyaan terpotong.",
+    "kata_kunci": [
+      {
+        "frasa": "Pada zaman NKRI",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kalimat terpotong pada keanekaragaman agama."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Keanekaragaman suku dan pulau merupakan realitas kemajemukan Indonesia."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur kata humanistik dan penggalan akhir kalimat pertanyaan akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Multikulturalistik berasal dari soal asas Bhinneka Tunggal Ika kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun teksnya merupakan gabungan multietnis dan potongan frasa 'kepercayaan' akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2005",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Peraturan Pemerintah Nomor 66 Tahun 1951",
+    "gambar_url": null,
+    "opsi_a": "Empu Gandring Tunggal Ika",
+    "opsi_b": "Empu Tantular",
+    "opsi_c": "penetapan bahasa Indonesia",
+    "opsi_d": "pengakuan bahasa Indonesia",
+    "opsi_e": "Hayam Wuruk",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bhinneka Tunggal Ika ditetapkan secara resmi menjadi semboyan negara Indonesia melalui Peraturan Pemerintah Nomor 66 Tahun 1951.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan tentang PP No. 66 Tahun 1951 (Lambang Negara) dipasangkan dengan nama tokoh dan kunci menunjuk 'Empu Tantular'.",
+    "kata_kunci": [
+      {
+        "frasa": "Peraturan Pemerintah Nomor 66 Tahun 1951",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Empu Gandring tercampur sisa frasa 'Tunggal Ika' akibat OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber ('Empu Tantular'), meskipun PP 66/1951 mengatur tentang Lambang Negara."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Penetapan bahasa Indonesia tidak diatur dalam PP No. 66 Tahun 1951."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pengakuan bahasa Indonesia berasal dari soal lain."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Hayam Wuruk adalah raja Majapahit dari soal sejarah kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2006",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Bukti bahwa cinta tanah air dapat dibuktikan kemajemukan dalam ruang lingkup, kecuali dengan ... ... .",
+    "gambar_url": null,
+    "opsi_a": "selalu menggunakan produk luar negeri",
+    "opsi_b": "ras walaupun mampu membeli produk luar",
+    "opsi_c": "budaya negeri",
+    "opsi_d": "suku",
+    "opsi_e": "gen asal negara lain",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bukti cinta tanah air dapat dibuktikan dengan menggunakan produk dalam negeri walaupun mampu membeli produk luar negeri.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan bukti cinta tanah air tercampur soal ruang lingkup kemajemukan dan kunci menunjuk fragmen terpotong.",
+    "kata_kunci": [
+      {
+        "frasa": "cinta tanah air",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Selalu menggunakan produk luar negeri bertentangan dengan sikap cinta tanah air."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun opsi tercampur kata 'ras' dengan potongan kalimat produk luar negeri."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur kata 'budaya' dan sisa kata 'negeri' akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Suku berasal dari soal ruang lingkup kemajemukan kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur kata 'gen' dengan penggalan kalimat lain akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2009",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Keibodan merupakan pasukan bentukan",
+    "gambar_url": null,
+    "opsi_a": "pembantu prajurit Jepang yang",
+    "opsi_b": "14 Agustus 1814 Jepang yang merupakan ... .",
+    "opsi_c": "15 Agustus 1814",
+    "opsi_d": "16 Agustus 1814 anggotanya berusia 18–25 tahun",
+    "opsi_e": "17 Agustus 1814",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Keibodan merupakan pasukan bentukan Sukarno menyusun kabinet baru dengan Jepang yang merupakan barisan bantu polisi mengangkat Amir Syarifuddin. yang anggotanya berusia 23−35 tahun.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan Keibodan (barisan pembantu polisi masa Jepang) tercampur opsi tanggal tahun 1814 dari soal Perjanjian London.",
+    "kata_kunci": [
+      {
+        "frasa": "Keibodan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pembantu prajurit Jepang merujuk pada Heiho."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur tanggal 14 Agustus 1814 dan penggalan kalimat pertanyaan Keibodan akibat OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tanggal 15 Agustus 1814 berasal dari soal Perjanjian London kolom sebelah."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun teks opsi merupakan campuran tanggal 16 Agustus 1814 dan keterangan usia anggota Peta/Seinendan."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tanggal 17 Agustus 1814 berasal dari soal kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2011",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Kesaktian Pancasila diperingati setiap tanggal",
+    "gambar_url": null,
+    "opsi_a": "1 Juni",
+    "opsi_b": "1 Juli",
+    "opsi_c": "23 Agustus−4 November 1949 ... .",
+    "opsi_d": "23 Agustus−5 November 1949",
+    "opsi_e": "23 Agustus−6 November 1949",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kesaktian Pancasila diperingati setiap tanggal adanya praktik KKN dalam pemerintahan 1 Oktober. yang semakin merajalela.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan Hari Kesaktian Pancasila (1 Oktober) tercampur opsi tanggal Konferensi Meja Bundar 1949.",
+    "kata_kunci": [
+      {
+        "frasa": "Kesaktian Pancasila",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "1 Juni adalah Hari Lahir Pancasila."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "1 Juli adalah Hari Bhayangkara."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun isinya adalah rentang tanggal Konferensi Meja Bundar yang tercampur akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Rentang tanggal 23 Agustus–5 November 1949 berasal dari soal KMB kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Rentang tanggal 23 Agustus–6 November 1949 berasal dari soal KMB kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2014",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Tidak berlakunya UUD 1950 dan berlakunya",
+    "gambar_url": null,
+    "opsi_a": "Daendels tidak mau menghiraukan kembali UUD 1945 merupakan isi dari ... . penderitaan rakyat.",
+    "opsi_b": "Tritura kepada para partikelir.",
+    "opsi_c": "Supersemar",
+    "opsi_d": "Daendels menimbulkan kesengsaraan",
+    "opsi_e": "K.R.T. Radjiman Wedyodiningrat PANCASILA 6. BPUPKI diketuai oleh ... . A. Soekarno B. Moh. Hatta C. Radjiman Wedyodinigrat 1. Tindakan BPUPKI saat belum menghasilkan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Isi Dekrit Presiden adalah sedang melakukan perjalanan ke Sumatra 1) Pembubaran konstituante. untuk membentuk Pemerintahan Darurat 2) Tidak berlakunya UUDS 1950 dan Republik Indonesia. berlakunya kembali UUD 1945.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Isi Dekrit Presiden 5 Juli 1959 tidak tercantum utuh dan opsi bercampur parah dengan soal Daendels serta soal BPUPKI akibat OCR dua kolom.",
+    "kata_kunci": [
+      {
+        "frasa": "Tidak berlakunya UUD 1950",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun kalimatnya justru berisi soal Daendels akibat kebocoran OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur Tritura dan penggalan soal sejarah tanah partikelir."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Supersemar adalah surat perintah tahun 1966."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal kebijakan Daendels kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Bocor teks bab baru PANCASILA dan soal BPUPKI nomor 6 serta nomor 1 ke dalam opsi."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2015",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Konferensi Meja Bundar dilaksanakan di Den rakyat. Haag, Belanda pada tanggal ... .",
+    "gambar_url": null,
+    "opsi_a": "23 Agustus−2 November 1949 yang kejam.",
+    "opsi_b": "23 Agustus−3 November 1949",
+    "opsi_c": "36B",
+    "opsi_d": "36C",
+    "opsi_e": "Daendels adalah seorang pemimpin",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Konferensi Meja Bundar dilaksanakan di Den tercapainya demokratisasi. Haag, Belanda pada tanggal 23 Agustus−2 2) Reformasi sosial bertujuan untuk November 1949. mewujudkan integrasi bangsa Indonesia. 3) Reformasi ekonomi bertujuan untuk",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Konferensi Meja Bundar berlangsung 23 Agustus–2 November 1949 (perlu review manual karena pertanyaan dan opsi tercampur teks Daendels serta pasal UUD akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Konferensi Meja Bundar",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tanggal 23 Agustus–2 November 1949 adalah waktu pelaksanaan KMB yang tepat (terdapat sisa teks 'yang kejam.' akibat OCR)."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Tanggal berakhir KMB bukan 3 November 1949."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pasal 36B berasal dari soal lagu kebangsaan UUD 1945."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pasal 36C berasal dari soal UUD 1945 kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal Daendels kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2016",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Lambang Negara ialah Garuda Pancasila",
+    "gambar_url": null,
+    "opsi_a": "menjajah Indonesia",
+    "opsi_b": "memonopoli rempah-rempah",
+    "opsi_c": "1 Oktober dengan semboyan Bhineka Tunggal Ika.",
+    "opsi_d": "17 Agustus Pernyataan ini terdapat dalam UUD 1945",
+    "opsi_e": "30 September Pasal ... .",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pasal yang berisi tentang lambang negara 4) Reformasi hukum bertujuan untuk dan semboyan negara adalah Pasal 36A UUD tercapainya keadilan bagi seluruh rakyat Tahun 1945 yang berbunyi “Lambang Negara Indonesia. ialah Garuda Pancasila dengan semboyan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan Pasal 36A UUD 1945 (Lambang Negara Garuda Pancasila) dipasangkan dengan opsi kolonialisme dan tanggal.",
+    "kata_kunci": [
+      {
+        "frasa": "Lambang Negara ialah Garuda Pancasila",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber ('menjajah Indonesia'), meskipun berasal dari soal tujuan VOC/Belanda akibat OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal tujuan VOC kolom sebelah."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tanggal 1 Oktober tercampur penggalan pertanyaan lambang negara akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tanggal 17 Agustus tercampur penggalan pertanyaan UUD 1945 akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tanggal 30 September tercampur kata 'Pasal ...' akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2017",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Agresi Militer Belanda II yang berlangsung",
+    "gambar_url": null,
+    "opsi_a": "Medan",
+    "opsi_b": "Jakarta",
+    "opsi_c": "1953 Pemerintah Belanda kepada Pemerintah",
+    "opsi_d": "memberlakukan kerja rodi pada 19 Desember 1948 menyerang Kota ... .",
+    "opsi_e": "mengeruk hasil bumi Hindia Belanda",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Agresi Militer Belanda II yang berlangsung dalam usaha pertahanan dan keamanan pada 19 Desember 1948 menyerang Kota negara.” Pasal ini merupakan pasal tentang Yogyakarta. bela negara.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Agresi Militer Belanda II (19 Desember 1948) menyerang ibu kota RI di Yogyakarta (perlu review manual karena opsi tercampur soal kerja rodi dan kunci menunjuk opsi Belanda).",
+    "kata_kunci": [
+      {
+        "frasa": "Agresi Militer Belanda II",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Medan merupakan sasaran operasi militer di Sumatra, bukan ibu kota pusat Agresi II."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Jakarta sudah diduduki Belanda sebelum Agresi II sehingga ibu kota RI pindah ke Yogyakarta."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Teks tercampur tahun 1953 dan penggalan soal kolonialisme akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan teks pertanyaan Agresi II dan soal kerja rodi akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun isinya ('mengeruk hasil bumi Hindia Belanda') berasal dari soal penjajahan akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2019",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Dekrit Presiden 5 Juli 1959 pada awalnya",
+    "gambar_url": null,
+    "opsi_a": "amandemen UUD 1945",
+    "opsi_b": "masuknya pengaruh PKI",
+    "opsi_c": "reformasi sosial bertujuan untuk pembentukan DPR-GR mewujudkan integrasi bangsa Indonesia",
+    "opsi_d": "mengepung Gedung Agung memenuhi harapan rakyat namun pada",
+    "opsi_e": "mengepung Yogyakarta akhirnya rakyat kecewa karena hal berikut ini,",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kembalinya ke UUD 1945 bukan merupakan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan kekecewaan rakyat terhadap penyimpangan pasca-Dekrit 1959 tercampur soal reformasi dan Agresi Militer II.",
+    "kata_kunci": [
+      {
+        "frasa": "Dekrit Presiden 5 Juli 1959",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Amendemen UUD 1945 terjadi pada era Reformasi 1999–2002."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Masuknya pengaruh PKI terjadi pada masa Demokrasi Terpimpin."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal reformasi sosial dan pembentukan DPR-GR akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Mengepung Gedung Agung berasal dari soal Agresi Militer Belanda II di Yogyakarta."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber ('mengepung Yogyakarta'), meskipun berasal dari soal Agresi II akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2020",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pendirian VOC merupakan saran dari ... .",
+    "gambar_url": null,
+    "opsi_a": "Oldenbarnevelt",
+    "opsi_b": "Fernando de Magelhaens",
+    "opsi_c": "mempertahankan Jawa dari serangan",
+    "opsi_d": "Otoriter Republik Indonesia.",
+    "opsi_e": "hak oktroi",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "VOC ini merupakan anjuran dari penderitaan rakyat sehingga ia mendapat Oldenbarnevelt yang mendapatkan izin dan julukan Jenderal Guntur. hak istimewa dari Ratu Belanda.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Pendirian VOC (1602) diprakarsai oleh Johan van Oldenbarnevelt (perlu review manual karena tiga opsi terakhir tercampur soal lain akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Pendirian VOC",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Johan van Oldenbarnevelt mengusulkan penggabungan kongsi dagang Belanda menjadi VOC pada 1602."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Ferdinand Magellan adalah penjelajah Portugis yang berlayar atas nama Spanyol."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal strategi Daendels di Pulau Jawa akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Otoriter berasal dari soal Orde Baru/Reformasi kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Hak oktroi adalah hak istimewa yang dimiliki VOC, bukan nama pendirinya."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2021",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Isi Dekrit Presiden 5 Juli 1959 berikut ini,",
+    "gambar_url": null,
+    "opsi_a": "ajaran Nasakom Indonesia",
+    "opsi_b": "kembali ke UUD 1945",
+    "opsi_c": "pertentangan antarpartai politik semakin",
+    "opsi_d": "Pembentukan kabinet seratus menteri. memuncak",
+    "opsi_e": "reformasi hukum bertujuan untuk kecuali ... . tercapainya keadilan bagi seluruh rakyat",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ajaran Nasakom bukan merupakan isi Dekrit Presiden 5 Juli 1959.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan pengecualian isi Dekrit Presiden 5 Juli 1959 tercampur teks Reformasi dan kunci menunjuk 'ajaran Nasakom Indonesia'.",
+    "kata_kunci": [
+      {
+        "frasa": "Isi Dekrit Presiden 5 Juli 1959",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Ajaran Nasakom tidak tercantum dalam diktum Dekrit Presiden 5 Juli 1959 (ada sisa kata OCR 'Indonesia')."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kembali ke UUD 1945 adalah salah satu isi resmi Dekrit Presiden 5 Juli 1959."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Teks berasal dari soal latar belakang dekret akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pembentukan kabinet seratus menteri tercampur penggalan kata akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal tujuan reformasi hukum dan penggalan 'kecuali' akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2022",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Faktor yang mendorong lahirnya Orde Baru",
+    "gambar_url": null,
+    "opsi_a": "Konflik fisik antara pendukung Pancasila",
+    "opsi_b": "Pasal 30 Ayat (1) adalah ... .",
+    "opsi_c": "Pasal 31 Ayat (1)",
+    "opsi_d": "Pasal 32 Ayat (1) dan UUD 1945 dengan mendukung",
+    "opsi_e": "Pasal 33 Ayat (1) komunis.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Faktor yang mendorong lahirnya Orde Baru adalah merosotnya ekonomi Indonesia sebagai sistem etatisme.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan faktor lahirnya Orde Baru tercampur opsi Pasal 30–33 UUD 1945.",
+    "kata_kunci": [
+      {
+        "frasa": "lahirnya Orde Baru",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur konflik ideologi Pancasila dengan komunis akibat OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pasal 30 ayat (1) berasal dari soal pertahanan negara dan tercampur kata pertanyaan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber ('Pasal 31 Ayat (1)'), meskipun berasal dari soal pendidikan UUD 1945 akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pasal 32 ayat (1) tercampur penggalan kalimat konflik Pancasila dan UUD 1945."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pasal 33 ayat (1) tercampur kata 'komunis' akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2024",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Tujuan dari Reformasi adalah di bawah ini, kecuali ... . kecuali ... .",
+    "gambar_url": null,
+    "opsi_a": "kembali ke UUD 1945",
+    "opsi_b": "reformasi politik bertujuan untuk",
+    "opsi_c": "manifesto politik Republik Indonesia tercapainya demokratisasi",
+    "opsi_d": "pembubaran DPR hasil pemilu dan",
+    "opsi_e": "kedudukan presiden yang mengangkat",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tujuan dari Reformasi adalah",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan tujuan Reformasi tercampur penyimpangan Orde Lama (manifesto politik, pembubaran DPR, presiden seumur hidup).",
+    "kata_kunci": [
+      {
+        "frasa": "Tujuan dari Reformasi",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "kecuali",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kembali ke UUD 1945 berasal dari soal Dekrit Presiden."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kalimat terpotong pada reformasi politik."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur Manipol (Demokrasi Terpimpin) dan tujuan demokratisasi akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pembubaran DPR hasil pemilu berasal dari soal penyimpangan Demokrasi Terpimpin."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun teksnya terpotong dari soal pengangkatan presiden seumur hidup era Orde Lama."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2025",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "“Tiap-tiap warga negara berhak dan wajib ikut",
+    "gambar_url": null,
+    "opsi_a": "Pasal 29 Ayat (1)",
+    "opsi_b": "negara dalam keadaan perang sistem etatisme.",
+    "opsi_c": "pembubaran konstituante serta dalam usaha pertahanan dan keamanan",
+    "opsi_d": "tidak berlakunya UUDS 1950 negara” merupakan bunyi ... UUD 1945.",
+    "opsi_e": "pembentukan MPRS dan DPAS",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Bunyi dari Pasal 30 Ayat (1) adalah “Tiap-tiap",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan bunyi Pasal 30 ayat (1) UUD 1945 tercampur opsi isi Dekrit Presiden dan kunci menunjuk kalimat tercampur.",
+    "kata_kunci": [
+      {
+        "frasa": "warga negara berhak dan wajib ikut",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Pasal 29 ayat (1) mengatur dasar Ketuhanan Yang Maha Esa."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun isinya tercampur antara kondisi perang dan sistem etatisme akibat OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur pembubaran konstituante dengan penggalan bunyi Pasal 30 ayat (1) akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur isi Dekrit 1959 dan penggalan pertanyaan UUD 1945 akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pembentukan MPRS dan DPAS berasal dari soal Dekrit Presiden."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2026",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Munculnya Dekrit Presiden 5 Juli 1959",
+    "gambar_url": null,
+    "opsi_a": "masuknya PKI",
+    "opsi_b": "Adanya demonstrasi dari mahasiswa dilatarbelakangi oleh ... . yang dikenal Tritura.",
+    "opsi_c": "Merosotnya ekonomi Indonesia sebagai",
+    "opsi_d": "dalam kabinet tidak menempatkan porsi KAPPI. sebagai mestinya",
+    "opsi_e": "Adanya demonstrasi dari KAMI dan",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Munculnya Dekrit Presiden 5 Juli 1959 tahun 1955. dilatarbelakangi oleh kegagalan konstituante",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan latar belakang Dekrit Presiden 5 Juli 1959 tercampur dengan soal Tritura/KAMI/KAPPI (kelahiran Orde Baru).",
+    "kata_kunci": [
+      {
+        "frasa": "Dekrit Presiden 5 Juli 1959",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Masuknya PKI bukan pemicu utama Dekrit 1959."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tritura terjadi tahun 1966 pada akhir Orde Lama, dan kalimat tercampur penggalan pertanyaan."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kalimat terpotong pada kemerosotan ekonomi."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur teks kabinet dengan nama organisasi KAPPI akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, meskipun demonstrasi KAMI dan KAPPI adalah latar belakang lahirnya Orde Baru (1966), bukan Dekrit 1959."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2027",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Orde Lama berakhir dengan dikeluarkannya Inggris ... .",
+    "gambar_url": null,
+    "opsi_a": "Tritura",
+    "opsi_b": "Trikora",
+    "opsi_c": "Supersemar",
+    "opsi_d": "melanjutkan penjajahan",
+    "opsi_e": "melaksanakan kerja rodi",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Orde Lama berakhir dengan dikeluarkannya raja Jawa bukan merupakan alasan raja-raja Supersemar. Jawa memusuhi Daendels.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Berakhirnya Orde Lama ditandai dengan dikeluarkannya Supersemar (perlu review manual karena kata 'Inggris' bocor ke pertanyaan dan opsi terakhir berasal dari soal lain).",
+    "kata_kunci": [
+      {
+        "frasa": "Orde Lama berakhir",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Tritura adalah tiga tuntutan rakyat oleh mahasiswa/masyarakat pada awal 1966."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Trikora adalah komando pembebasan Irian Barat tahun 1961."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Supersemar (Surat Perintah 11 Maret 1966) menjadi tonggak peralihan kekuasaan dari Orde Lama ke Orde Baru."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Melanjutkan penjajahan berasal dari soal kolonialisme kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Melaksanakan kerja rodi berasal dari soal kolonialisme kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2029",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Perjanjian London terjadi pada tanggal ... .",
+    "gambar_url": null,
+    "opsi_a": "13 Agustus 1814",
+    "opsi_b": "barisan bantu polisi yang anggotanya berusia 23–35 tahun",
+    "opsi_c": "hak koalisi",
+    "opsi_d": "hak monopoli",
+    "opsi_e": "Ali Sastroamidjojo Jakarta dan Surabaya",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada tanggal 13 Agustus 1814, di Eropa mencegah persaingan antarpedagang ditandatangani Perjanjian London oleh Belanda serta memperkuat persaingan Inggris dan Belanda yang isinya Belanda antarpedagang Eropa lainnya. memperoleh kembali sebagian besar daerah",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perjanjian London (Konvensi London) ditandatangani pada 13 Agustus 1814 (perlu review manual karena empat opsi pengecoh berasal dari soal lain akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Perjanjian London",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Konvensi London ditandatangani Inggris dan Belanda pada 13 Agustus 1814."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal definisi Keibodan akibat OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal hak istimewa VOC."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal hak istimewa VOC."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal tokoh/kota lain akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2030",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "VOC mempunyai hak istimewa yang",
+    "gambar_url": null,
+    "opsi_a": "hak interpelasi",
+    "opsi_b": "hak veto",
+    "opsi_c": "barisan pemuda yang berumur 14–22 dinamakan ... . tahun",
+    "opsi_d": "barisan cadangan atau seinendan putri",
+    "opsi_e": "barisan semimiliter untuk orang Islam",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "VOC mempunyai hak istimewa yang Salah satu keputusan Perundingan Roem- dinamakan hak oktroi. Royen adalah Yogyakarta dikembalikan kepada Republik Indonesia.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan hak istimewa VOC (hak oktroi) dipasangkan dengan opsi barisan semimiliter Jepang dan kunci menunjuk Hizbullah.",
+    "kata_kunci": [
+      {
+        "frasa": "VOC mempunyai hak istimewa",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Hak interpelasi adalah hak DPR meminta keterangan pemerintah."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Hak veto adalah hak membatalkan keputusan dalam organisasi/DK PBB."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal definisi Seinendan akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal organisasi bentukan Jepang akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun isinya merujuk pada barisan semimiliter Islam (Hizbullah) dari soal lain."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2034",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Sidang resmi kedua BPUPKI membahas",
+    "gambar_url": null,
+    "opsi_a": "anggota kabinet proklamasi",
+    "opsi_b": "rancangan Undang-Undang Dasar",
+    "opsi_c": "Muh. Yamin",
+    "opsi_d": "Soebarjo tentang ... .",
+    "opsi_e": "A Maramis",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sidang resmi kedua BPUPKI dilaksanakan pada tanggal 10–17 Juli 1945, membahas",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Sidang resmi kedua BPUPKI (10–17 Juli 1945) membahas rancangan Undang-Undang Dasar (perlu review manual karena tiga opsi berisi nama tokoh dari soal lain akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Sidang resmi kedua BPUPKI",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Anggota kabinet dibahas setelah kemerdekaan oleh PPKI/Presiden, bukan Sidang II BPUPKI."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sidang II BPUPKI membahas rencana UUD beserta pembukaannya (Piagam Jakarta)."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Nama tokoh Muh. Yamin berasal dari soal lain akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Nama tokoh Soebardjo tercampur penggalan pertanyaan akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Nama tokoh A.A. Maramis berasal dari soal lain akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-2035",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Tugas utama Panitia Sembilan ialah ... .",
+    "gambar_url": null,
+    "opsi_a": "Pancasila merupakan ideologi gabungan usulan dasar negara",
+    "opsi_b": "Pancasila lahir dari para tokoh pemikir |",
+    "opsi_c": "menyusun naskah proklamasi pandangan dasar dan cita-cita mengenai",
+    "opsi_d": "menyusun strategi untuk merdeka sejarah manusia, masyarakat, dan negara |",
+    "opsi_e": "menyusun rumusan anggota kabinet | Indonesia | | | | ------------------------------------ | --------- | --- | --- |",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Panitia Sembilan bertugas untuk menuntaskan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak berat akibat kebocoran OCR dan artefak tabel Markdown: pertanyaan tugas Panitia Sembilan tercampur teks definisi ideologi dan kunci menunjuk penyusunan naskah proklamasi.",
+    "kata_kunci": [
+      {
+        "frasa": "Tugas utama Panitia Sembilan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur teks Pancasila dan penggalan opsi asli merumuskan usulan dasar negara."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal hakikat Pancasila dan mengandung pemisah tabel."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun menyusun naskah proklamasi bukan tugas Panitia Sembilan (serta tercampur teks lain)."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur teks strategi merdeka dan definisi ideologi akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Mengandung sisa format tabel Markdown hasil ekstraksi data."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  }
+]

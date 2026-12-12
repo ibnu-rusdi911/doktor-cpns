@@ -1,0 +1,1594 @@
+[
+  {
+    "id_soal": "TIU-1777",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Semua wanita senang perhiasan dan kosmetik. A tidak senang kosmetik , tetapi senang perhiasan.",
+    "gambar_url": null,
+    "opsi_a": "A wanita yang tidak senang kosmetik.",
+    "opsi_b": "A wanita yang senang perhiasan.",
+    "opsi_c": "A wanita yang tidak senang kosmetik, meskipun senang perhiasan.",
+    "opsi_d": "A bukan wanita, meskipun senang perhiasan.",
+    "opsi_e": "A bukan wanita, ia senang kosmetik.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Syarat seseorang berada di pesawat ada dua, yaitu tempat yang ada kabinnya dan yang ada jendelanya. Jika salah satu tersebut bukanlah di dalam pesawat. (C) didapat, orang harus merasa puas didapatnya, walaupun perolehannya itu 77 C E D B D 78 B E C 79 E C B 80 E D B 81 E B D C C 82 TE B D 83 D E C 84 B E D C 8L5 C E D B D 86 C B E C L87 E B D 88 D E B 89 E C B E D C B 90 B 91 D C E 92 B D C",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua wanita senang perhiasan dan kosmetik",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "A tidak senang kosmetik",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme modus tollens dengan syarat konjungsi (\"perhiasan dan kosmetik\"): karena A tidak senang kosmetik, secara logis A bukan wanita, tetapi kunci jawaban dataset tidak konsisten.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tetap menyimpulkan A adalah wanita padahal syarat menyukai kosmetik dilanggar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hanya memenuhi satu syarat (perhiasan) tidak cukup menyimpulkan A adalah wanita."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset, meskipun secara logika modus tollens A seharusnya bukan wanita karena tidak memenuhi syarat menyukai kosmetik."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Secara logika formal kesimpulan ini benar karena salah satu syarat konjungsi tidak terpenuhi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Bertentangan dengan premis kedua yang menyatakan A tidak senang kosmetik."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "W -> (P ∧ K). Karena ¬K, maka ¬(P ∧ K) -> ¬W (A bukan wanita, meskipun senang perhiasan).",
+        "trik_cepat": "Syarat \"DAN\" harus terpenuhi dua-duanya; tidak suka kosmetik berarti langsung gugur sebagai wanita.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kunci jawaban dataset keliru (menyatakan A wanita) dan pembahasan dasar tercampur soal pesawat serta tabel kunci jawaban.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1803",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "ROTAN : KURSI = KAYU : ...",
+    "gambar_url": null,
+    "opsi_a": "Rugi",
+    "opsi_b": "Dinding",
+    "opsi_c": "Hilang",
+    "opsi_d": "Rentan",
+    "opsi_e": "erosi",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Rotan adalah bahaIn pembuat kursi. belum diadaptasi dalam bahasa Kayu adalah bahan pembuat pintu. (C) Indonesia.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "ROTAN : KURSI = KAYU",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal analogi bahan baku dan produk (\"ROTAN : KURSI = KAYU : Pintu/Meja\"), namun seluruh pilihan jawaban tidak memuat produk berbahan kayu dan tertukar dengan soal sinonim/antonim.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Kata sifat/benda \"Rugi\" bukan produk dari bahan kayu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Dinding umumnya dibuat dari batu bata atau beton, bukan padanan utama seperti pada pembahasan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"Hilang\") yang jelas bukan benda berbahan kayu sebagaimana disebut dalam pembahasan (\"pintu\")."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Kata sifat \"Rentan\" tidak memiliki hubungan bahan-produk dengan kayu."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Proses alam \"erosi\" bukan barang jadi dari kayu."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Rotan adalah bahan pembuat kursi; kayu adalah bahan pembuat pintu/meja/lemari.",
+        "trik_cepat": "Hubungan \"bahan baku : produk jadi\", cari benda furnitur atau konstruksi berbahan kayu.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Opsi jawaban tidak relevan dengan analogi kayu (tertukar dengan soal lain) dan tidak ada opsi \"Pintu\" sebagaimana tertulis di pembahasan dasar.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1806",
+    "subtes": "TIU",
+    "topik_2026": "Soal Cerita Kuantitatif",
+    "pertanyaan": "Perbandingan uang Suci dan Murni",
+    "gambar_url": null,
+    "opsi_a": "Langganan adalah 3 : 7. Jika uang Murni Rp",
+    "opsi_b": "Barang 210.000,00, maka berapakah selisih uang",
+    "opsi_c": "Pembeli keduanya?",
+    "opsi_d": "Usaha",
+    "opsi_e": "4,5 jam",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Perbandingan uang Suci dan Murni tersebut adalah satu kediaman atau adalah 3 : 7 dan uang Murni sejumlah Rp tempat tinggal. (A) 3 = Rp 90.000,00",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Perbandingan uang Suci dan Murni",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal perbandingan senilai terpotong dan lanjutan pertanyaannya masuk ke dalam beberapa kolom pilihan jawaban bersama kata-kata acak.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset yang isinya justru fragmen kata \"Langganan\" digabung lanjutan soal perbandingan 3 : 7."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi kata \"Barang\" yang tergabung dengan fragmen angka Rp 210.000,00 dari batang soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi kata \"Pembeli\" yang tergabung dengan akhir pertanyaan (\"keduanya?\")."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi kata \"Usaha\" dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi satuan waktu \"4,5 jam\" dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Murni = 7 bagian = 210.000 -> 1 bagian = 30.000. Selisih = (7 - 3) × 30.000 = 120.000.",
+        "trik_cepat": "Selisih/total bagian: (7-3)/7 × 210.000 = 4 × 30.000 = 120.000.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong ke kolom opsi A–C, opsi jawaban nominal rupiah tidak tersedia, dan pembahasan dasar tercampur teks lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1809",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Jika -10 ≤ x + y ≤ 10 dan -5 ≤ x ≤ 5, berapakah monyet itu berada? maka...",
+    "gambar_url": null,
+    "opsi_a": "Sama seperti posisi semula",
+    "opsi_b": "-10 ≤ x – y ≤ 0",
+    "opsi_c": "1 meter di bawah posisi semula",
+    "opsi_d": "1 meter di atas posisi semula",
+    "opsi_e": "-1 ≤ x/y ≤ 1",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Karena -10 ≤ x + y ≤ 10 dan -5 ≤ x ≤ 5, batas. Misalnya, seorang wanita yang di maka -5 ≤ y ≤ 5. Akibatnya, -25 ≤ xy ≤ 25. (D) ketika pindah hidup di kota dan jauh dari",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "-10 ≤ x + y ≤ 10 dan -5 ≤ x ≤ 5",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal pertidaksamaan dua variabel tercampur dengan fragmen soal posisi monyet pada batang soal dan beberapa pilihan jawabannya.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Fragmen kalimat dari soal posisi monyet, bukan pertidaksamaan aljabar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Jika x = 5 dan y = -5 (memenuhi x+y=0), maka x - y = 10 sehingga batas atas 0 dilanggar."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Fragmen kalimat dari soal posisi monyet."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa teks \"1 meter di atas posisi semula\" akibat tertukar dengan soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Jika y = 0 pembagian tidak terdefinisi, dan jika y = 0,1 serta x = 5 maka x/y = 50."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Dari -10 <= x + y <= 10 dan -5 <= x <= 5, nilai y berada di antara -15 dan 15 (atau sesuai syarat batas soal utuh).",
+        "trik_cepat": "Uji titik ekstrem x dan y untuk mengeliminasi pertidaksamaan yang salah.",
+        "estimasi_detik": 25
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal dan opsi tercampur soal cerita posisi monyet; opsi hasil pertidaksamaan (-25 ≤ xy ≤ 25) pada pembahasan tidak ada.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1830",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Pak Aditya membeli tiga jerigen minyak goreng yang masing-masing berisi 25 liter dengan harga Rp 600.000,00 dan menjualnya dengan mengh arap laba 5% dari harga beli. Berapa hari kemudian, harga minyak goreng turun dan Pak Aditya terpaksa menjual sisa persediaan minyak goreng sebanyak 21 liter dengan harga Rp 7.400,00/liter. Berapa % laba/rugi Pak aditya setelah semua minyak goreng itu terjual habis?",
+    "gambar_url": null,
+    "opsi_a": "Laba 1,5%",
+    "opsi_b": "Rugi 1,5%",
+    "opsi_c": "Laba 2,2%",
+    "opsi_d": "Rugi 2,2%",
+    "opsi_e": "Laba 2%",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Minyak yang dijual sebelum harga turun Harga/liter minyak = 600.000/75 = 8.000 Minyak yang terjual sebelum turun = (75 - 21) × 8.000 = 432.000 Laba 5% = 432.000 × 5% = 21.600 Uang yang diperoleh sebelum harga turun = 432.000 + 21.600 = 453.000 - Minyak yang dijual setelah harga turun = 21 × 7.400 = 155.400 - Laba = Uang yang diperoleh – harga beli = (453.000 + 155.400) – 600.000 = 9.000 9000 Laba % = × 100% 600.000 A = 1,5%",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "tiga jerigen minyak goreng yang masing-masing berisi 25 liter",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "Rp 600.000,00",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "laba 5%",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "21 liter dengan harga Rp 7.400,00/liter",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal aritmetika sosial laba-rugi bertahap: hitung total pemasukan dari penjualan tahap pertama (54 liter × Rp8.400) ditambah tahap kedua (21 liter × Rp7.400), lalu bandingkan terhadap modal Rp600.000.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Secara perhitungan (54 × 8.400 + 21 × 7.400 - 600.000 = 9.000; 9.000/600.000 = 1,5%), nilai Laba 1,5% sesuai dengan pembahasan dasar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Total pemasukan Rp609.000 lebih besar dari modal Rp600.000 sehingga menghasilkan laba, bukan rugi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"Laba 2,2%\"), meskipun hasil hitungan eksak dan pembahasan dasar menghasilkan Laba 1,5%."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Salah tanda untung/rugi dan salah persentase."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Pembulatan yang tidak tepat dari 1,5%."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Modal = 600.000 (8.000/L). Tahap 1: 54 × (8.000 × 1,05) = 453.600. Tahap 2: 21 × 7.400 = 155.400. Total = 609.000 -> Laba 9.000/600.000 = 1,5%.",
+        "trik_cepat": "Hitung selisih per liter: 54 L untung +400/L (+21.600), 21 L rugi -600/L (-12.600). Neto = +9.000; 9.000/600.000 = 1,5%.",
+        "estimasi_detik": 35
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kunci jawaban dataset (Laba 2,2%) bertentangan dengan hasil perhitungan matematis dan pembahasan dasar (Laba 1,5%).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1845",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Jika Alun-alun dikunjungi sebelum Candi Borobudur dan Parangkritis dikunjungi setelah Keraton, maka yang dikunjungi terakhir adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Alun-alun",
+    "opsi_b": "Candi Borobudur",
+    "opsi_c": "Candi Prambanan",
+    "opsi_d": "Parangkritis",
+    "opsi_e": "Keraton",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jika A → Cb dan P → K, maka penyesuaian dengan: HPremis 1 = M → A → Cb → P → K Premis 2 = M → A → Cb → P → K Premis 3 = M → P → A → Cb → P → K → Cp",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Alun-alun dikunjungi sebelum Candi Borobudur",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "Parangkritis dikunjungi setelah Keraton",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal penalaran analitis urutan kunjungan wisata, namun premis di batang soal tidak lengkap (tidak menyebut Candi Prambanan maupun hubungan urutan antara kelompok Alun-alun dan Keraton).",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Alun-alun dikunjungi sebelum Candi Borobudur sehingga tidak mungkin terakhir."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Candi Borobudur bisa saja terakhir jika tidak ada syarat lain pada batang soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"Candi Prambanan\") yang merujuk pada premis tambahan di pembahasan dasar yang hilang dari teks soal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Parangkritis dikunjungi setelah Keraton, namun hubungannya dengan tempat lain tidak tercantum di soal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Keraton dikunjungi sebelum Parangkritis sehingga tidak mungkin terakhir."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Susun rantai urutan dari semua premis: M -> A -> Cb -> P -> K -> Cp (membutuhkan premis lengkap yang hilang dari soal).",
+        "trik_cepat": "Eliminasi tempat yang pasti diikuti tempat lain (Alun-alun dan Keraton).",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Premis soal tidak lengkap (Candi Prambanan tidak disebut sama sekali pada pertanyaan, hanya muncul di pembahasan dasar).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1861",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Selusin telur dan 5 kg sawo pada saat ini harganya sama. Jika harga satu lusin telur naik 20% dan harga sawo naik 2%, berapakah tambahan uang yang diperlukan untuk membeli satu lusin telur dan 5 kg sawo ?",
+    "gambar_url": null,
+    "opsi_a": "6%",
+    "opsi_b": "10%",
+    "opsi_c": "2%",
+    "opsi_d": "1A1%",
+    "opsi_e": "12%",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jumlah karyawan tahun lalu = (29 - 3) + (2 × 3) = 32 orang Jumlah karyawan tahun ini adalah 3 kali jumlah karyawan tahun lalu = 3 × 32 = 96 orang.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Selusin telur dan 5 kg sawo pada saat ini harganya sama",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "telur naik 20% dan harga sawo naik 2%",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal aritmetika persentase gabungan: karena harga awal kedua barang sama, persentase kenaikan total adalah rata-rata dari kedua persentase kenaikan ((20% + 2%) / 2 = 11%).",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"6%\"), padahal rata-rata kenaikan (20% + 2%) / 2 adalah 11%."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hanya menghitung setengah dari kenaikan telur saja tanpa memasukkan kenaikan harga sawo."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya mengambil persentase kenaikan harga sawo saja."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Berisi angka \"1A1%\" yang merupakan typo OCR dari 11% (nilai matematis yang benar)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan penjumlahan atau pembulatan persentase."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Misal masing-masing harga = 100, total = 200. Kenaikan = 20 + 2 = 22. Persentase = 22/200 × 100% = 11%.",
+        "trik_cepat": "Bobot harga awal 1:1 -> rata-rata langsung (20% + 2%) / 2 = 11%.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kunci jawaban dataset (6%) salah, opsi jawaban benar tertulis \"1A1%\" (korup OCR dari 11%), dan pembahasan dasar berasal dari soal lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1862",
+    "subtes": "TIU",
+    "topik_2026": "Soal Cerita Kuantitatif",
+    "pertanyaan": "Perbandingan (rasio) antara pegawai laki-laki dan perempuan dalam sebuah kantor adalah 8 : 7. Diantara berikut ini, manakah yang tidak mungkin merupakan jumlah pegawai di kantor tersebut?",
+    "gambar_url": null,
+    "opsi_a": "15 orang",
+    "opsi_b": "7A5 orang",
+    "opsi_c": "85 orang",
+    "opsi_d": "90 orang",
+    "opsi_e": "105 orang",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jumlah pegawai yang mungkin adalah yang bisa dibagi dengan jumlah perbandingan (8 + 7 = 15).",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "8 : 7",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "tidak mungkin merupakan jumlah pegawai",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal rasio bilangan bulat: jumlah total pegawai harus merupakan kelipatan dari jumlah angka perbandingan (8 + 7 = 15), sehingga cari bilangan yang tidak habis dibagi 15.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "15 habis dibagi 15 (rasio 8 dan 7 orang), sehingga merupakan jumlah yang mungkin."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terdapat karakter OCR menyusup (\"7A5 orang\" dari 75 orang); 75 sendiri habis dibagi 15."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "85 tidak habis dibagi 15 (85 mod 15 = 10), sehingga tidak mungkin menjadi jumlah total pegawai."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "90 habis dibagi 15 (6 × 15), sehingga merupakan jumlah yang mungkin."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "105 habis dibagi 15 (7 × 15), sehingga merupakan jumlah yang mungkin."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Total rasio = 8 + 7 = 15. Jumlah pegawai harus kelipatan 15; 85 bukan kelipatan 15.",
+        "trik_cepat": "Jumlahkan rasio (8+7=15). Cari angka yang tidak habis dibagi 15 -> 85.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Terdapat huruf watermark OCR menyusup pada salah satu opsi (\"7A5 orang\").",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1868",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Sebuah pabrik memiliki tiga buah mesin X, Y, dan Z yang digunakan untuk membuat lampu neon. Jika ketiganya bekerja , dihasilkan 249 lampu per hari. Jika X dan Y bekerja, tetapi Z tidak, dihasilkan 159 lampu per hari. Jika Y dan Z bekerja, tetapi X tidak, dihasilkan 147 lampu per hari. Produksi harian mesin Z adalah ...",
+    "gambar_url": null,
+    "opsi_a": "90 lampu",
+    "opsi_b": "84 lampu",
+    "opsi_c": "73 lampu",
+    "opsi_d": "62 lampu",
+    "opsi_e": "60 lampu",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "X + Y + Z = 249 X + Y = 159 – Z = 90",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "ketiganya bekerja , dihasilkan 249 lampu",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "X dan Y bekerja, tetapi Z tidak, dihasilkan 159 lampu",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "Produksi harian mesin Z",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal SPLTV sederhana: kurangkan produksi total tiga mesin (X + Y + Z) dengan produksi gabungan dua mesin lainnya (X + Y) untuk langsung memperoleh produksi mesin Z.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dari X + Y + Z = 249 dan X + Y = 159, diperoleh Z = 249 - 159 = 90 lampu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan atau tertukar menghitung selisih dari persamaan lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan aritmetika pengurangan 249 - 159."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tertukar dengan hasil pengurangan lain (249 - 147 = 102 untuk X, bukan 62)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Merupakan angka taksiran yang tidak sesuai dengan persamaan 249 - 159."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "X + Y + Z = 249 dan X + Y = 159 -> Z = 249 - 159 = 90 lampu.",
+        "trik_cepat": "Abaikan informasi Y + Z = 147; langsung kurangkan 249 - 159 = 90.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1871",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Sebuah kantung berisi 55 kelereng hitam, 60 kelereng putih, dan beberapa kele A reng abu- abu. Jika diambil satu kelereng dari kantung tersebut, nilai kemungkinan terambilnya kelereng abu-abu adalah . Banyaknya kelereng abu- abu dalam kantung tersebut adalah ... butir.",
+    "gambar_url": null,
+    "opsi_a": "135",
+    "opsi_b": "125",
+    "opsi_c": "115",
+    "opsi_d": "105",
+    "opsi_e": "110",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Nilai rata-rata = [(7,2 × 35) + (7,5 × 40) + (8 ×S 45)] : [35 + 40 + 45] → [252 + 300 + 360] : 120 = 912 : 120 = 7,6",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "55 kelereng hitam, 60 kelereng putih",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "kemungkinan terambilnya kelereng abu-abu",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal peluang terambilnya kelereng abu-abu, namun angka nilai peluang pada batang soal hilang saat ekstraksi dan pembahasan dasar berasal dari soal rata-rata.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak dapat diverifikasi tanpa angka peluang pada batang soal."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak dapat diverifikasi tanpa nilai peluang yang hilang."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"115\"), yang mengasumsikan nilai peluang terambilnya kelereng abu-abu adalah 1/2 (115 / (115 + 115) = 1/2)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak menghasilkan rasio peluang sederhana terhadap total 115 kelereng lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak dapat diverifikasi tanpa nilai peluang di soal."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Jika peluang abu-abu = p, maka x / (115 + x) = p. Untuk p = 1/2, diperoleh x = 115.",
+        "trik_cepat": "Jika peluang = 1/2, jumlah kelereng abu-abu sama dengan jumlah kelereng hitam + putih (55 + 60 = 115).",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Angka peluang pada pertanyaan hilang (\"adalah .\"), terdapat typo OCR \"kele A reng\", dan pembahasan dasar berasal dari soal lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1885",
+    "subtes": "TIU",
+    "topik_2026": "Soal Cerita Kuantitatif",
+    "pertanyaan": "Kopi kualitas I dan kualitas II dicampur dengan Aperbandingan berat a : b. Harga",
+    "gambar_url": null,
+    "opsi_a": "3:04",
+    "opsi_b": "4:03",
+    "opsi_c": "Non fiksi",
+    "opsi_d": "9:08",
+    "opsi_e": "5:06",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "H = 1 a+b aktif menjadi H = 2 a+b H = 1 2 1.600a = 1.800b 𝑎 9 dikendalikan 𝑏 8 (A) benar adalah (D) Harga jual kain = a + 30% UN = 75.000 – 22.500 = 52.500 (B) kebocoran soal maupun",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Kopi kualitas I dan kualitas II",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal campuran harga rata-rata kopi terpotong sebelum menyebut harga masing-masing kualitas kopi, dan sebagian pilihan serta pembahasan tercampur teks lain.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Rasio terformat sebagai jam Excel dan tidak dapat diverifikasi dari batang soal yang terpotong."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"4:03\", format Excel dari 4:3) meskipun pembahasan dasar memuat rasio 9/8 dan teks soal lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi istilah \"Non fiksi\" dari soal penalaran verbal yang tercampur."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Rasio 9:8 (tertulis 9:08) muncul pada fragmen perhitungan 1.600a = 1.800b di pembahasan dasar."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Rasio terformat sebagai jam Excel dan tidak cocok dengan hitungan pembahasan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Gunakan rumus campuran: H_campuran = (H1·a + H2·b) / (a + b), lalu selesaikan perbandingan a : b.",
+        "trik_cepat": "Gunakan metode aligasi selisih harga terhadap harga campuran setelah data harga lengkap.",
+        "estimasi_detik": 25
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong, opsi rasio terformat jam Excel dan tercampur kata \"Non fiksi\", serta pembahasan dasar tercampur soal kain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1890",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "jika (x = n.1.1), (y = n + 1 + 1) dan n adalah bilangan positif, manakah",
+    "gambar_url": null,
+    "opsi_a": "L24 ekor",
+    "opsi_b": "17 ekor",
+    "opsi_c": "708 A. 12 hari",
+    "opsi_d": "14 ekor",
+    "opsi_e": "13 ekor",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "N bilangan positif (misal, n = 2) + 0 + 1 + 2 + 3 + 6 + 12 + 21 (C) x = n.1 ‖ y = n + 1 + 1",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "n adalah bilangan positif",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal perbandingan aljabar terpotong di tengah kalimat, sedangkan kelima pilihan jawaban dan kunci jawabannya berasal dari soal jumlah hewan dan hari.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi satuan \"ekor\" dari soal cerita hewan yang tercampur."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi satuan \"ekor\" dari soal cerita lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"708 A. 12 hari\") yang bocor menggabungkan dua soal lain dan tidak menjawab perbandingan x dan y."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi satuan \"ekor\" dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi satuan \"ekor\" dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "x = n · 1 · 1 = n dan y = n + 2; karena n > 0 maka x < y.",
+        "trik_cepat": "Substitusi n = 1 -> x = 1 dan y = 3, jelas x < y.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pertanyaan terpotong dan seluruh opsi jawaban tertukar dengan soal cerita jumlah ekor dan hari.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1896",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Semua pekerja harus mengenakan topi",
+    "gambar_url": null,
+    "opsi_a": "Sementara pekerja tidak mengenakan",
+    "opsi_b": "Menolak, tetapi mengusulkan hari lain",
+    "opsi_c": "Dengan berat hati menerimanya",
+    "opsi_d": "240/288 km/jam pengaman. Sementara pekerja",
+    "opsi_e": "65 km/jam mengenakan sarung tangan.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sementara pekerja mengenakan topi pengaman dan sarung tangan.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua pekerja harus mengenakan topi",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme terpotong di batang soal dan kelanjutannya bercampur masuk ke beberapa kolom pilihan bersama teks soal TKP serta kecepatan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Fragmen awal kalimat kesimpulan silogisme yang tidak utuh."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi fragmen respon penolakan dari soal TKP."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"Dengan berat hati menerimanya\") yang berasal dari soal TKP, bukan kesimpulan silogisme pekerja."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggabungkan pecahan kecepatan dengan sambungan kalimat premis soal (\"pengaman. Sementara pekerja\")."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggabungkan angka kecepatan dengan lanjutan kalimat premis (\"mengenakan sarung tangan.\")."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Semua P -> T; sebagian P -> S; maka sebagian pekerja mengenakan topi pengaman dan sarung tangan.",
+        "trik_cepat": "Gabungkan predikat universal (\"semua\") dengan partikular (\"sementara\") -> kesimpulan tetap partikular.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong ke kolom opsi dan seluruh opsi tercampur teks TKP serta soal kecepatan.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1897",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Semua anggota asosiasi profesi harus hadir dalam rapat. Sementara dokter adalah anggota asosiasi.",
+    "gambar_url": null,
+    "opsi_a": "Semua yang hadir dalam rapat adalah dokter",
+    "opsi_b": "Semua anggota rapat bukan anggota asosiasi profesi",
+    "opsi_c": "Sementara peserta rapat adalah dokter",
+    "opsi_d": "Semua dokter hadir dalam rapat",
+    "opsi_e": "Semua yang hadir bukan dokter",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sementara peserta rapat dalah dokter. = 30 × 45 = 1350 (C) Jumlah nilai dari 31 siswa",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua anggota asosiasi profesi harus hadir dalam rapat",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "Sementara dokter adalah anggota asosiasi",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme kategori A–I: jika semua anggota asosiasi wajib hadir rapat dan sebagian (\"sementara\") dokter adalah anggota asosiasi, maka sebagian peserta rapat adalah dokter.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggeneralisasi menjadi \"semua yang hadir\" padahal premis kedua hanya menyebut \"sementara\" (sebagian) dokter."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis pertama yang mewajibkan anggota asosiasi profesi hadir dalam rapat."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena sebagian dokter merupakan anggota asosiasi yang wajib hadir, maka sebagian peserta rapat pasti merupakan dokter."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggeneralisasi menjadi \"semua dokter\", padahal hanya sebagian dokter yang menjadi anggota asosiasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menegasikan keberadaan dokter dalam rapat padahal sebagian dokter adalah anggota yang wajib hadir."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Semua A -> R, Sebagian D -> A. Maka Sebagian D -> R, yang ekuivalen dengan Sebagian R adalah D.",
+        "trik_cepat": "Premis universal + partikular (\"sementara\") menghasilkan kesimpulan partikular (\"sementara\").",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1898",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Semua seniman kreatif. Sementara ilmuan tidak kreatif.",
+    "gambar_url": null,
+    "opsi_a": "Sementara ilmuan bukan seniman",
+    "opsi_b": "Tidak ada seniman yang ilmuan",
+    "opsi_c": "Sementara individu yang kreatif bukan seniman",
+    "opsi_d": "Sementara ilmuan kreatif",
+    "opsi_e": "Sementara ilmuan kreatif",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sementara ilmuan kreatif. (D) = 31 × 46 = 1426",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua seniman kreatif",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "Sementara ilmuan tidak kreatif",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme modus tollens partikular: dari \"Semua seniman kreatif\" dan \"Sebagian ilmuwan tidak kreatif\", kesimpulan sahnya adalah \"Sebagian ilmuwan bukan seniman\".",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Secara logika formal kesimpulan ini sah karena ada ilmuwan yang tidak kreatif, sedangkan semua seniman pasti kreatif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggeneralisasi menjadi \"tidak ada\" padahal sebagian ilmuwan lain bisa saja kreatif dan menjadi seniman."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak dapat dipastikan dari premis \"Semua seniman kreatif\" bahwa ada orang kreatif yang bukan seniman."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"Sementara ilmuan kreatif\"), padahal premis hanya menyebut sebagian tidak kreatif sehingga sebagian lainnya kreatif belum tentu sah (dan teksnya ganda)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Memiliki teks yang persis sama dengan pilihan lainnya."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Semua S -> K; Sebagian I -> ¬K. Dengan modus tollens pada sebagian I tersebut, diperoleh Sebagian I -> ¬S (bukan seniman).",
+        "trik_cepat": "Tidak kreatif = pasti bukan seniman. Karena sebagian ilmuwan tidak kreatif, sebagian ilmuwan bukan seniman.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kunci jawaban dataset keliru (seharusnya \"Sementara ilmuan bukan seniman\"), terdapat duplikasi teks identik pada dua opsi, dan pembahasan tercampur hitungan lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1902",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Hesty, Belly, Penky, dan Melly adalah mahasiswa satu angkatan dari universitas yang sama. Hesty lulus sebelum Belly tetapi sesudah Penky, dan Melly lulus sebelum Hesty. Kesimpulan ...",
+    "gambar_url": null,
+    "opsi_a": "Hesty lulus sebelum Penky.",
+    "opsi_b": "Belly lulus paling akhir.",
+    "opsi_c": "Melly lulus paling awal.",
+    "opsi_d": "Penky lulus paling awal.",
+    "opsi_e": "Penky dan Melly lulus pada waktu yang sama.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Belly lulus paling akhir. Pembahasan: Dengan menggunakan model urutan maka diperoleh Sehingga, Belly lulus paling akhir.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Hesty lulus sebelum Belly tetapi sesudah Penky",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "Melly lulus sebelum Hesty",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal penalaran analitis urutan kelulusan: petakan relasi lebih dulu (>) dari tiap kalimat untuk menemukan siapa yang posisinya paling akhir tanpa ada yang sesudahnya.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berkebalikan dengan keterangan soal bahwa Hesty lulus sesudah Penky."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Penky > Hesty > Belly dan Melly > Hesty > Belly, sehingga Belly selalu berada di urutan paling akhir."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Baik Melly maupun Penky sama-sama lulus sebelum Hesty, tetapi urutan di antara keduanya tidak ditentukan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Urutan antara Penky dan Melly tidak dapat dipastikan siapa yang paling awal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak ada keterangan yang menyatakan Penky dan Melly lulus bersamaan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Dari soal: P > H, M > H, dan H > B. Gabungan rantai menempatkan B di posisi paling belakang.",
+        "trik_cepat": "Cari nama yang hanya disebut \"sesudah\" (tidak pernah mendahului siapa pun) -> Belly.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1903",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Ada lima mahasiswa P, Q, R, S, dan T yang mengikuti sebuah seminar. Mahasiswa P dan Q berasal dari fakultas yang sama, dan S dan T juga berasal dari fakultas yang sama. Bila mahasiswa yang berasal dari fakultas yang sama tidak boleh duduk berdekatan, kemungkinan posisi tempat duduk mereka dalam satu deretan adalah ...",
+    "gambar_url": null,
+    "opsi_a": "P, S, T, Q, R",
+    "opsi_b": "P, Q, R, S, T",
+    "opsi_c": "T, R, S, P, Q",
+    "opsi_d": "P, R, T, S, Q",
+    "opsi_e": "S, R, P, T, Q",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "S, R, P, T, Q Pembahasan: Pergunakan TRIK melihat jawaban. Jawaban A, B, C, dan D sangat tidak mungkin karena P berdekatan dengan Q dan S berdekatan dengan T. Jadi jelas bahwa E adalah jawaban paling tepat.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "P dan Q berasal dari fakultas yang sama",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "S dan T juga berasal dari fakultas yang sama",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "tidak boleh duduk berdekatan",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal penalaran analitis posisi duduk: langsung uji kelima susunan tempat duduk untuk memastikan pasangan (P, Q) maupun (S, T) tidak bersebelahan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Melanggar syarat karena S dan T duduk berdekatan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Melanggar kedua syarat karena P berdekatan dengan Q sekaligus S berdekatan dengan T."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Melanggar syarat karena P dan Q duduk berdekatan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Melanggar syarat karena T dan S duduk berdekatan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Susunan S, R, P, T, Q memisahkan S dengan T dan P dengan Q sehingga memenuhi seluruh syarat."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Periksa setiap susunan terhadap larangan berdekatan: P-Q tidak bersebelahan dan S-T tidak bersebelahan.",
+        "trik_cepat": "Eliminasi langsung susunan yang mengandung pasangan PQ/QP atau ST/TS berdampingan.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1904",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Semua murid pandai berhitung dan sopan. Asnan tidak sopan, tetapi pandai berhitung. Kesimpulan ...",
+    "gambar_url": null,
+    "opsi_a": "Asnan adalah seorang murid yang pandai berhitung.",
+    "opsi_b": "Asnan adalah seorang murid yang tidak sopan.",
+    "opsi_c": "Asnan adalah seorang murid yang pandai berhitung dan tidak sopan.",
+    "opsi_d": "Asnan adalah bukan seorang murid meskipun pandai berhitung.",
+    "opsi_e": "Asnan adalah bukan seorang murid yang sopan.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Asnan adalah bukan seorang murid meskipun pandai berhitung. Pembahasan: Sangat jelas bahwa Asnan adalah bukan seorang murid meskipun pandai berhitung. Terlihat pada Diagram Venn berikut. A= sifat pandai berhitung B = sifat sopan C = murid yang bersikap pandai berhitung dan sopan Daerah arsiran menunjukkan posisi Asnan sehingga Asnan adalah bukan seorang murid meskipun pandai berhitung.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua murid pandai berhitung dan sopan",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "Asnan tidak sopan, tetapi pandai berhitung",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme modus tollens dengan syarat konjungsi (\"pandai berhitung dan sopan\"): ketiadaan salah satu sifat (\"tidak sopan\") langsung menggugurkan status sebagai murid.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hanya memenuhi sifat pandai berhitung tidak cukup untuk menjadi murid karena syarat sopan dilanggar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis pertama bahwa semua murid wajib bersikap sopan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tetap menyebut Asnan sebagai murid padahal syarat kesopanan tidak terpenuhi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena tidak sopan, syarat menjadi murid tidak terpenuhi sehingga Asnan bukan seorang murid meskipun pandai berhitung."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kalimat bermakna ambigu yang menyebut \"murid yang sopan\" padahal Asnan tidak sopan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "M -> (H ∧ S). Karena ¬S, maka ¬(H ∧ S) -> ¬M (Asnan bukan seorang murid meskipun pandai berhitung).",
+        "trik_cepat": "Syarat \"DAN\" wajib dua-duanya; tidak sopan berarti pasti bukan murid.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1906",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Diketahui nilai rata-ratadari 9 orang siswa adalah 8,5.Jika nilai seorang siswa dimasukkan ke dalam data tersebut, nilairata-ratanya menjadi 8,6.Nilai seorang siswa tersebut adalah ...",
+    "gambar_url": null,
+    "opsi_a": "8,6",
+    "opsi_b": "8,8",
+    "opsi_c": "9,0",
+    "opsi_d": "9,3",
+    "opsi_e": "9,5",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diketahui nilai rata-ratadari 9 orang siswa adalah 8,5.Jika nilai seorang siswa dimasukkan ke dalam data tersebut, nilairata-ratanya menjadi 8,6. Nilai seorang siswa tersebut dapat dicari dengan menggunakan konsep rata-rata gabungan. 𝑛1⋅𝑥1̅ +𝑛2⋅𝑥2̅ 𝑥̅gab= 𝑛1+𝑛2 9⋅8,5+1⋅ 8,6= 𝑥̅ 2 9+1 76,5+ 8,6= 𝑥̅ 2 10 8,6⋅10=76,5+𝑥̅ 2 86=76,5+𝑥̅ 2 𝑥̅ =86−76,5=9,5 2 Jadi, nilai siswa tersebut adalah 9,5.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "9 orang siswa adalah 8,5",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "nilai seorang siswa dimasukkan",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "nilairata-ratanya menjadi 8,6",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal rata-rata gabungan: hitung selisih jumlah nilai setelah ada tambahan satu siswa (10 × 8,6) dikurangi jumlah nilai awal 9 siswa (9 × 8,5).",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Merupakan nilai rata-rata baru, bukan nilai siswa tambahan yang masuk."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terlalu kecil untuk menaikkan rata-rata 9 orang sebesar 0,1 poin."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan perkalian selisih rata-rata (hanya menambah 0,5 bukan 1,0 ke 8,5)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan penjumlahan 8,5 + 0,8."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Total baru 10 × 8,6 = 86 dikurangi total lama 9 × 8,5 = 76,5 menghasilkan nilai 9,5."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "x_baru = (10 × 8,6) - (9 × 8,5) = 86 - 76,5 = 9,5.",
+        "trik_cepat": "Rata-rata naik 0,1 untuk 10 orang -> butuh tambahan 10 × 0,1 = 1,0 di atas rata-rata lama -> 8,5 + 1,0 = 9,5.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1907",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Oni suka makan udang atau cumi-cumi.Oni suka makan cumi-cumi.Kesimpulan yang tepat adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Jika On im akan udang, ia tidak makan cumi-cumi.",
+    "opsi_b": "Kadang-kadang On im akan udang.",
+    "opsi_c": "Oni tidak suka makan udang.",
+    "opsi_d": "Onisukamakanseafood.",
+    "opsi_e": "Onialergi udang.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diketahui Oni suka makan udang atau cumi-cumi.Kata atas mengindikas ikan pilihan, jika sudah memilih salah satunya, pilihan lain tidak dipilih. Karena Onisukamakancumi-cumi, maka Oni tidak suka makan udang(yang tidak dipilih).Penjelasan untuk masing-masing pilihan jawaban adalah sebagai berikut. Pilihan jawaban At idak tepat karena tidak ada premis tentang makan atau tidak makan, melainkan suka makan atau tidak suka makan.Tidak suka bukan berarti",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Oni suka makan udang atau cumi-cumi",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "Oni suka makan cumi-cumi",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme disjungtif eksklusif (kebiasaan soal TIU dengan kata \"atau\"): jika salah satu pilihan sudah dipilih/disukai, maka pilihan lainnya tidak dipilih/tidak disukai.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Premis hanya membahas kesukaan makan, bukan tindakan saat sedang makan, serta ada typo spasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menambahkan keterangan frekuensi (\"kadang-kadang\") yang tidak ada di premis."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dalam konvensi disjungsi eksklusif pada soal, karena Oni sudah suka cumi-cumi, maka Oni tidak suka makan udang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Terlalu luas menyimpulkan seluruh jenis makanan laut di luar udang dan cumi-cumi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak ada keterangan mengenai alergi dalam kedua premis."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "P ⊕ Q (disjungsi eksklusif), diketahui Q benar -> P salah (Oni tidak suka makan udang).",
+        "trik_cepat": "Pola \"A atau B, ternyata B\" pada soal TIU konvensional langsung simpulkan \"bukan A\".",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1908",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Semua negara yang termasuk dalam 10 negara yang paling bahagia di dunia versi World Happiness Report mempunyai pendapatan per kapit ayang besar dan tingkat korupsi yang rendah. Denmark termasuk dalam 10 negara paling berbahagia di dunia versi World Happiness Report. Kesimpulan yang tepat adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Denmark tidak masuk dalam 10 negara paling berbahagia di dunia versi World Happiness Report.",
+    "opsi_b": "Denmark mempunyai pendapatan per kapit ayang besar dan tingkat korupsi yang rendah.",
+    "opsi_c": "Denmark mempunyai tingkat korupsi dan pendapatan per kapit ayang rendah.",
+    "opsi_d": "Denmark mempunyai pendapatan per kapit adan tingkat korupsi yang tinggi.",
+    "opsi_e": "Bisajadi Denmark mempunyai pendapatan per kapit ayang besar. Teks berikut digunakan untuk menjawab soal nomor 16 dan 17. Dalam rangka mengikuti Pekan Olahraga Antar Kelas, Kelas X melakukan seleksi calon anggota tim bulutangkis mereka dengan melakukan peng ukuran tinggi badan. Amri lebih tinggi dari Beni.Tinggi Ciko sama dengan tinggi Dani.Ezralebih tinggi dari Santo.Hanya ada dua calon peserta dengan tinggi yang sama.",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Diketahui syarat untuk menjadi negara paling bahagia adalah pendapatan per kapita besar dan tingkat korupsi rendah. Dari situ dapat kita simpulkan, negara manapun yang ingin menjadi negara paling bahagia, harus memenuhi 2 syarat tersebut. Karena Denmark masuk ke dalam kategori negara paling bahagia, maka Denmark memenuhi kedua syaratnya (pendapatan perkapita besar dan tingkat korupsi yang rendah).Pilihan jawaban Btepat. Adapun pilihan jawaban yan",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "pendapatan per kapit ayang besar dan tingkat korupsi yang rendah",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "Denmark termasuk dalam 10 negara paling berbahagia",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme modus ponens: karena Denmark masuk 10 negara paling bahagia, Denmark pasti memenuhi kedua syaratnya; namun kunci jawaban dataset salah dan opsi terakhir bocor teks soal berikutnya.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset, padahal pernyataan ini justru menyangkal premis kedua dan pembahasan dasar menunjuk pernyataan pendapatan besar serta korupsi rendah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Secara logika modus ponens, pernyataan ini merupakan kesimpulan yang benar sesuai pembahasan dasar."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Salah menyatakan pendapatan per kapita rendah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Salah menyatakan tingkat korupsi tinggi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Melemahkan kepastian menjadi \"bisa jadi\" dan teksnya bocor menggabungkan wacana soal nomor 16 dan 17."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Bahagia -> (Pendapatan Besar ∧ Korupsi Rendah). Denmark bahagia -> Denmark berpendapatan besar dan korupsi rendah.",
+        "trik_cepat": "Pola modus ponens langsung menurunkan seluruh syarat definisi kepada Denmark.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kunci jawaban dataset keliru (bertentangan dengan pembahasan dasar) dan teks wacana soal berikutnya bocor masuk ke opsi E.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1909",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Jika Beni lebih tinggi daripada Ezra, pernyataan berikut yang PASTI BENAR adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Amri lebih tinggi dari Santo",
+    "opsi_b": "San to lebih tinggi dari Beni",
+    "opsi_c": "Ezra lebih tinggi dari Amri",
+    "opsi_d": "Ciko lebih tinggi dari Ezra",
+    "opsi_e": "Dani lebih tinggi dari Santo",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Informasi yang diberikan teks dapat ditulis ● A>B ● C=D ● E>S Jika B>E, maka hubungan yang dapat dipastikan yaitu A>B>E>S.Berdasarkan hubungan ini pernyataan yang tepat yaitu“Amrilebihtinggidaru Santo”.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Beni lebih tinggi daripada Ezra",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal penalaran analitis perbandingan tinggi badan, tetapi teks pengantar premis (Amri > Beni, Ciko = Dani, Ezra > Santo) hilang dari soal karena bocor masuk ke soal sebelumnya.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berdasarkan teks premis yang bocor di soal sebelumnya (A > B dan E > S), jika B > E maka A > B > E > S sehingga Amri lebih tinggi dari Santo."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Santo justru lebih pendek dari Ezra dan Beni."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Ezra lebih pendek dari Beni sehingga lebih pendek pula dari Amri."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hubungan tinggi badan Ciko/Dani dengan kelompok Amri–Santo tidak ditentukan pada soal ini."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hubungan tinggi badan Dani dengan Santo belum dapat dipastikan tanpa syarat tambahan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Gabungkan premis wacana: A > B, E > S, dan syarat B > E -> A > B > E > S.",
+        "trik_cepat": "Urutkan rantai tinggi badan dari yang tertinggi ke terendah lalu cek arah pertidaksamaan.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Teks wacana premis utama tidak ada di dalam item soal ini (bocor dan menempel pada opsi E soal TIU-1908).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1910",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Jika Ciko lebih tinggi dari Amri, maka ...",
+    "gambar_url": null,
+    "opsi_a": "Amri lebih tinggi dari Dani",
+    "opsi_b": "Ezra lebih tinggi dari Beni",
+    "opsi_c": "Ciko lebih tinggi dari Dani",
+    "opsi_d": "Dani lebih tinggi dari Beni",
+    "opsi_e": "San to lebih tinggi dari Ezra",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Informasi yang diberikan teks dapat ditulis ● A>B ● C=D ● E>S Jika C>A, maka hubungan tinggi badan mereka dapat dinyatakan C=D>A>B>E>S. Berdasarkan hubungan ini, pernyataan yang tepat yaitu“Dani lebih tinggi dari Beni”.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Ciko lebih tinggi dari Amri",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal penalaran analitis perbandingan tinggi badan lanjutan, tetapi teks pengantar premis (Amri > Beni, Ciko = Dani, Ezra > Santo) tidak tercantum di item soal ini.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Karena Ciko = Dani dan Ciko > Amri, maka Dani lebih tinggi dari Amri."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hubungan langsung antara Ezra dan Beni tidak ditentukan tanpa syarat tambahan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menurut premis wacana, tinggi Ciko sama dengan tinggi Dani."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dengan premis C = D dan A > B serta syarat C > A, diperoleh C = D > A > B sehingga Dani lebih tinggi dari Beni."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menurut premis wacana, Ezra lebih tinggi dari Santo."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Dari wacana C = D dan A > B, ditambah C > A -> D = C > A > B, maka Dani > Beni.",
+        "trik_cepat": "Substitusikan C = D ke syarat C > A -> D > A > B -> D > B.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Teks wacana premis utama tidak tercantum pada soal ini (bocor masuk ke opsi E soal TIU-1908).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1286",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Jika pasangan saya tidak menyukai tempat dimana saya bekerja maka sikap saya ...",
+    "gambar_url": null,
+    "opsi_a": "Menanyakan alasan pasangan saya mengatakan hal tersebut",
+    "opsi_b": "Menjelaskan bahwa saya juga mencintai pekerjaan saya",
+    "opsi_c": "Mempertimbangkan untuk berhenti dari pekerjaan saya",
+    "opsi_d": "Tetap memilih pekerjaan saya dengan resiko memutus hubungan dengan pasangan saya",
+    "opsi_e": "Membawa pasangan saya ketempat saya bekerja dan membiarkan dirinya menilai",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "pasangan saya tidak menyukai tempat dimana saya bekerja",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal dilema keselarasan kerja dan kehidupan pribadi, namun bobot skor 5 pada dataset justru diberikan pada pilihan mempertimbangkan berhenti bekerja yang bertentangan dengan prinsip profesionalisme ASN.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal menanyakan alasan merupakan langkah awal komunikasi yang konstruktif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; menjelaskan kecintaan terhadap pekerjaan bersifat defensif tanpa menggali akar masalah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; mempertimbangkan berhenti kerja hanya karena ketidaksetujuan pasangan perlu ditinjau ulang karena kurang mencerminkan komitmen profesionalisme."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 3 pada dataset; memilih pekerjaan dengan risiko memutus hubungan menunjukkan sikap kaku dan kurang bijak."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; mengajak pasangan melihat lingkungan kerja dapat membangun pemahaman secara objektif."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Skor 5 pada dataset mengarah pada mempertimbangkan berhenti kerja, sehingga perlu kalibrasi ulang terhadap standar profesionalisme ASN.",
+        "jebakan_umum": "Terjebak pada reaksi ekstrem (langsung memutuskan hubungan atau langsung mempertimbangkan resign tanpa komunikasi)."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP tampak terbalik dengan prinsip profesionalisme ASN (mempertimbangkan berhenti kerja diberi skor 5, sedangkan menggali alasan diberi skor 1) dan topik tercatat Adaptasi TIK & Etika AI.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1289",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Hal pertama yang akan saya lakukan saat saya memasuki tempat kerja yang baru adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Mempelajari sistem kerja di tempat tersebut dari peraturan dan data",
+    "opsi_b": "Mencari tahu apa yang harus saya kerjakan",
+    "opsi_c": "Menunggu perintah kerja dari atasan",
+    "opsi_d": "Mengamati sistem kerja pegawai di tempat kerja tersebut",
+    "opsi_e": "Menyapa rekan kerja baru dan bertanya tentang sistem kerja di tempat tersebut",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 2,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "memasuki tempat kerja yang baru",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal orientasi dan inisiatif di lingkungan kerja baru, namun bobot skor 5 pada dataset justru diberikan pada sikap pasif menunggu perintah atasan sehingga perlu kalibrasi manual.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; mempelajari sistem kerja dari peraturan dan data sebenarnya merupakan bentuk inisiatif profesional."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; mencari tahu tugas menunjukkan kesadaran kerja namun belum menyeluruh ke sistem."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; secara prinsip TKP sikap menunggu perintah atasan termasuk pasif sehingga bobot ini perlu ditinjau ulang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 4 pada dataset; hanya mengamati tanpa proaktif berkomunikasi atau mempelajari regulasi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; menyapa rekan kerja baru dan bertanya sistem kerja sebenarnya mencerminkan jejaring kerja dan adaptasi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Dataset memberi skor 5 pada sikap menunggu perintah atasan, bertolak belakang dengan indikator ASN proaktif dan adaptif.",
+        "jebakan_umum": "Sikap pasif menunggu arahan dibandingkan inisiatif mempelajari aturan serta beradaptasi dengan rekan kerja."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik dari standar ASN berorientasi inisiatif (sikap pasif menunggu perintah diberi skor 5, sedangkan menyapa/bertanya diberi skor 1).",
+    "status_kurasi": "perlu_review"
+  }
+]

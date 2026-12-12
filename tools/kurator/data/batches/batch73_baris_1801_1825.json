@@ -1,0 +1,1520 @@
+[
+  {
+    "id_soal": "TKP-0427",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Ada pemberlakuan kendaraan pribadi beropeasi di jalan dengan sistem ganjil genap. Tujuan utama mengurangi kemacetan lalu lintas yang berdampak pada pemanasan global. Anda seorang PNS yang biasa berangkat ke kantor dengan kendaraan pribadi. Menyikapi kebijakan tersebut maka ….",
+    "gambar_url": null,
+    "opsi_a": "Akan berangkat ke kantor dengan menggunakan alat transportasi umum",
+    "opsi_b": "Akan berangkat ke kantor menggunakan sepeda",
+    "opsi_c": "Memilih untuk membeli kendaraan baru dengan plat nomor lain sehingga punya dua kendaraan plat nomor ganjil maupun genap",
+    "opsi_d": "Berangkat ke kantor dengan berjalan kaki meski jarak sangat jauh",
+    "opsi_e": "Memilih untuk tetap menggunakan kendaraan pribadi meski akan ditilang ketika tidak sesuai jadwal",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 2,
+      "D": 3,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kepatuhan aturan dan kepedulian lingkungan: menyikapi kebijakan ganjil genap dengan beralih ke transportasi umum sebagai dukungan pengurangan kemacetan dan emisi.",
+    "kata_kunci": [
+      {
+        "frasa": "sistem ganjil genap",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "mengurangi kemacetan lalu lintas",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mendukung penuh tujuan kebijakan dengan beralih ke transportasi umum yang efisien dan ramah lingkungan."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Bersepeda juga ramah lingkungan (skor 4), tetapi kurang praktis dibanding transportasi umum untuk jarak kantor pada umumnya."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Membeli mobil baru justru mengakali esensi pengurangan volume kendaraan."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Berjalan kaki meski sangat jauh (skor 3) tidak realistis bagi efektivitas kerja."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Tetap melanggar aturan lalu lintas bertentangan dengan keteladanan PNS."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Menggunakan transportasi umum untuk berangkat ke kantor sebagai bentuk kepatuhan dan dukungan kebijakan.",
+      "jebakan_umum": "Membeli kendaraan berpelat berbeda atau memaksakan berjalan kaki jarak jauh."
+    }
+  },
+  {
+    "id_soal": "TKP-0428",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Setiap musim tahun ajaran baru pasti banyak kebutuhan terkait keperluan sekolah anak yang harus dibayarkan. Tahun ini anak Anda yang paling kecil masuk SD sedangkan anka nomor dua masuk SMP dan anak pertama baru saja lulus SMA berencana melanjutkan di perguruan tinggi. Jelaslah tidak mudah bagi Anda dalam menutup biaya sekolah anak secara berbarengan. Sebagai ASN bisa saja Anda menggadaikan SK Anda di bank konvensional untuk bisa menerima pinjaman, namum proses pencairannya juga tidak bisa instan sementara Anda butuh dan instan. Seorang teman menganjurkan agar Anda mencoba pinjaman online, proses hanya sehari. Menyikapi saran teman tersebut maka ….",
+    "gambar_url": null,
+    "opsi_a": "Tidak ingin mencoba meski dalam kondisi terdesak sekalipun",
+    "opsi_b": "Memilih untuk meminjam di bank konvensional saja",
+    "opsi_c": "Mencari tahu secara detail tentang pinjaman online jika harus terpaksa melakukan pinjaman maka melakukannya",
+    "opsi_d": "Langsung menyetujui saran teman karena memang terdesak",
+    "opsi_e": "Menolak dan memilih untuk meminjam uang di koperasi kantor dengan bantuan teman dekat",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kehati-hatian finansial digital: mencari tahu informasi rinci dan legalitas pinjaman daring sebelum memutuskan secara terpaksa dalam kondisi mendesak.",
+    "kata_kunci": [
+      {
+        "frasa": "keperluan sekolah anak",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "mencoba pinjaman online",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menolak mentah-mentah tanpa mencari informasi (skor 3) menutup opsi darurat."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Meminjam di bank konvensional aman, namun pencairannya tidak sesuai kebutuhan mendesak."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Cermat dan literatif: memeriksa detail ketentuan serta risiko sebelum mengambil keputusan terpaksa."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Langsung menyetujui tanpa riset berisiko terjebak pinjaman ilegal atau bunga tinggi."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Meminjam di koperasi kantor alternatif baik (skor 4), namun belum menilai opsi yang disarankan secara objektif."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Mencari tahu detail layanan keuangan digital secara cermat sebelum memutuskan.",
+      "jebakan_umum": "Langsung menerima saran tanpa verifikasi atau menolak tanpa menimbang alternatif."
+    }
+  },
+  {
+    "id_soal": "TKP-0429",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Ketika Anda sedang bertugas untuk mengambil data di lapangan, Anda melewati sebuah sungai yang penuh dengan sampah. Bahkan air sungai tidak lagi mengalir karena sampah. Menyikapi hal tersebut maka ….",
+    "gambar_url": null,
+    "opsi_a": "Berhenti sebentar dan berusaha membersihkan sampah di sungai",
+    "opsi_b": "Memilih untuk memberi tahu masyarakat sekitar bahwa membuang sampah di sungai bisa mengakibatkan banjir",
+    "opsi_c": "Mencari tahu ketua RT setempat dan memberikan usulan agar mengajak warga mengelola sampah dengan baik sehingga tidak membuang sampah di sungai",
+    "opsi_d": "Memilih tetap melanjutkan perjalanan karena merasa bukan tugas Anda",
+    "opsi_e": "Mengajak warga sekitar agar membersihkan sampah di sungai",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 2,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kepedulian lingkungan berkelanjutan: berkoordinasi dengan ketua RT setempat untuk mengedukasi dan menggerakkan warga mengelola sampah.",
+    "kata_kunci": [
+      {
+        "frasa": "sungai yang penuh dengan sampah",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "bertugas untuk mengambil data di lapangan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Membersihkan sendiri saat bertugas di lapangan tidak menyelesaikan masalah sistemik dan mengganggu tugas."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Memberi tahu warga sekitar baik (skor 4), namun belum melibatkan pengurus lingkungan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Solutif dan berkelanjutan dengan berkoordinasi melalui ketua RT untuk membangun pengelolaan sampah warga."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Bersikap apatis meski melihat kerusakan lingkungan."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mengajak warga langsung (skor 3) baik, tetapi melalui struktur RT lebih efektif dan terorganisasi."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Menghubungi ketua RT setempat dan mengusulkan pengelolaan sampah warga secara baik.",
+      "jebakan_umum": "Membersihkan sendiri atau sekadar menasihati warga tanpa koordinasi pengurus lingkungan."
+    }
+  },
+  {
+    "id_soal": "TKP-0430",
+    "subtes": "TKP",
+    "topik_2026": "Pelayanan Publik",
+    "pertanyaan": "Anda seorang pegawai di salah satu instansi milik pemerintah. Siang ini akan dilakukan diskusi demi kemajuan instansi dalam memberikan pelayanan bagi masyarakat. Semau pegawai diminta memberi usulan terutama terkait peningkatan pelayanan bagi masyarakat. Sikap Anda ….",
+    "gambar_url": null,
+    "opsi_a": "Memberikan usulan bahwa instansi harus memenuhi semua hal yang diinginkan oleh pelanggan tanpa terkecuali",
+    "opsi_b": "Mengusulkan agar pada hari libur tetap dilakukan pelayanan",
+    "opsi_c": "Mengusulkan agar merekrut pegawai baru meski berstatus non PNS agar tidak ada lagi tumpukan antrean di loket pelayanan",
+    "opsi_d": "Memberi usulan agar instansi menyediakan fasilitas khusus untuk lansia, ibu hamil dan menyusui",
+    "opsi_e": "Mengusulkan agar ada jalur antrean khusus lansia, ibu hamil dan menyusui",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 1,
+      "C": 2,
+      "D": 5,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pelayanan publik inklusif: mengusulkan penyediaan fasilitas khusus bagi kelompok rentan seperti lansia, ibu hamil, dan ibu menyusui.",
+    "kata_kunci": [
+      {
+        "frasa": "peningkatan pelayanan bagi masyarakat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Memenuhi semua keinginan pelanggan tanpa terkecuali (skor 3) berisiko melanggar prosedur baku."
+      },
+      "B": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Membuka layanan di hari libur tanpa kajian jam kerja tidak realistis."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Merekrut pegawai non-PNS terbentur regulasi kepegawaian."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berorientasi pada pelayanan inklusif dan ramah kelompok rentan melalui fasilitas khusus yang memadai."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Jalur antrean khusus baik (skor 4), tetapi penyediaan fasilitas khusus lebih komprehensif."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Pelayanan Publik",
+      "pembeda_skor_5": "Mengusulkan penyediaan fasilitas khusus untuk lansia, ibu hamil, dan ibu menyusui.",
+      "jebakan_umum": "Hanya mengusulkan jalur antrean tanpa fasilitas pendukung yang ramah kelompok rentan."
+    }
+  },
+  {
+    "id_soal": "TKP-0431",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Di kantor, saya terkenal sebagai seorang pegawai yang ….",
+    "gambar_url": null,
+    "opsi_a": "Suka memberi bantuan kepada sesame rekan kerja dalam menghadapi berbagai masalah yang dihadapi",
+    "opsi_b": "Memilih enggan memberikan bantuan kepada rekan kerja jika sedang sibuk",
+    "opsi_c": "Akan memberikan bantuan kepada rekan kerja yang dirasa dekat saja",
+    "opsi_d": "Memberi bantuan kepada rekan kerja dengan mengharapkan imbalan",
+    "opsi_e": "Tidak terlalu dekat dengan rekan kerja",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kolegialitas dan kepedulian tim: dikenal sebagai pegawai yang ringan tangan membantu sesama rekan kerja tanpa pilih kasih.",
+    "kata_kunci": [
+      {
+        "frasa": "Di kantor, saya terkenal",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan jiwa kolaboratif, empatik, dan suportif kepada seluruh rekan kerja."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Enggan membantu saat sibuk (skor 4) wajar secara batas waktu, tetapi masih kurang proaktif."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Membantu hanya teman dekat (skor 3) menciptakan eksklusivitas di kantor."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mengharapkan imbalan dari rekan kerja tidak tulus dan tidak profesional."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menjaga jarak sosial berlebihan menghambat kerja sama tim."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Gemar membantu sesama rekan kerja dalam menghadapi berbagai persoalan.",
+      "jebakan_umum": "Membatasi bantuan hanya untuk rekan yang dekat atau saat sedang santai."
+    }
+  },
+  {
+    "id_soal": "TKP-0432",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Ketika ada kegiatan perlombaan di kantor yang berkaitan dengan peringatan HUT instansi tempat bekerja, maka Anda adalah seorang pegawai yang ….",
+    "gambar_url": null,
+    "opsi_a": "Berpartisipasi dan berusaha menjadi juara",
+    "opsi_b": "Terpenting berpartisipasi",
+    "opsi_c": "Memilih untuk tidak berpartisipasi",
+    "opsi_d": "Meningkatkan kebersamaan antar tim",
+    "opsi_e": "Terpenting menjaga nama baik instansi",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 2,
+      "C": 1,
+      "D": 4,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Semangat berprestasi dan partisipasi aktif: ikut serta dalam kegiatan kantor sekaligus berusaha memberikan hasil terbaik.",
+    "kata_kunci": [
+      {
+        "frasa": "kegiatan perlombaan di kantor",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menggabungkan partisipasi aktif dengan orientasi prestasi dan daya juang tinggi."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Sekadar berpartisipasi tanpa target hasil terbaik kurang menunjukkan semangat unggul."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Tidak berpartisipasi menunjukkan rendahnya keterlibatan dalam budaya instansi."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Meningkatkan kebersamaan tim baik (skor 4), tetapi semangat berkompetisi menjadi juara lebih menonjolkan motivasi berprestasi."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menjaga nama baik instansi (skor 3) bersifat normatif tanpa aksi spesifik."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Berpartisipasi aktif dan berusaha menjadi juara dalam perlombaan instansi.",
+      "jebakan_umum": "Hanya menekankan kebersamaan atau partisipasi pasif tanpa dorongan berprestasi."
+    }
+  },
+  {
+    "id_soal": "TKP-0433",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Anda sedang mengurus persyaratan untuk sertifikasi guru. Persyaratan harus diunggah di web panitia penyelenggara sertifikasi. Berkas harus diunggah dalam bentuk file pdf. Padahal Anda belum bisa mengubah file dari word ke pdf. Maka yang akan Anda lakukan adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Mencari tahu melalui internet cara mengubah file dari word ke pdf dan akan mempraktikannya",
+    "opsi_b": "Meminta bantuan teman lain karena merasa kesulitan",
+    "opsi_c": "Mencari tahu melalui internet tutorial mengubah file word ke pdf dan jika kesulitan baru meminta bantuan teman",
+    "opsi_d": "Mencari ahli IT untuk dimintai bantuan agar tidak perlu repot",
+    "opsi_e": "Memilih untuk bertanya kepada teman sejawat dan mengunggah bersama-sama",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah teknologi informasi dan komunikasi",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kemandirian belajar teknologi: berusaha mencari tutorial di internet terlebih dahulu sebelum meminta bantuan rekan jika masih kesulitan.",
+    "kata_kunci": [
+      {
+        "frasa": "diunggah dalam bentuk file pdf",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "belum bisa mengubah file dari word ke pdf",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mencari di internet dan mempraktikkannya sangat baik (skor 4), ditambah opsi bertanya jika menemui kendala lebih lengkap."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Langsung meminta bantuan teman (skor 3) tanpa usaha mandiri terlebih dahulu."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mandiri, adaptif terhadap TIK, serta tetap terbuka berkolaborasi bila menemui kendala teknis."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengandalkan ahli IT untuk hal dasar menunjukkan ketergantungan."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Bergantung pada teman sejawat sejak awal kurang melatih kemandirian."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Mencari tutorial mandiri lewat internet dan baru meminta bantuan rekan jika tetap kesulitan.",
+      "jebakan_umum": "Langsung meminta bantuan orang lain tanpa mencoba mencari tahu secara mandiri."
+    }
+  },
+  {
+    "id_soal": "TKP-0434",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Ketika sedang bekerja untuk melayani para pegawai yang akan melakukan uji kompetensi. Banyak diantara mereka yang kurang memahami persyaratan dan cenderung tidak cermat serta malas untuk menelaah materi yang sebelumnya sudah dibagikan saat bimbingan teknis. Anda selaku yang bertanggungjawab melayani memang memberi kesempatan bertanya melalui aplikasi chat jika ada hal-hal yang dirasa membingungkan, namun pertanyaan yang masuk kebanyakan yang sudah dijelaskan saat bimbingan teknis dan beberapa malah tertera jelas pada panduan persyaratan. Menyikapi hal tersebut maka ….",
+    "gambar_url": null,
+    "opsi_a": "Tetap melayani dan berusaha menjawab pertanyaan dengan jelas",
+    "opsi_b": "Memilih untuk menyuruh peserta membaca panduan",
+    "opsi_c": "Menjawab hanya yang sekiranya belum tertera di panduan agar lebih efektif",
+    "opsi_d": "Merasa kesal dan memilih tidak membalas pertanyaan agar tidak emosi",
+    "opsi_e": "Menjawab pertanyaan sebisanya saja karena terlalu banyak hal yang ditanyakan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 2,
+      "C": 4,
+      "D": 1,
+      "E": 3
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah orientasi kepada pelayanan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kesabaran dan orientasi pelayanan prima: tetap melayani serta menjawab pertanyaan peserta dengan jelas meski materi sudah ada di panduan.",
+    "kata_kunci": [
+      {
+        "frasa": "bertanggungjawab melayani",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "kurang memahami persyaratan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan kesabaran, keramahan, dan komitmen pelayanan prima kepada seluruh peserta."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Hanya menyuruh membaca panduan terkesan kaku dan kurang membantu."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Memilih-milih pertanyaan (skor 4) efisien, tetapi tidak sepenuhnya memenuhi kebutuhan peserta yang bingung."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Kesal dan tidak membalas pertanyaan melanggar tugas pelayanan."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menjawab seadanya (skor 3) menurunkan kualitas informasi pelayanan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Tetap melayani dan menjawab pertanyaan peserta dengan jelas dan sabar.",
+      "jebakan_umum": "Memilah pertanyaan yang dijawab atau menyuruh peserta membaca ulang panduan saja."
+    }
+  },
+  {
+    "id_soal": "TKP-0435",
+    "subtes": "TKP",
+    "topik_2026": "Pelayanan Publik",
+    "pertanyaan": "Ketika sedang mengantre di loket pembayaran pajak kendaraan bermotor, ada salah seorang bapak lanjut usia di depan Anda yang lebih dulu dilayani tetapi saat melakukan pembayaran jumlah uang yang ia bawa kurang Rp20.000,00. Anda mendengar ia meminta izin pada petugas untuk pulang mengambil uang. Menyikapi hal tersebut ….",
+    "gambar_url": null,
+    "opsi_a": "Memilih untuk memberikan uang Anda kepada bapak tersebut agar tidak repot-repot harus bolak-balik",
+    "opsi_b": "Meminjaminya uang dan meminta nomor teleponya agar bisa menagih Ketika sedang mengantre di loket pembayaran pajak kendaraan bermotor, ada salah seorang bapak lanjut usia didepan Anda yang lebih dulu dilayani tetapi saat melakukan pembayaran jumlah uang yang ia bawa kurangRp20.000,00. Anda",
+    "opsi_c": "Tidak peduli, karena Anda merasa tidak kenal",
+    "opsi_d": "Meminta agar petugas memberikan potongan agar bapak tersebut tidak repot",
+    "opsi_e": "Memilih untuk pura-pura tidak mendengar",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 2,
+      "D": 3,
+      "E": 1
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah orientasi kepada orang lain.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Empati dan ketulusan membantu kelompok rentan: langsung membantu kekurangan biaya lansia agar tidak perlu pulang mengambil uang (catatan: opsi berpotensi tercemar salinan teks soal pada salah satu pengecoh).",
+    "kata_kunci": [
+      {
+        "frasa": "bapak lanjut usia",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "uang yang ia bawa kurang",
+        "peran": "angka_atau_syarat"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tulus membantu dan meringankan beban lansia agar urusan pajaknya langsung selesai tanpa harus bolak-balik."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Meminjami uang cukup membantu (skor 4), namun terdapat teks soal yang tertempel ganda pada akhir kalimat sehingga perlu tinjauan manual."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Tidak peduli karena tidak mengenal bertentangan dengan nilai kemanusiaan."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Meminta petugas memberi potongan pajak (skor 3) melanggar aturan tarif resmi negara."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Berpura-pura tidak mendengar menunjukkan ketidakpekaan sosial."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Pelayanan Publik",
+      "pembeda_skor_5": "Memberikan kekurangan uang secara ikhlas agar bapak lansia tidak perlu bolak-balik.",
+      "jebakan_umum": "Meminta petugas memberi potongan biaya pajak atau sekadar meminjami dengan menagih."
+    }
+  },
+  {
+    "id_soal": "TKP-0436",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Anda bekerja di sebuah pabrik sudah bertahun-tahun lamanya. Ternyata karena UMR di kota pabrik itu berdiri semakin tinggi dan adanya masalah yang internal yang menimpa pabrik tersebut. Anda selaku pimpinan ingin sekali mempertahankan karyawan jika memungkinkan.Seandainya tidak bisa mempertahankan semuanya setidaknya tidak sampai terjadi pemutusan hubungan kerja besar-besaran apa lagi sampai pabrik berhenti beroperasi, maka langkah yang Anda tempuh adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Memberhentikan karyawan kontrak yang kurang kompeten",
+    "opsi_b": "Memberhentikan karyawan tetap yang kurang kompeten dan menyudahi kontrak kerja karyawan yang masih berstatus karyawan kontrak",
+    "opsi_c": "Memindahkan pabrik ke kota lain dengan UMR yang lebih kecil, dengan demikian karyawan tetap bisa dipertahankan",
+    "opsi_d": "Memilih menutup pabrik sementara waktu",
+    "opsi_e": "Mengevaluasi masalah yang terjadi di pabrik kemudian mengambil tindakan memberhentikan sementara karyawan kontrak agar bisa mempertahankan karyawan tetap",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 5
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah kreativitas dan inovasi.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kepemimpinan strategis dan penyelamatan organisasi: mengevaluasi akar masalah dan menempuh langkah bertahap untuk mempertahankan keberlangsungan pabrik dan karyawan tetap.",
+    "kata_kunci": [
+      {
+        "frasa": "UMR di kota pabrik itu berdiri semakin tinggi",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "selaku pimpinan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Memberhentikan kontrak tidak kompeten cukup rasional (skor 4), tetapi belum didahului evaluasi menyeluruh."
+      },
+      "B": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Memberhentikan karyawan tetap dan kontrak sekaligus (skor 3) memperbesar PHK."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Memindahkan pabrik ke kota lain memerlukan biaya besar dan memicu gejolak."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menutup pabrik sementara justru menghentikan operasional yang ingin dihindari."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Terstruktur dan solutif: mengevaluasi masalah internal lalu mengambil kebijakan sementara yang menyelamatkan operasional dan karyawan tetap."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Mengevaluasi masalah terlebih dahulu sebelum mengambil langkah penyelamatan karyawan tetap.",
+      "jebakan_umum": "Langsung melakukan PHK tanpa evaluasi atau memindahkan lokasi pabrik."
+    }
+  },
+  {
+    "id_soal": "TKP-0437",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Ketika sedang dalam perjalanan ke kantor, Anda menjumpai peristiwa kecelakaan. Terlihat korban butuh pertolongan untuk segera dibawa ke rumah sakit. Namun, ambulans belum juga datang. Anda sedang buru-buru ke kantor, namun rute perjalanan ke kantor Anda kebetulan searah dengan salah satu rumah sakit. Anda juga berkendaraa dengan mobil pribadi. Sikap Anda ….",
+    "gambar_url": null,
+    "opsi_a": "Tidak menolong karena sedang terburu-buru",
+    "opsi_b": "Mencari kendaraan online yang bisa dimintai tolong mengantar korban ke rumah sakit",
+    "opsi_c": "Mengantar korban kecelakaan ke rumah sakit terlebih dahulu",
+    "opsi_d": "Memilih untuk tetap melanjutkan perjalanan dan menyuruh agar korban dibawa ke rumah sakit menunggu ambulans saja",
+    "opsi_e": "Menyuruh agar si penabrak yang bertanggungjawab membawa korban",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah profesionalisme.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kemanusiaan dalam kondisi darurat yang sejalan rute: mengantar korban kecelakaan ke rumah sakit terlebih dahulu karena searah dengan perjalanan.",
+    "kata_kunci": [
+      {
+        "frasa": "searah dengan salah satu rumah sakit",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "korban butuh pertolongan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengabaikan nyawa korban demi alasan terburu-buru tidak berempati."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mencari kendaraan daring cukup membantu (skor 4), padahal kendaraan pribadi Anda searah dengan rumah sakit."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tanggap darurat dan empatik: langsung mengantar korban karena rute searah sehingga efisien dan menyelamatkan nyawa."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menunggu ambulans yang belum jelas kedatangannya membahayakan korban."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menyerahkan ke penabrak (skor 3) menunda pertolongan medis segera."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Mengantar korban ke rumah sakit terlebih dahulu karena searah dengan rute perjalanan.",
+      "jebakan_umum": "Mencari kendaraan daring padahal posisi Anda searah menuju rumah sakit."
+    }
+  },
+  {
+    "id_soal": "TKP-0438",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Menjadi mahasiswa sekolah kedinasan adalah impian Anda. Ketika impian itu sudah tercapai dan sudah waktunya Anda menerima kenyataan Anda telah lulus dan harus menghadapi penempatan. Kebetulan teman dekat Anda ditempatkan di daerah dia berasal, sementara Anda harus menerima kenyataan ditempatkan di luar Pulau Jawa. Menyikapi hal tersebut ….",
+    "gambar_url": null,
+    "opsi_a": "Merasa iri dengan teman dan sulit menerima kenyataan",
+    "opsi_b": "Menerima dan mencari tahu informasi sebanyak-banyak terkait daerah penempatan agar bisa segera menyesuaikan diri",
+    "opsi_c": "Menerima meski akan sulit menyesuaikan diri",
+    "opsi_d": "Tidak terima tetapi tetap harus dijalani meski harus butuh waktu lama menyesuaikan diri",
+    "opsi_e": "Memilih untuk mengundurkan diri dan membayar uang denda karena sudah menyalahi perjanjian",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 2,
+      "B": 5,
+      "C": 4,
+      "D": 3,
+      "E": 1
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah kemampuan adaptasi.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kesiapan penempatan seluruh Nusantara: menerima penempatan luar Jawa dengan lapang dada dan aktif mencari informasi agar cepat beradaptasi.",
+    "kata_kunci": [
+      {
+        "frasa": "ditempatkan di luar Pulau Jawa",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Merasa iri pada teman dan menolak kenyataan menghambat kesiapan kerja."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Adaptif, profesional, dan proaktif menyiapkan diri dengan mempelajari kondisi daerah penempatan."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menerima baik (skor 4), tetapi pesimis terhadap penyesuaian diri."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menjalani dengan rasa tidak terima (skor 3) menurunkan motivasi awal."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mengundurkan diri melanggar komitmen ikatan dinas."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Menerima penempatan dan aktif mencari informasi daerah tujuan agar cepat beradaptasi.",
+      "jebakan_umum": "Menerima dengan perasaan berat atau menganggap sulit menyesuaikan diri."
+    }
+  },
+  {
+    "id_soal": "TKP-0439",
+    "subtes": "TKP",
+    "topik_2026": "Pelayanan Publik",
+    "pertanyaan": "Anda bekerja di kantor pajak. Tahun-tahun sebelumnya biasanya saat waktu pelaporan SPT mendekati batas akhir, para wajib pajak berbondong-bondong melaporkannya sehingga terjadi antrean yang panjang di loket pelayanan. Terlebih saat ini terjadi pandemic covid-19, jika terjadi antrean panjang tentulah akan susah mengkondisikan protokol kesehatan. Langkah yang akan Anda ambil selaku orang yang bertanggungjawab terhadap urusan pelaporan SPT wajib pajak di tahun ini adalah ….",
+    "gambar_url": null,
+    "opsi_a": "Membuka lebih banyak loket pelayanan dengan mengandalkan para pegawai Anda bekerja di kantor pajak. Tahun-tahun sebelumnya biasanya saat waktu pelaporan SPT mendekati batas akhir, para wajib pajak berbondong-bondong melaporkannya sehingga terjadi antrean yang panjang di loket pelayanan. Terlebih saat ini terjadi pandemic covid-19, jika terjadi antrean panjang tentulah akan susah mengkondisikan protokol kesehatan. Langkah yang akan Anda ambil selaku orang yang bertanggungjawab terhadap urusan pelaporan SPTwajib",
+    "opsi_b": "Memberi kesempatan kepada mahasiswa untuk magang di kantor pajak dan diberi bekal melayani pelaporan SPT agar bisa membuka loket pelayanan lebih banyak",
+    "opsi_c": "Membatasi antrean secara manual dan memilih menggunakan sistem antrean online tanpa menambah jumlah petugas pelayanan",
+    "opsi_d": "Menambah jumlah loket antrean offline dan membuka layanan konsultasi secara online dengan aplikasi chat maupun zoom meeting dengan menambah petugas pelayanan yang direkrut dari mahasiswa magang",
+    "opsi_e": "Tetap melakukan pelayanan seperti biasa, antrean panjang adalah hal yang wajar",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    },
+    "pembahasan_dasar": "Aspek yang dinilai pelayanan public.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Inovasi pelayanan publik hybrid: mengombinasikan penambahan loket fisik dan layanan konsultasi daring dengan dukungan tenaga tambahan (catatan: salah satu opsi pengecoh mengandung teks soal yang tertempel ganda).",
+    "kata_kunci": [
+      {
+        "frasa": "antrean yang panjang di loket pelayanan",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "mengkondisikan protokol kesehatan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Penambahan loket dengan pegawai terbatas kurang memadai, dan teks opsi mengandung salinan soal yang bocor di akhir kalimat sehingga perlu tinjauan manual."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Melibatkan mahasiswa magang baik (skor 3), namun belum memanfaatkan kanal digital."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Antrean daring efektif (skor 4), tetapi tanpa tambahan petugas konsultasi tetap berisiko menumpuk."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Komprehensif dan inovatif: memadukan penambahan loket luring, layanan konsultasi daring, dan tambahan personel magang."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menganggap antrean panjang sebagai hal wajar mengabaikan protokol kesehatan dan mutu layanan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Pelayanan Publik",
+      "pembeda_skor_5": "Menambah loket luring, membuka konsultasi daring, dan menambah petugas dari mahasiswa magang.",
+      "jebakan_umum": "Hanya mengandalkan sistem antrean daring tanpa menambah kapasitas layanan dan konsultasi."
+    }
+  },
+  {
+    "id_soal": "TKP-0440",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Anda adalah seorang guru yang kebetulan menguasai teknologi. Kebetulan sedang ada kesempatan untuk mengajukan NUPTK bagi guru yang belum memiliki NUPTK dan bagi yang sudah memiliki juga harus melengkapi data-data secara online untuk keperluan pencairan uang tunjangan. Di sekolah tempat Anda mengajar kebanyakan guru-gurunya belum menguasai teknologi. Seharusnya jika ada pengajuan NUPTK secara online, pihak tata usaha ikut diperbantukan. Namun pihak tata usaha juga kurang menguaasai teknologi. Anda dimintai bantuan oleh kepala sekolah untuk mengurus pengajuan dan kelengkapan data NUPTK guru di sekolah Anda, menyikapi tugas tersebut ….",
+    "gambar_url": null,
+    "opsi_a": "Menerima tugas sebagai bentuk kepedulian terhadap rekan kerja dan akan mengerjakan pengisian NUPTK semua guru di sekolah",
+    "opsi_b": "Menerima tugas jika memang ada uang imbalan, karena melengkapi data secara online membutuhkan waktu",
+    "opsi_c": "Menerima tugas jika memang Anda banyak waktu luang",
+    "opsi_d": "Menerima tugas dan mengusulkan agar rekan guru meluangkan waktu untuk mengikuti latihan dan pengarahan dari Anda",
+    "opsi_e": "Mengerjakan tugas meski berat hati dan meminta rekan guru untuk memberi Anda uang ucapan terima kasih",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 5,
+      "E": 1
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah jejaring kerja.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pemberdayaan rekan kerja dalam literasi digital: menerima amanah kepala sekolah sambil mengusulkan pelatihan agar guru lain ikut mandiri.",
+    "kata_kunci": [
+      {
+        "frasa": "menguasai teknologi",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "dimintai bantuan oleh kepala sekolah",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mengerjakan semuanya sendiri baik (skor 4), namun membuat rekan guru tetap bergantung."
+      },
+      "B": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mensyaratkan imbalan uang untuk tugas kolektif sekolah tidak etis."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Bersedia hanya saat luang menunjukkan komitmen setengah hati."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kolaboratif dan memberdayakan: menerima tugas sekaligus mentransfer pengetahuan lewat pelatihan rekan guru."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mengerjakan dengan berat hati dan meminta uang terima kasih melanggar etika kerja."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Menerima tugas sekaligus mengusulkan pelatihan dan pengarahan bagi rekan guru.",
+      "jebakan_umum": "Mengambil alih pengerjaan semua data guru seorang diri tanpa transfer kemampuan."
+    }
+  },
+  {
+    "id_soal": "TKP-0441",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Anda seorang guru bahasa Indonesia yang juga bertindak sebagai wakil kepala sekolah urusan kurikulum. Jadwal pelajaran, jadwal latihan ujian dan segala agenda yang terkait dengan belajar mengajar di sekolah diurus oleh Anda. Seorang guru ekonomi protes karena jadwal mengajar yang ia terima terfokus hanya pada tiga hari kerja sehingga jam mengajarnya penuh selama sehari, ia mengusulkan ingin dipecah jadwal agar lebih ringan. Namun sayangnya jika jadwal dipecah akan terjadi kekacauan jadwal dan ada beberapa jadwal dengan guru lain yang bertabrakan. Guru tersebut tetap bersikeras ingin mengubah jadwal dan ia terlihat emosi. Menyikapi hal tersebut ….",
+    "gambar_url": null,
+    "opsi_a": "Ikut tersulut emosi karena guru tersebut sedikit memaksakan diri",
+    "opsi_b": "Berusaha memberi pengertian dan berjanji jika ada guru yang bersedia bertukar jadwal dan tidak bentrok dengan jadwal lain akan mengubah jadwal",
+    "opsi_c": "Memberi pengertian bahwa jadwal sudah tidak bisa diubah dan harus taat aturan",
+    "opsi_d": "Memilih tidak mempedulikan daripada Anda ikut tersulut emosi",
+    "opsi_e": "Melapor kepada kepala sekolah agar ditindak karena Anda kewalahan menghadapinya",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 5,
+      "C": 4,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah jejaring kerja.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pengelolaan konflik dan solusi win-win: meredam emosi rekan dengan penjelasan rasional serta menawarkan opsi pertukaran jadwal yang tidak bentrok.",
+    "kata_kunci": [
+      {
+        "frasa": "wakil kepala sekolah urusan kurikulum",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "bersikeras ingin mengubah jadwal",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Ikut tersulut emosi memperkeruh suasana kerja."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tenang, komunikatif, dan solutif dengan memberi syarat pertukaran yang tetap menjaga ketertiban jadwal sekolah."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menjelaskan aturan secara tegas baik (skor 4), namun terkesan kaku tanpa ruang solusi."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengabaikan keluhan guru tidak menyelesaikan masalah koordinasi."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Langsung melapor ke atasan (skor 3) sebelum berupaya menyelesaikan sendiri."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Memberi pengertian dan membuka opsi perubahan jika ada guru lain yang bersedia bertukar tanpa bentrok.",
+      "jebakan_umum": "Menolak mentah-mentah dengan alasan aturan atau langsung menyerahkan ke kepala sekolah."
+    }
+  },
+  {
+    "id_soal": "TKP-0442",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Jika ada rekan guru di sekolah yang sering meminta bantuan Anda untuk membuat slide presentasi dengan aplikasi power point karena ia kebetulan kurang menguasai, maka sikap Anda ….",
+    "gambar_url": null,
+    "opsi_a": "Selalu bersedia membantu karena tidak enak hati",
+    "opsi_b": "Membantu jika Anda sedang luang",
+    "opsi_c": "Membantu sambil mengajari caranya agar kelak dia bisa membuatnya sendiri",
+    "opsi_d": "Membantu jika ada imbalanya",
+    "opsi_e": "Menolak agar dia tidak terus bergantung kepada Anda",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 2,
+      "E": 1
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah jejaring kerja.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Transfer pengetahuan antarrekan: membantu pembuatan materi sambil mengajari caranya agar rekan kerja kelak mandiri.",
+    "kata_kunci": [
+      {
+        "frasa": "membuat slide presentasi",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "kurang menguasai",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Membantu karena tidak enak hati (skor 3) menumbuhkan ketergantungan terus-menerus."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Membantu saat luang cukup wajar (skor 4), tetapi belum memberdayakan rekan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Solutif dan memberdayakan: membantu langsung sekaligus membimbing agar rekan mampu mandiri."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Meminta imbalan kepada rekan sejawat merusak semangat kolegialitas."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Menolak langsung tanpa solusi menghambat kelancaran tugas sekolah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Membantu sambil mengajari caranya agar rekan bisa mandiri ke depannya.",
+      "jebakan_umum": "Sekadar membantu saat luang atau selalu mengerjakan karena sungkan."
+    }
+  },
+  {
+    "id_soal": "TKP-0443",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Selama hampir sepuluh tahun mengajar, Anda biasanya ditugaskan mengajar kelas X. Tahun ini Anda diminta mengajar kelas XII dan ditargetkan mengajar saat kegiatan intensifikasi untuk persiapan ujian nasional. Tahun lalu sekolah mengalami kemunduran karena ada siswa yang tidak lulus ujian, sehingga ada inisiatif mengganti beberapa pengajar di kelas XII dengan guru yang lebih muda karena dirasa lebih menguasai bidang keilmuan dan lebih mudah dalam pendekatan dengan siswa. Menyikapi tugas tersebut maka ….",
+    "gambar_url": null,
+    "opsi_a": "Menolak karena tidak enak hati dengan guru senior",
+    "opsi_b": "Menerima sebagai bentuk tanggungjawab dan akan berusaha mengajar sebaik mungkin",
+    "opsi_c": "Menerima dan merasa bangga karena bisa menyingkirkan poisisi guru senior",
+    "opsi_d": "Menerima meski berat tanggungjawabnya",
+    "opsi_e": "Mengajar sebisanya saja karena merasa belum berpengalaman",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 5,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah kemampuan adaptasi.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kesiapan menerima tantangan baru: menerima penugasan mengajar jenjang lebih tinggi sebagai amanah dan berkomitmen mengajar sebaik mungkin.",
+    "kata_kunci": [
+      {
+        "frasa": "diminta mengajar kelas XII",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menolak amanah karena sungkan kepada senior menghambat pembaruan mutu sekolah."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan tanggung jawab, kesiapan beradaptasi, dan dedikasi tinggi pada mutu pengajaran."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Merasa bangga menyingkirkan guru senior (skor 3) mencerminkan sikap kurang hormat."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menerima amanah baik (skor 4), namun masih menonjolkan beban berat tanpa tekad optimal."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengajar sebisanya menurunkan standar kelulusan siswa."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Menerima amanah sebagai tanggung jawab dan berusaha mengajar sebaik mungkin.",
+      "jebakan_umum": "Menerima dengan perasaan terbebani atau merasa superior atas guru senior."
+    }
+  },
+  {
+    "id_soal": "TKP-0444",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Saat Anda menikah, seorang teman dari luar kota rela datang menghadiri pernikahan Anda. Sekarang saat teman Anda menikah, ia mengirim undangan dan sangat mengharap kehadiran Anda. Sayang sekali, undangan dari teman Anda bertepatan dengan jadwal diklat pra jabatan. Menyikapi hal tersebut ….",
+    "gambar_url": null,
+    "opsi_a": "Memilih hadir ke acara teman dan mengusulkan agar bisa mengikuti diklat di lain waktu karena tidak enak hati terhadap teman Anda",
+    "opsi_b": "Meminta maaf kepada teman Anda bahwa Anda tidak bisa hadir karena ada diklat",
+    "opsi_c": "Meminta maaf karena tidak bisa hadir dan mengirimkan kado, jika ada kesempatan akan berkunjung setelah diklat berakhir",
+    "opsi_d": "Memilih tetap ikut diklat dan tidak hadir ke acara teman Anda",
+    "opsi_e": "Mengirimkan kado yang dia suka sebagai tanda maaf",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah profesionalisme.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Prioritas kedinasan dan pemeliharaan relasi: mendahulukan diklat prajabatan sambil menjaga hubungan baik dengan meminta maaf, mengirim kado, dan berencana bersilaturahmi kemudian.",
+    "kata_kunci": [
+      {
+        "frasa": "bertepatan dengan jadwal diklat pra jabatan",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "teman Anda menikah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mengutamakan acara pribadi dengan menunda diklat resmi melanggar kedisiplinan ASN."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Meminta maaf (skor 3) sopan, tetapi belum menunjukkan perhatian ekstra bagi sahabat."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Profesional mendahulukan diklat sekaligus hangat menjaga persahabatan lewat permintaan maaf, kado, dan janji silaturahmi."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Tetap ikut diklat benar, namun tidak hadir tanpa penjelasan santun mengurangi kehangatan relasi."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mengirim kado baik (skor 4), tetapi berkomunikasi meminta maaf dan berencana berkunjung lebih utuh."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Meminta maaf karena berhalangan, mengirim kado, dan berencana berkunjung setelah diklat selesai.",
+      "jebakan_umum": "Cukup mengirim kado atau meminta maaf tanpa niat menyambung silaturahmi."
+    }
+  },
+  {
+    "id_soal": "TKP-0445",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Jika di kantor ada dua rekan kerja yang berselisih. Kebetulan keduanya mencurahkan isi hatinya pada Anda. Sikap Anda ….",
+    "gambar_url": null,
+    "opsi_a": "Bersikap netral dan hanya menjadi pendengar agar keadaan tidak semakin ricuh",
+    "opsi_b": "Mendengar dan akan mendukung kubu yang menguntungkan Anda",
+    "opsi_c": "Menjadi pendengar jika sedang luang",
+    "opsi_d": "Tidak mau ikut campur karena membuat Anda pusing",
+    "opsi_e": "Mendengarkan dan akan memberi solusi agar tidak terus menerus bertikai",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "E": 5
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah jejaring kerja.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Mediasi konflik rekan kerja: bersedia mendengarkan kedua belah pihak secara objektif dan memberikan solusi agar pertikaian tidak berlarut.",
+    "kata_kunci": [
+      {
+        "frasa": "dua rekan kerja yang berselisih",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Netral sebagai pendengar saja baik (skor 4), tetapi belum membantu merumuskan jalan damai."
+      },
+      "B": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mendukung pihak yang menguntungkan pribadi merusak keharmonisan tim."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mendengar hanya saat luang (skor 3) kurang menunjukkan kepedulian penyelesaian."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menghindar membiarkan konflik mengganggu suasana kerja."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Aktif mendengarkan secara adil dan menawarkan solusi konstruktif agar konflik mereda."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Mendengarkan keluhan kedua pihak dan memberikan solusi damai agar tidak terus bertikai.",
+      "jebakan_umum": "Hanya bersikap netral menjadi pendengar pasif tanpa memberi solusi."
+    }
+  },
+  {
+    "id_soal": "TKP-0446",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Jika ada teman kerja yang sering sekali meminta bantuan Anda karena dia masih belum bisa membuat laporan secara online. Kali ini dia meminta bantuan saat Anda juga sedang sibuk mengerjakan laporan. Menyikapi hal tersebut ….",
+    "gambar_url": null,
+    "opsi_a": "Membantu karena tidak enak hati",
+    "opsi_b": "Menolak karena sedang sibuk",
+    "opsi_c": "Akan membantu setelah selesai mengerjakan laporan",
+    "opsi_d": "Menasihati agar tidak terus-terusan membuat repot orang lain",
+    "opsi_e": "Akan membantu dan memberikan nasihat agar dia belajar membuat laporan sendiri",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 2,
+      "C": 5,
+      "D": 3,
+      "E": 4
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah profesionalisme.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Manajemen prioritas dan kolegialitas: menyelesaikan tanggung jawab laporan pribadi terlebih dahulu sebelum membantu rekan kerja.",
+    "kata_kunci": [
+      {
+        "frasa": "sedang sibuk mengerjakan laporan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mendahulukan bantuan karena sungkan berisiko membuat tugas utama Anda terbengkalai."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menolak tanpa menawarkan waktu pengganti terkesan kurang kooperatif."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tepat dalam prioritas: menuntaskan tugas pribadi lebih dulu lalu tetap membantu rekan."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Menasihati dengan nada menyalahkan (skor 3) kurang menjaga kenyamanan rekan."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Membantu dan menasihati belajar sendiri baik (skor 4), tetapi belum mengatur urutan prioritas saat sedang sibuk."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Menyelesaikan laporan pribadi terlebih dahulu baru kemudian membantu rekan kerja.",
+      "jebakan_umum": "Langsung membantu dan menasihati tanpa mengamankan penyelesaian tugas sendiri dulu."
+    }
+  },
+  {
+    "id_soal": "TKP-0447",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Saat guru-guru mengajukan NUPTK secara online, Anda dimintai bantuan membantu mereka yang kurang menguasai teknologi. Kebetulan setelah tunjangan mereka cair, mereka berinisitaif memberi uang ucapan terima kasih kepada Anda karena merasa sudah dibantu. Padahal saat membantu Anda tidak mengharapkan imbalan apapun. Sikap Anda ….",
+    "gambar_url": null,
+    "opsi_a": "Menolak uang tersebut karena membantu dengan ikhlas",
+    "opsi_b": "Menerima sebagai bentuk rasa hormat kepada rekan kerja",
+    "opsi_c": "Menerima dan minta tambahan uang jika dirasa kurang sesuai dengan jerih payah Anda",
+    "opsi_d": "Menerima dan meminta agar lain kali tidak usah repot-repot memberi imbalan karena sudah seharusnya sesama rekan kerja saling membantu",
+    "opsi_e": "Pura-pura menolak dengan berbagai alasan meski sebenarnya sedang butuh uang",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 4,
+      "C": 1,
+      "D": 5,
+      "E": 2
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah jejaring kerja.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Etika menerima apresiasi rekan sejawat: menghargai niat baik teman dengan menerima secara santun sambil mengingatkan agar lain kali tidak perlu memberi imbalan.",
+    "kata_kunci": [
+      {
+        "frasa": "memberi uang ucapan terima kasih",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "tidak mengharapkan imbalan apapun",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menolak langsung baik (skor 3), tetapi terkadang dapat menyinggung ketulusan ucapan terima kasih rekan."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menerima sebagai penghormatan baik (skor 4), namun belum menegaskan budaya saling membantu tanpa pamrih."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Meminta tambahan uang merusak ketulusan dan integritas rekan kerja."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menjaga perasaan rekan yang berterima kasih sekaligus menegaskan norma solidaritas kerja tanpa pamrih di kemudian hari."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Berpura-pura menolak tidak mencerminkan kejujuran."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Menerima sebagai penghargaan sambil berpesan agar lain kali tidak perlu memberi imbalan.",
+      "jebakan_umum": "Menolak mentah-mentah atau menerima tanpa meluruskan budaya saling membantu."
+    }
+  },
+  {
+    "id_soal": "TKP-0448",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Anda sudah bekerja di sebuah instansi selama hampir 10 tahun. Bahkan Anda dan keluarga sudah memiliki rumah di kota tempat Anda bekerja. Hari ini atasan memberi tahu bahwa Anda akan dimutasi ke instansi lain di luar kota. Segala hal sudah diurus dan tinggal menunggu surat keterangan mutasi turun dari pusat. Menyikapi hal tersebut ….",
+    "gambar_url": null,
+    "opsi_a": "Sedih dan mengusulkan agar tidak dimutasi",
+    "opsi_b": "Menerima sebagai bentuk tanggungjawab dan akan mencari tahun informasi sebanyak-banyaknya terkait instansi baru",
+    "opsi_c": "Menerima meski berat hati",
+    "opsi_d": "Menerima dan memilih tidak terlalu memikrikan karena mutasi adalah hal biasa",
+    "opsi_e": "Menolak dimutasi dengan alasan keluarga",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 5,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah kemampuan adaptasi.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Loyalitas dan kesiapan mutasi ASN: menerima keputusan mutasi sebagai tanggung jawab dan proaktif mencari informasi tentang instansi baru.",
+    "kata_kunci": [
+      {
+        "frasa": "dimutasi ke instansi lain di luar kota",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengusulkan pembatalan mutasi yang sudah final kurang profesional."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan loyalitas, penerimaan positif, dan kesiapan beradaptasi di lingkungan kerja baru."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menerima dengan berat hati (skor 3) menunjukkan kesiapan adaptasi yang belum optimal."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menerima karena menganggap hal biasa cukup tenang (skor 4), tetapi belum ada inisiatif mencari info instansi baru."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Menolak mutasi bertentangan dengan kesediaan penempatan ASN."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Menerima mutasi sebagai tanggung jawab dan proaktif menggali informasi instansi tujuan.",
+      "jebakan_umum": "Menerima sekadar pasrah tanpa persiapan mengenali lingkungan kerja baru."
+    }
+  },
+  {
+    "id_soal": "TKP-0449",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Ada aturan bahwa toko-toko dalam dua hari tidak boleh beroperasi untuk menekan risiko penularan virus corona. Anda adalah pemilik toko, menyikapi hal ini ….",
+    "gambar_url": null,
+    "opsi_a": "Menolak aturan karena akan menurunkan omzet",
+    "opsi_b": "Memilih membuka toko setengah hari",
+    "opsi_c": "Menerima aturan sebagai bentuk persatuan melawan virus corona",
+    "opsi_d": "Protes pada pemerintah setempat",
+    "opsi_e": "Memilih membuka toko seperti biasa",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 2,
+      "B": 4,
+      "C": 5,
+      "D": 3,
+      "E": 1
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah sosial budaya.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kepatuhan regulasi darurat kesehatan: menerima pembatasan operasional toko demi kepentingan bersama menekan penularan penyakit.",
+    "kata_kunci": [
+      {
+        "frasa": "dalam dua hari tidak boleh beroperasi",
+        "peran": "angka_atau_syarat"
+      },
+      {
+        "frasa": "menekan risiko penularan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Menolak aturan demi omzet mengabaikan keselamatan publik."
+      },
+      "B": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Membuka setengah hari (skor 4) tetap melanggar larangan beroperasi penuh selama dua hari."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Taat hukum dan berjiwa sosial dengan mendukung upaya kolektif pengendalian wabah."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Memprotes pemerintah (skor 3) menghambat pelaksanaan kebijakan darurat."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Tetap beroperasi seperti biasa merupakan pelanggaran aturan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Menerima aturan pembatasan sementara sebagai bentuk solidaritas melawan wabah.",
+      "jebakan_umum": "Tetap membuka toko setengah hari atau memprotes kebijakan."
+    }
+  },
+  {
+    "id_soal": "TKP-0450",
+    "subtes": "TKP",
+    "topik_2026": "Pelayanan Publik",
+    "pertanyaan": "Ada aturan yang mengharuskan bahwa tenaga kesehatan menerima vaksin covid-19 lebih dulu. Beredar sebuah video diinternet beberap orang sosialita memarkan diri telah divaksin covid-19. Sebagai tenaga kesehatan yang seharusnya diprioritaskan Anda dan rekan sejawat tidak terima karena Anda sendiri masih antre jadwal menerima vaksin. Anda melayangkan aksi protes melalui media sosial dengan menandai akun salah satu dokter yang juga relawan covid-19 agar orang yang konon bukan dari kalangan medis ditindak. Ternyata protes Anda disambut baik dan dokter yang juga relawan covid-19 tersebut meminta klarifikasi pada kementerian kesehatan atas tindakan ketidakadilan tersebut sehingga akun Anda malah menjadi viral di medis sosial. Banyak warganet yang pro dan kontra terhadap aksi Anda. Beberapa mengira Anda menumpang ketenaran. Sikap Anda ….",
+    "gambar_url": null,
+    "opsi_a": "Mengklarifikasi bahwa aksi Anda semata-mata demi ditegakannya keadilan",
+    "opsi_b": "Memilih untuk menutup akun sementara waktu agar tidak ikut terseret kegaduhan media sosial, karena aksi yang Anda lakukan semata-mata demi keadilan",
+    "opsi_c": "Merasa diuntungkan karena jumlah pengikut Anda bertambah dan akan menjadikan ajang untuk eksistensi di media sosial",
+    "opsi_d": "Marah kepada warganet yang teralalu ikut campur dan menghakimi",
+    "opsi_e": "Menempuh jalur hukum karena merasa dipojokan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah teknologi informasi dan komunikasi.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pengendalian diri dalam krisis viral media sosial: menutup akun sementara waktu untuk meredam kegaduhan publik karena tujuan awal murni demi keadilan.",
+    "kata_kunci": [
+      {
+        "frasa": "viral di medis sosial",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "menumpang ketenaran",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mengklarifikasi niat baik (skor 4), namun berisiko memperpanjang polemik di kolom komentar."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Dewasa dan bijak meredam eskalasi kegaduhan media sosial sekaligus membuktikan tidak mencari popularitas."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Memanfaatkan isu viral untuk eksistensi pribadi bertentangan dengan niat awal."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Marah kepada warganet memicu konflik terbuka yang tidak produktif."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Langsung menempuh jalur hukum memperbesar ketegangan opini publik."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Pelayanan Publik",
+      "pembeda_skor_5": "Menutup akun sementara waktu agar tidak ikut terseret kegaduhan media sosial.",
+      "jebakan_umum": "Terus meladeni komentar untuk klarifikasi sehingga polemik makin ramai."
+    }
+  },
+  {
+    "id_soal": "TKP-0451",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Anda adalah seorang bidan yang juga membuka praktik. Kebetulan selama pandemic covid-19 Anda tidak melayani vaksin setiap hari. Sudah dijadwalkan tersendiri layanan vakisn bayi dan balita. Namun ada seorang ibu yang memaksa agar balitanya divaksin tidak sesuai jadwal. Sikap Anda ….",
+    "gambar_url": null,
+    "opsi_a": "Menolak dengan tegas",
+    "opsi_b": "Melayani daripada timbul kegaduhan",
+    "opsi_c": "Mengusir karena emosi",
+    "opsi_d": "Menolak dan memintanya datang sesuai jadwal",
+    "opsi_e": "Melayani jika sedang tidak banyak pasien",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 2,
+      "C": 1,
+      "D": 5,
+      "E": 3
+    },
+    "pembahasan_dasar": "Aspek yang dinilai adalah orientasi kepada pelayanan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Ketegasan SOP pelayanan kesehatan: menolak permintaan di luar jadwal dengan tetap mengarahkan pasien datang sesuai jadwal resmi.",
+    "kata_kunci": [
+      {
+        "frasa": "dijadwalkan tersendiri",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "memaksa agar balitanya divaksin tidak sesuai jadwal",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menolak tegas baik (skor 4), tetapi belum memberikan informasi solusi jadwal kedatangan."
+      },
+      "B": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Melanggar jadwal demi menghindari kegaduhan merusak ketertiban layanan dan protokol."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mengusir karena emosi melanggar etika pelayanan kesehatan."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tegas menegakkan prosedur sekaligus solutif mengarahkan pasien kembali pada jadwal yang ditentukan."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Melayani saat sepi (skor 3) tetap membuka celah ketidakkonsistenan jadwal."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Menolak permintaan di luar aturan dan meminta ibu tersebut datang sesuai jadwal.",
+      "jebakan_umum": "Menolak secara tegas tanpa mengarahkan jadwal layanan berikutnya."
+    }
+  }
+]

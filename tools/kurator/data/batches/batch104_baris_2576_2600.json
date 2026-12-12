@@ -1,0 +1,1222 @@
+[
+  {
+    "id_soal": "TWK-1886",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Secara yuridisT, Pancasila terletak dalam... harus dilaksanakan oleh setiap warga",
+    "gambar_url": null,
+    "opsi_a": "Penjelasan UUD 1945 negara tanpa terkeculi. Norma dasar",
+    "opsi_b": "Proklamasi yang harus kita perhatikan dalam",
+    "opsi_c": "Pembukaan UUD 1945 mengamalkan Pancasila sebagai dasar",
+    "opsi_d": "GBHN negara adalah ...",
+    "opsi_e": "Batang tubuh UUD 1945",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Secara yuridis Pancasila terletak dalam ada di Indonesia. (E) pembukaan UUD 1945.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kedudukan yuridis Pancasila tercantum dalam Pembukaan UUD 1945 (perlu review manual karena pertanyaan dan opsi tercampur teks soal lain akibat OCR dua kolom).",
+    "kata_kunci": [
+      {
+        "frasa": "Pancasila terletak dalam",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Penjelasan UUD 1945 tercampur penggalan teks soal norma dasar akibat OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Proklamasi tercampur penggalan kalimat soal lain akibat OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Secara yuridis-konstitusional, rumusan sah Pancasila terletak dalam Pembukaan UUD 1945 alinea keempat (tercampur teks OCR)."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "GBHN tercampur penggalan kalimat soal kolom sebelah akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Batang tubuh berisi pasal-pasal penjabaran, bukan rumusan dasar negara Pancasila."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1887",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Kita dapat menemukan rumusan",
+    "gambar_url": null,
+    "opsi_a": "Alenia keempat mukadimah UUD",
+    "opsi_b": "Alenia ketiga preambule UUD 1945",
+    "opsi_c": "Batang tubuh UUD P ancasila yang asli dalam ...",
+    "opsi_d": "Undang-undang",
+    "opsi_e": "Ketentuan hukum 1945",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Rumusan Pancasila yang asli terdapat mengatur hubungan antar warga negara dalam alenia keempat mukadimah UUD 1945.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Rumusan autentik Pancasila tercantum pada alinea keempat Pembukaan UUD 1945 (perlu review manual karena pertanyaan terpotong dan kunci sumber menunjuk Batang Tubuh UUD).",
+    "kata_kunci": [
+      {
+        "frasa": "menemukan rumusan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Alinea keempat Pembukaan UUD 1945 sebenarnya tempat tercantumnya rumusan Pancasila yang sah, meski bukan kunci sumber."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Alinea ketiga memuat pernyataan kemerdekaan bangsa Indonesia."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban sumber, meskipun Batang Tubuh UUD 1945 tidak memuat rumusan lima sila Pancasila (opsi tercampur teks OCR)."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Undang-undang adalah produk legislatif di bawah konstitusi."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur sisa angka tahun '1945' akibat kesalahan OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1889",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Perekonomian disusun sebagai usaha teoritis, adalah Pancasila sebagai filsafat bersama berdasar atas asas yang ... kekeluargaan. Hal ini tercantum dalam",
+    "gambar_url": null,
+    "opsi_a": "Subjektis",
+    "opsi_b": "Idealistis",
+    "opsi_c": "Pasal 33 ayat 1",
+    "opsi_d": "Praktis UUD 1945 (amandemen) yaitu ...",
+    "opsi_e": "Objektif",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada UUD 1945 amandemen, yang menyebutkan mengenai perekenomian mempengaruhi kekuasaan hakim. (A) disusun sebagai usaha bersama berdasar atas asas kekeluargaan tercan tum dalam adalah kuota, pengendalian devisa, dan pasal 33 ayat 1.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Asas kekeluargaan perekonomian nasional diatur dalam Pasal 33 ayat (1) UUD 1945 (perlu review manual karena pertanyaan dan satu opsi tercampur soal filsafat Pancasila akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "berdasar atas asas",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Subjektif berasal dari soal sifat filsafat Pancasila di kolom sebelah."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Idealistis berasal dari soal filsafat di kolom sebelah."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pasal 33 ayat (1) UUD 1945 berbunyi perekonomian disusun sebagai usaha bersama berdasar atas asas kekeluargaan."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat pertanyaan dan kata 'Praktis' dari kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Objektif berasal dari soal filsafat di kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1891",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Perhatikan pernyataan berikut ini! 1) Unsur-unsur dalam Pancasila belum secara langsung dirumuskan menjadi dasar filsafat negara 2) Nilai-nilai tersebut terkandung dalam pandangan hidup masyarakat Indonesia sebelum membentuk negara 3) Asal mula tidak langsung Pancasila hakikatnya berasal dari bangsa Indonesia itu sendiri Pernyataan di atas merupakan uraian dari ...",
+    "gambar_url": null,
+    "opsi_a": "Asal Mula Tujuan Pancasila",
+    "opsi_b": "Asal Mula Bahan",
+    "opsi_c": "Asal Mula Bentuk",
+    "opsi_d": "Asal Mula Tidak Langsung",
+    "opsi_e": "Asal Mula Karya",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Asal Mula Tidak Asal mula yang terdapat dalam kepribadian dan pandangan sehari-hari bangsa Indonesia disebut sebagai asal mula tidak langsung yang dapat dirinci sebagai berikut: a. Unsur-unsur dalam Pancasila belum secara menjadi dasar filsafat negara b. Nilai-nilai tersebut terkandung dalam pandangan hidup masyarakat Indonesia sebelum membentuk negara c. Asal mula tidak langsung Pancasila hakikatnya berasal dari bangsa Indonesia itu sendiri lang",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Teori kausalitas Pancasila (Notonagoro): nilai-nilai yang telah hidup dalam adat, budaya, dan agama masyarakat sebelum negara berdiri merupakan Asal Mula Tidak Langsung.",
+    "kata_kunci": [
+      {
+        "frasa": "Asal mula tidak langsung Pancasila",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Asal mula tujuan (kausa finalis) berkaitan dengan tujuan dirumuskannya Pancasila sebagai dasar negara."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Asal mula bahan (kausa materialis) merupakan bagian kausa langsung yang berasal dari nilai budaya bangsa."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Asal mula bentuk (kausa formalis) berkaitan dengan perumusan teks oleh BPUPKI/PPKI."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Uraian soal secara eksplisit mendefinisikan asal mula tidak langsung Pancasila yang berakar pada kepribadian masyarakat sebelum negara terbentuk."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Asal mula karya (kausa efisien) merujuk pada PPKI yang mengesahkan Pancasila sebagai dasar negara."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1892",
+    "subtes": "TWK",
+    "topik_2026": "Integritas",
+    "pertanyaan": "Terdapat beberapa pengertian korupsi yang disampaikan oleh para ahli. Misalnya oleh WJS Poerwadarminta, Muhammad Ali, Subekti dan Tjitrosoedibio,dll. Menurut Baharudin Lopa sendiri, mengutip dari pendapat David M. Chalmers, korupsi yaitu...",
+    "gambar_url": null,
+    "opsi_a": "busuk, suka menerima uang suap/sogok, memakai kekuasaan untuk kepentingan sendiri dan sebagainya.",
+    "opsi_b": "perbuatan busuk seperti penggelapan uang, penerimaan uang sogok, dan sebagainya.",
+    "opsi_c": "yang menyangkut masalah penyuapan, yang berhubungan dengan manipulasi di bidang ekonomi, dan yang menyangkut bidang kepentingan umum.",
+    "opsi_d": "perbuatan curang, tindak pidana yang merugikan keuangan negara.",
+    "opsi_e": "perbuatan yang buruk seperti penggelapan uang, penerimaan uang sogok, dan sebagainya.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "yang menyangkut masalah penyuapan, yang berhubungan dengan manipulasi di bidang ekonomi, dan yang menyangkut bidang kepentingan umum. Pengertian korupsi menurut Subekti dan Tjitrosoedibio dalam kamus hukum, yang dimaksud “corruptie” adalah korupsi, perbuatan curang, perbuatan curang, tindak pidana yang merugikan keuangan negara. Pengertian korupsi menurut WJS Poerwadarminta yaitu perbuatan yang buruk seperti penggelapan uang, penerimaan uang sogo",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Definisi korupsi menurut pakar hukum Indonesia: Baharudin Lopa (mengutip David M. Chalmers) menekankan aspek penyuapan, manipulasi ekonomi, dan kepentingan umum.",
+    "kata_kunci": [
+      {
+        "frasa": "Baharudin Lopa",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "David M. Chalmers",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Merupakan pengertian kata 'korup' menurut kamus WJS Poerwadarminta."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Merupakan pengertian 'korupsi' menurut kamus Poerwadarminta."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Kutipan David M. Chalmers oleh Baharudin Lopa mendefinisikan korupsi terkait penyuapan, manipulasi ekonomi, dan kepentingan umum."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Merupakan rumusan umum tindak pidana korupsi menurut undang-undang, bukan kutipan Chalmers."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Merupakan pengertian korupsi menurut Subekti dan Tjitrosoedibio / kamus umum."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1893",
+    "subtes": "TWK",
+    "topik_2026": "Integritas",
+    "pertanyaan": "2. 3. Korup artinya busuk, suka menerima uang suap/sogok, memakai kekuasaan untuk kepentingan sendiri dan sebagainya; Korupsi artinya perbuatan busuk seperti penggelapan uang, penerimaan uang sogok, dan sebagainya; dan Koruptor artinya orang yang melakukan korupsi. Sumber: Buku Pendidikan Anti-Korupsi untuk Perguruan Tinggi, diterbitkan oleh Kemdikbud RI, Cetakan 1, Desember 2011 (halaman 24). Soal 2: Korupsi memiliki berbagai bentuk yang berbeda-beda. KPK sendiri membagi korupsi menjadi 7 bentuk. Berikut ini yang bukan termasuk 7 bentuk korupsi menurut KPK yaitu...",
+    "gambar_url": null,
+    "opsi_a": "Perbuatan curang.",
+    "opsi_b": "Pemerasan.",
+    "opsi_c": "Benturan kepentingan negara dan pribadi.",
+    "opsi_d": "Penggelapan dalam jabatan.",
+    "opsi_e": "Kerugian keuangan negara.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Benturan kepentingan negara dan pribadi. Berbagai bentuk korupsi yang diambil dari Buku Saku yang dikeluarkan oleh KPK atau Komisi Pemberantasan Korupsi (KPK : 2006) yaitu kerugian keuangan negara, suap menyuap, penggelapan dalam jabatan, pemerasan, perbuatan curang, benturan kepentingan dalam pengadaan, gratifikasi. Sumber: Buku Pendidikan Anti-Korupsi untuk Perguruan Tinggi, diterbitkan oleh Kemdikbud RI, Cetakan 1, Desember 2011 (halaman 25-27",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Klasifikasi 7 kelompok tindak pidana korupsi menurut KPK (UU Tipikor): kerugian keuangan negara, suap-menyuap, penggelapan dalam jabatan, pemerasan, perbuatan curang, benturan kepentingan dalam pengadaan, dan gratifikasi.",
+    "kata_kunci": [
+      {
+        "frasa": "bukan termasuk 7 bentuk korupsi menurut KPK",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Perbuatan curang termasuk dalam 7 bentuk korupsi menurut KPK."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pemerasan termasuk dalam 7 bentuk korupsi menurut KPK."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Bentuk yang tepat menurut KPK adalah benturan kepentingan dalam pengadaan, bukan sekadar benturan kepentingan negara dan pribadi secara umum."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Penggelapan dalam jabatan termasuk dalam 7 bentuk korupsi menurut KPK."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kerugian keuangan negara termasuk dalam 7 bentuk korupsi menurut KPK."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1894",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Komponen utama dalam sistem pertahanan negara Republik Indonesia adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Rakyat",
+    "opsi_b": "Pemerintah",
+    "opsi_c": "TNI",
+    "opsi_d": "Polri",
+    "opsi_e": "Hansip",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "TNI Hal ini tercantum dalam Ps 30 ayat 2 UUD45, yakni “usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh Tentara Nasional Indonesia dan Kepolisisan Negara Republik Indonesia, sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung.”",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sistem Pertahanan dan Keamanan Rakyat Semesta (Sishankamrata) Pasal 30 UUD 1945: TNI sebagai komponen utama pertahanan, sedangkan rakyat sebagai komponen cadangan dan pendukung.",
+    "kata_kunci": [
+      {
+        "frasa": "Komponen utama dalam sistem pertahanan negara",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Rakyat berperan sebagai kekuatan pendukung dan komponen cadangan dalam Sishankamrata."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Pemerintah adalah penyelenggara kebijakan pertahanan, bukan komponen utama tempur."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "TNI merupakan komponen utama pertahanan negara untuk mempertahankan keutuhan dan kedaulatan NKRI."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Polri merupakan alat negara di bidang keamanan dan ketertiban masyarakat."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Hansip (Linmas) berperan dalam perlindungan masyarakat dan ketertiban lingkungan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1895",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Nasionalisme ini disebut sebagai nasionalisme organik atau nasionalisme identitas. Nasionalisme ini merupakan lanjutan dari nasionalisme etnis di mana negara memperoleh kebenaran politik secara semula jadi (\"organik\") hasil dari bangsa atau ras. Penjelasan di atas merupakan ciri-ciri dari nasionalisme...",
+    "gambar_url": null,
+    "opsi_a": "Nasionalisme kewarganegaraan",
+    "opsi_b": "Nasionalisme romantik",
+    "opsi_c": "Nasionalisme budaya",
+    "opsi_d": "Nasionalisme kenegaraan",
+    "opsi_e": "Nasionalisme agama",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Nasionalisme romantik a) Nasionalisme kewarganegaraan (atau nasionalisme sipil) adalah sejenis nasionalisme di mana negara memperoleh kebenaran politik dari penyertaan aktif rakyatnya, \"kehendak rakyat\"; \"perwakilan politik\". b) Nasionalisme etnis adalah sejenis nasionalisme di mana negara memperoleh kebenaran politik dari budaya asal atau etnis sebuah masyarakat. d) Nasionalisme Budaya adalah sejenis nasionalisme di mana negara memperoleh kebena",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Tipologi nasionalisme: nasionalisme romantik (disebut juga nasionalisme organik/identitas) menekankan keabsahan negara yang tumbuh secara alami dari bangsa atau etnis.",
+    "kata_kunci": [
+      {
+        "frasa": "nasionalisme organik atau nasionalisme identitas",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Nasionalisme kewarganegaraan bertumpu pada kesetiaan politik warga negara terhadap konstitusi, bukan ras/etnis."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Nasionalisme romantik merupakan kelanjutan nasionalisme etnis yang memandang negara lahir secara organik dari ikatan bangsa/ras."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Nasionalisme budaya berfokus pada kesamaan kebudayaan bersama tanpa keharusan kesamaan ras."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Nasionalisme kenegaraan menekankan kesetiaan pada kedaulatan negara di atas identitas etnis."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Nasionalisme agama berlandaskan solidaritas keyakinan keagamaan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1896",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pancasila berasal dari kata panca yang berarti lima dan sila yang berarti sendi, asas, dasar atau peraturan tingkah laku yang penting dan baik. Dengan demikian, Pancasila merupakan lima dasar yang berisi pedoman atau aturan tentang tingkah laku yang penting dan baik, merupakan pengertian Pancasila yang diungkapkan oleh ...",
+    "gambar_url": null,
+    "opsi_a": "Notonegoro",
+    "opsi_b": "Moh. Yamin",
+    "opsi_c": "Ir. Sukarno",
+    "opsi_d": "Ki Hajar Dewantara",
+    "opsi_e": "Soepomo",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Moh. Yamin Pancasila berasal dari kata panca yang berarti lima dan sila yang berarti sendi, asas, dasar atau peraturan tingkah laku yang penting dan baik. Dengan demikian Pancasila merupakan lima dasar yang berisi pedoman atau aturan tentang tingkah laku yang penting dan baik, merupakan pengertian Pancasila yang diungkapkan oleh Moh. Yamin",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Definisi etimologis Pancasila menurut tokoh perumus: Prof. Mr. Muhammad Yamin menjelaskan panca (lima) dan sila (sendi/asas/peraturan tingkah laku yang baik).",
+    "kata_kunci": [
+      {
+        "frasa": "lima dasar yang berisi pedoman atau aturan tentang tingkah laku",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Notonagoro merumuskan Pancasila sebagai dasar falsafah negara dan teori kausalitas Pancasila."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Muhammad Yamin merumuskan pengertian etimologis Pancasila sebagai lima pedoman tingkah laku yang penting dan baik."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Ir. Soekarno menekankan Pancasila sebagai isi jiwa bangsa Indonesia dan dasar negara."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Ki Hajar Dewantara lebih dikenal dengan konsep pendidikan nasional dan kebudayaan."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Prof. Soepomo banyak membahas teori negara integralistik dalam sidang BPUPKI."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1897",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Perhatikan pernyataan berikut ini! 1) Modal pembangunan 2) Satu-satunya asas bagi kehidupan bangsa Indonesia 3) Pendorong terciptanya pembangunan di segala sektor 4) Berasal dari rakyat Indonesia dan negara serumpun yang lain 5) Pandangan hidup bangsa sebelum bangsa Indonesia 6) Cita-cita dan tujuan seluruh bangsa Indonesia Dari pernyataan di atas yang merupakan fungsi dan peranan Pancasila dalam kehidupan berbangsa dan bernegara Indonesia adalah nomor ...",
+    "gambar_url": null,
+    "opsi_a": "1,2,3",
+    "opsi_b": "2,3,4",
+    "opsi_c": "3,4,5",
+    "opsi_d": "4,5,6",
+    "opsi_e": "1 dan 6",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "1 dan 6 Fungsi dan peranan Pancasila dalam kehidupan berbangsa dan bernegara Indonesia adalah: a. Jiwa bangsa Indonesia b. Jiwa kepribadian bangsa Indonesia c. Sumber dari segala sumber hukum d. Perjanjian luhur bangsa e. Pandangan hidup yang mempersatukan bangsa Indonesia f. Cita-cita dan tujuan seluruh bangsa Indonesia g. Satu-satunya asas dalam kehidupan bangsa Indonesia h. Modal pembangunan",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Identifikasi butir fungsi dan peranan Pancasila: menjadi modal pembangunan serta cita-cita dan tujuan seluruh bangsa Indonesia (butir 1 dan 6).",
+    "kata_kunci": [
+      {
+        "frasa": "fungsi dan peranan Pancasila",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Memuat butir 2 (satu-satunya asas) yang pada era reformasi telah diubah pendekatannya."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Memuat butir 4 yang keliru karena Pancasila berasal dari bangsa Indonesia sendiri, bukan negara serumpun lain."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Memuat butir 4 yang keliru dan butir 5 yang kurang tepat secara redaksi."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Memuat butir 4 dan 5 yang tidak tepat."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Butir 1 (modal pembangunan) dan butir 6 (cita-cita dan tujuan bangsa) merupakan fungsi serta peranan Pancasila yang tepat."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1898",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Negara yang mempunyai kewenangan mengawasi Lembaga Penyelenggaraan Pelayanan Publik baik yang diselenggarakan oleh penyelenggara Negara dan pemerintahan termasuk yang diselenggarakan oleh Badan Usaha Milik Negara, Badan Usaha Milik Daerah, dan Badan Hukum milik Negara serta Badan Swasta atau perseorangan yang diberi tugas menyelenggarakan pelayanan publik tertentu yang sebagian atau seluruh dananya bersumber dari anggaran pendapatan dan belanja Negara dan/atau anggaran pendapatan dan belanja daerah yaitu...",
+    "gambar_url": null,
+    "opsi_a": "Badan Pengawasan Keuangan dan Pembangunan",
+    "opsi_b": "Ombudsman.",
+    "opsi_c": "Komisi Kebenaran dan Rekonsiliasi.",
+    "opsi_d": "Lembaga Kebijakan Pengadaan Barang/Jasa Pemerintah.",
+    "opsi_e": "Lembaga Pemerhati Pelayanan Publik.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Ombudsman. Perhatikan bahwa soal menanyakan Lembaga Negara.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Lembaga pengawas pelayanan publik sesuai UU No. 37 Tahun 2008: Ombudsman RI berwenang mengawasi penyelenggaraan pelayanan publik oleh instansi pemerintah maupun BUMN/BUMD.",
+    "kata_kunci": [
+      {
+        "frasa": "mengawasi Lembaga Penyelenggaraan Pelayanan Publik",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "BPKP bertugas melakukan pengawasan keuangan dan pembangunan internal pemerintah."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Ombudsman RI adalah lembaga negara independen yang mengawasi penyelenggaraan pelayanan publik dari maladministrasi."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "KKR dibentuk untuk penyelesaian pelanggaran HAM berat masa lalu."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "LKPP menangani kebijakan pengadaan barang/jasa pemerintah."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Bukan nama lembaga negara resmi pengawas pelayanan publik."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1900",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Keputusan Mahkamah Internasional atau International Court of Justice (ICJ) tanggal ... menyatakan bahwa sengketa Sipadan dan Ligitan dimenangkan oleh...",
+    "gambar_url": null,
+    "opsi_a": "17 Desember 2002, Indonesia.",
+    "opsi_b": "17 Desember 2002, Malaysia.",
+    "opsi_c": "17 Desember 2003, Indonesia.",
+    "opsi_d": "17 Desember 2003, Malaysia.",
+    "opsi_e": "17 Desember 2004, Indonesia.",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "17 Desember 2002, Malaysia. Pada tahun 1998 masalah sengketa Sipadan dan Ligitan dibawa ke ICJ (International Court of Justice), kemudian pada hari Selasa 17 Desember 2002 ICJ mengeluarkan keputusan tentang kasus sengketa kedaulatan Pulau Sipadan-Ligitan antara Indonesia dengan Malaysia. Hasilnya, dalam voting di lembaga itu, Malaysia dimenangkan oleh 16 hakim, sementara hanya 1 orang yang berpihak kepada Indonesia. Sumber: https://id.wikipedia.o",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Kasus kedaulatan wilayah RI di Mahkamah Internasional: sengketa Pulau Sipadan dan Ligitan diputus pada 17 Desember 2002 dan dimenangkan oleh Malaysia.",
+    "kata_kunci": [
+      {
+        "frasa": "Sipadan dan Ligitan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Tanggal benar, tetapi hasil putusan tidak dimenangkan oleh Indonesia."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "ICJ pada 17 Desember 2002 memutuskan kedaulatan Pulau Sipadan dan Ligitan berada pada Malaysia berdasarkan effective occupation."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Tahun 2003 dan pihak pemenang tidak tepat."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Tahun 2003 tidak tepat (putusan dibacakan Desember 2002)."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Tahun 2004 dan pihak pemenang tidak tepat."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1901",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Negara mengatasi segala paham golongan, menghendaki persatuan yang Indonesia, merupakan kandungan dalam meliputi segenap bangsa pembukaan UUD 1945 alinea ke- ...",
+    "gambar_url": null,
+    "opsi_a": "I",
+    "opsi_b": "II",
+    "opsi_c": "III",
+    "opsi_d": "IV",
+    "opsi_e": "Semua salah",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "IV Bunyi pembukaan UUD 1945 alinea IV, yaitu: “Negara Indonesia yang melindungi segenap bangsa Indonesia dan seluruh tumpah darah Indonesia dan untuk memajukan kesejahteraan umum, mencerdaskan kehidupan bangsa, ... ”. Arti/Kandungan : Pembukaan UUD NRI Tahun 1945 mengandung pengertian bahwa negara persatuan adalah negara yang melindungi bangsa Indonesia seluruhnya. Jadi, kandungan dalam pokok pikiran IV adalah negara mengatasi segala paham golong",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Pokok-pokok pikiran Pembukaan UUD 1945: seluruh empat pokok pikiran (termasuk negara persatuan yang mengatasi paham golongan) tercantum dalam alinea keempat.",
+    "kata_kunci": [
+      {
+        "frasa": "mengatasi segala paham golongan",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "pembukaan UUD 1945 alinea ke-",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Alinea I berisi dalil objektif dan subjektif penolakan penjajahan."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Alinea II berisi cita-cita negara merdeka, bersatu, berdaulat, adil, dan makmur."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Alinea III berisi pernyataan kemerdekaan atas berkat rahmat Tuhan Yang Maha Esa."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Alinea IV memuat tujuan negara, bentuk negara, dasar negara Pancasila, dan pokok-pokok pikiran termasuk negara persatuan."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Pernyataan tidak tepat karena alinea IV memuat kandungan tersebut."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1902",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Kandungan yang terdapat dalam pembukaan UUD 1945 alinea ke-3 adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Negara persatuan adalah negara yang melindungi bangsa Indonesia seluruhnya.",
+    "opsi_b": "Menunjukkan konsekuensi logis bahwa undang-undang dasar harus mengundang isi yang mewajibkan pemerintah dan lain-lain penyelenggara negara untuk memelihara budi pekerti kemanusiaan yang luhur, dan memegang teguh cita-cita moral rakyat yang luhur.",
+    "opsi_c": "Keadilan sosial yang didasarkan pada kesadaran bahwa manusia mempunyai hak dan kewajiban yang sama untuk menciptakan keadilan sosial dalam kehidupan masyarakat.",
+    "opsi_d": "Negara mengatasi segala paham golongan, menghendaki persatuan yang meliputi segenap bangsa Indonesia.",
+    "opsi_e": "Sistem negara yang terbentuk dalam undang-undang dasar haruslah berdasar kedaulatan rakyat dan berdasar permusyawaratan/perwakilan. Pokok pikiran ketiga adalah penjelmaan sila keempat Pancasila.’",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sistem negara yang terbentuk dalam undang-undang dasar haruslah berdasar kedaulatan rakyat dan berdasar permusyawaratan/perwakilan. Pokok pikiran ketiga adalah penjelmaan sila keempat Pancasila. Bunyi pembukaan UUD 1945 alinea III, yaitu: “Negara yang berkedaulatan rakyat, yaitu berdasarkan kerakyatan dan permusyawaratan/perwakilan”. Arti/Kandungan : Hal ini menyatakan bahwa sistem negara yang terbentuk dalam undang-undang dasar haruslah berdasar",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kerancuan istilah alinea ke-3 dengan pokok pikiran ketiga Pembukaan UUD 1945 (perlu review manual karena pokok pikiran ketiga berada di alinea ke-4, bukan alinea ke-3).",
+    "kata_kunci": [
+      {
+        "frasa": "pembukaan UUD 1945 alinea ke-3",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Merupakan uraian Pokok Pikiran Pertama (negara persatuan) di alinea keempat."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Merupakan uraian Pokok Pikiran Keempat (ketuhanan dan kemanusiaan) di alinea keempat."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Merupakan uraian Pokok Pikiran Kedua (keadilan sosial) di alinea keempat."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Merupakan uraian Pokok Pikiran Pertama di alinea keempat."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban sumber yang menyamakan 'alinea ke-3' dengan 'pokok pikiran ketiga' (kedaulatan rakyat, yang sebenarnya ada di alinea ke-4)."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1903",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Fungsi pembukaan UUD 1945 yang mencantumkan dasar negara yang tersusun secara hierarki dan piramida dan piramida di Indonesia menjadi ciri dan karakteristik bangsa merupakan fungsi pembukaan UUD 1945 alinea ke- ...",
+    "gambar_url": null,
+    "opsi_a": "I",
+    "opsi_b": "II",
+    "opsi_c": "III",
+    "opsi_d": "IV",
+    "opsi_e": "Semua salah",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "IV Fungsi pembukaan UUD 1945 yang mencantumkan dasar negara yang tersusun secara hirarki dan piramida dan piramida di Indonesia menjadi ciri dan karakteristik bangsa merupakan fungsi pembukaan UUD 1945 alinea keempat.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Letak rumusan dasar negara dalam Pembukaan UUD 1945: susunan hierarkis-piramidal lima sila Pancasila tercantum pada alinea keempat.",
+    "kata_kunci": [
+      {
+        "frasa": "mencantumkan dasar negara",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Alinea I tidak memuat rumusan sila-sila Pancasila."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Alinea II berisi pengantaran cita-cita kemerdekaan, bukan rumusan dasar negara."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Alinea III berisi pengakuan spiritual atas kemerdekaan Indonesia."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Alinea IV Pembukaan UUD 1945 mencantumkan secara resmi rumusan dasar negara Pancasila secara hierarkis-piramidal."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Rumusan tersebut jelas tercantum pada alinea keempat."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1904",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Percampuran antara 2 atau beberapa kebudayaan pasti akan memberikan pengaruh terhadap kehidupan masing-masing budaya tersebut. Sebagai contoh, percampuran unsur Hindu-Budha dengan Islam akan memberikan pengaruh terhadap bentuk masjid kuno di Indonesia, yaitu berupa...",
+    "gambar_url": null,
+    "opsi_a": "Bangunan masjid yang selalu menghadap ke timur",
+    "opsi_b": "Bentuk masjid yang bujur sangkar",
+    "opsi_c": "Bentuk atap masjid yang seperti kubah",
+    "opsi_d": "Arah kiblat bangunan masjid",
+    "opsi_e": "Atap masjid yang berbentuk meru",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Atap masjid yang berbentuk meru Bangunan masjid di Indonesia pada zaman Madya mempunyai ciri khusus pada atapnya. Atap masjid pada zaman Madya umumnya bertingkat dengan jumlah gasal, tiga, atau lima. Atap bertingkat itu disebut atap tumpang. Atap semacam itu mengingatkan kita pada bangunan meru di Bali, tempat suci pada pura. Pada relief-relief candi Jawa Timur pun terdapat gambar-gambar atap tumpang, walaupun sampai kini, bangunan atap tumpang y",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Akulturasi budaya Hindu-Buddha dan Islam di Nusantara: arsitektur masjid kuno mengadopsi atap tumpang berbentuk meru seperti bangunan suci sebelumnya.",
+    "kata_kunci": [
+      {
+        "frasa": "percampuran unsur Hindu-Budha dengan Islam",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "bentuk masjid kuno",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Masjid tidak harus menghadap ke timur karena orientasinya mengikuti arah kiblat."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Denah bujur sangkar umum ditemukan, tetapi ciri paling khas akulturasi Hindu-Buddha tampak pada atap tumpang meru."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Atap berbentuk kubah merupakan pengaruh arsitektur Timur Tengah era lebih belakangan."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Arah kiblat merupakan ketentuan syariat Islam, bukan akulturasi Hindu-Buddha."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Atap bersusun/tumpang berbentuk meru pada masjid kuno (seperti Masjid Agung Demak) merupakan bentuk akulturasi dengan arsitektur Hindu-Buddha."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1905",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Sebagai masyarakat yang ber-Bhinneka Tunggal Ika, kita dilarang melakukan tindakan yang mengancam keutuhan bangsa Indonesia. Salah satu tindakan Indonesia yaitu tindakan yang yang mengancam keutuhan bangsa menggunakan kekerasan yang dapat menimbulkan rasa takut secara meluas. Tindakan tersebut disebut sebagai...",
+    "gambar_url": null,
+    "opsi_a": "Radikalisme",
+    "opsi_b": "Terorisme",
+    "opsi_c": "Kekerasan",
+    "opsi_d": "Ancaman Kekerasan",
+    "opsi_e": "Separatisme",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Terorisme Menurut Undang-Undang Republik Indonesia Nomor 5 Tahun 2018 Tentang Pemberantasan Tindak Pidana Terorisme Menjadi Undang- Undang, Terorisme adalah perbuatan yang menggunakan kekerasan atau ancaman kekerasan yang menimbulkan suasana teror atau rasa takut secara meluas, yang dapat menimbulkan korban yang bersifat massal, dan/atau menimbulkan kerusakan atau kehancuran terhadap objek vital yang strategis, lingkungan hidup, fasilitas publik,",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Definisi ancaman terhadap keutuhan NKRI: penggunaan kekerasan yang bertujuan menimbulkan suasana teror atau rasa takut secara meluas adalah terorisme.",
+    "kata_kunci": [
+      {
+        "frasa": "menggunakan kekerasan yang dapat menimbulkan rasa takut secara meluas",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Radikalisme adalah paham atau sikap yang menginginkan perubahan drastis secara mendasar, belum tentu berupa aksi teror."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Terorisme secara definisi hukum adalah perbuatan menggunakan kekerasan atau ancaman kekerasan yang menimbulkan suasana teror/rasa takut meluas."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Kekerasan terlalu umum dan tidak spesifik menyasar efek ketakutan massal terhadap keutuhan bangsa."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Ancaman kekerasan belum menggambarkan aksi kekerasan yang sudah menimbulkan teror meluas."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Separatisme adalah gerakan untuk memisahkan diri dari negara kesatuan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1906",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Interaksi masyarakat yang berorientasi ke atas, sangat mementingkan hubungan yang formal dan bersifat impersonal. Gambaran tersebut merupakan etos kebudayaan masyarakat ...",
+    "gambar_url": null,
+    "opsi_a": "Elite",
+    "opsi_b": "Birokrat",
+    "opsi_c": "Petani",
+    "opsi_d": "Buruh",
+    "opsi_e": "Tradisional",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Birokrat Interaksi masyarakat yang berorientasi ke atas, sangat mementingkan hubungan yang formal dan bersifat impersonal. Gambaran tersebut merupakan etos kebudayaan masyarakat birokrat.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Etos kebudayaan masyarakat (Koentjaraningrat/Mochtar Lubis): orientasi ke atas (hierarkis), formalitas tinggi, dan hubungan impersonal adalah ciri etos masyarakat birokrat.",
+    "kata_kunci": [
+      {
+        "frasa": "berorientasi ke atas",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "formal dan bersifat impersonal",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Kelompok elite lebih merujuk pada lapisan sosial atas, bukan karakter hubungan kerja struktural."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Masyarakat birokrat dicirikan oleh kepatuhan hierarkis ke atas, prosedur formal, dan relasi impersonal sesuai jabatan."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Masyarakat petani cenderung bersifat komunal, kekeluargaan, dan berorientasi pada alam."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Masyarakat buruh bercirikan solidaritas kolektif pekerja."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Masyarakat tradisional berpegang pada ikatan adat dan relasi personal komunal."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1907",
+    "subtes": "TWK",
+    "topik_2026": "Bahasa Indonesia",
+    "pertanyaan": "Alasan diadakannya Kongres Bahasa Indonesia tahun 1938 di Solo adalah ... .",
+    "gambar_url": null,
+    "opsi_a": "Bahasa Indonesia belum dipakai secara luas dan tidak ada pedoman pengguna nnya",
+    "opsi_b": "Bahasa Indonesia sulit untuk dipelajari sehingga perlu di sederhana kan penggunaannya",
+    "opsi_c": "Bahasa Indonesia akan dijadikan sebagai akar Bahasa Melayu yang selama ini digunakan di Indonesia",
+    "opsi_d": "masyarakat Indonesia masih memprioritaskan penggunaan Bahasa Melayu dan bahasa daerah masing-masing",
+    "opsi_e": "menindaklanjuti poin Sumpah Pemuda tentang menjunjung tinggi Bahasa Indonesia sebagai bahasa persatuan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada bulan Juni 1938, Raden Mas Soedirdjo Tjokrosisworo, seorang jurnalis, mencetuskan penyelenggaraan Kongres Bahasa Indonesia I di Solo. Alasan diadakannya kongres tersebut karena saat itu bahasa Indonesia belum digunakan secara luas oleh seluruh masyarakat Indonesia, serta tidak ada pedoman yang baik dan mumpuni bagi para pengguna bahasa Indonesia. Pilihan B tidak tepat karena bahasa Indonesia termasuk bahasa yang mudah untuk dipelajari dan di",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sejarah pembinaan Bahasa Indonesia: Kongres Bahasa Indonesia I tahun 1938 di Solo dilatarbelakangi perlunya perluasan pemakaian dan penyusunan pedoman baku Bahasa Indonesia.",
+    "kata_kunci": [
+      {
+        "frasa": "Kongres Bahasa Indonesia tahun 1938",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pada 1938, penggunaan Bahasa Indonesia masih terbatas dan belum memiliki pedoman tata bahasa serta ejaan yang seragam."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Penyederhanaan karena sulit dipelajari bukan alasan utama diselenggarakannya kongres tersebut."
+      },
+      "C": {
+        "tipe_pengecoh": "overgeneralization_or_fallacy",
+        "alasan": "Justru Bahasa Melayu merupakan akar dari Bahasa Indonesia, bukan sebaliknya."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Dominasi bahasa daerah/Melayu merupakan kondisi latar, tetapi fokus kongres 1938 adalah kurangnya pedoman dan luasnya pemakaian."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Tindak lanjut Sumpah Pemuda bersifat umum dan belum menjelaskan kebutuhan teknis pedoman bahasa."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1908",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Fenomenapudar nya jiwa nasionalisme generasi muda disebabkan oleh ... .",
+    "gambar_url": null,
+    "opsi_a": "sikap heroisme yang semakin luntur",
+    "opsi_b": "kurangnya sosok heroisme bagi kaum muda",
+    "opsi_c": "nasionalisme hanya dipahami sebatas perjuangan fisik",
+    "opsi_d": "tidak memahami sejarah bangsa Indonesia",
+    "opsi_e": "lunturnya semangat bela negara",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Generasi muda Indonesia adalah generasi penerus bangsa. Sebuah bangsa akan menjadi maju bila para generasi mudanya memiliki sikap nasionalisme yang tinggi. Fenomena pudarnya jiwa nasionalisme generasi muda disebabkan oleh sikap dan perilaku nasionalisme masih banyak dipahami oleh generasi muda sebatas perjuangan fisik saja, sehingga upaya untuk membangun sikap dan perilaku nasionalisme tidak di upayakan dengan baik dan maksimal. Pilihan Adan B ti",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Tantangan nasionalisme generasi muda masa kini: memudarnya semangat kebangsaan sering dipicu pemahaman sempit bahwa nasionalisme hanya berarti perjuangan fisik bersenjata.",
+    "kata_kunci": [
+      {
+        "frasa": "pudar nya jiwa nasionalisme generasi muda",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Lunturnya sikap heroisme merupakan gejala dari pudarnya nasionalisme, bukan penyebab konseptual utamanya."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kurangnya teladan ikut berpengaruh, tetapi bukan akar pemahaman utama yang ditanyakan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Ketika nasionalisme dipersepsikan sebatas perjuangan fisik masa perang, generasi muda merasa nasionalisme kurang relevan di era damai."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kurang memahami sejarah adalah faktor pendukung, namun kesalahpahaman makna nasionalisme masa kini lebih tepat."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Lunturnya semangat bela negara merupakan akibat yang sejalan dengan pudarnya nasionalisme."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1909",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Nasionalisme adalah suatu paham yang menempatkan kesetiaan tertinggi individu kepada negara dan bangsa.Pengertian nasionalisme ini dicetuskan oleh ... .",
+    "gambar_url": null,
+    "opsi_a": "Smith",
+    "opsi_b": "Hans Kohn",
+    "opsi_c": "Otto Bauer",
+    "opsi_d": "Louis Snyder",
+    "opsi_e": "Ernest Renan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Hans Kohn seorang filsufdanseja rawan asal Amerika berpendapat, nasionalisme adalah suatu paham yang menempatkan kesetiaan tertinggi individu kepada negara dan bangsa.Pilihan At idak tepat karena menurut Smith nasionalisme adalah sebuah pergerakan ideologi dalam mencapai pemerintahan sendiri dan kemerdekaan bagi suatu golongan atau sebagian kelompoknya yang men deklarasi kan diri mereka sebagai bangsa yang sebenarnya, atau bakal bangsa seperti ba",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Definisi tokoh tentang nasionalisme: Hans Kohn menyatakan bahwa nasionalisme adalah suatu paham yang menempatkan kesetiaan tertinggi individu kepada negara dan bangsa.",
+    "kata_kunci": [
+      {
+        "frasa": "kesetiaan tertinggi individu kepada negara dan bangsa",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Anthony D. Smith menekankan nasionalisme sebagai gerakan ideologis untuk meraih dan menjaga otonomi, kesatuan, serta identitas bangsa."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Hans Kohn mendefinisikan nasionalisme sebagai keadaan pikiran di mana kesetiaan tertinggi individu diserahkan kepada negara kebangsaan."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Otto Bauer mendefinisikan bangsa sebagai persatuan perangai yang timbul karena persatuan nasib."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Louis Snyder memandang nasionalisme sebagai produk faktor politik, ekonomi, sosial, dan intelektual."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Ernest Renan mendefinisikan bangsa sebagai kehendak untuk bersatu (le désir d'être ensemble)."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1910",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Pada hari minggu, Pak David berencana kerja lembur untuk menyelesaikan pekerjaan kantor yang belum selesai. Pada saat bersamaan, warga di lingkungannya sedang mengadakan kerja bakti member si kan selokan menjelang musim hujan.Sikap yang sebaiknya diambil Pak David sebagai cerminan sikap nasionalisme adalah ... .",
+    "gambar_url": null,
+    "opsi_a": "meminta anak pertama nnya untuk mewakili nya kerja bakti",
+    "opsi_b": "meminta izin kepada Pak RT agar bisa melanjutkan pekerjaannya",
+    "opsi_c": "menyelesaikan pekerjaan lembur an yang dibawa ke rumah dengan fokus",
+    "opsi_d": "meminta rekan kerjanya di kantor untuk membantu pekerjaan lembur an nya",
+    "opsi_e": "mengikuti kegiatan kerja bakti dahulu kemudian menyelesaikan pekerjaan kantornya TOPIK INTEGRITAS.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Salah satu ciri nasionalisme adalah selalu mengutamakan kepentingan bersama di atas kepentingan pribadi atau kelompok. Oleh karena itu sikap yang sebaiknya diambil oleh Pak David adalah mengikuti kegiatan kerja bakti dahulu kemudian menyelesaikan pekerjaan kantornya. Pilihan A dan D tidak tepat karena Pak David lebih mengutamakan kepentingan pribadinya diatas kepentingan bersama. Pilihan Bdan Ct idak tepat karena Pak David mengambil keputusan yan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Keseimbangan pengabdian masyarakat dan tanggung jawab kerja: mendahulukan kerja bakti lingkungan lalu menuntaskan lembur (perlu review manual karena judul bab 'TOPIK INTEGRITAS.' ikut terbawa di akhir salah satu opsi).",
+    "kata_kunci": [
+      {
+        "frasa": "cerminan sikap nasionalisme",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Mewakilkan kepada anak mengurangi partisipasi langsung warga negara dalam gotong royong."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Meminta izin tidak ikut tetap menunjukkan ketidakhadiran dalam kegiatan sosial bersama."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Hanya fokus pada pekerjaan pribadi mengabaikan solidaritas lingkungan."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Meminta rekan mengerjakan lembur pribadi tidak profesional."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kerja bakti lalu menyelesaikan lembur mencerminkan kepedulian sosial sekaligus tanggung jawab kerja (ada sisa judul topik 'TOPIK INTEGRITAS.' di akhir teks)."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1911",
+    "subtes": "TWK",
+    "topik_2026": "Integritas",
+    "pertanyaan": "Menurut Henry Cloud, integritas adalah ...",
+    "gambar_url": null,
+    "opsi_a": "konsistensi terhadap apa yang dianggap benar dan salah dalam hidup seseorang",
+    "opsi_b": "ketaatan yang kuat pada sebuah kode, khususnya nilai moral atau nilai artis tik tertentu",
+    "opsi_c": "mengedepankan serangkaian kepercayaan dan kemudian bertindak berdasarkan prinsip",
+    "opsi_d": "karakter yang telah menyatu dalam kehidupan seseorang yang digunakan untuk mencapai seluruh kebajikan dan kebahagiaan",
+    "opsi_e": "upaya seseorang untuk menjadi pribadi yang utuh dan terpadu di setiap bagian diri yang berlainan, yang bekerja dengan baik dan menjalankan fungsinya sesuai dengan apa yang telah dirancang sebelumnya",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Integritas menurut Henry Cloud adalah suatu upaya seseorang untuk menjadi pribadi yang utuh dan terpadu di setiap bagian diri yang berlainan, yang bekerja dengan baik dan menjalankan fungsinya sesuai dengan apa yang telah dirancang sebelumnya.Integritas adalah tentang berdiri teguh pada apa yang benar dan menerapkan norma-norma moral di dalam kehidupan kita. Pilihan At idak tepat karena pernyataan tersebut merupakan pengertian integritas menurut",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Definisi integritas menurut Henry Cloud: kesatuan dan keutuhan pribadi yang terpadu sehingga setiap bagian diri berfungsi konsisten sesuai rancangan nilai yang benar.",
+    "kata_kunci": [
+      {
+        "frasa": "Menurut Henry Cloud",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Merujuk pada definisi umum konsistensi nilai benar-salah (sering dikaitkan dengan Stephen Covey/definisi kamus)."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Merujuk pada definisi ketaatan kode moral atau nilai artistik menurut kamus bahasa."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Merujuk pada definisi integritas berbasis prinsip tindakan menurut pakar lain."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Merujuk pada definisi karakter penyatu kebajikan menurut pandangan etika klasik."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Henry Cloud mendefinisikan integritas sebagai keutuhan (wholeness) pribadi yang terpadu dan berfungsi selaras sesuai tujuannya."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1912",
+    "subtes": "TWK",
+    "topik_2026": "Integritas",
+    "pertanyaan": "Berikut ini perilaku yang menunjukkan pengamalan nilai integritas dalam aspek kejujuran adalah ...",
+    "gambar_url": null,
+    "opsi_a": "berani mengakui kesalahan",
+    "opsi_b": "mematuhi semua aturan yang berlaku",
+    "opsi_c": "menyelesaikan pekerjaan tepat waktu",
+    "opsi_d": "selalu bersikap ramah terhadap orang lain",
+    "opsi_e": "memberikan informasi yang akurat kepada pihak lain",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sikap jujur artinya dimana seseorang menyatakan pendapat dan/atau informasi dengan sebenar-benarnya tanpa ada yang ditutupi atau dirahasiakan.Memberikan informasi yang akurat kepada pihak lain mencerminkan unsur kejujuran. Pilihan At idak tepat karena menunjukkan nilai keberanian.Pilihan B tidak tepat karena menunjukkan nilai kedisiplinan.Pilihan Ct idak tepat karena menunjukkan nilai tanggungjawab.Pilihan Dt idak tepat karena menunjukkan nilai k",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Dimensi nilai integritas KPK (aspek kejujuran): menyampaikan informasi yang benar, faktual, dan akurat kepada pihak lain tanpa rekayasa.",
+    "kata_kunci": [
+      {
+        "frasa": "integritas dalam aspek kejujuran",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Berani mengakui kesalahan lebih menonjolkan nilai keberanian dan tanggung jawab moral."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Mematuhi aturan merupakan wujud nilai disiplin."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Menyelesaikan pekerjaan tepat waktu merupakan wujud nilai disiplin dan kerja keras."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Bersikap ramah mencerminkan kesantunan atau kepedulian sosial."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Memberikan informasi yang akurat apa adanya tanpa manipulasi merupakan inti perilaku jujur."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1913",
+    "subtes": "TWK",
+    "topik_2026": "Integritas",
+    "pertanyaan": "Pada tahun 1927, Bung Karno memulai aktivitas politik nya dengan mendirikan Partai Nasional Indonesia (PNI). Karena sering melawan Pemerintah Kolonial Belanda, Bung Karno menjadi sasaran utama dan beberapa kali dipenjara serta diasingkan. Meski demikian, tekadnya untuk meraih kemerdekaan Indonesia bersama para tokoh-tokoh pejuang lain sangat lah kuat, sehingga membuat sosok Bung Karno menjadi sangat terkenal dalam perjuangan nasional.Tindakan Bung Karno tersebut menunjukkan nilai integritas ...",
+    "gambar_url": null,
+    "opsi_a": "disiplin",
+    "opsi_b": "sederhana",
+    "opsi_c": "keberanian",
+    "opsi_d": "rendah hati",
+    "opsi_e": "rela berkorban",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dalam teks tersebut terdapat kalimat “Bung Karno menjadi sasaran utama dan beberapa kali dipenjara serta diasingkan”. Dari kalimat tersebut bisa dilihat bahwa terdapat unsur tantangan dan ancaman dari pihak kolonial Belanda yang harus dihadapi Bung Karno.Tindakan Bung Karno tersebut menunjukkan nilai integritas keberanian, karena meski dia sering melawan Pemerintah Kolonial Belanda, dia tidak gentar menghadapi tantangan dan ancaman tersebut. Pili",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sembilan nilai integritas KPK pada keteladanan tokoh bangsa: tetap teguh melawan penjajahan meski berisiko dipenjara dan diasingkan mencerminkan nilai keberanian.",
+    "kata_kunci": [
+      {
+        "frasa": "melawan Pemerintah Kolonial Belanda",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "dipenjara serta diasingkan",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Disiplin berkaitan dengan kepatuhan terhadap waktu dan aturan."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Sederhana berkaitan dengan gaya hidup tidak berlebihan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menghadapi risiko penjara dan pengasingan demi menegakkan kebenaran kemerdekaan adalah wujud nyata nilai keberanian."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Rendah hati berkaitan dengan sikap tidak sombong dalam pergaulan."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Rela berkorban relevan secara semangat perjuangan, namun dalam 9 nilai integritas KPK penekanan menghadapi ancaman kekuasaan disebut keberanian."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  }
+]

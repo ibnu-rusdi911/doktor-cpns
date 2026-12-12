@@ -1,0 +1,1692 @@
+[
+  {
+    "id_soal": "TKP-1290",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Sebagai ketua panitia kegiatan, haruslah membuat laporan pertanggungjawaban. Jika saya sebagai ketua, maka saya ...",
+    "gambar_url": null,
+    "opsi_a": "Bersama anak buah menyusun laporan",
+    "opsi_b": "Membentuk tim khusus untuk membuat laporan tersebut",
+    "opsi_c": "Sendiri menyusun laporan karena tak ingin ada kesalahan yang dibuat oleh anaAk buah",
+    "opsi_d": "Menugaskan pembuatan laporan kepada anak buah",
+    "opsi_e": "Laporan itu belum tentu akan diperiksa atasan, dibuat atau tidak maka tak masalah buat saya",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 3,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "ketua panitia kegiatan",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "laporan pertanggungjawaban",
+          "peran": "indikator_skor_tinggi"
+        }
+      ],
+      "pola_prediksi": "Soal kepemimpinan dan akuntabilitas dalam menyusun laporan pertanggungjawaban, namun bobot skor dataset terbalik (sikap acuh tak acuh mendapat skor 4 dan kolaborasi bersama tim mendapat skor 1).",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal menyusun laporan bersama tim mencerminkan kerja sama dan kepemimpinan kolaboratif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; membentuk tim khusus membantu pembagian kerja namun perlu keterlibatan langsung ketua."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; mengerjakan sendiri tanpa melibatkan tim kurang mencerminkan delegasi kepemimpinan serta terdapat typo OCR (\"anaAk\")."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2 pada dataset; menugaskan sepenuhnya kepada bawahan tanpa ikut bertanggung jawab."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 4 pada dataset; menganggap pembuatan laporan tidak masalah jika tidak dibuat jelas melanggar akuntabilitas."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme & Jejaring Kerja",
+        "pembeda_skor_5": "Skor 5 pada dataset menunjuk pengerjaan sendiri dan skor 4 pada sikap mengabaikan laporan, sehingga perlu dikalibrasi ulang.",
+        "jebakan_umum": "Terjebak pada bobot skor terbalik antara kolaborasi tim dan sikap individualistis atau abai."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik (sikap abai membuat laporan diberi skor 4 dan kerja sama tim diberi skor 1) serta ada typo OCR (\"anaAk\").",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1291",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Seluruh pekerjaan di kantor telah selesai saya selesaikan, namun jam kerja hari ini masih tersisasekitar 3 jam lebih ...",
+    "gambar_url": null,
+    "opsi_a": "Saya pergunakan untuk membaca buku-buku pengembangan diri",
+    "opsi_b": "Saya pergunakan untuk chatting dengan kawan lama",
+    "opsi_c": "Saya lebih suka membaca tabloid infotainment",
+    "opsi_d": "Setelah lelah bekerja hari ini, saya rasa tak ada salahnya saya mengobrol dengan rekan- rekan kerja lain untuk sekedar mengisi waktu dan menambah ilmu dari mereka",
+    "opsi_e": "Mumpung masih di kantor dengan fasilitas internet, maka saya pergunakan untuk mengakses situs jaringan social",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "pekerjaan di kantor telah selesai",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "jam kerja hari ini masih tersisasekitar 3 jam",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal pemanfaatan sisa jam kerja secara produktif, tetapi bobot skor dataset terbalik dengan memberi skor 5 pada membaca tabloid infotainment dan skor 4 pada media sosial.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; membaca buku pengembangan diri sebenarnya merupakan pemanfaatan waktu paling produktif."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2 pada dataset; mengobrol pribadi saat jam kerja tidak produktif."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; membaca tabloid hiburan di jam kerja bertentangan dengan etos kerja ASN."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1 pada dataset; mengobrol untuk mengisi waktu meski diklaim menambah ilmu."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 4 pada dataset; memanfaatkan fasilitas internet kantor untuk media sosial pribadi kurang etis."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Bobot dataset terbalik karena memberi skor tertinggi pada aktivitas hiburan di jam kerja dibandingkan pengembangan diri.",
+        "jebakan_umum": "Mengira waktu luang setelah tugas selesai boleh diisi hiburan atau media sosial dengan fasilitas kantor."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik dari prinsip profesionalisme ASN (membaca infotainment diberi skor 5, pengembangan diri hanya skor 3).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1294",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Jika Anda N berkeinginan untuk menjadi orang yang besar, maka Anda harus ...",
+    "gambar_url": null,
+    "opsi_a": "Berjiwa besar",
+    "opsi_b": "Pemaaf",
+    "opsi_c": "Kreatif",
+    "opsi_d": "Senang belajar",
+    "opsi_e": "Berani",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "menjadi orang yang besar",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal karakter kepemimpinan dan kedewasaan sikap diri: untuk menjadi pribadi yang besar, kualitas utama yang ditekankan adalah berjiwa besar.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Berjiwa besar mencerminkan kelapangan hati, integritas, dan ketangguhan moral dalam menghadapi kritik maupun tanggung jawab besar."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4; sikap pemaaf adalah bagian penting dari ketulusan namun lebih spesifik pada relasi interpersonal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1; kreativitas berfokus pada gagasan teknis, bukan keluasan jiwa."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2; senang belajar mendukung kompetensi diri namun belum menggambarkan kedewasaan karakter."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3; keberanian penting untuk bertindak tetapi perlu dilandasi kebijaksanaan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Menekankan kedewasaan karakter dan kelapangan hati (berjiwa besar) sebagai fondasi pribadi unggul.",
+        "jebakan_umum": "Memilih sifat parsial seperti berani atau kreatif dibandingkan kelapangan karakter secara menyeluruh."
+      }
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TKP-1299",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Perbedaan antara orang yang berpendidikan dengan yang tidak berpendidikan menurut Anda adalah...",
+    "gambar_url": null,
+    "opsi_a": "Hartanya",
+    "opsi_b": "Pretisenya",
+    "opsi_c": "Jabatannya",
+    "opsi_d": "Pola pikirnya",
+    "opsi_e": "Huniannya",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "orang yang berpendidikan dengan yang tidak berpendidikan",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal orientasi nilai dan pola pikir profesional, namun bobot skor dataset terbalik dengan memberi skor 5 pada harta dan skor 1 pada pola pikir.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; menilai orang berpendidikan dari hartanya bersifat materialistis dan tidak sesuai nilai ASN."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; prestise bersifat artifisial dan belum mencerminkan kualitas intelektual."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; jabatan bukan ukuran mutlak kedewasaan cara berpikir."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal pola pikir merupakan pembeda utama esensi pendidikan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; hunian hanya mencerminkan aset fisik, bukan kualitas pendidikan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Dataset memberi skor tertinggi pada harta dan terendah pada pola pikir, yang bertolak belakang dengan esensi TKP.",
+        "jebakan_umum": "Tertukar antara simbol status material (harta/prestise) dengan kualitas pola pikir."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik total (harta diberi skor 5, sedangkan pola pikir diberi skor 1).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1301",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Ada seorang teman yang tidak mampu membayar uang ujian anaknya, maka saya...",
+    "gambar_url": null,
+    "opsi_a": "Membantu membayar sebagian biaya dengan tabungan saya",
+    "opsi_b": "Merasa kasihan dan menghiburnya",
+    "opsi_c": "Menganggap hal itu biasa saja",
+    "opsi_d": "Membayar dengan uang tabungan saya untuk membayar",
+    "opsi_e": "Mengkoordinir teman untuk iuran guna membayar biayanya",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 4,
+      "C": 5,
+      "D": 3,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "teman yang tidak mampu membayar uang ujian anaknya",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal empati dan solidaritas sosial di lingkungan kerja, tetapi bobot skor dataset terbalik dengan memberi skor 5 pada sikap acuh (\"menganggap hal itu biasa saja\").",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; membantu sebagian biaya dari tabungan sebenarnya menunjukkan kepedulian nyata."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; hanya merasa kasihan dan menghibur tanpa tindakan solusi konkret."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; menganggap kesulitan teman sebagai hal biasa menunjukkan rendahnya empati sosial."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 3 pada dataset; membayar penuh dari tabungan pribadi menunjukkan niat baik meski kurang realistis berkelanjutan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; mengoordinir iuran teman merupakan solusi solidaritas kolektif yang efektif."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Jejaring Kerja",
+        "pembeda_skor_5": "Dataset menempatkan sikap apatis di skor 5 dan gotong royong di skor 2, sehingga wajib dikalibrasi.",
+        "jebakan_umum": "Sikap apatis atau sekadar bersimpati tanpa aksi solidaritas nyata."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik dari nilai empati dan jejaring kerja (sikap apatis diberi skor 5, membantu/iuran diberi skor 1–2).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1302",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Ketika anda mengetik tugas dari atasan anda, tanpa sengaja teman anda mencabut kabel sambung dari stop kontak, secara otomatis komputer anda mati. Anda sangat panik karena data yang anda ketik belum tersimpan. Maka sikap yang akan anda tunjukan adalaAh ...",
+    "gambar_url": null,
+    "opsi_a": "Memarahi rekan yang melakukan hal tersebut",
+    "opsi_b": "Menerima permintaan maaf teman Anda",
+    "opsi_c": "Meminta teman anda bertanggung jawab atas perbuatannya",
+    "opsi_d": "Memaklumi ketidaksengajaan teman anda dan segera meneruskan tugas",
+    "opsi_e": "Menghela nafas panjang",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 5
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "tanpa sengaja teman anda mencabut kabel sambung",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "data yang anda ketik belum tersimpan",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal pengendalian diri dan ketahanan kerja saat menghadapi kesalahan rekan yang tidak disengaja, tetapi bobot skor dataset terbalik (memarahi mendapat skor 4 dan memaklumi/melanjutkan mendapat skor 1).",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 4 pada dataset; memarahi rekan kerja menunjukkan pengendalian emosi yang buruk."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; menerima permintaan maaf baik namun belum disertai tindakan penyelesaian tugas."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3 pada dataset; menuntut teman bertanggung jawab atas ketidaksengajaan memperlambat pemulihan pekerjaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal memaklumi dan segera meneruskan tugas adalah sikap paling dewasa dan solutif."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; hanya menghela napas panjang tanpa langkah konkret melanjutkan pekerjaan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Dataset memberi skor 1 pada sikap paling solutif dan memaklumi, serta skor 4–5 pada reaksi emosional/pasif.",
+        "jebakan_umum": "Terpancing emosi menyalahkan rekan atas ketidaksengajaan alih-alih segera memulihkan pekerjaan."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik (memaklumi dan segera meneruskan tugas diberi skor 1, sedangkan memarahi diberi skor 4) dan ada typo OCR.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1305",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Anda menerima perintaAh tugas ke luar kota. Kebetulan pekerjaan anda di kantor menumpuk dan harus diselesaikan. Maka tindakan yang akan anda lakukan adalah...",
+    "gambar_url": null,
+    "opsi_a": "Meminta atasan untuk memberikan perpanjangan waktu menyelesaikan tugas tersebut",
+    "opsi_b": "Meminta atasan untuk keluar kota setelah anda menyelesaikan pekerjaan anda",
+    "opsi_c": "Mengkoordinasikan tugas yang dapat dipercayakan kepada rekan kerja, selain tidak menyalahi prosedur pekerjaan dapat diselesaikan tepat waktu",
+    "opsi_d": "Membawa pekerjaan tersebut ke luar kota. Sehingga dapat diselesaikan tepat waktu",
+    "opsi_e": "Menyelesaikan semampu Anda",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 5,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "perintaAh tugas ke luar kota",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "pekerjaan anda di kantor menumpuk",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal manajemen prioritas dan koordinasi tugas ketika menerima tugas dinas mendadak, namun bobot skor dataset terbalik dengan memberi skor 1 pada koordinasi sesuai prosedur.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 4 pada dataset; meminta perpanjangan waktu sebelum berupaya mencari solusi koordinasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; menunda perintah dinas luar kota kurang sesuai dengan kepatuhan pada penugasan mendesak."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal mengoordinasikan tugas secara prosedural agar selesai tepat waktu adalah solusi terbaik."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 2 pada dataset; membawa seluruh pekerjaan kantor ke luar kota berisiko mengganggu fokus tugas dinas."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3 pada dataset; sikap \"semampu Anda\" tidak menjamin target waktu terpenuhi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Dataset memberi skor 1 pada solusi koordinasi sesuai prosedur dan skor 5 pada penundaan dinas luar kota.",
+        "jebakan_umum": "Menunda perintah dinas atau memaksakan bekerja sendiri tanpa koordinasi tim."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik (koordinasi prosedural tepat waktu diberi skor 1, menunda keberangkatan dinas diberi skor 5).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1306",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Atasan bagi saya adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Seseorang yang berhak mengatur bawahannya",
+    "opsi_b": "Seseorang yang mempunyai pangkat yang lebih tinggi dari saya",
+    "opsi_c": "Seseorang yang mempunyai pemahaman yang lebih baik daripada saya dalam hal pekerjaan",
+    "opsi_d": "Seseorang yang harus saya hormati pendapatnya",
+    "opsi_e": "Seseorang yang menjadi tempat saya bertanya jika mengalami masalah dalam pekerjaan saya",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Atasan bagi saya adalah",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal persepsi hubungan kerja profesional dengan atasan, namun bobot skor dataset cenderung otoriter/hierarkis (skor 5 pada \"berhak mengatur bawahannya\") dan memberi skor rendah pada komunikasi kerja.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; memandang atasan semata sebagai pihak yang berhak mengatur bawahan mencerminkan pola pikir birokratis kaku."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; hanya melihat sisi struktural pangkat tanpa fungsi pembinaan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; mengasumsikan atasan selalu lebih paham dalam segala hal teknis."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; menghormati pendapat atasan merupakan etika kerja yang wajar."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; menjadikan atasan sebagai tempat berkonsultasi masalah kerja mencerminkan komunikasi konstruktif."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Bobot dataset mengutamakan perspektif hierarki perintah dibandingkan kolaborasi dan konsultasi kerja.",
+        "jebakan_umum": "Memaknai peran atasan sebatas otoritas struktural alih-alih mitra pengarah dan mentor kerja."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP perlu kalibrasi (persepsi otoriter \"berhak mengatur bawahannya\" diberi skor 5, konsultasi masalah kerja diberi skor 2).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1307",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Jika diberikan tugas kantor yang berat oleh atasan, maka saya ...",
+    "gambar_url": null,
+    "opsi_a": "Jujur mengatakan pada atasan tugasnya terlalu berat",
+    "opsi_b": "Meminta keringanan",
+    "opsi_c": "Meminta rekan kerja membantu",
+    "opsi_d": "Berusaha menyelesaikan sebaik-baiknya",
+    "opsi_e": "Membiarkan, karena nantinya atasan pasti menyuruh orang lain membantu say A a",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 5
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "tugas kantor yang berat oleh atasan",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal etos kerja dan tanggung jawab saat menerima tugas berat, tetapi bobot skor dataset terbalik total dengan memberi skor 5 pada sikap \"membiarkan\" pekerjaan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; menyampaikan beban berat secara jujur masih lebih komunikatif daripada membiarkan tugas."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2 pada dataset; langsung meminta keringanan sebelum mencoba mengerjakan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; meminta bantuan rekan kerja tetap menunjukkan upaya menyelesaikan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; padahal berusaha menyelesaikan sebaik-baiknya merupakan sikap paling profesional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; membiarkan tugas karena berharap dibantu orang lain jelas melanggar tanggung jawab ASN (serta ada typo OCR)."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Dataset menempatkan sikap membiarkan tugas di skor 5 alih-alih berusaha menyelesaikan sebaik-baiknya.",
+        "jebakan_umum": "Sikap pasif melempar tanggung jawab atau mengandalkan orang lain tanpa usaha."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik total (membiarkan pekerjaan diberi skor 5) serta terdapat typo OCR (\"say A a\").",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1311",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Ketika muncul suatu masalah dalam pekerjaan yang kebetulan ada katitan-nya dengan hal- hal yang menjadi kewajiban saya, maka saya ...",
+    "gambar_url": null,
+    "opsi_a": "Akan bertanggung jawab",
+    "opsi_b": "Membiarkan masalah tetap berlangsung",
+    "opsi_c": "Melihat dulu adakah orang lain yang juga turut bersalah",
+    "opsi_d": "Mungkin ada pihak lain yang harusnya bertanggung jawab",
+    "opsi_e": "Mempertimbangkan kemungkinan bahwa saya tidak bersalah akan hal itu",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "masalah dalam pekerjaan yang kebetulan ada katitan-nya dengan hal- hal yang menjadi kewajiban saya",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal integritas dan akuntabilitas atas kewajiban pekerjaan, tetapi bobot skor dataset terbalik total dengan memberi skor 5 pada sikap menyalahkan pihak lain.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal siap bertanggung jawab adalah standar integritas tertinggi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3 pada dataset; membiarkan masalah berlangsung justru memperburuk kinerja."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 4 pada dataset; mencari-cari kesalahan orang lain terlebih dahulu sebelum mengambil tanggung jawab."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; melempar tanggung jawab ke pihak lain bertentangan dengan nilai akuntabilitas ASN."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2 pada dataset; berfokus membela diri daripada menyelesaikan masalah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Dataset memberi skor 1 pada kesiapan bertanggung jawab dan skor 5 pada sikap melempar tanggung jawab ke pihak lain.",
+        "jebakan_umum": "Mencari kambing hitam atau menghindar ketika masalah berkaitan dengan kewajiban sendiri."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik total (melempar tanggung jawab ke pihak lain diberi skor 5, bertanggung jawab diberi skor 1).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1314",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Ketika berkunjung ke kantor klien yang akan Anda audit, Anda mendapatkan uang dari klien sebagai pengganti trans-port, maka Anda akan ...",
+    "gambar_url": null,
+    "opsi_a": "Menerimanya sepanjang tidak diketahui oleh rekan yang lain",
+    "opsi_b": "Mengembalikan dengan halus",
+    "opsi_c": "Marah karena klien telah berusaha menyogok Anda",
+    "opsi_d": "Menolak bila disuruh atasan",
+    "opsi_e": "Menolak karena Anda tahu itu gratifikasi",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "kantor klien yang akan Anda audit",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "uang dari klien sebagai pengganti trans-port",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal integritas anti-gratifikasi saat melakukan audit, tetapi bobot skor dataset terbalik total dengan memberi skor 5 pada menerima uang suap secara diam-diam.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; menerima uang dari pihak yang diaudit secara diam-diam adalah pelanggaran berat kode etik dan tindak gratifikasi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal mengembalikan dengan halus merupakan sikap berintegritas dan santun."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 3 pada dataset; menolak dengan marah-marah kurang menjaga etika komunikasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 4 pada dataset; baru menolak jika disuruh atasan menunjukkan tidak adanya prinsip integritas pribadi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; menolak karena memahami aturan gratifikasi adalah sikap berintegritas."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme & Integritas",
+        "pembeda_skor_5": "Dataset memberi skor 5 pada penerimaan gratifikasi diam-diam dan skor 1–2 pada penolakan gratifikasi.",
+        "jebakan_umum": "Menerima pemberian pihak yang diaudit dengan alasan pengganti transport atau tidak diketahui rekan."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik total dan berlawanan dengan hukum anti-gratifikasi (menerima diam-diam diberi skor 5, menolak/mengembalikan diberi skor 1–2).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1315",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Sehubungan dengan pekerjaan Anda, kantor Anda memeberikan jatah uang makan sebesar Rp.500.000,- untuk ma-kan siang setiap harinya. Uang tersebut akan diganti seusai dengan bukti pem-bayaran makan siang. Namun menurut Anda makan siang Anda selama ini tidak sebesar jumlah tersebut. Oleh karena itu Anda akan...",
+    "gambar_url": null,
+    "opsi_a": "Tetap makan dengan jumlah tersebut demi mendapatkan uang reimburse",
+    "opsi_b": "Makan dengan jumlah yang secukupnya menurut Anda",
+    "opsi_c": "Makan secukupnya tapi memalsukan kwitansinya",
+    "opsi_d": "Makan secukupnya dengan kwitansi yang sebenarnya",
+    "opsi_e": "Ikut bagaimana rekan saya yang lain saja",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "diganti seusai dengan bukti pem-bayaran",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "makan siang Anda selama ini tidak sebesar jumlah tersebut",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal kejujuran dan integritas pelaporan biaya dinas (reimburse), namun bobot skor dataset terbalik total dengan memberi skor 5 pada pemalsuan kuitansi.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 3 pada dataset; memaksakan konsumsi hingga batas maksimal demi menghabiskan jatah kurang mencerminkan efisiensi."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; makan secukupnya sesuai kebutuhan sudah baik namun belum menyebut kejujuran bukti pembayaran."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; memalsukan kuitansi adalah tindak kecurangan dan korupsi anggaran yang tidak dapat dibenarkan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal makan secukupnya dengan kuitansi sebenarnya adalah wujud integritas tertinggi."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 4 pada dataset; ikut-ikutan rekan lain tanpa berpegang pada prinsip kejujuran."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme & Integritas",
+        "pembeda_skor_5": "Dataset memberi skor 5 pada pemalsuan kuitansi dan skor 1 pada pelaporan kuitansi sebenarnya.",
+        "jebakan_umum": "Menganggap batas maksimal reimburse sebagai hak yang harus dihabiskan atau dimanipulasi."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik total (memalsukan kuitansi diberi skor 5, memakai kuitansi sebenarnya diberi skor 1).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1318",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Menurut rekan-rekan saya, saya ini orang yang ...",
+    "gambar_url": null,
+    "opsi_a": "Tidak memiliki ketekunan dalam mengerjakan pekerjaan rutin",
+    "opsi_b": "Memiliki ketekunan rendah",
+    "opsi_c": "Terkadang tekun",
+    "opsi_d": "Terkadang mudah jengkel dan kurang tekun mengerjakan sesuatu",
+    "opsi_e": "Cukup tekun",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Menurut rekan-rekan saya, saya ini orang yang",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal evaluasi diri mengenai ketekunan kerja, tetapi bobot skor dataset terbalik total dari skor 5 (\"tidak memiliki ketekunan\") hingga skor 1 (\"cukup tekun\").",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; tidak memiliki ketekunan dalam pekerjaan rutin justru menunjukkan kinerja rendah."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; ketekunan rendah bukan profil ASN berkinerja tinggi."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; ketekunan yang tidak konsisten berada di level menengah."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; mudah jengkel dan kurang tekun mencerminkan pengendalian diri rendah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal cukup tekun merupakan penilaian paling positif di antara semua pilihan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Urutan bobot 5 sampai 1 pada dataset persis terbalik dari pilihan paling positif ke paling negatif.",
+        "jebakan_umum": "Bobot skor terbalik secara sistematis pada item penilaian ketekunan."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik total (tidak memiliki ketekunan diberi skor 5, cukup tekun diberi skor 1).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1319",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Setelah menyelesaikan pekerjaan tertentu, saya akan ...",
+    "gambar_url": null,
+    "opsi_a": "Langsung melakukan aktifitas lain",
+    "opsi_b": "Istirahat sejenak",
+    "opsi_c": "Mengakses situs jejaring sosial semacam facebook untuk mengetahui kabar terbaru dari kerabat dan kawan saya",
+    "opsi_d": "Membaca Koran",
+    "opsi_e": "Meneliti pekerjaan tersebut apakah masih ada kekeliruan, lalu melakukan aktifitas lain",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Setelah menyelesaikan pekerjaan tertentu",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal ketelitian dan pengendalian mutu pasca-penyelesaian tugas, namun bobot skor dataset terbalik total dengan memberi skor 1 pada peninjauan ulang kekeliruan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; langsung berpindah aktivitas tanpa mengecek hasil kerja."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3 pada dataset; beristirahat tanpa memastikan pekerjaan bebas kekeliruan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 4 pada dataset; mengakses media sosial pribadi setelah selesai satu tugas kurang mencerminkan fokus kerja."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; membaca koran tanpa meninjau ulang hasil pekerjaan tidak mencerminkan ketelitian profesional."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; padahal meneliti ulang kekeliruan sebelum aktivitas lain adalah standar pengendalian mutu terbaik."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Dataset menempatkan pengecekan ulang kekeliruan pada skor terendah (1) dan aktivitas santai di skor tertinggi (4–5).",
+        "jebakan_umum": "Menganggap pekerjaan tuntas tanpa melakukan verifikasi atau pengecekan ulang kesalahan."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Bobot skor TKP terbalik total (meneliti kekeliruan diberi skor 1, membaca koran/media sosial diberi skor 4–5).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1320",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Banyaknya siswa kelas",
+    "gambar_url": null,
+    "opsi_a": "10%",
+    "opsi_b": "x y yang mengikuti seleksi tersebut 50% lebih",
+    "opsi_c": "x > y banyak dari siswa Ikelas II, dan skor rata-",
+    "opsi_d": "x ≈ y rata siswa kelas II 50% lebih tinggi dari",
+    "opsi_e": "x ≅ y skor rata-rata siswa kelas I. Skor rata-rata siswa kelas II adalah ...",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 3,
+      "C": 2,
+      "D": 5,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Banyaknya siswa kelas",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Item ini tercatat sebagai TKP, namun isi pertanyaannya merupakan soal kuantitatif TIU yang terpotong dan tercampur ke dalam kolom pilihan jawaban.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; berisi angka persentase dari soal matematika."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; berisi perbandingan aljabar yang tercampur lanjutan batang soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; berisi pertidaksamaan aljabar dan lanjutan batang soal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; berisi simbol pendekatan aljabar dan lanjutan batang soal matematika, bukan pernyataan sikap TKP."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; berisi simbol kongruensi dan penutup pertanyaan soal TIU."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Item rusak akibat salah klasifikasi subtes (soal matematika TIU masuk ke subtes TKP dan terpecah ke kolom opsi).",
+        "jebakan_umum": "Teks tidak membentuk skenario TKP yang dapat dinilai secara kompetensi perilaku."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Salah klasifikasi subtes (isi merupakan soal TIU kuantitatif yang terpotong ke kolom opsi B–E).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1322",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Teman-teman senang menceritakan",
+    "gambar_url": null,
+    "opsi_a": "Mampu menjaga rahasia",
+    "opsi_b": "Penuh tantangan",
+    "opsi_c": "Memberikansolusi terbaik",
+    "opsi_d": "Seperti rutinitas biasa",
+    "opsi_e": "Mampu menumbuhkan semangat",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Teman-teman senang menceritakan",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong pada frasa \"Teman-teman senang menceritakan\" dan pilihan jawabannya bercampur dengan pilihan dari soal sikap menghadapi tantangan kerja.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; menjaga rahasia relevan jika pertanyaan tentang teman yang curhat."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; frasa \"Penuh tantangan\" berasal dari soal persepsi pekerjaan, tidak nyambung dengan batang soal yang terpotong."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; memberikan solusi terbaik relevan dengan peran sebagai pendengar."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1 pada dataset; frasa \"Seperti rutinitas biasa\" berasal dari soal persepsi pekerjaan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; menumbuhkan semangat relevan dengan dukungan antarteman."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Jejaring Kerja",
+        "pembeda_skor_5": "Batang soal terpotong dan opsi skor 5 (\"Penuh tantangan\") berasal dari soal berbeda.",
+        "jebakan_umum": "Opsi dari dua soal berbeda tercampur sehingga konteks penilaian tidak utuh."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong dan opsi jawaban tercampur dengan soal lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1324",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Saya sudah bekerja lama di sebuah membutuhkan uang untuk membayar perusahaan dan tidak juga mendapat biaya sekolah. Yang saya lakukan ... promosi jabatan. Suatu hari, rekan kerja",
+    "gambar_url": null,
+    "opsi_a": "Bekerja di luar kantor untuk saya yang baru beberapa bukan bekerja mendapatkan uang itu mendapatkan promosi jabatan. Saya ...",
+    "opsi_b": "Meminta bantuan atasan",
+    "opsi_c": "Meningkatkan kinerja agar mendapat",
+    "opsi_d": "Mencari pinjaman kepada teman Ikesempatan promosi",
+    "opsi_e": "Mendesak kantor untuk segera",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 3,
+      "C": 5,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "tidak juga mendapat",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "promosi jabatan",
+          "peran": "indikator_skor_tinggi"
+        }
+      ],
+      "pola_prediksi": "Batang soal dan pilihan jawaban mengalami percampuran teks antara skenario kebutuhan biaya sekolah dan skenario rekan kerja yang lebih dulu mendapat promosi jabatan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; teks opsi merupakan gabungan dua soal berbeda termasuk lanjutan batang soal promosi jabatan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3 pada dataset; meminta bantuan atasan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; meningkatkan kinerja agar mendapat promosi adalah sikap positif, meski teks bagian akhirnya terpotong ke opsi berikutnya."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; teks pinjaman teman tergabung dengan lanjutan frasa promosi jabatan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 2 pada dataset; mendesak kantor terpotong kalimatnya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Jejaring Kerja",
+        "pembeda_skor_5": "Meskipun peningkatan kinerja mencerminkan skor tinggi, dua narasi soal berbeda tercampur di batang soal dan opsi.",
+        "jebakan_umum": "Teks skenario biaya sekolah dan promosi jabatan saling menimpa akibat ekstraksi dua kolom PDF."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal dan opsi tercampur dari dua soal berbeda (biaya sekolah dan promosi jabatan).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1327",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Sebagai pegawai, hal terpenting yang mereka harus dilakukan menurut saya ...",
+    "gambar_url": null,
+    "opsi_a": "Melakukan pekerjaan dengan standar bagian",
+    "opsi_b": "Meminta teman lain untuk",
+    "opsi_c": "Patuh dan loyal kepada atasan melayaninya",
+    "opsi_d": "Melakukan pekerjaan seperti yang",
+    "opsi_e": "Melakukan yang Y bisa saya lakukan dan tidak melayani yang tidak bisa",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 3,
+      "C": 1,
+      "D": 2,
+      "E": 5
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Sebagai pegawai, hal terpenting",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong serta tersisipi kata dari soal pelayanan, dan beberapa pilihan jawabannya tercampur fragmen kalimat pelayanan pelanggan dengan huruf watermark OCR.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; bekerja dengan standar baik tercampur dengan kata \"bagian\"."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3 pada dataset; berisi fragmen meminta teman lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; patuh dan loyal kepada atasan tercampur kata \"melayaninya\"."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2 pada dataset; kalimat terpotong di tengah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; teks opsi tercampur kalimat soal pelayanan pelanggan dan mengandung huruf OCR menyusup (\"Y\")."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Pelayanan Publik & Profesionalisme",
+        "pembeda_skor_5": "Opsi skor 5 rusak secara struktur kalimat karena gabungan dua soal dan huruf OCR menyusup.",
+        "jebakan_umum": "Teks opsi dan batang soal tidak utuh untuk dinilai secara objektif."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal dan opsi terpotong serta tercampur dari dua soal berbeda dan mengandung huruf OCR menyusup.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1329",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Saya termasuk pegawai yang berprestasi di kantor saya. Suatu waktu, perusahaan",
+    "gambar_url": null,
+    "opsi_a": "Mendatangi dan menagihnya dengan uang bukan segalanya marah-marah",
+    "opsi_b": "Mungkin dia belum punya uang untuk dengan keluarga mengganti",
+    "opsi_c": "Mempertimbangkan tawaran tersebut",
+    "opsi_d": "Memanfaatkan adanya tawaran",
+    "opsi_e": "Mencarinya dan meminta penjelasan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 5,
+      "C": 4,
+      "D": 1,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "pegawai yang berprestasi di kantor saya",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong di tengah skenario pegawai berprestasi yang mendapat tawaran, sementara beberapa pilihan jawabannya tercampur dengan soal menagih utang.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 3 pada dataset; berisi fragmen menagih dengan marah-marah dan uang bukan segalanya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; berisi fragmen soal hutang-piutang yang tercampur frasa keluarga, tidak nyambung dengan batang soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; mempertimbangkan tawaran relevan dengan skenario pegawai berprestasi."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; memanfaatkan tawaran terpotong."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; meminta penjelasan terkait soal utang."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Opsi skor 5 berasal dari soal hutang-piutang yang tercampur dengan skenario tawaran kerja.",
+        "jebakan_umum": "Konteks dua soal berbeda saling bercampur di kolom opsi."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong dan opsi jawaban tercampur dengan soal menagih hutang.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1353",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Atasan saya tiba-tiba memberi saya tugas yang memaksa saya untuk bekerja lembur. Padahal saya telah berjanji akan mengantar anak saya ke acara ulang tahun temannya. Yang harus saya lakukan adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Menolak tugas yang diberikan atasan",
+    "opsi_b": "Menerima tugas dan membatalkan janji dengan baik",
+    "opsi_c": "Menyarankan kepada atasan untuk memberikan tugas kepada pegawai lain",
+    "opsi_d": "Menerima tugas dan kemudian meminta bantuan teman untuk mengerjakannya",
+    "opsi_e": "Menerima tugas, namun meminta ijin untuk mengantarkan anak terlebih dahulu dan kemudian kembali ke kantor untuk menyelesaikan tugas 100. Saya baru saja menerima penghargaan dari perusahaan atas kinerja saya yang baik. Saya akan ...",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 4,
+      "C": 3,
+      "D": 2,
+      "E": 5
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "tugas yang memaksa saya untuk bekerja lembur",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "berjanji akan mengantar anak saya",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal keseimbangan komitmen kerja lembur mendadak dan janji keluarga: opsi skor 5 memadukan izin mengantar anak sebentar lalu kembali menyelesaikan tugas lembur, namun teks soal nomor 100 bocor di akhir kalimatnya.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 1; menolak tugas atasan menunjukkan rendahnya komitmen terhadap kedinasan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4; menerima tugas dan membatalkan janji secara baik menunjukkan prioritas kerja meski mengorbankan janji keluarga."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3; menyarankan pengalihan tugas ke pegawai lain menghindari tanggung jawab langsung."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2; menerima tugas tetapi meminta teman mengerjakannya bukan penyelesaian mandiri."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5; solusi kompromi bertanggung jawab dengan tetap menuntaskan lembur setelah izin sebentar, meski ada kebocoran teks soal nomor 100 di akhir opsi."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Jejaring Kerja & Profesionalisme",
+        "pembeda_skor_5": "Mencari solusi jalan tengah (komunikasi izin yang terukur) tanpa mengabaikan penyelesaian tugas lembur.",
+        "jebakan_umum": "Langsung menolak lembur atau melempar pekerjaan ke rekan lain."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Teks opsi skor 5 mengalami kebocoran soal nomor 100 di bagian akhir (\"100. Saya baru saja menerima penghargaan...\").",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1355",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Dari data tersebut, berapakah median dari nilai yang diperoleh Dimas pada semester I yang lalu?",
+    "gambar_url": null,
+    "opsi_a": "Kondisi tenang dan santai",
+    "opsi_b": "Saat tidak ada seorangpun dalam ruangan",
+    "opsi_c": "Dengan ruangan nyaman dan dingin",
+    "opsi_d": "Apapun kondisinya saya berusaha sekuat tenaga",
+    "opsi_e": "Saya gunakan pikiran saya agarfokus pekerjaan bukan masalah tempat",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 1,
+      "C": 2,
+      "D": 4,
+      "E": 5
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "median dari nilai yang diperoleh Dimas",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Pertanyaan berasal dari soal statistika matematika (TIU), sedangkan kelima pilihan jawabannya berasal dari soal TKP tentang fokus kerja di berbagai kondisi ruangan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; kondisi tenang dan santai."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1 pada dataset; mensyaratkan ruangan sepi tanpa orang lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; bergantung pada kenyamanan ruangan dingin."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4 pada dataset; berusaha sekuat tenaga dalam kondisi apa pun."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; menjaga fokus pikiran tanpa mempermasalahkan tempat kerja, namun tidak sesuai dengan batang soal median nilai Dimas."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Opsi TKP konsisten (fokus kerja mengatasi kondisi lingkungan), tetapi batang soalnya tertukar dengan soal TIU matematika.",
+        "jebakan_umum": "Ketidaksesuaian total antara pertanyaan matematika dan pilihan jawaban perilaku kerja."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal tertukar dengan soal TIU statistika (median nilai Dimas) sehingga tidak cocok dengan seluruh opsi TKP.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TKP-1361",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Pimpinan menginginkan agar berita-berita yang sedang hangat dibicarakan dibuat sebuah kumpulan berita agar memudahkan dibaca nantinya, maka sebaiknya ...",
+    "gambar_url": null,
+    "opsi_a": "Saya buatkan kliping koran dengan jangka waktu tiap bulan",
+    "opsi_b": "Saya kumpulkan berita-berita dari internet internet dan saya bookmark tiap alamatnya",
+    "opsi_c": "Saya kumpulkan berita majalah dan koran yang berisi berita penting",
+    "opsi_d": "Saya bersama teman-teman menyimpan tiap koran dan Lmajalah ke rak-rak khusus",
+    "opsi_e": "Saya meminta OB untuk mengkliping koran yang penting",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "berita-berita yang sedang hangat dibicarakan",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "memudahkan dibaca nantinya",
+          "peran": "indikator_skor_tinggi"
+        }
+      ],
+      "pola_prediksi": "Soal adaptasi teknologi informasi dalam pengelolaan informasi pimpinan: mengumpulkan berita dari internet dan menyimpannya dengan bookmark digital jauh lebih cepat, rapi, dan mudah diakses ulang dibanding kliping fisik atau menyuruh OB.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4; membuat kliping koran bulanan masih tertinggal dalam kecepatan akses dibanding arsip digital."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5; memanfaatkan internet dan fitur bookmark alamat tautan berita merupakan solusi digital yang praktis, cepat, dan mudah diakses kembali."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3; mengumpulkan koran dan majalah fisik kurang efisien untuk pencarian cepat."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2; menyimpan fisik ke rak khusus tidak praktis untuk membaca berita hangat secara cepat."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1; melempar tugas instruksi pimpinan kepada OB menunjukkan kurangnya tanggung jawab dan inisiatif TIK."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Teknologi Informasi dan Komunikasi",
+        "pembeda_skor_5": "Pemanfaatan sumber daring dan fitur bookmark digital untuk efisiensi akses dan kerapian arsip.",
+        "jebakan_umum": "Masih mengandalkan kliping fisik konvensional atau melimpahkan pekerjaan kepada pegawai lain."
+      }
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TKP-1376",
+    "subtes": "TKP",
+    "topik_2026": "Pelayanan Publik",
+    "pertanyaan": "Suatu ketia anda ditugaskan di front office untuk melayani pelanggan, padahal sebelumnya anda tidak pernah bekerja di bagian tersebut, maka anda akan ...",
+    "gambar_url": null,
+    "opsi_a": "Segera belajar",
+    "opsi_b": "Asal bekerja",
+    "opsi_c": "Bekerja sebisanya",
+    "opsi_d": "Siap belajar dari apa yang nanti didapatkan dalam praktiknya",
+    "opsi_e": "Takut",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 2,
+      "C": 3,
+      "D": 5,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "ditugaskan di front office untuk melayani pelanggan",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "sebelumnya anda tidak pernah bekerja di bagian tersebut",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal adaptasi tugas baru pada lini pelayanan publik: sikap terbaik adalah kesiapan belajar langsung dalam praktik pelayanan dengan tekad memberi layanan optimal, bukan takut atau bekerja asal-asalan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4; segera belajar menunjukkan kemauan adaptasi yang baik meski belum menegaskan kesiapan belajar melalui praktik langsung."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 2; bekerja asal-asalan merugikan mutu pelayanan pelanggan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 3; bekerja sebisanya tanpa upaya belajar aktif menghambat standar pelayanan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5; siap belajar dari praktik pelayanan langsung menunjukkan mentalitas adaptif, tangguh, dan berorientasi pelayanan publik."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1; bersikap takut justru melumpuhkan kinerja di garda depan pelayanan."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Pelayanan Publik",
+        "pembeda_skor_5": "Kesiapan belajar aktif langsung di lapangan praktik saat ditempatkan pada unit pelayanan baru.",
+        "jebakan_umum": "Merasa canggung atau hanya bekerja seadanya karena belum berpengalaman di bidang tersebut."
+      }
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TKP-1378",
+    "subtes": "TKP",
+    "topik_2026": "Adaptasi TIK & Etika AI",
+    "pertanyaan": "Ketika banyak anggota tim kerja anda yang berbeda suku dengan anda, maka anda akan ...",
+    "gambar_url": null,
+    "opsi_a": "Bersikap toleran dan menghormati mereka",
+    "opsi_b": "Menjaga jarak dengan mereka",
+    "opsi_c": "Waspda dalam bersikap",
+    "opsi_d": "khawatir jika ucapan anda dapat menyinggung mereka",
+    "opsi_e": "meminta atsan untuk memindahkan anda ke tim kerja yang lain saja",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 4,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "anggota tim kerja anda yang berbeda suku",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal sosial budaya dalam keberagaman tim kerja: kunci skor tertinggi adalah bersikap toleran dan saling menghormati perbedaan suku demi kolaborasi tim yang harmonis.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5; sikap toleran dan menghormati keberagaman suku menjaga keharmonisan dan efektivitas kerja tim."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 2; menjaga jarak menghambat komunikasi dan kolaborasi tim."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3; terlalu waspada membuat hubungan kerja kaku dan penuh kecurigaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 4; memiliki kehati-hatian agar tidak menyinggung namun masih diliputi rasa khawatir berlebih."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "pasif_lempar_bola",
+          "alasan": "Skor 1; meminta pindah tim menunjukkan penolakan terhadap keberagaman sosial budaya."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Sosial Budaya",
+        "pembeda_skor_5": "Menunjukkan sikap inklusif, toleran, dan menghormati keragaman suku tanpa rasa canggung maupun eksklusif.",
+        "jebakan_umum": "Memilih sikap waspada berlebih atau menjaga jarak daripada keterbukaan yang toleran."
+      }
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TKP-1383",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Reza adalah seorang karyawan yang rajin.",
+    "gambar_url": null,
+    "opsi_a": "AndiA tetap saja akan terkena PHK baik jika ekonomi nasional lesu",
+    "opsi_b": "Mustahil karyawan serajin Reza kena rekan lain LPHK",
+    "opsi_c": "Saya tidak pernah marah Namun apa yang akan terjadi padamasa",
+    "opsi_d": "Saya marah jika memang diperlukan mendatang tak ada yang tahu ... untuk perbaikan kondisi agar lebih",
+    "opsi_e": "Saya cenderung lebih pemarah dari",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Reza adalah seorang karyawan yang rajin",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong pada kalimat awal soal silogisme PHK, sedangkan pilihannya bercampur antara kelanjutan soal PHK dan pilihan soal TKP tentang pengendalian kemarahan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 3 pada dataset; berisi fragmen soal PHK dengan huruf watermark OCR (\"AndiA\")."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 2 pada dataset; berisi fragmen soal PHK dengan huruf watermark OCR (\"LPHK\")."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Skor 5 pada dataset; menggabungkan pernyataan tidak pernah marah dengan potongan soal PHK."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "normatif_tanpa_solusi",
+          "alasan": "Skor 1 pada dataset; menggabungkan potongan soal PHK dengan kalimat soal marah."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "heroik_melanggar_sop",
+          "alasan": "Skor 4 pada dataset; berisi fragmen soal kecenderungan pemarah."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": {
+        "ranah_kompetensi": "Profesionalisme",
+        "pembeda_skor_5": "Seluruh opsi dan batang soal rusak akibat percampuran antara soal silogisme TIU (Reza/PHK) dan soal TKP (pengendalian amarah).",
+        "jebakan_umum": "Percampuran dua soal berbeda membuat konteks dan skor tidak valid."
+      }
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal dan seluruh opsi tercampur antara soal TIU (Reza/PHK) dan soal TKP (pengendalian marah) serta ada huruf OCR menyusup.",
+    "status_kurasi": "perlu_review"
+  }
+]

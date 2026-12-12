@@ -1,0 +1,1546 @@
+[
+  {
+    "id_soal": "TWK-2070",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Menteri-menteri negara adalah pembantu presiden. Hal tersebut diatur dalam UUD",
+    "gambar_url": null,
+    "opsi_a": "27 A ayat (1)",
+    "opsi_b": "22 C ayat (1)",
+    "opsi_c": "22 D ayat (1)",
+    "opsi_d": "pasal 16",
+    "opsi_e": "pasal 12",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Menteri-menteri negara adalah pembantu",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Menteri-menteri negara adalah pembantu presiden",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan pasal UUD 1945 tentang menteri negara sebagai pembantu presiden (Pasal 17 ayat (1)), namun pertanyaan terpotong dan pilihan jawaban tidak memuat Pasal 17.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 27A tidak dikenal dalam UUD 1945 dan tidak mengatur kedudukan menteri negara."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"22 C ayat (1)\") yang sebenarnya mengatur keanggotaan DPD, bukan menteri negara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 22D ayat (1) mengatur kewenangan DPD dalam mengajukan rancangan undang-undang."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 16 UUD 1945 mengatur pembentukan dewan pertimbangan presiden, bukan kedudukan menteri."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Pasal 12 UUD 1945 mengatur pernyataan keadaan bahaya oleh presiden."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong, opsi Pasal 17 ayat (1) tidak tersedia, kunci jawaban salah menunjuk Pasal 22C ayat (1), dan pembahasan dasar terpotong.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2073",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Amandemen UUD 1945 yang kedua dilakukan | | |",
+    "gambar_url": null,
+    "opsi_a": "19 Oktober 1999 | | |",
+    "opsi_b": "18 Agustus 2000",
+    "opsi_c": "DPRD | | | | -------------------------------------------- | --- | --- | -------- | --- | --- | | pada . ... | | |",
+    "opsi_d": "BPK | | | |",
+    "opsi_e": "MA | | |",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Amandemen UUD 1945 yang kedua dilakukan bahwa penjajahan tidak sesuai dengan pada 18 Agustus 2000. peri kemanusiaan dan peri keadilan.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Amandemen UUD 1945 yang kedua",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan tanggal pengesahan amandemen kedua UUD 1945 (18 Agustus 2000), namun batang soal dan beberapa pilihan tercampur tabel markdown serta nama lembaga negara.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tanggal 19 Oktober 1999 merupakan tanggal pengesahan amandemen pertama UUD 1945, disertai sisa tabel markdown."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Amandemen kedua UUD 1945 ditetapkan oleh MPR pada tanggal 18 Agustus 2000."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memuat nama lembaga DPRD bersama garis tabel markdown dan fragmen akhir pertanyaan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memuat nama lembaga BPK dan sisa tabel markdown yang tidak menjawab pertanyaan tanggal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Memuat nama lembaga MA dan sisa tabel markdown dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong dan tercampur tabel markdown, sedangkan beberapa opsi berisi nama lembaga dari soal lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2074",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Lembaga yang mempunyai wewenang untuk",
+    "gambar_url": null,
+    "opsi_a": "DPR | | | penjajahan diatas dunia. | | | |",
+    "opsi_b": "Pernyataan subjektif bangsa Indonesia | mengubah UUD 1945 adalah ... . | | | untuk menentang dan menghapus | | | | --------------------------- | --- | --- | --------------------------------------- | --- | --- | |",
+    "opsi_c": "Indonesia adalah negara besar yang | | |",
+    "opsi_d": "Indonesia menganut sistem politik luar | | | | ------------ | --- | --- | ------------------------------------------- | --- | --- | |",
+    "opsi_e": "Presiden | | | negeri yang bebas aktif. | | |",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Lembaga yang mempunyai wewenang untuk",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Lembaga yang mempunyai wewenang",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan lembaga yang berwenang mengubah UUD 1945 (MPR), tetapi batang soal terpotong dan seluruh pilihannya tercampur teks Pembukaan UUD 1945 serta tabel markdown.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "DPR merupakan lembaga legislatif pembentuk undang-undang, serta teksnya tercampur fragmen Pembukaan UUD 1945."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset meskipun teksnya tercampur pernyataan subjektif bangsa dan lanjutan batang soal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi fragmen pernyataan tentang Indonesia sebagai negara besar yang tidak relevan."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi fragmen politik luar negeri bebas aktif beserta garis tabel markdown."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Presiden tidak berwenang mengubah UUD 1945 seorang diri, dan teksnya tercampur fragmen lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong, opsi MPR tidak tersedia, seluruh opsi tercampur tabel markdown dan teks soal lain, serta pembahasan dasar terpotong.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2075",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Amandemen pertama UUD 1945 dilakukan | pada masa pemerintahan Presiden ... . | | | 9. | | | | ---------------------------------- | --- | --- | --- | --- | --- | Pasal 22C ayat (3) UUD 1945 amandemen |",
+    "gambar_url": null,
+    "opsi_a": "Susilo Bambang Yudoyono | | | berbunyi ... . | | | | --------------------------- | --- | --- | ----------- | --- | --- |",
+    "opsi_b": "Adurrahman Wahid A. DPD bersidang sedikitnya sekali dalam |",
+    "opsi_c": "J. Habibie | | | setahun | | | | ----------------- | --- | --- | ------- | --- | --- | B. DPD bersidang sedikitnya sekali dalam C. 3 ayat (1) dua tahun",
+    "opsi_d": "1 ayat (2) C. DPR bersidang sedikitnya sekali dalam",
+    "opsi_e": "2 ayat (2) setahun",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Amandemen pertama UUD 1945 dilakukan dalam setahun. pada masa Presiden B.J. Habibie.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Amandemen pertama UUD 1945",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan presiden yang menjabat saat amandemen pertama UUD 1945 (B.J. Habibie), tetapi batang soal dan pilihan jawaban bercampur dengan soal Pasal 22C ayat (3).",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Susilo Bambang Yudhoyono menjabat pada periode 2004–2014 setelah keempat amandemen selesai."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Abdurrahman Wahid menjabat saat amandemen kedua dan ketiga, disertai bocoran teks soal Pasal 22C."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Amandemen pertama UUD 1945 (19 Oktober 1999) berlangsung pada masa pemerintahan Presiden B.J. Habibie."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi nomor pasal 1 ayat (2) dan fragmen sidang DPR dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Berisi nomor pasal 2 ayat (2) dan sisa fragmen soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal dan seluruh opsi tercampur teks soal Pasal 22C ayat (3), tabel markdown, dan label pilihan lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2076",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Di bawah ini yang bukan merupakan pokok pikiran pembukaan UUD 1945 adalah ... .",
+    "gambar_url": null,
+    "opsi_a": "Negara Indonesia melindungi segenap",
+    "opsi_b": "Negara Indonesia hendak mewujudkan | | | | --- | --- | --- | --------------------------------------- | --- | --- | membatasi tugas dan wewenang badan- keadilan sosial bagi seluruh rakyat badan negara Indonesia.",
+    "opsi_c": "menjaga hubungan vertikal antarbadan",
+    "opsi_d": "Negara | Indonesia | berdasarkan | masyarakat Ketuhanan Yang Maha Esa menurut dasar",
+    "opsi_e": "Indonesia merupakan negara sosialis.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Keempat pokok pikiran yang terkandung dipilih dari dan oleh Hakim Agung. dalam Pembukaan UUD 1945 adalah sebagai",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "bukan merupakan pokok pikiran pembukaan UUD 1945",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal menanyakan pernyataan yang bukan termasuk empat pokok pikiran Pembukaan UUD 1945, tetapi pilihan jawaban dan kunci jawaban rusak akibat percampuran teks tabel.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Merupakan bagian dari pokok pikiran pertama Pembukaan UUD 1945 (persatuan)."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Tercampur garis tabel dan fragmen hukum dasar dengan pokok pikiran kedua (keadilan sosial)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Merupakan fragmen tentang hubungan vertikal antarbadan negara dari soal hukum dasar."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset meskipun isinya justru merupakan pokok pikiran keempat Pembukaan UUD 1945 (Ketuhanan Yang Maha Esa)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Secara substansi Indonesia adalah negara Pancasila, bukan negara sosialis, sehingga pernyataan ini bukan pokok pikiran UUD 1945."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Opsi jawaban tercampur tabel markdown dan soal lain; kunci jawaban keliru menunjuk pokok pikiran keempat alih-alih pernyataan negara sosialis.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TWK-2077",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Berikut ini yang bukan merupakan lembaga",
+    "gambar_url": null,
+    "opsi_a": "|",
+    "opsi_b": "MK |",
+    "opsi_c": "membentuk TKR tinggi negara adalah ... .",
+    "opsi_d": "membentuk lembaga sosial",
+    "opsi_e": "membentuk kepolisian negara | | | Presiden | | | | ------------------------------- | --- | --- | -------- | --- | --- |",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Lembaga-lembaga tinggi negara: secara vertikal maupun horizontal • Presiden antarorgan-organ (badan-badan) negara • DPR itu. • BPK",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "bukan merupakan lembaga",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Batang soal terpotong pada frasa \"Berikut ini yang bukan merupakan lembaga\", sementara pilihannya berisi pemisah tabel kosong, MK, dan hasil sidang PPKI.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "semantic_trap",
+          "alasan": "Hanya berisi karakter pemisah tabel kosong tanpa teks jawaban."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "role_mismatch",
+          "alasan": "Mahkamah Konstitusi merupakan lembaga tinggi negara hasil amandemen UUD 1945."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Menggabungkan pembentukan TKR dengan penggalan akhir batang soal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "true_but_irrelevant",
+          "alasan": "Memuat frasa pembentukan lembaga sosial yang merupakan fragmen soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset meskipun teksnya menggabungkan pembentukan kepolisian negara, tabel rusak, dan nama Presiden."
+        }
+      ],
+      "jalur_kilat_tiu": null,
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pertanyaan terpotong, opsi berisi pemisah tabel dan fragmen hasil sidang PPKI, serta pembahasan dasar tercampur materi lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1735",
+    "subtes": "TIU",
+    "topik_2026": "Soal Cerita Kuantitatif",
+    "pertanyaan": "Della membeli gaun pesta seharga Rp 156.000. Ia mendapat diskon sebesar 5A%. Berapa rupiah yang harus dibayar Della?",
+    "gambar_url": null,
+    "opsi_a": "Rp 150.000",
+    "opsi_b": "Rp 146.700",
+    "opsi_c": "Rp 148.200",
+    "opsi_d": "Rp 148.400",
+    "opsi_e": "Rp 148. 600",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Besarnya diskon = 5% × Rp 156.000 = Rp 7800 Jadi, yang harus dibayar Della adalah Rp 156.000 – Rp 7800 = Rp 148.200",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Rp 156.000",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "diskon sebesar 5A%",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal aritmetika sosial menghitung harga setelah diskon (Harga awal dikurangi persen diskon), namun persentase diskon pada batang soal mengandung karakter OCR keliru (\"5A%\").",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hasil pembulatan yang tidak sesuai dengan perhitungan persentase diskon dari Rp156.000."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Selisih pengurangan keliru karena salah menghitung nilai diskon."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Jika diskon yang dimaksud adalah 5% sesuai pembahasan dasar, potongan Rp7.800 menghasilkan harga bayar Rp148.200."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan penjumlahan atau pembulatan pada digit ratusan."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan perhitungan digit ratusan disertai spasi berlebih pada penulisan nominal."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Hitung diskon 5% × 156.000 = 7.800, lalu kurangkan dari harga awal: 156.000 - 7.800 = 148.200.",
+        "trik_cepat": "Harga bayar = 95% × 156.000; hitung 10% = 15.600, ambil setengahnya (5% = 7.800), kurangkan dari 156.000 menjadi 148.200.",
+        "estimasi_detik": 25
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Persentase diskon pada teks pertanyaan tertulis \"5A%\" (huruf A menyusup dari watermark OCR), sedangkan pembahasan dasar menggunakan 5%.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1736",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Jumlah yang harus dibayar untuk satu tiket dewasa dan dua tiket anak-anak adalah Rp 165.000. jika harga sebuah tiket dewasa adalah Rp 30.000 lebih mahal daripada sebuah tiket anak-anak, berapakah harga sebuah tiket anak-anak?",
+    "gambar_url": null,
+    "opsi_a": "Rp 55.000",
+    "opsi_b": "Rp 60.000",
+    "opsi_c": "Rp 25.000 1",
+    "opsi_d": "Rp 45.000",
+    "opsi_e": "Rp 50.000",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Misalkan: Harga tiket dewasa = x Harga tiket anak-anak = y Harga tiket dewasa = y + Rp 30.000 Kalimat matematikanya menjadi: x + 2y = 165.000 (y + 30.000) + 2y = 165.000 3y + 30.000 = 165.000 3y = 135.000 y = 45.000 jadi, harga tiket anak-anak adalah Rp 45.000. (D ) X 1 16",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "satu tiket dewasa dan dua tiket anak-anak adalah Rp 165.000",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "Rp 30.000 lebih mahal",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal sistem persamaan linear dua variabel (SPLDV): substitusikan selisih harga tiket dewasa ke persamaan total biaya untuk memperoleh harga satu tiket anak-anak.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Nilai ini muncul jika selisih Rp30.000 dibagi dua secara keliru atau tertukar dengan harga rata-rata."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Nilai ini terjadi jika total Rp165.000 dikurangi Rp30.000 lalu hanya dibagi dua alih-alih dibagi tiga."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Nilai terlalu kecil dan mengandung sisa angka OCR di akhir nominal."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dengan memisalkan tiket anak = y dan dewasa = y + 30.000, diperoleh 3y + 30.000 = 165.000 sehingga y = Rp45.000."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan perhitungan pembagian 135.000 dengan 3."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "x = y + 30.000 dan x + 2y = 165.000 -> 3y + 30.000 = 165.000 -> 3y = 135.000 -> y = 45.000.",
+        "trik_cepat": "Buang selisih Rp30.000 dari total (165.000 - 30.000 = 135.000), lalu bagi rata ke 3 tiket (135.000 / 3 = 45.000).",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1737",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Jika x= dan y = 16%, manakah pertnyataan berikut yang benar? 16",
+    "gambar_url": null,
+    "opsi_a": "x > y",
+    "opsi_b": "x < y",
+    "opsi_c": "x = y",
+    "opsi_d": "hubungan x dan tidak dapat ditentukan",
+    "opsi_e": "x ≠ y",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "= ∶ Y 16 100 1 100 = × 16 16 Jika x dan y kita bagi 4, maka: 100 25 = 16.16 64 Sehingga x < y.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "y = 16%",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "pertnyataan berikut yang benar",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal perbandingan kuantitatif antara x dan y, namun angka pembilang pecahan x hilang saat ekstraksi sehingga nilai x hanya tertulis \"x= ... 16\".",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tidak dapat dipastikan lebih besar karena nilai x pada batang soal tidak lengkap."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (x < y) yang mengasumsikan x = 1/16 (6,25%) dibandingkan dengan y = 16%."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "x tidak sama dengan y jika x bernilai 1/16."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Secara teknis hubungan tidak dapat ditentukan dari teks soal yang terpotong, meskipun pembahasan mengasumsikan x = 1/16."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya menyatakan ketidaksamaan tanpa menentukan arah perbandingannya."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Jika x = 1/16 = 6,25% dan y = 16% = 16/100, maka x < y.",
+        "trik_cepat": "Ubah 1/16 ke persen (~6,25%), langsung terlihat lebih kecil dari 16%.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Nilai pecahan x pada batang soal hilang pembilangnya (hanya tertulis \"x= ... 16\") dan pembahasan dasar juga rusak.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1738",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Seorang petani dengan cara manual dapat menggarap sawah seluas 600 m2 selama 6 jam dan jika menggunakan traktor, waktu yang dibutuhkan hanya 3 jam saja. Pada suatu saat, setelah menggunakan traktor Sselama 1 jam 30 menit, traktor tersebut rusak dan petani tersebut harus menyelesaikan secara manual dengan menggunakan cangkul. Berapa lama waktu yang diperlukan untuk menyelesaikan pekerjaan tersebut?",
+    "gambar_url": null,
+    "opsi_a": "3 jam 0 menit",
+    "opsi_b": "1 jam 30 menit",
+    "opsi_c": "2 jam 30 menit",
+    "opsi_d": "6 jam 0 menit",
+    "opsi_e": "4 jam 30 menit",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Setelah dikerjakan dengan traktor selama 1.30, maka lahan yang tinggal 300 m2. Waktu yang diperlukan untuk menyelesaikannya adalah 300m2/100 = 3 jam.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "600 m2 selama 6 jam",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "traktor, waktu yang dibutuhkan hanya 3 jam",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "1 jam 30 menit",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal perbandingan berbalik nilai pada pekerjaan: hitung porsi lahan yang sudah selesai oleh traktor, lalu kalikan sisa porsi lahan dengan waktu kerja manual penuh.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Traktor selesai 1,5/3 = 1/2 bagian lahan; sisa 1/2 bagian dikerjakan manual membutuhkan 1/2 × 6 jam = 3 jam 0 menit."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Merupakan waktu kerja traktor yang sudah berlalu atau sisa waktu jika tetap memakai traktor, bukan cara manual."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pengurangan waktu manual dengan waktu kerja traktor."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Merupakan waktu total pekerjaan manual dari nol tanpa memperhitungkan separuh lahan yang sudah digarap traktor."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Menambahkan waktu traktor 1 jam 30 menit ke waktu sisa manual 3 jam, padahal pertanyaan menanyakan waktu menyelesaikan sisa pekerjaan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Kecepatan manual = 600/6 = 100 m2/jam; traktor = 600/3 = 200 m2/jam. Dalam 1,5 jam traktor menggarap 300 m2. Sisa 300 m2 / 100 = 3 jam.",
+        "trik_cepat": "1,5 jam dari 3 jam = setengah selesai. Setengah sisa × 6 jam manual = 3 jam.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1740",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Sebuah gedung memiliki lima lantai. Salah satu diantara kelima lantai tersebut hanya memiliki dua ruangan. Empat lantai lainnya masing-masing memiliki empat ruangan. Jika = tiga kali jumlah lantai gedung, dan B = jumlah ruangan di dalam gedung, maka ...",
+    "gambar_url": null,
+    "opsi_a": "A sama dengan B",
+    "opsi_b": "Hubungan antara A dan B tidak dapat ditentukan",
+    "opsi_c": "A lebih besar daripada B",
+    "opsi_d": "A lebih kecil daripada B",
+    "opsi_e": "A tidak sama dengan B",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "A = 3 × jumlah lantai = 3 × 5 = 15 B = jumlah ruangan = (4 × 4) + 2 = 18.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "lima lantai",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "Empat lantai lainnya masing-masing memiliki empat ruangan",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal perbandingan kuantitatif antara A (3 × jumlah lantai) dan B (total ruangan), namun huruf \"A\" pada definisi A hilang di teks soal dan kunci jawaban bertentangan dengan pembahasan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "A = 15 sedangkan B = 18 sehingga nilainya tidak sama."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset yang menyatakan hubungan tidak dapat ditentukan, padahal pembahasan menghitung A = 15 dan B = 18 (A < B)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terbalik karena 15 lebih kecil daripada 18."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Secara matematis benar bahwa A (15) lebih kecil daripada B (18) menurut hitungan pembahasan dasar."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Benar tidak sama tetapi kurang spesifik dibanding perbandingan lebih kecil."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "A = 3 × 5 = 15; B = (4 × 4) + 2 = 18, sehingga A < B.",
+        "trik_cepat": "Hitung cepat 3×5 = 15 dan 4×4+2 = 18, bandingkan langsung: 15 < 18.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Simbol \"A\" sebelum tanda \"=\" hilang di batang soal dan kunci jawaban dataset tidak konsisten dengan pembahasan dasar.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1741",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Usia rata-rata sekelompok orang yang terdiri atas akuntan dan pengacara adalah 40 tahun. Jika usia rata-rata para akuntan adalah 35 tahun dan usia rata-rata para pengacarAa adalah 5 tahun, berapakah perbandingan antara jumlah akuntan dan jumlah pengacara?",
+    "gambar_url": null,
+    "opsi_a": "2:03",
+    "opsi_b": "2:01",
+    "opsi_c": "3:02",
+    "opsi_d": "3:01",
+    "opsi_e": "1:03",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dengan mencoba tiap option, didaptakan perbandingan 2 : 1, sehingga jika dihitung [(2 × 35) + 50]/3 = 40. (B) 4+9+7+5+y",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Usia rata-rata sekelompok orang",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "40 tahun",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal rata-rata gabungan (aligasi), namun usia rata-rata pengacara pada batang soal terpotong menjadi \"5 tahun\" (seharusnya 50 tahun) dan format rasio pada pilihan berubah menjadi format jam.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Menghasilkan rata-rata gabungan di atas 40 tahun jika usia pengacara 50 tahun."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dengan asumsi usia pengacara 50 tahun sesuai pembahasan, selisih (50-40):(40-35) = 10:5 = 2:1 (tertulis 2:01 akibat format Excel)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Rasio ini tidak menghasilkan rata-rata gabungan tepat 40 tahun."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Rasio 3:1 menghasilkan rata-rata gabungan 38,75 tahun."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Rasio terbalik sehingga bobot pengacara lebih besar dan rata-rata menjadi 46,25 tahun."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "(35a + 50p)/(a + p) = 40 -> 35a + 50p = 40a + 40p -> 10p = 5a -> a/p = 2/1.",
+        "trik_cepat": "Metode aligasi: |50 - 40| : |40 - 35| = 10 : 5 = 2 : 1.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Angka usia rata-rata pengacara terpotong menjadi \"5 tahun\" (seharusnya 50 tahun) dan seluruh opsi rasio terkonversi format jam Excel (2:01, 2:03, dst.).",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1742",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Mita adalah karyawan pada perusahaan tekstil yang bertugas menyimpan data kenaikan produksi selama 5 periode. Setelah dicari, Mita menemukan empat data kenaikan, yaitu 4%, 9%, 7%, dan 5%. Satu data lagi, yaitu data ke-5. Jika Mita hanya ingat bahwa rata-rata hitung dan median dari lima data tersebut adalah sama, mAaka kenaikan produksi yang mungkin pada periode kelima adalah berkisar antara ...",
+    "gambar_url": null,
+    "opsi_a": "0 sampai 10%",
+    "opsi_b": "5% sampai 15%",
+    "opsi_c": "10% sampai 15%",
+    "opsi_d": "10% sampai 20%",
+    "opsi_e": "15% sampai 20%",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "= Me x = 5 1 5× =Me 5 1 N Min.5+ x=5 5 x = 5 1 Max. 5+ x=7 5 x = 10",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "4%, 9%, 7%, dan 5%",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "rata-rata hitung dan median dari lima data tersebut adalah sama",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal statistika menentukan batas nilai data kelima agar rata-rata sama dengan median: uji nilai median terkecil (5%) dan terbesar (7%) dari data yang sudah diurutkan (4, 5, 7, 9).",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Data terurut tanpa x adalah 4, 5, 7, 9; jika x <= 5 maka median = 5 sehingga (25+x)/5 = 5 -> x = 0%; jika x >= 7 maka median = 7 sehingga (25+x)/5 = 7 -> x = 10%."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Hanya benar jika median harus 7 atau lebih, melewatkan kemungkinan x berada di bawah 5%."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Jika x di antara 10% dan 15%, rata-rata > 7% sedangkan median tetap 7%."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Rentang melebihi 10% membuat rata-rata lebih besar daripada mediannya."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Rentang 15% sampai 20% menghasilkan rata-rata 8%–9% sedangkan median tetap 7%."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Urutkan 4, 5, 7, 9. Kasus median=5 (x<=5): (25+x)/5=5 -> x=0. Kasus median=7 (x>=7): (25+x)/5=7 -> x=10. Rentang 0% sampai 10%.",
+        "trik_cepat": "Jumlah 4 data = 25. Untuk 5 data, total = 5 × median. Median min=5 -> total 25 -> x=0; median max=7 -> total 35 -> x=10.",
+        "estimasi_detik": 30
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1743",
+    "subtes": "TIU",
+    "topik_2026": "Soal Cerita Kuantitatif",
+    "pertanyaan": "Seseorang mengendarai motornya sejauAh 40 km ke tempat kerjanya setiap hari dalam waktu 55 menit. Pada suatu hari ia berangkat terlambat 7 menit. Dengan kecepatan berapakah ia harus berkendaraan agar sampai pada waktu yang sama dengan waktu biasanya?",
+    "gambar_url": null,
+    "opsi_a": "48 km/jam",
+    "opsi_b": "50 km/jam",
+    "opsi_c": "80 km/jam",
+    "opsi_d": "60 km/jam",
+    "opsi_e": "65 km/jam",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Terlambat 7 menit berarti waktu tempuh tinggal 48 menit, sehingga: 40 40.60 v= = 48 / 60 48 40.10 5.10 = = =50 km/jam 8 1",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "40 km",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "55 menit",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "terlambat 7 menit",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal kecepatan-jarak-waktu: kurangi waktu tempuh normal dengan keterlambatan untuk mendapat sisa waktu dalam jam, lalu bagi jarak dengan sisa waktu tersebut.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tertukar antara nilai sisa waktu (48 menit) dengan besar kecepatannya."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Sisa waktu tempuh = 55 - 7 = 48 menit = 4/5 jam, sehingga kecepatan = 40 / (4/5) = 50 km/jam."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan pembagian waktu atau menganggap waktu tempuh hanya 30 menit."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Terjadi jika waktu tempuh diasumsikan menjadi 40 menit."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Estimasi keliru akibat salah mengonversi menit ke jam."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "t = 55 - 7 = 48 menit = 0,8 jam. v = 40 / 0,8 = 50 km/jam.",
+        "trik_cepat": "48 menit = 4/5 jam. Kecepatan = 40 × 5/4 = 50 km/jam.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1745",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "1/8 dari seluruh siswa mengikuti tiga ekstrakulikuler: renang, basket dan senam. ½ siswa Nmengikuti ekskul renang, 5/7 mengikuti ekskul senam, dan ¾ siswa ikut ekskul basket. Jika semua siswa wajib mengikuti ekskul, berapa bagianb dari siswa tersebut yang hanya mengikuti dua ekskul saja?",
+    "gambar_url": null,
+    "opsi_a": "19/56",
+    "opsi_b": "56/112",
+    "opsi_c": "39/112",
+    "opsi_d": "89/112",
+    "opsi_e": "89/56",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dilogikakan, maka diperoleh: 1 1 −a−b− + O2 8 3 1 −a−c− + 4 8 S5 1 −b−c− + 7 8 1 a+b+c + =1 A 8 1 3 5 2 + + − a+b+c − =1 Y2 4 7 8 1 1 5 + + − a+b+c =1 2 2 7 N 5 1−1+ =(a+b+c) 7 5 a+b+c = 7",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "1/8 dari seluruh siswa",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "hanya mengikuti dua ekskul saja",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal himpunan tiga irisan (Diagram Venn): jumlahkan seluruh peserta tiap himpunan lalu kurangi total siswa dan dua kali irisan ketiganya untuk mendapat irisan tepat dua himpunan.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Nilai terlalu kecil untuk jumlah siswa yang hanya mengikuti tepat dua ekstrakurikuler."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Setara dengan 1/2 yang tidak sesuai dengan penjumlahan pecahan 1/2 + 5/7 + 3/4."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hasil pengurangan pecahan yang keliru."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"89/112\"), padahal perhitungan Diagram Venn (1/2 + 5/7 + 3/4 - 1 - 2/8) menghasilkan 5/7 = 80/112."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Nilai pecahan lebih besar dari 1 (lebih dari 100% siswa), yang mustahil untuk bagian himpunan."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "n(tepat 2) = (1/2 + 5/7 + 3/4) - 1 - 2(1/8) = (28+40+42)/56 - 1 - 14/56 = 40/56 = 5/7 = 80/112.",
+        "trik_cepat": "Jumlahkan 1/2 + 3/4 - 2/8 = 1, tersisa 5/7 bagian (80/112).",
+        "estimasi_detik": 35
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Kunci jawaban dataset (89/112) tidak sesuai dengan hasil perhitungan maupun pembahasan dasar (5/7 = 80/112) dan terdapat huruf OCR menyusup di teks soal.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1746",
+    "subtes": "TIU",
+    "topik_2026": "Penalaran Analitis",
+    "pertanyaan": "Angka ketujuh dari sederetan angka adalah 45. Selisih angka pertama adalah 7, demikian pula angka-angka selanjutnya mempunyai selisih 7 dari angka sebelumnya. Berapakah nilai angka yang berada pada urutan keempat?",
+    "gambar_url": null,
+    "opsi_a": "122",
+    "opsi_b": "94",
+    "opsi_c": "66",
+    "opsi_d": "45",
+    "opsi_e": "50",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Rumus bentuk aritmatika deret itu adalah Un = a + (n - 1)b Dimana: Un = suku ke-n a = suku pertama b = beda diketahui: U7 = 45, n = 7 dan b = -7, maka: I U7 = a + (7 - 1) (-7) 45 = a – 42 a = 87 Jadi, nilai suku ke-4: U4 = 87 + (4 - 1) (-7) = 87 – 21 = 66",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Angka ketujuh dari sederetan angka adalah 45",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "selisih 7 dari angka sebelumnya",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "urutan keempat",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal barisan aritmetika dengan beda 7: dari suku ke-7 mundur 3 langkah ke suku ke-4 dengan menambah 3 × 7 atau mengurangi 3 × 7 sesuai pilihan yang tersedia.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Angka terlalu besar; terjadi jika melangkah terlalu banyak suku dari 45."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Merupakan nilai suku pertama (87 + 7) atau selisih langkah yang berlebih."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Dengan barisan menurun ber-beda -7 dan U7 = 45, maka U4 = 45 + 3(7) = 66."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Merupakan nilai suku ketujuh yang sudah diketahui di soal."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Tidak sesuai dengan kelipatan selisih 7 dari angka 45."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "U7 = a + 6(-7) = 45 -> a = 87. U4 = 87 + 3(-7) = 66.",
+        "trik_cepat": "Dari U7 ke U4 berjarak 3 langkah × 7 = 21. Karena suku ke-4 lebih besar (barisan turun), 45 + 21 = 66.",
+        "estimasi_detik": 20
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1749",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Bahan katun lebih baik daripada bahan nilon. Bahan yang lebih baik, lebih tahan lama daAn lebih mahal. Kesimpulan yang tepat adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Bahan nilon lebih tahan lama dan lebih mahal daripada bahan katun.",
+    "opsi_b": "Bahan nilon tidak lebih tahan lama,. Tetapi lebih mahal daripada bahan katun.",
+    "opsi_c": "Bahan nilon tidak lebih tahan lama dan tidak lebih mahal daripada bahan katun.",
+    "opsi_d": "Bahan nilon lebih tahan lama, tetapi tidak lebih mahal daripada bahan katun.",
+    "opsi_e": "Bahan nilon sama tahan lama dan sama mahalnya dengan bahan katun.",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "- Bahan yang lebih baik lebih tahan lama dan lebih mahal. - Bahan katun lebih baik daripada bahan nilon. Maka bahan nilon tidak lebih tahan lama danL tidak lebih mahal daripada bahan katun.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Bahan katun lebih baik daripada bahan nilon",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "lebih tahan lama daAn lebih mahal",
+          "peran": "indikator_skor_tinggi"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme transitif perbandingan: terapkan sifat \"lebih baik -> lebih tahan lama dan lebih mahal\" secara terbalik untuk membandingkan nilon terhadap katun.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Membalikkan premis perbandingan sehingga menyimpulkan nilon lebih unggul daripada katun."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Benar pada aspek ketahanan lama, tetapi salah menyimpulkan nilon lebih mahal."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena katun lebih baik daripada nilon, maka nilon tidak lebih tahan lama dan tidak lebih mahal daripada katun."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Salah menyimpulkan nilon lebih tahan lama meskipun benar pada bagian harga."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menyamakan kedua bahan padahal premis menyatakan ketimpangan kualitas."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Katun > Nilon dalam kualitas; kualitas berbanding lurus dengan tahan lama & harga, jadi Nilon tidak lebih tahan lama dan tidak lebih mahal dari Katun.",
+        "trik_cepat": "Katun unggul di dua sifat (tahan lama, mahal) -> Nilon kalah di keduanya (\"tidak lebih ... dan tidak lebih ...\").",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1750",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Semua yang berbunga adalah tanaman. Sebagian tanaman warnanya indah. Kesimpulan yang tepat adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Semua yang bYerbunga warnanya tidak indah.",
+    "opsi_b": "Semua yang warnanya tidak indah adalah tanaman.",
+    "opsi_c": "Semua tanaman adalah berbunga.",
+    "opsi_d": "SebagiaNn yang berbunga warnanya tidak indah.",
+    "opsi_e": "Semua yang warnanya tidak indah, tidak berbunga.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sebagian tanaman warnanya indah, artinya sebagian tanaman warnanya tidak indah. Semua yang berbunga adalah tanaman, maka sebagian yang berbunga warnanya tidak indah.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua yang berbunga adalah tanaman",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "Sebagian tanaman warnanya indah",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme kategoris: dari \"Semua B adalah T\" dan \"Sebagian T adalah Indah\", tidak dapat disimpulkan secara pasti bahwa sebagian B tidak indah (kesalahan logika kuantor).",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggeneralisasi menjadi \"semua\" padahal premis kedua hanya menyebut \"sebagian\"."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Membalik premis secara tidak sah menjadi \"semua yang warnanya tidak indah adalah tanaman\"."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Membalik premis universal pertama (\"Semua B adalah T\" tidak berarti \"Semua T adalah B\")."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset, meskipun secara logika formal \"Sebagian T indah\" tidak menjamin ada B yang tidak indah (bisa saja semua B indah)."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menarik kesimpulan universal negatif yang tidak didukung oleh kedua premis."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Secara logika formal: B subset T, sebagian T indah -> tidak ada kesimpulan pasti tentang B dan indah (pembahasan sumber memakai asumsi komplementer).",
+        "trik_cepat": "Cek diagram himpunan: lingkaran Berbunga di dalam Tanaman bisa seluruhnya berada di dalam area Indah, sehingga kesimpulan tidak pasti.",
+        "estimasi_detik": 25
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Cacat logika silogisme pada kunci jawaban dan pembahasan dasar (memaksakan kesimpulan partikular negatif dari dua premis tanpa irisan pasti) serta ada typo OCR.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1751",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Semua penipu pandai bicara dan ramah. Tuan M tidak ramah, tetapi pandai bicara. Kesimpulan yang tepat adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Tuan M seorang penipu yang pandai bicara.",
+    "opsi_b": "Tuan M seorang penipu yang tidak ramah.",
+    "opsi_c": "Tuan M seorang penipu yang pandai bicara dan tidak ramah.",
+    "opsi_d": "Tuan M bukan seorang penipu, meskipun pandai bicara.",
+    "opsi_e": "Tuan M buka seorang penipu yang ramah.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Syarat seseorang disebut penipu adOa 2 (dua) yaitu pandai bicara dan ramah. Jika salah satu syarat tidak terpenuhi, maka orang tersebut bukanlah penipu.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Semua penipu pandai bicara dan ramah",
+          "peran": "konteks_inti"
+        },
+        {
+          "frasa": "Tuan M tidak ramah",
+          "peran": "jebakan_negasi_atau_dikotomi"
+        }
+      ],
+      "pola_prediksi": "Soal silogisme modus tollens dengan syarat konjungsi (\"pandai bicara DAN ramah\"): jika salah satu syarat tidak terpenuhi, maka subjek bukan anggota himpunan tersebut.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Hanya memenuhi satu syarat (pandai bicara) tidak cukup menjadikan seseorang penipu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Bertentangan dengan premis pertama yang mensyaratkan semua penipu itu ramah."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tetap menyimpulkan sebagai penipu padahal syarat ramah dilanggar."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Karena tidak ramah, syarat konjungsi \"pandai bicara dan ramah\" gagal terpenuhi sehingga Tuan M bukan seorang penipu."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Menyebut Tuan M ramah padahal premis kedua menyatakan Tuan M tidak ramah."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "P -> (B ∧ R). Diketahui ¬R, maka ¬(B ∧ R), sehingga dengan modus tollens disimpulkan ¬P (bukan penipu).",
+        "trik_cepat": "Syarat \"DAN\" wajib terpenuhi semua; satu saja gagal (\"tidak ramah\"), langsung simpulkan \"bukan penipu\".",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": false,
+    "catatan_review": null,
+    "status_kurasi": "verified"
+  },
+  {
+    "id_soal": "TIU-1759",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "SELASA : KAMIS = ... : ... ditampung oleh selokan, jika tinggi",
+    "gambar_url": null,
+    "opsi_a": "Januari : Maret selokan 0,2 m.",
+    "opsi_b": "Menit : Jam",
+    "opsi_c": "Jam : Hari",
+    "opsi_d": "6,75 m3",
+    "opsi_e": "Gelap : Terang",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dua hari setelah hari Selasa adalah hari Negara Uni Soviet. (C) Kamis.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "SELASA : KAMIS",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal analogi kata yang batang soal dan pilihannya tercampur dengan soal volume selokan, serta kunci jawaban tidak mencerminkan selisih dua hari.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "partial_rule_match",
+          "alasan": "Januari ke Maret berjarak dua bulan (sepadan dengan Selasa ke Kamis yang berjarak dua hari), namun tercampur teks selokan."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Menit adalah satuan di bawah jam, bukan selisih lompatan dua satuan yang setara."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"Jam : Hari\") yang hubungan tingkat satuannya tidak setara dengan lompatan dua hari (Selasa ke Kamis)."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi angka volume \"6,75 m3\" dari soal cerita selokan yang tercampur."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Merupakan hubungan antonim, bukan lompatan urutan waktu."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Selasa + 2 hari = Kamis; padanan terdekat adalah Januari + 2 bulan = Maret.",
+        "trik_cepat": "Hitung lompatan urutan hari (+2) untuk mencari lompatan bulan yang setara (+2).",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal, opsi, dan pembahasan dasar tercampur fragmen soal volume selokan dan sejarah Uni Soviet; kunci jawaban tidak tepat.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1760",
+    "subtes": "TIU",
+    "topik_2026": "Soal Cerita Kuantitatif",
+    "pertanyaan": "DINIHARI : SENJA = ... : ...",
+    "gambar_url": null,
+    "opsi_a": "Kakak : Anak",
+    "opsi_b": "x < 1",
+    "opsi_c": "x > -9 C. 26 km",
+    "opsi_d": "x > 9",
+    "opsi_e": "Menit : Detik",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Lawan dari dinihari adalah senja. negeri.” Hal ini juga telah diungkapapkan Lawan dari siang malam. (C) dHalam teks.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "DINIHARI : SENJA",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal analogi antonim waktu (\"DINIHARI : SENJA\"), namun sebagian besar pilihan jawaban dan kunci jawabannya tercampur dengan soal pertidaksamaan aljabar serta jarak.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hubungan kekerabatan atau urutan usia, bukan antonim waktu."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi pertidaksamaan aljabar \"x < 1\" dari soal lain."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset yang isinya justru pertidaksamaan \"x > -9\" dan jarak \"26 km\" akibat percampuran kolom."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi pertidaksamaan aljabar \"x > 9\" dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Hubungan satuan waktu bertingkat, bukan lawan kata waktu."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Dinihari berlawanan dengan senja (pagi sangat awal vs petang), sehingga dicari pasangan antonim waktu yang sepadan (misalnya siang : malam).",
+        "trik_cepat": "Cari pasangan kata yang berlawanan fase waktu dalam satu hari.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Opsi jawaban tercampur soal pertidaksamaan matematika dan jarak; opsi \"Siang : Malam\" yang disebut di pembahasan tidak ada.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1764",
+    "subtes": "TIU",
+    "topik_2026": "Soal Cerita Kuantitatif",
+    "pertanyaan": "Dursasana bekerja selama 6 jam/hari.",
+    "gambar_url": null,
+    "opsi_a": "Tunjuk",
+    "opsi_b": "Campur jam berapakah ia selesai?",
+    "opsi_c": "Kolot",
+    "opsi_d": "Pilih Jika dia mulai bekerja jam 08.00, maka",
+    "opsi_e": "TakA pilih-pilih",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Jam 08.00 + 6 = 14.00.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "Dursasana bekerja selama 6 jam/hari",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal perhitungan jam selesai kerja terpotong dan masuk ke kolom pilihan, sedangkan pilihan yang tersedia berisi kata sifat/kerja dari soal antonim/sinonim.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi kata \"Tunjuk\" dari soal verbal lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi kata \"Campur\" yang tergabung dengan akhir pertanyaan (\"jam berapakah ia selesai?\")."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi kata \"Kolot\" dari soal verbal lain."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi kata \"Pilih\" yang tergabung dengan lanjutan kalimat soal (\"Jika dia mulai bekerja jam 08.00, maka\")."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"TakA pilih-pilih\") yang bukan merupakan jam selesai kerja (14.00)."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Jam mulai 08.00 + lama kerja 6 jam = pukul 14.00.",
+        "trik_cepat": "Tambahkan langsung 8 + 6 = 14 (pukul 14.00).",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Lanjutan pertanyaan masuk ke opsi B dan D, sedangkan seluruh opsi dan kunci jawaban berisi kata-kata dari soal sinonim/antonim.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1767",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Jika x = 2,4 – 1,98 + 0,009 dan y = 5,08,",
+    "gambar_url": null,
+    "opsi_a": "111, -212",
+    "opsi_b": "-111, 101",
+    "opsi_c": "Mencari sumber kegagalan saya",
+    "opsi_d": "-111, -212",
+    "opsi_e": "-101, 111",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Karena x = 2,4 – 1,98 + 0,009 = 0,429 7(G) + 4 = 11(K) dan 9(I) + 4 = 13(M). (B) dan y = 5,08, maka x < y.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "x = 2,4 – 1,98 + 0,009",
+          "peran": "angka_atau_syarat"
+        },
+        {
+          "frasa": "y = 5,08",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal perbandingan bilangan desimal antara x dan y, namun pertanyaannya terpotong dan seluruh pilihan jawabannya berasal dari soal deret angka serta TKP.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi pasangan angka deret dari soal lain."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset yang isinya justru pasangan deret angka (-111, 101) karena kolom opsi tertukar."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi potongan kalimat dari soal TKP."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi pasangan angka deret dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi pasangan angka deret dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "x = 2,4 - 1,98 + 0,009 = 0,429; y = 5,08, sehingga x < y.",
+        "trik_cepat": "Taksir cepat: 2,4 - 2 ≈ 0,4; jelas jauh lebih kecil dari y = 5,08.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pertanyaan terpotong dan seluruh opsi berisi deret angka serta teks TKP dari soal lain.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1769",
+    "subtes": "TIU",
+    "topik_2026": "Silogisme",
+    "pertanyaan": "Diketahui lamanya belajar mandiri siswa sebanding dengan nilai ujian. Jika siswa",
+    "gambar_url": null,
+    "opsi_a": "112,5 jam/hari",
+    "opsi_b": "24 jam/hari",
+    "opsi_c": "18 jam/hari",
+    "opsi_d": "8 jam/hari 60. 212, 101, 111, 212, -101, -111, -212, -",
+    "opsi_e": "6 jam/hari 101, ..., ...",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "× 12=8 (D) 90",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "lamanya belajar mandiri siswa sebanding dengan nilai ujian",
+          "peran": "konteks_inti"
+        }
+      ],
+      "pola_prediksi": "Soal perbandingan senilai antara jam belajar dan nilai ujian, namun batang soal terpotong dan pilihan jawaban bercampur dengan soal deret angka.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Angka jam belajar per hari tidak masuk akal melebihi 24 jam."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Nilai 24 jam/hari tidak sesuai dengan perbandingan pada pembahasan."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Kesalahan perbandingan berbalik nilai atau faktor pengali."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset (\"8 jam/hari\") yang sesuai dengan perhitungan 60/90 × 12 pada pembahasan, meskipun teks opsi bocor ke soal deret angka."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Teks opsi tercampur lanjutan deret angka dari soal lain."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Gunakan perbandingan senilai: (nilai target / nilai awal) × jam awal = (60/90) × 12 = 8 jam/hari.",
+        "trik_cepat": "60/90 = 2/3, lalu 2/3 × 12 = 8 jam/hari.",
+        "estimasi_detik": 15
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Batang soal terpotong sebelum menyebut angka nilai dan jam belajar; opsi D dan E bocor ke soal deret angka nomor 60.",
+    "status_kurasi": "perlu_review"
+  },
+  {
+    "id_soal": "TIU-1771",
+    "subtes": "TIU",
+    "topik_2026": "Soal Cerita Kuantitatif",
+    "pertanyaan": "Suatu mobil menempuh jarak 7 km dalam",
+    "gambar_url": null,
+    "opsi_a": "20 km bercabang.",
+    "opsi_b": "22 km",
+    "opsi_c": "Tanaman A adalah pohon yang 15 menit. Berapakah rata-rata jarak berakar dan tidak bercabang. Itempuh mobil dalam 1 jam?",
+    "opsi_d": "Tanaman A adalah bukan pohon",
+    "opsi_e": "Tanaman A adalah bukan pohon",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Kecepatan mobil = 7 km/15 menit tidak suka matematika, artinya sebagian = 7 km/0,25 jam = 28 km/jam. Jadi, rata-rata jarak btempuh mobil dalam pandai berbahasa Arab. (B) 1 jam adalah 28 km.",
+    "xray_pola": {
+      "kata_kunci": [
+        {
+          "frasa": "jarak 7 km dalam",
+          "peran": "angka_atau_syarat"
+        }
+      ],
+      "pola_prediksi": "Soal kecepatan rata-rata terpotong dan masuk ke salah satu pilihan, sementara pilihan lainnya dan kunci jawaban berasal dari soal silogisme tanaman.",
+      "analisis_opsi": [
+        {
+          "opsi": "A",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Menggabungkan angka 20 km dengan fragmen kata \"bercabang.\" dari soal silogisme."
+        },
+        {
+          "opsi": "B",
+          "tipe_pengecoh": "procedural_trap",
+          "alasan": "Angka 22 km tidak sesuai dengan kecepatan 7 km per 15 menit (28 km/jam)."
+        },
+        {
+          "opsi": "C",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Tercampur teks silogisme tanaman dengan lanjutan pertanyaan kecepatan mobil."
+        },
+        {
+          "opsi": "D",
+          "tipe_pengecoh": "overgeneralization_or_fallacy",
+          "alasan": "Berisi kesimpulan silogisme tanaman dari soal lain."
+        },
+        {
+          "opsi": "E",
+          "tipe_pengecoh": "kunci_terbaik",
+          "alasan": "Mengikuti kunci jawaban dataset berupa teks silogisme tanaman yang tidak relevan dengan pertanyaan jarak 28 km."
+        }
+      ],
+      "jalur_kilat_tiu": {
+        "cara_baku": "Kecepatan = 7 km / 15 menit = 7 km / 0,25 jam = 28 km/jam, sehingga jarak 1 jam adalah 28 km.",
+        "trik_cepat": "1 jam = 4 × 15 menit, jadi jarak = 4 × 7 km = 28 km.",
+        "estimasi_detik": 10
+      },
+      "kalibrasi_tkp": null
+    },
+    "perlu_review_manual": true,
+    "catatan_review": "Pertanyaan terpotong ke opsi C, opsi jawaban dan kunci jawaban tertukar dengan soal silogisme tanaman, dan opsi 28 km tidak tersedia.",
+    "status_kurasi": "perlu_review"
+  }
+]

@@ -25,17 +25,26 @@ const PERAN_DEFAULT_CATATAN = {
 function normalizeSoalItem(raw) {
 	const item = { ...raw };
 
-	// 1. Jika field X-Ray diletakkan datar di root (tanpa pembungkus xray_json), bungkus ke xray_json
+	// 1. Jika field X-Ray memakai nama alternatif (`xray_pola` / `xray`) atau diletakkan datar di root, bungkus ke xray_json
+	const rawXraySource = item.xray_json ?? item.xray_pola ?? item.xray;
 	let xray =
-		typeof item.xray_json === 'string'
+		typeof rawXraySource === 'string'
 			? (() => {
 					try {
-						return JSON.parse(item.xray_json);
+						return JSON.parse(rawXraySource);
 					} catch {
 						return null;
 					}
 				})()
-			: item.xray_json;
+			: rawXraySource;
+
+	if (item.xray_pola !== undefined) delete item.xray_pola;
+	if (item.xray !== undefined) delete item.xray;
+
+	if (xray && typeof xray === 'object' && item.perlu_review_manual !== undefined && xray.perlu_review_manual === undefined) {
+		xray = { ...xray, perlu_review_manual: Boolean(item.perlu_review_manual) };
+		delete item.perlu_review_manual;
+	}
 
 	if (!xray && (item.kata_kunci || item.analisis_opsi)) {
 		xray = {

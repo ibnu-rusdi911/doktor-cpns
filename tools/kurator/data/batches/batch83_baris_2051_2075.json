@@ -1,0 +1,1460 @@
+[
+  {
+    "id_soal": "TKP-0858",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Nonton film pada saat jam kantor menurut Anda sudah memiliki saya...",
+    "gambar_url": null,
+    "opsi_a": "Boleh saja",
+    "opsi_b": "Tidak boleh",
+    "opsi_c": "Boleh asal pimpinan menyetujui",
+    "opsi_d": "Boleh asal pekerjaan sudah selesai",
+    "opsi_e": "Boleh asal tidak ketahuan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Disiplin kerja dan integritas waktu: menolak aktivitas hiburan pribadi pada jam kerja demi menjaga profesionalisme, meski terdapat sisa teks OCR di akhir pertanyaan.",
+    "kata_kunci": [
+      {
+        "frasa": "Nonton film pada saat jam kantor",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Membenarkan hiburan pribadi saat jam kerja melanggar disiplin pegawai."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tegas menolak pelanggaran disiplin jam kerja tanpa kompromi."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mencari pembenaran persetujuan pimpinan tidak sesuai etika penggunaan jam kerja."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menganggap boleh saat pekerjaan selesai (skor 4) tetap kurang tepat di jam kantor aktif."
+      },
+      "E": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Berbuat curang selama tidak ketahuan (skor 3) mencerminkan rendahnya integritas."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Menolak secara tegas menonton film pada saat jam kantor.",
+      "jebakan_umum": "Terdapat sisa teks OCR dari kolom lain di akhir kalimat pertanyaan sehingga perlu tinjauan manual."
+    }
+  },
+  {
+    "id_soal": "TKP-0859",
+    "subtes": "TKP",
+    "topik_2026": "Pelayanan Publik",
+    "pertanyaan": "Ketika berkunjung ke kantor klien yang akan Anda audit, Anda mendapatkan uang dari klien",
+    "gambar_url": null,
+    "opsi_a": "Menerimanya sepanjang tidak diketahui oleh",
+    "opsi_b": "Mengembalikan dengan halus",
+    "opsi_c": "Marah karena klien telah berusaha menyogok pimpinan untuk Anda",
+    "opsi_d": "Menolak bila disuruh atasan",
+    "opsi_e": "Menolak karena Anda tahu itu gratifikasi",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 1,
+      "B": 5,
+      "C": 3,
+      "D": 2,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Integritas anti-gratifikasi: mengembalikan pemberian uang dari klien audit secara halus namun tegas sesuai kode etik pelayanan publik.",
+    "kata_kunci": [
+      {
+        "frasa": "kantor klien yang akan Anda audit",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "mendapatkan uang dari klien",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Menerima uang dari objek audit melanggar aturan anti-gratifikasi dan kalimatnya terpotong OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menolak dan mengembalikan gratifikasi secara halus namun tetap menjaga etika profesional."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Bersikap emosional (skor 3) kurang elegan serta mengandung sisa teks OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menunggu perintah atasan untuk menolak menunjukkan integritas yang belum mandiri."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menolak karena sadar itu gratifikasi (skor 4) sangat baik, selisih tipis dengan tindakan mengembalikan secara santun."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Pelayanan Publik",
+      "pembeda_skor_5": "Mengembalikan uang pemberian klien audit secara halus sebagai bentuk integritas.",
+      "jebakan_umum": "Terdapat potongan kalimat dan kebocoran teks OCR pada beberapa opsi sehingga perlu tinjauan manual."
+    }
+  },
+  {
+    "id_soal": "TKP-0860",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Sehubungan dengan pekerjaan Anda, kantor Anda memeberikan jatah uang makan sebesar Rp.500.000,- untuk makan siang setiap harinya. Uang tersebut akan diganti seusai dengan bukti pembayaran makan siang. Namun menurut Anda makan siang Anda selama ini tidak sebesar facebook untuk mengetahui kabar terbaru dari jumlah tersebut. Oleh karena itu Anda akan... kerabat dan kawan saya",
+    "gambar_url": null,
+    "opsi_a": "Tetap makan dengan jumlah tersebut demi mendapatkan uang reimburse",
+    "opsi_b": "Makan dengan jumlah yang secukupnya kekeliruan, lalu melakukan aktifitas lain menurut Anda",
+    "opsi_c": "Makan secukupnya tapi memalsukan kwitansinya",
+    "opsi_d": "Makan secukupnya dengan kwitansi yang sebenarnya",
+    "opsi_e": "Ikut bagaimana rekan saya yang lain saja sekaligus latihan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 4,
+      "C": 1,
+      "D": 5,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kejujuran dan akuntabilitas keuangan: menggunakan anggaran makan siang secukupnya dan mengklaim sesuai kwitansi riil, meski soal tercampur teks OCR.",
+    "kata_kunci": [
+      {
+        "frasa": "bukti pembayaran makan siang",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menghabiskan plafon demi reimburse (skor 3) kurang mencerminkan efisiensi anggaran."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Makan secukupnya baik (skor 4), tetapi kalimat tercampur sisa teks OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Memalsukan kwitansi merupakan pelanggaran integritas dan tindak kecurangan."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jujur, efisien, dan akuntabel dengan melampirkan kwitansi pengeluaran yang sebenarnya."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Ikut-ikutan rekan kerja tanpa prinsip integritas pribadi serta terdapat sisa teks OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Makan secukupnya dan melaporkan klaim sesuai kwitansi yang sebenarnya.",
+      "jebakan_umum": "Kalimat pertanyaan dan beberapa opsi tercampur teks OCR kolom sebelah sehingga perlu tinjauan manual."
+    }
+  },
+  {
+    "id_soal": "TKP-0861",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Tugas Anda harus diselesaikan dalam satu sampai berhasil minggu. Maka Anda akan...",
+    "gambar_url": null,
+    "opsi_a": "Menyelesaikan tugas yang lainnya dulu lebih yang lebih dekat batas waktunya",
+    "opsi_b": "Menumpuk tugas tersebut pada daftar tugas Anda",
+    "opsi_c": "Membiarkan tugas tersebut hingga Anda tergerak untuk menyelesaikannya",
+    "opsi_d": "Menyelesaikan tugas tersebut manakala sudah ditagih oleh atasan Anda",
+    "opsi_e": "Menyelesaikan tugas jika ada yang membantu dengan pekerjaan itu Anda",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Manajemen prioritas dan tenggat waktu: mendahulukan penyelesaian tugas yang batas waktunya lebih dekat secara terencana.",
+    "kata_kunci": [
+      {
+        "frasa": "Tugas Anda harus diselesaikan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menerapkan skala prioritas berdasarkan urgensi tenggat waktu agar semua tugas selesai tepat waktu."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mencatat dalam daftar tugas (skor 4) membantu pengorganisasian, namun tanpa eksekusi prioritas langsung."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menunggu suasana hati berisiko menyebabkan keterlambatan penyelesaian tugas."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menunggu ditagih atasan menunjukkan kurangnya inisiatif dan tanggung jawab."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Bergantung pada bantuan orang lain (skor 3) mengurangi kemandirian kerja."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Menyusun prioritas dengan menyelesaikan tugas yang lebih dekat tenggat waktunya.",
+      "jebakan_umum": "Terdapat sisipan kata OCR pada kalimat pertanyaan dan susunan kata di beberapa opsi."
+    }
+  },
+  {
+    "id_soal": "TKP-0862",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Suatu hari Anda sedang rapat bersama para orang lain pimpinan, salah seorang pimpinan mengeluarkan pendapatnya. Namun Anda tidak setuju dengan pendapat tersebut, maka Anda akan... pemandangan, maka yang terlintas pertama kali",
+    "gambar_url": null,
+    "opsi_a": "Langsung mengeluarkan pendapat Anda juga dalam pikiran Anda untuk digambar ialah... walau ia pimpinan",
+    "opsi_b": "Menutup mulut karena tidak mau membantah pimpinan",
+    "opsi_c": "Mengiyakan saja untuk menyetujui pendapat pimpinan tersebut",
+    "opsi_d": "Meninggalkan ruangan rapat karena Anda geram dengan pimpinan Anda",
+    "opsi_e": "Biasa saja karena hal tersebut sudah sering terjadi",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Keberanian menyampaikan gagasan secara konstruktif dalam rapat meski berbeda pendapat dengan pimpinan, dengan catatan teks soal tercampur OCR.",
+    "kata_kunci": [
+      {
+        "frasa": "tidak setuju dengan pendapat tersebut",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berani menyampaikan pendapat secara terbuka demi kualitas keputusan rapat, meski kalimatnya tercampur OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Berdiam diri tidak memberikan kontribusi pemikiran bagi forum."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengiyakan tanpa kesesuaian pendapat (skor 3) hanya bersifat formalitas."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Meninggalkan ruangan karena emosi melanggar etika rapat profesional."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Bersikap tenang (skor 4) baik, namun belum menyampaikan gagasan alternatif."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Tetap berani menyampaikan pendapat dalam rapat walaupun berbeda dengan pimpinan.",
+      "jebakan_umum": "Teks pertanyaan dan opsi kunci tercampur kalimat soal menggambar akibat OCR dua kolom."
+    }
+  },
+  {
+    "id_soal": "TKP-0863",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Jika Anda diminta untuk menggambar",
+    "gambar_url": null,
+    "opsi_a": "Gunung",
+    "opsi_b": "Sawah",
+    "opsi_c": "Lautan",
+    "opsi_d": "Pantai",
+    "opsi_e": "Kardus",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 3,
+      "C": 2,
+      "D": 1,
+      "E": 5
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal proyeksi/kreativitas terpotong pada proses OCR: seluruh pertanyaan tidak utuh sehingga bobot skor perlu diverifikasi dari naskah asli.",
+    "kata_kunci": [
+      {
+        "frasa": "diminta untuk menggambar",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Pilihan objek alam umum (skor 4 pada sumber), konteks soal terpotong OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Pilihan objek pemandangan sawah (skor 3 pada sumber), konteks soal tidak utuh."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Pilihan objek lautan (skor 2 pada sumber), memerlukan naskah lengkap untuk validasi."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Pilihan objek pantai (skor 1 pada sumber), konteks instruksi hilang."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan pola pikir kreatif/berbeda dari objek klise (skor 5 pada kunci sumber), perlu verifikasi naskah lengkap."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Memilih objek non-klise sesuai kunci sumber, namun pertanyaan terpotong.",
+      "jebakan_umum": "Kalimat pertanyaan terpotong akibat kebocoran OCR dua kolom sehingga konteks utuh hilang."
+    }
+  },
+  {
+    "id_soal": "TKP-0864",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Saya sedang tidak dalam kondisi fit untuk bahwa saya adalah pendukung tim lemah bekerja, sikap saya…",
+    "gambar_url": null,
+    "opsi_a": "Izin kepada atasan saya untuk pulang beristirahat",
+    "opsi_b": "Beristirahat sejenak dengan harapan dapat sudah diprediksikan demikian lebih sehat nantinya",
+    "opsi_c": "Melimpahkan pekerjaan kepada teman lalu tidak setia kawan izin kepada atasan untuk pulang",
+    "opsi_d": "Tetap bekerja semampu saya",
+    "opsi_e": "Menyuruh teman saya untuk mengerjakan pekerjaan saya",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 4,
+      "C": 1,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kepatuhan prosedur dan tanggung jawab saat sakit: meminta izin resmi kepada atasan untuk beristirahat agar pemulihan optimal dan pekerjaan tetap terkelola.",
+    "kata_kunci": [
+      {
+        "frasa": "tidak dalam kondisi fit",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti prosedur izin resmi kepada atasan agar kondisi pulih dan koordinasi kerja tetap terjaga."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Beristirahat sejenak (skor 4) baik jika ringan, namun kalimatnya tercampur teks OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Melimpahkan tugas tanpa koordinasi yang jelas serta kalimat tercampur OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Memaksakan diri bekerja tanpa kondisi fit berisiko menurunkan kualitas kerja."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menyuruh teman mengerjakan tugas (skor 3) tanpa izin atasan melanggar alur tanggung jawab."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Meminta izin secara resmi kepada atasan untuk pulang beristirahat.",
+      "jebakan_umum": "Teks pertanyaan dan beberapa opsi tercampur potongan kalimat OCR dari kolom sebelah."
+    }
+  },
+  {
+    "id_soal": "TKP-0865",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Tim bola voli unit kami diperkirakan akan kalah",
+    "gambar_url": null,
+    "opsi_a": "Lebih baik diam karena sadar akan kekuatan tim kami",
+    "opsi_b": "Berusaha bersembunyi agar tidak diketahui",
+    "opsi_c": "Tetap memberikan dukungan dengan penuh dan semangat",
+    "opsi_d": "Jika tim kami kalah tidaklah mengapa, karena",
+    "opsi_e": "Memberikan dukungan daripada saya dicap",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 2,
+      "B": 3,
+      "C": 4,
+      "D": 5,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Semangat kebersamaan dan dukungan tim: naskah pertanyaan dan opsi terpotong OCR sehingga kalimat pada kunci skor 5 tidak lengkap.",
+    "kata_kunci": [
+      {
+        "frasa": "Tim bola voli unit kami",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Berdiam diri tidak memberikan dukungan moral bagi rekan setim."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Bersembunyi (skor 3 pada sumber) menunjukkan sikap menghindar dari solidaritas tim."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Tetap memberi dukungan penuh semangat (skor 4 pada sumber), bernilai positif tinggi."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tercatat sebagai skor 5 pada kunci sumber, namun kalimatnya terpotong di tengah sehingga wajib direview manual."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mendukung hanya karena takut dicap buruk tidak tulus serta kalimat terpotong."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Kunci sumber berada pada penerimaan sportif kekalahan tim, namun teks terpotong.",
+      "jebakan_umum": "Potongan kalimat akibat OCR menyebabkan opsi kunci tidak lengkap."
+    }
+  },
+  {
+    "id_soal": "TKP-0866",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Bagi saya untuk menjadi pegawai negeri perlu sipil yang sukses, saya harus melakukan ?",
+    "gambar_url": null,
+    "opsi_a": "Mengikuti perintah dan arahan",
+    "opsi_b": "Melakukan pekerjaan yang terbaik penengah dengan standar kinerja yang tinggi",
+    "opsi_c": "Mengembangkan hal-hal baru yang belum pernah diciptakan sebelumnya",
+    "opsi_d": "Menciptakan hubungan baik dengan setiap orang, rekan kerja dan pimpinan",
+    "opsi_e": "Bekerja sesuai dengan ketentuan yang telah ditetapkan oleh pimpinan C. Membiarkan saja isu berkembang",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 2,
+      "B": 5,
+      "C": 1,
+      "D": 4,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Etos kerja unggul dan berorientasi mutu: melakukan pekerjaan terbaik dengan standar kinerja yang tinggi.",
+    "kata_kunci": [
+      {
+        "frasa": "pegawai negeri",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Sekadar mengikuti perintah tanpa standar mutu unggul belum optimal."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berorientasi pada hasil terbaik dan standar kinerja tinggi, meski terdapat sisa kata OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Fokus pada hal baru tanpa dasar kinerja standar (skor 1 pada sumber)."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Membangun relasi baik sangat penting (skor 4), tetapi kinerja tetap menjadi inti profesionalisme."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Bekerja sesuai ketentuan baik (skor 3), namun kalimatnya tercampur opsi soal lain."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Melakukan pekerjaan terbaik dengan standar kinerja yang tinggi.",
+      "jebakan_umum": "Terdapat sisipan kata dan potongan opsi dari soal lain akibat OCR dua kolom."
+    }
+  },
+  {
+    "id_soal": "TKP-0867",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Teman kantor saya adalah orangtua sesungguhnya salah seorang siswa SMA yang lulus",
+    "gambar_url": null,
+    "opsi_a": "Berpendapat teman saya mempunyai Anggota tim kerja memperlihatkan sikap hak untuk mengatur acaranya tidak peduli dengan tugas yang diemban.",
+    "opsi_b": "Meminta teman saya untuk mempertimbangkan keberangkatannya ke luar kota",
+    "opsi_c": "Meminta teman saya untuk membatalkan rencananya ke luar kota yang tidak serius dari tim kerja",
+    "opsi_d": "Anaknya disuruh mengambil ijazah itu secara langsung agar diberi sanksi",
+    "opsi_e": "Memahami bahwa seringkali terjadi acara yang bersamaan waktu",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 5,
+      "C": 3,
+      "D": 1,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Komunikasi persuasif dan kepedulian rekan kerja: mengajak teman mempertimbangkan ulang rencana ke luar kota ketika ada agenda penting yang berbenturan.",
+    "kata_kunci": [
+      {
+        "frasa": "Teman kantor saya",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menghormati hak teman (skor 4), tetapi kalimat tercampur teks OCR soal lain."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengajak mempertimbangkan ulang secara bijak tanpa memaksa atau menghakimi."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Meminta membatalkan secara langsung terkesan memaksa dan tercampur teks OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Menyarankan sanksi terhadap pihak keluarga tidak relevan dengan ranah kerja."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Sekadar memahami tanpa memberi masukan konstruktif."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Meminta teman mempertimbangkan kembali rencananya secara persuasif.",
+      "jebakan_umum": "Konteks akhir pertanyaan terpotong dan beberapa opsi tercampur teks OCR soal lain."
+    }
+  },
+  {
+    "id_soal": "TKP-0868",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Teman saya meminjam sepeda motor",
+    "gambar_url": null,
+    "opsi_a": "Mengatakan bahwa sepeda motor melanjutkan studi di provinsi lain atas biaya tersebut adalah pinjaman kantor. Saat ini saya baru saja dikaruniai",
+    "opsi_b": "Meminjami sepeda motor dengan bayi kembar yang masih membutuhkan mengutip bayaran",
+    "opsi_c": "Mengatakan bahwa saya tidak berani meminjamkan karena bukan milik saya B. Menerima tawaran tersebut dengan",
+    "opsi_d": "Mengantarkan teman ke tempat kerja konsekuensi mengikutkan keluarga tanpa pemilik motor",
+    "opsi_e": "Menolak untuk meminjami sepeda motor tersebut saya dengan tambahan biaya hidup",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 1,
+      "C": 5,
+      "D": 2,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Integritas menjaga amanah barang pinjaman: menolak meminjamkan barang yang bukan milik pribadi secara jujur dan tegas.",
+    "kata_kunci": [
+      {
+        "frasa": "meminjam sepeda motor",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menjelaskan status barang kantor (skor 3), namun kalimat tercampur teks OCR soal studi."
+      },
+      "B": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Mengambil keuntungan pribadi dari barang pinjaman melanggar integritas dan tercampur OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Jujur dan amanah menolak meminjamkan barang karena bukan hak milik pribadi, meski ada sisa teks OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menggunakan kendaraan tanpa izin pemilik melanggar amanah dan tercampur teks OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menolak meminjamkan sudah tepat (skor 4), tetapi terdapat sisa teks OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Menolak secara tegas karena barang tersebut bukan milik pribadi.",
+      "jebakan_umum": "Seluruh opsi dan pertanyaan mengalami kebocoran teks OCR dari soal lain."
+    }
+  },
+  {
+    "id_soal": "TKP-0869",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Menurut saya, sepuluh tahun setelah saya diangkat sebagai PNS, saya akan menjadi ? izin mendahului",
+    "gambar_url": null,
+    "opsi_a": "Pejabat struktural atau tenaga fungsional yang profesional dalam bidangnya yang belum",
+    "opsi_b": "Bukan PNS lagi harus dijaga kerahasiaannya. Ketika saya berada",
+    "opsi_c": "PNS masih sebagai pelaksana di unit kantor, saya ... yang pertama kali saya diterima A. Suka",
+    "opsi_d": "Belum tahu karena sepenuhnya tergantung pada nasib masukan dalam rangka pengembangan tugas baru saya",
+    "opsi_e": "PNS masih sebagai pelaksana di unit B. Membicarakan hal-hal lain yang tidak lain yang sesuai dengan kompetensi ada kaitannya dengan tugas baru saya saya C. Membatasi",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 2,
+      "C": 3,
+      "D": 1,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Visi pengembangan karier ASN: menargetkan diri menjadi pejabat struktural atau tenaga fungsional yang profesional di bidangnya.",
+    "kata_kunci": [
+      {
+        "frasa": "sepuluh tahun setelah saya diangkat sebagai PNS",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Memiliki orientasi karier yang jelas, visioner, dan berfokus pada profesionalisme jabatan."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Tidak memiliki komitmen jangka panjang sebagai ASN dan tercampur teks OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Kurang memiliki target peningkatan kompetensi (skor 3) serta tercampur OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menyerahkan masa depan sepenuhnya pada nasib tanpa perencanaan karier."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Tetap sesuai kompetensi (skor 4), tetapi kalah visioner dibanding target jabatan profesional dan tercampur OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Memiliki visi jelas menjadi pejabat struktural atau fungsional yang profesional.",
+      "jebakan_umum": "Teks pertanyaan dan seluruh opsi tercampur teks soal lain akibat OCR dua kolom."
+    }
+  },
+  {
+    "id_soal": "TKP-0870",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Saya ditugaskan pimpinan untuk menjadi menyangkut ke hal-hal tugas baru saya notulen dalam rapat Badan Pertimbangan Jabatan dan Kepangkatan. Respon saya senang bila mereka mulai adalah ? membicarakan tugas baru saya",
+    "gambar_url": null,
+    "opsi_a": "Berusaha menghindari rekan yang membujuk untuk mengetahui hasil bila mereka sudah mulai menyinggung keputusan rapat tugas baru saya",
+    "opsi_b": "Dengan bangga saya akan menceritakan kepada rekan sejawat saya hasil keputusan rapat dalam bidang yang saya senangi, maka saya :",
+    "opsi_c": "Memberitahukan anggota keluarga A. Mengalahkan tentang hasil keputusan rapat meningkatkan diri",
+    "opsi_d": "Memberitahu sahabat saya dikantor tentang hasil keputusan rapat B. Tidak ikut kompetisi",
+    "opsi_e": "Tidak akan membocorkan hasil keputusan rapat karena bukan menang wewenang saya D. Berusaha keras mengalahkan pesaing dengan mencari kelemahan mereka",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 1,
+      "C": 3,
+      "D": 2,
+      "E": 5
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Integritas menjaga kerahasiaan informasi jabatan: tidak membocorkan hasil keputusan rapat Baperjakat karena bukan kewenangannya.",
+    "kata_kunci": [
+      {
+        "frasa": "notulen dalam rapat Badan Pertimbangan Jabatan dan Kepangkatan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menghindari bujukan rekan (skor 4) baik, namun kurang tegas dibanding penolakan berbasis kewenangan."
+      },
+      "B": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Membanggakan diri dengan membocorkan rahasia rapat melanggar kode etik."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Membocorkan rahasia kedinasan kepada keluarga (skor 3 pada sumber) melanggar aturan."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Memberitahu sahabat di kantor tetap merupakan pelanggaran kerahasiaan jabatan."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menjaga kerahasiaan rapat secara tegas sesuai batas kewenangan, meski tercampur teks OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Menolak membocorkan hasil keputusan rapat karena bukan kewenangannya.",
+      "jebakan_umum": "Pertanyaan dan seluruh opsi tercampur fragmen soal lain akibat OCR dua kolom."
+    }
+  },
+  {
+    "id_soal": "TKP-0871",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Ketika saya naik sepeda motor di jalan mendekati gedung kantor, saya melihat khawatir akan kalah kepala kantor berjalan kaki, saya akan :",
+    "gambar_url": null,
+    "opsi_a": "Mengurangi kecepatan sambil mengucapkan salam laksanakan, saya akan :",
+    "opsi_b": "Berhenti meminta izin untuk mendahului melaksanakan kegiatan tersebut",
+    "opsi_c": "Berhenti sambil menawari untuk membonceng sebelum memulai kegiatan",
+    "opsi_d": "Melewati begitu saja",
+    "opsi_e": "Mengurangi kecepatan sambil minta",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Sopan santun dan kepedulian terhadap pimpinan/rekan: berhenti dan menawarkan tumpangan dengan santun saat melihat kepala kantor berjalan kaki.",
+    "kata_kunci": [
+      {
+        "frasa": "kepala kantor berjalan kaki",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Mengucapkan salam baik (skor 4), namun menawarkan tumpangan lebih menunjukkan empati."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Berhenti hanya untuk izin mendahului kurang menunjukkan kepedulian."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan etika, penghormatan, dan kepedulian nyata dengan berhenti menawarkan tumpangan."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Melewati begitu saja mencerminkan kurangnya sopan santun di lingkungan kerja."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Kalimat terpotong OCR (skor 3 pada sumber) sehingga maknanya tidak lengkap."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Berhenti dan menawari kepala kantor untuk membonceng secara santun.",
+      "jebakan_umum": "Teks pertanyaan dan opsi tercampur kata sisa OCR dari kolom lain."
+    }
+  },
+  {
+    "id_soal": "TKP-0872",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Agar suatu kegiatan berhasil saya",
+    "gambar_url": null,
+    "opsi_a": "Minta bimbingan guru dalam",
+    "opsi_b": "Mempelajari jenis kegiatan tersebut",
+    "opsi_c": "Mencontoh orang lain yang sukses mengerjakan pekerjaan serupa",
+    "opsi_d": "Menyesuaikan dengan kondisi yang sedang berjalan",
+    "opsi_e": "Menggunakan cara yang biasa saya pakai",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 5,
+      "C": 2,
+      "D": 4,
+      "E": 1
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kesiapan kerja dan pembelajaran mandiri: mempelajari jenis kegiatan terlebih dahulu agar pelaksanaannya berhasil.",
+    "kata_kunci": [
+      {
+        "frasa": "Agar suatu kegiatan berhasil",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Meminta bimbingan (skor 3) baik, namun kalimatnya terpotong OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Inisiatif belajar mandiri untuk memahami karakteristik kegiatan sebelum mengeksekusi."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Sekadar mencontoh orang lain tanpa memahami konteks kegiatan kurang adaptif."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menyesuaikan dengan kondisi berjalan (skor 4) penting, tetapi pemahaman awal tetap utama."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Terpaku pada cara lama menghambat peningkatan kualitas hasil."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Mempelajari jenis kegiatan tersebut secara mendalam sebelum bertindak.",
+      "jebakan_umum": "Kalimat pertanyaan dan salah satu opsi terpotong pada proses OCR."
+    }
+  },
+  {
+    "id_soal": "TKP-0873",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Ketika terkait pada suatu kesanggupan memperbaiki kelemahan diri, tetapi belum untuk melakukan hal tertentu, pada juga tampak hasilnya. Pada akhirnya saya : umumnya saya:",
+    "gambar_url": null,
+    "opsi_a": "Menolak kegiatan lain sebelum tugas terselesaikan",
+    "opsi_b": "Lebih banyak melakukan kegiatan lain yang baru",
+    "opsi_c": "Hanya melakukan kegiatan yang",
+    "opsi_d": "Membenci diri sendiri",
+    "opsi_e": "Meratapi diri sendiri relevan dengan kegiatan utama D. Melakukan kegiatan lain sekedar sebagai selingan 19. Untuk mencapai tujuan kelompok yang E. Dalam waktu yang sama, melakukan berbagai kegiatan orang lain mau bekerja dengan baik",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 1,
+      "C": 5,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Fokus dan komitmen penyelesaian tugas: mengutamakan aktivitas yang relevan dengan kegiatan utama yang sedang dikerjakan.",
+    "kata_kunci": [
+      {
+        "frasa": "melakukan hal tertentu",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menolak kegiatan lain (skor 3) cukup tegas, namun bisa terlalu kaku."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengutamakan kegiatan lain yang baru membuyarkan fokus utama."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Berfokus pada kegiatan yang relevan dengan tujuan utama, meski kalimatnya terpecah ke opsi lain akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Membenci diri sendiri (skor 4 pada sumber) merupakan teks yang tidak selaras dengan konteks akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Meratapi diri sendiri dan tercampur teks soal lain akibat kebocoran OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Hanya melakukan kegiatan yang relevan dengan kegiatan utama.",
+      "jebakan_umum": "Susunan pertanyaan dan opsi terpecah parah oleh OCR dua kolom sehingga wajib direview manual."
+    }
+  },
+  {
+    "id_soal": "TKP-0874",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Pada saat harus memecahkan suatu persoalan, maka biasanya pikiran saya : B. Mendorong orang lain untuk bekerja",
+    "gambar_url": null,
+    "opsi_a": "Tetap terpusat pada persoalan jika dengan baik jika situasi memungkinkan gangguan relatif kecil saja",
+    "opsi_b": "Mudah beralih kepada hal lain karena baik jika diperlukan gangguan sedikit saja",
+    "opsi_c": "Terpusat pada hal yang harus dipecahkan apapun gangguannya E. Mengajak orang lain bersama-sama",
+    "opsi_d": "Mudah beralih tanpa sebab apapun untuk bekerja dengan baik",
+    "opsi_e": "Mudah beralih ke hal lain oleh sebab yang sangat mengganggu 20. Ketika teman kantor sedang membicarakan satu teman yang bermasalah, saya akan ;",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 2,
+      "C": 5,
+      "D": 1,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Ketangguhan fokus dan konsentrasi kerja: pikiran tetap terpusat pada pemecahan persoalan apa pun gangguannya.",
+    "kata_kunci": [
+      {
+        "frasa": "memecahkan suatu persoalan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Tetap terpusat hanya saat gangguan kecil (skor 4) menunjukkan daya tahan fokus masih bersyarat."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mudah teralihkan oleh gangguan sedikit saja melemahkan penyelesaian masalah."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Konsisten menjaga konsentrasi penuh pada solusi masalah tanpa terpengaruh gangguan, meski terdapat sisa OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mudah beralih tanpa sebab menunjukkan rendahnya ketekunan."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mudah beralih saat gangguan besar (skor 3) dan tercampur nomor soal lain."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Pikiran tetap terpusat pada persoalan yang harus dipecahkan apa pun gangguannya.",
+      "jebakan_umum": "Terdapat sisa teks soal lain di seluruh bagian pertanyaan dan opsi akibat OCR dua kolom."
+    }
+  },
+  {
+    "id_soal": "TKP-0875",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Dalam suatu pertemuan kelompok saya datang terlambat ketika pembicaraan kemungkinan terbaik sedang berlangsung hangat. Padahal saya ingin menyumbang ide. Hal yang saya mempertimbangkan suatu tindakan lakukan adalah :",
+    "gambar_url": null,
+    "opsi_a": "Duduk mendengarkan pembicaraan sedang berlangsung hangat, baru keperluannya dilakukan suatu tindakan kemudian bicara",
+    "opsi_b": "Menanyakan apakah saya boleh segera bicara",
+    "opsi_c": "Segera bicara mengemukakan pendapat",
+    "opsi_d": "Menunggu kesempatan untuk berbicara",
+    "opsi_e": "Meminta waktu untuk berbicara",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 3,
+      "C": 1,
+      "D": 5,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Etika komunikasi dalam forum: ketika datang terlambat saat diskusi berlangsung hangat, menunggu kesempatan yang tepat untuk berbicara.",
+    "kata_kunci": [
+      {
+        "frasa": "datang terlambat",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "menyumbang ide",
+        "peran": "indikator_skor_tinggi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Duduk mendengarkan dulu lalu bicara (skor 4) sangat baik, namun kalimat tercampur OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menanyakan izin segera bicara (skor 3) berpotensi memotong alur diskusi."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Langsung berbicara saat diskusi hangat tidak sopan dan mengganggu forum."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menghormati jalannya diskusi dan menjaga etika forum dengan menunggu giliran berbicara."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Meminta waktu khusus saat baru datang terlambat kurang tepat."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Menunggu kesempatan berbicara yang tepat tanpa memotong diskusi.",
+      "jebakan_umum": "Teks pertanyaan dan salah satu opsi mengandung sisipan kalimat OCR."
+    }
+  },
+  {
+    "id_soal": "TKP-0876",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Sudah sejak lama saya berusaha untuk",
+    "gambar_url": null,
+    "opsi_a": "Dengan terpaksa menerimanya",
+    "opsi_b": "Menerimanya dengan sedikit kekecewaan",
+    "opsi_c": "Menerimanya dengan lapang dada telah ditetapkan saya : A. Tidak mempermasalahkan apakah atau tidak",
+    "opsi_d": "Menstimulasi orang lain untuk mau bekerja dengan baik A. Membicarakan dengan teman dekat B. Mengajak teman-teman tertentu C. Meyakinkan teman-teman akan yang tepat",
+    "opsi_e": "Menyetujui saja apa yang menjadi keputusan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 4,
+      "C": 5,
+      "D": 1,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kelapangan dada dan pengendalian emosi: menerima keputusan dengan lapang dada, namun pertanyaan terpotong dan opsi tercampur teks OCR.",
+    "kata_kunci": [
+      {
+        "frasa": "Sudah sejak lama saya berusaha",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menerima dengan terpaksa (skor 3) menunjukkan ketidaksinkronan emosi."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menerima dengan sedikit kecewa (skor 4) masih wajar namun belum sepenuhnya ikhlas."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan kematangan emosi dengan menerima hasil secara lapang dada, meski tercampur teks OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Isi opsi tidak nyambung karena tercampur potongan soal lain akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Sekadar menyetujui tanpa kesadaran penuh kurang mencerminkan ketangguhan."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Menerima keputusan dengan lapang dada.",
+      "jebakan_umum": "Pertanyaan terpotong di awal dan beberapa opsi tercampur naskah soal lain."
+    }
+  },
+  {
+    "id_soal": "TKP-0877",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Ketika sedang mengerjakan tugas bersama yang harus selesai pada hari itu, seorang wujud upaya untuk menjadi pribadi yang teman akan meninggalkan terlebih dahulu, bermanfaat bagi organisasi. Berkaitan maka saya:",
+    "gambar_url": null,
+    "opsi_a": "Memaksa untuk tetap tinggal A. Bekerja dengan standar hasil yang",
+    "opsi_b": "Membujuknya untuk menyelesaikan tugas",
+    "opsi_c": "Mempersilakan pergi",
+    "opsi_d": "Meminta pertimbangan teman yang lain",
+    "opsi_e": "Memintanya untuk mempertimbangkan E. Bekerja tanpa mengenal lelah dan pamrih",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 2,
+      "B": 4,
+      "C": 1,
+      "D": 3,
+      "E": 5
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Komitmen terhadap tugas tim: meminta rekan mempertimbangkan kembali keputusannya meninggalkan pekerjaan kelompok yang harus selesai hari itu.",
+    "kata_kunci": [
+      {
+        "frasa": "tugas bersama yang harus selesai pada hari itu",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Memaksa rekan kerja tidak membangun komunikasi tim yang sehat dan tercampur OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Membujuk untuk menyelesaikan tugas (skor 4) cukup persuasif."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mempersilakan pergi tanpa koordinasi membebani penyelesaian tugas hari itu."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Meminta pertimbangan teman lain (skor 3) menunda keputusan."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengajak rekan mempertimbangkan tanggung jawab bersama secara persuasif, meski kalimatnya tercampur OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Meminta rekan mempertimbangkan kembali keputusannya meninggalkan tugas tim.",
+      "jebakan_umum": "Pertanyaan dan opsi kunci tercampur potongan soal lain akibat OCR dua kolom."
+    }
+  },
+  {
+    "id_soal": "TKP-0878",
+    "subtes": "TKP",
+    "topik_2026": "Teknologi Informasi & Komunikasi",
+    "pertanyaan": "Ketika muncul suatu masalah dan terkait pengembangan masa depan saya dengan hal-hal yang menjadi kewajiban",
+    "gambar_url": null,
+    "opsi_a": "Akan bertanggung jawab",
+    "opsi_b": "Menunjuk orang lain sebagai penyebab C. Berusaha memuaskan tamu dengan",
+    "opsi_c": "Mencermati dulu apakah saya terlibat menjamu tamu sebaik-baiknya di dalamnya",
+    "opsi_d": "Melihat dulu apakah saya sebagai sumber masalah",
+    "opsi_e": "Membiarkan masalah tetap berlangsung",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Akuntabilitas dan tanggung jawab pribadi: langsung bertanggung jawab ketika muncul masalah pada hal-hal yang menjadi kewajiban sendiri.",
+    "kata_kunci": [
+      {
+        "frasa": "menjadi kewajiban",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan integritas dan tanggung jawab penuh atas kewajiban pribadi."
+      },
+      "B": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Menyalahkan orang lain tidak bertanggung jawab dan tercampur teks OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Menunda tanggung jawab (skor 3) serta kalimat tercampur teks OCR soal lain."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Melihat keterlibatan diri (skor 4) baik untuk evaluasi, namun kalah tegas dibanding langsung bertanggung jawab."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Membiarkan masalah berlangsung memperbesar dampak negatif."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Teknologi Informasi & Komunikasi",
+      "pembeda_skor_5": "Langsung bersikap bertanggung jawab atas masalah pada kewajibannya.",
+      "jebakan_umum": "Teks pertanyaan dan beberapa opsi tercampur kalimat soal lain akibat OCR dua kolom."
+    }
+  },
+  {
+    "id_soal": "TKP-0879",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Dalam melaksanakan suatu tugas yang saya anggap menghalangi upaya saya dipercayakan kepada saya, saya ...",
+    "gambar_url": null,
+    "opsi_a": "Selalu mencari alternatif lain agar tidak",
+    "opsi_b": "Tidak berani mengambil keputusan sendiri",
+    "opsi_c": "Bekerja sepenuh hati",
+    "opsi_d": "Bekerja sampai larut malam mengambil keputusan sendiri",
+    "opsi_e": "Bekerja berdasarkan perintah atasan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 2,
+      "C": 1,
+      "D": 5,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Dedikasi dan kesungguhan melaksanakan amanah tugas: bekerja keras hingga tuntas sesuai bobot kunci sumber, meski teks tercampur OCR.",
+    "kata_kunci": [
+      {
+        "frasa": "melaksanakan suatu tugas",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Kalimat terpotong OCR (skor 3 pada sumber) sehingga maksudnya tidak utuh."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Takut mengambil keputusan menunjukkan kurangnya kemandirian kerja."
+      },
+      "C": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Bekerja sepenuh hati (skor 1 pada sumber), terdapat ketidaksesuaian susunan bobot akibat pergeseran OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tercatat sebagai skor 5 pada kunci sumber (dedikasi kerja hingga larut malam), namun kalimat tercampur OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Bekerja berdasarkan perintah atasan (skor 4 pada sumber) patuh namun kurang inisiatif."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Kunci sumber menempatkan ketekunan bekerja hingga larut malam sebagai skor 5, namun opsi tercampur OCR.",
+      "jebakan_umum": "Terdapat pergeseran teks OCR pada pertanyaan dan opsi sehingga perlu verifikasi naskah asli."
+    }
+  },
+  {
+    "id_soal": "TKP-0880",
+    "subtes": "TKP",
+    "topik_2026": "Profesionalisme",
+    "pertanyaan": "Sahabat ayah saya tiba-tiba masuk rumah sakit terkena serangan jantung. Saya akan :",
+    "gambar_url": null,
+    "opsi_a": "Menemaninya untuk memberi wewenangnya pada bawahan dukungan",
+    "opsi_b": "Ikut bersedih dan terus memikirkannya menyelesaikan tugas, namun",
+    "opsi_c": "Berusaha untuk tidak memikirkannya sebaliknya berharap saya mampu",
+    "opsi_d": "Menghibur keluarga semampu saya menyelesaikan pekerjaan tanpa sering berkonsultasi kepadanya",
+    "opsi_e": "Tetap melanjutkan kegiatan saya",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 5,
+      "B": 1,
+      "C": 3,
+      "D": 4,
+      "E": 2
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Empati sosial dan kepedulian keluarga: menemani dan memberi dukungan kepada kerabat terdekat yang mengalami kondisi darurat kesehatan.",
+    "kata_kunci": [
+      {
+        "frasa": "terkena serangan jantung",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Menunjukkan empati dan dukungan moral langsung pada situasi darurat, meski terdapat sisa teks OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Sekadar larut dalam kesedihan tanpa tindakan nyata serta tercampur OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Mengabaikan kondisi darurat kerabat (skor 3) dan tercampur teks OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Menghibur keluarga (skor 4) empatik, namun kalimatnya tercampur teks soal pekerjaan."
+      },
+      "E": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Bersikap acuh tak acuh terhadap musibah orang terdekat."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Profesionalisme",
+      "pembeda_skor_5": "Menemani secara langsung untuk memberikan dukungan moril.",
+      "jebakan_umum": "Seluruh opsi mengandung sisa kalimat dari soal lain akibat OCR dua kolom."
+    }
+  },
+  {
+    "id_soal": "TKP-0881",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Menurut saya, bekerja merupakan upaya atas pekerjaan yang akan bawahan untuk meraih kesuksesan. Untuk itu upaya saya adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Bekerja dengan cermat dan berusaha menjadi terbaik dan diakui",
+    "opsi_b": "Berusaha mengenal dan memahami visi dan misi pimpinan baru",
+    "opsi_c": "Tidak berusaha mendekati pimpinan A. Sangat disiplin dan selalu meminta saya menunggu keputusan yang B. Selalu menanyakan pendapat dan ide dari bawahan sebagai bahan dilakukannya C. Senantiasa mendelegasikan",
+    "opsi_d": "Tidak terlalu membantu bawahan",
+    "opsi_e": "Selalu memberi petunjuk yang jelas kerjakan",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 4,
+      "B": 1,
+      "C": 5,
+      "D": 2,
+      "E": 3
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kepemimpinan partisipatif dan kolaboratif: melibatkan pendapat bawahan serta mendelegasikan tugas secara jelas, meski naskah tercampur parah oleh OCR.",
+    "kata_kunci": [
+      {
+        "frasa": "bekerja merupakan upaya",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Bekerja cermat untuk menjadi terbaik (skor 4) positif, namun berorientasi individu."
+      },
+      "B": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Memahami visi misi pimpinan baru merupakan teks dari soal lain akibat OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Tercatat sebagai skor 5 pada kunci sumber, tetapi berisi gabungan beberapa opsi dari soal lain akibat OCR dua kolom."
+      },
+      "D": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Tidak membantu bawahan mencerminkan lemahnya pembinaan tim."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Memberi petunjuk yang jelas baik (skor 3), namun kalimatnya terpotong OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Kunci sumber berada pada opsi kolaboratif/delegatif, namun teks opsi tergabung oleh OCR.",
+      "jebakan_umum": "Kebocoran OCR dua kolom menggabungkan beberapa soal berbeda ke dalam satu butir."
+    }
+  },
+  {
+    "id_soal": "TKP-0882",
+    "subtes": "TKP",
+    "topik_2026": "Jejaring Kerja",
+    "pertanyaan": "Atasan yang saya sukai adalah yang …. mampu bekerja.",
+    "gambar_url": null,
+    "opsi_a": "Sulit mengakui penilaian tersebut",
+    "opsi_b": "Menerima penilaian tersebut diambilnya sebelum suatu pekerjaan",
+    "opsi_c": "Menyangkal penilaian tersebut dilaksanakan",
+    "opsi_d": "Tersinggung merasa dipermalukan",
+    "opsi_e": "Berusaha menerima penilaian tersebut masukan untuk suatu pekerjaan yang",
+    "kunci_jawaban": null,
+    "bobot_tkp_json": {
+      "A": 3,
+      "B": 5,
+      "C": 1,
+      "D": 2,
+      "E": 4
+    },
+    "pembahasan_dasar": null,
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Keterbukaan terhadap evaluasi dan masukan: menerima penilaian atasan secara positif sebagai bahan perbaikan kinerja, meski teks soal tercampur OCR.",
+    "kata_kunci": [
+      {
+        "frasa": "Atasan yang saya sukai",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "pasif_lempar_bola",
+        "alasan": "Sulit mengakui penilaian (skor 3) menunjukkan sikap defensif."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Terbuka menerima penilaian secara lapang dan konstruktif, meski kalimatnya tercampur OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Menyangkal penilaian secara mentah menghambat evaluasi diri."
+      },
+      "D": {
+        "tipe_pengecoh": "heroik_melanggar_sop",
+        "alasan": "Tersinggung dan merasa dipermalukan mencerminkan kematangan emosi yang rendah."
+      },
+      "E": {
+        "tipe_pengecoh": "normatif_tanpa_solusi",
+        "alasan": "Berusaha menerima penilaian sebagai masukan (skor 4) baik, namun terdapat sisa kata OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": {
+      "ranah_kompetensi": "Jejaring Kerja",
+      "pembeda_skor_5": "Menerima penilaian secara terbuka tanpa sikap defensif.",
+      "jebakan_umum": "Pertanyaan dan opsi tidak sinkron penuh akibat pergeseran dan kebocoran teks OCR."
+    }
+  }
+]

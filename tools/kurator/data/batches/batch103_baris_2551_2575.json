@@ -1,0 +1,1206 @@
+[
+  {
+    "id_soal": "TWK-1834",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Otonomi Daerah diatur dalam Undang-Undang (UU) nomor ...",
+    "gambar_url": null,
+    "opsi_a": "25 tahun 1992",
+    "opsi_b": "25 tahun 1999",
+    "opsi_c": "8 tahun 2001",
+    "opsi_d": "23 tahun 2004",
+    "opsi_e": "32 tahun 2004",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "UU No. 25 tahun 1999 tentang perimbangan antara keuangan pusat dan daerah. Otonomi daerah adalah hak, wewenang, dan kewajiban daerah otonom untuk mengatur dan mengurus sendiri urusan pemerintahan dan kepentingan masyarakat setempat sesuai I dengan peraturan perundang-undangan dan diatur oleh UU No. 32 tahun 2004.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Regulasi klasik Otonomi Daerah Indonesia: UU Nomor 32 Tahun 2004 tentang Pemerintahan Daerah (sebelum digantikan UU 23/2014).",
+    "kata_kunci": [
+      {
+        "frasa": "Otonomi Daerah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "UU Nomor 25 Tahun 1992 mengatur tentang Perkoperasian."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "UU Nomor 25 Tahun 1999 mengatur Perimbangan Keuangan antara Pemerintah Pusat dan Daerah."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Bukan undang-undang pokok penyelenggaraan Otonomi Daerah."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Angka tahun dan nomor terbalik dari UU 32/2004 (dan sebelum UU 23/2014)."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "UU Nomor 32 Tahun 2004 merupakan payung hukum utama Otonomi Daerah selama satu dekade (2004–2014)."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1837",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Berdasarkan paham yang dianut, demokrasi diklasifikasikan menjadi tiga bagian, yaitu ...",
+    "gambar_url": null,
+    "opsi_a": "Demokrasi langsung, tidak langsung, dan demokrasi terpimpin",
+    "opsi_b": "Demokrasi Liberal, komunis, dan gabungan",
+    "opsi_c": "Demokrasi terpimin, pancasila, dan parlementer",
+    "opsi_d": "Demokrasi langsung, pancasila dan parlementer",
+    "opsi_e": "Demokrasi referendum, dengan pemisahan kekuasaan",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Berdasarkan paham yang dianut, demokrasi → Demokrasi Liberal, komunis, dan gAabungan .",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Klasifikasi demokrasi berdasarkan ideologi/paham yang dianut: demokrasi konstitusional/liberal, demokrasi rakyat/komunis, dan demokrasi campuran/gabungan.",
+    "kata_kunci": [
+      {
+        "frasa": "Berdasarkan paham yang dianut",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Demokrasi langsung dan tidak langsung adalah klasifikasi berdasarkan cara penyaluran kehendak rakyat."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengelompokkan demokrasi berdasarkan paham ideologis yang melandasinya (liberal, komunis, dan gabungan)."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Mencampuradukkan demokrasi terpimpin, Pancasila, dan sistem pemerintahan parlementer."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Mencampuradukkan cara penyaluran kehendak (langsung) dengan sistem pemerintahan (parlementer)."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Referendum adalah mekanisme penyaluran kehendak rakyat, bukan paham ideologi."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1838",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Magna Charta merupakan kontrak atau perjanjian antara beberapa bangsawan dan raja. Di Inggris, yang berisikan tentang hal-hal berikut ini, kecuali ...",
+    "gambar_url": null,
+    "opsi_a": "Raja beserta keturunannya berjanji akan menghormati kemerdekaan, hak, dan kebebasan Gereja Inggris.",
+    "opsi_b": "Kekuasaan raja harus dibatasi.",
+    "opsi_c": "Hak Asasi Manusia (HAM) lebih penting daripada kedaulatan, hukum atau kekuasaan.",
+    "opsi_d": "Raja berjanji kepada penduduk kerajaan yang bebas untuk memberikan hak-hak.",
+    "opsi_e": "Petugas pajak dapat menarik uang iuran pajak tanpa pengecualian.",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Isi Magna Carta sebagai berikut: a) Raja beserta keturunannya berjanji akan menghormati kemerdekaan, hak, dan kebebasan Gereja Inggris. b) Raja berjanji kepada penduduk kerajaan yang bebas untuk memberikan hak-hak. c) Para petugas keamanan dan pemungut pajak akan menghormati hak-hak penduduk. d) Polisi ataupun jaksa tidak dapat menuntut seseorang tanpa bukti dan saksi yang sah. e) Seseorang yang bukan budak tidak akan ditahan, ditangkap, dinyatak",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Substansi Magna Charta (1215): piagam pembatasan kekuasaan Raja Inggris dan perlindungan hak warga, sehingga penarikan pajak sewenang-wenang tanpa pengecualian jelas bukan isinya.",
+    "kata_kunci": [
+      {
+        "frasa": "Magna Charta",
+        "peran": "konteks_inti"
+      },
+      {
+        "frasa": "kecuali",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Jaminan kebebasan Gereja Inggris tercantum pada klausul awal Magna Charta."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pembatasan kekuasaan raja merupakan inti semangat Magna Charta."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Prinsip supremasi hukum dan perlindungan hak di atas kesewenang-wenangan penguasa sesuai jiwa Magna Charta."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pengakuan hak-hak penduduk bebas merupakan bagian pokok perjanjian Magna Charta."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Magna Charta justru melarang penarikan pajak tanpa persetujuan dewan kerajaan (no taxation without representation)."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1845",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Komisi PBB yang membantu menyelesaikan perselisihan antara Indonesia dan Belanda Iatas wilayah Irian Barat adalah ...",
+    "gambar_url": null,
+    "opsi_a": "UNTEA",
+    "opsi_b": "UNCI",
+    "opsi_c": "KTN",
+    "opsi_d": "AFNEI",
+    "opsi_e": "UNESCO",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Syarat-syarat konvensi adalah Diakui dan dipergunakan berulang – ulang dalam praktik penyelenggaraan negara, Tidak bertentangan dengan UUD 1945, Memperhatikan pelaksanaan UUD 1945A",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Lembaga PBB dalam sengketa Irian Barat adalah UNTEA (perlu review manual karena kunci sumber keliru menunjuk UNESCO yang membidangi pendidikan dan kebudayaan).",
+    "kata_kunci": [
+      {
+        "frasa": "wilayah Irian Barat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "UNTEA (United Nations Temporary Executive Authority) sebenarnya badan PBB yang menangani masa peralihan Irian Barat."
+      },
+      "B": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "UNCI dibentuk pada tahun 1949 untuk membantu penyelesaian sengketa kemerdekaan Indonesia–Belanda (KMB)."
+      },
+      "C": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "KTN (Komisi Tiga Negara) dibentuk tahun 1947 pada masa Agresi Militer Belanda I."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "AFNEI adalah pasukan Sekutu yang datang ke Indonesia setelah Perang Dunia II."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban sumber, meskipun UNESCO adalah badan PBB bidang pendidikan, sains, dan budaya."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1851",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pem A bukaan UUD 1945 tercantum dalam Piagam Jakarta yang disahkan pada tanggal ...",
+    "gambar_url": null,
+    "opsi_a": "29 Mei 1945",
+    "opsi_b": "1 Juni 1955",
+    "opsi_c": "22 Juni 1945",
+    "opsi_d": "14 Juni 1945",
+    "opsi_e": "17 Agustus 1945",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Piagam Jakarta (Jakarta Charter) ditandatangani sekaligus dAisahkan oleh Panitia Sembilan pada tanggal 22 Juni 1945. Piagam Jakarta ini awalnya akan dijadikan teks kemerdekaan, tetapi kemudian dijadikan sebagai pembukaan UUD 1945.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Sejarah penyusunan dasar negara: Piagam Jakarta (Jakarta Charter) disepakati oleh Panitia Sembilan pada tanggal 22 Juni 1945.",
+    "kata_kunci": [
+      {
+        "frasa": "Piagam Jakarta",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "29 Mei 1945 adalah tanggal dimulainya sidang BPUPKI I dan pidato Moh. Yamin."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "1 Juni adalah Hari Lahir Pancasila tahun 1945 (tertulis salah tahun 1955 pada opsi)."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Piagam Jakarta disahkan Panitia Sembilan pada 22 Juni 1945 dan menjadi cikal bakal Pembukaan UUD 1945."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "14 Juni 1945 bukan tanggal pengesahan Piagam Jakarta."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "17 Agustus 1945 adalah tanggal Proklamasi Kemerdekaan RI."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1854",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Berikut ini yang bukan termasuk pokok sistem pemerintahan dalam UUD 1945 adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Indonesia adalah negara hukum",
+    "opsi_b": "Sistem konstitusional",
+    "opsi_c": "Sistem parlementer",
+    "opsi_d": "Kekuasaan kepala negara tidak tak terbatas",
+    "opsi_e": "Presiden tidak betanggung jawab kepada DPR",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Karena negara Indonesia tidak menganut sistem p emerintahan parlementer sejak awal dibentuknya UUD 1945 sampai saat ini.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Tujuh kunci pokok sistem pemerintahan negara menurut Penjelasan UUD 1945: Indonesia menganut sistem presidensial, bukan sistem parlementer.",
+    "kata_kunci": [
+      {
+        "frasa": "bukan termasuk pokok sistem pemerintahan",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Indonesia ialah negara yang berdasar atas hukum (rechtsstaat) merupakan kunci pokok pertama."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Sistem konstitusional merupakan kunci pokok kedua dalam Penjelasan UUD 1945."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "UUD 1945 menganut sistem pemerintahan presidensial; sistem parlementer tidak termasuk pokok sistem pemerintahan UUD 1945."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kekuasaan Kepala Negara tidak tak terbatas merupakan kunci pokok ketujuh."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Presiden tidak bertanggung jawab kepada DPR merupakan kunci pokok kelima."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1855",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Berikut ini yang bukan merupakan tujuan konstitusi adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Sebagai hukum dari segala sumber hukum",
+    "opsi_b": "Membatasi kekuasaan penguasa agar tidak sewenang-wenang.",
+    "opsi_c": "Melindungi HAM.",
+    "opsi_d": "Sebagai pedoman penyelenggaraan negara.",
+    "opsi_e": "Menjadi media pengendali kekuasaan yang tak terbatas",
+    "kunci_jawaban": "E",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Tujuan konstitusi: sebagai hukum dari segala sumber hukum, membatasi kekuasaan penguasa agar tidak sewenang-wenanAg, melindungi HAM, dan sebagai pedoman penyelenggaraan negara.",
+    "status_kurasi": "verified",
+    "perlu_review_manual": false,
+    "pola_prediksi": "Tujuan konstitusionalisme: konstitusi membatasi kekuasaan dan melindungi HAM, bukan melegalkan atau menjadi media kekuasaan yang tak terbatas.",
+    "kata_kunci": [
+      {
+        "frasa": "bukan merupakan tujuan konstitusi",
+        "peran": "jebakan_negasi_atau_dikotomi"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Konstitusi menempati posisi hukum dasar tertinggi dalam tata urutan peraturan negara."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pembatasan kekuasaan penguasa adalah tujuan utama konstitusi."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Perlindungan hak asasi warga negara merupakan ciri pokok konstitusi demokratis."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Konstitusi menjadi pedoman dasar penyelenggaraan pemerintahan negara."
+      },
+      "E": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Konstitusi bertujuan membatasi kekuasaan, bukan menjadi alat kekuasaan yang tak terbatas."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1856",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pengamalan Pancasila sebagai dasar negara mengandung keharusan- keharusan dan larangan-larangan yang",
+    "gambar_url": null,
+    "opsi_a": "Ketetapan MPR",
+    "opsi_b": "Pembukaan UUD 1945",
+    "opsi_c": "Undang-undang dalam perekonomian",
+    "opsi_d": "Batang Tubuh UUD 1945",
+    "opsi_e": "Pembahasan UUD 1945",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dalam pembukaan UUD 1945 pada kekuasaan PBB (UNTEA). alenia IV diterangkan bahwa Negara  Pada tanggal 1 Mei 1963 secara resmi Indonesia berdasarkan Pancasila, dimana sila-sila Pancasila ini dijadikan dasar PBB menyerahkan Irian Barat kepada bertingkah laku.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Pengamalan Pancasila dalam Pembukaan UUD 1945 (perlu review manual karena kalimat pertanyaan terpotong di akhir akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Pengamalan Pancasila",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Ketetapan MPR merupakan produk hukum majelis di bawah UUD 1945."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pembukaan UUD 1945 memuat pokok-pokok kaidah fundamental pengamalan Pancasila sebagai dasar negara (sesuai kunci sumber)."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Undang-undang perekonomian hanya mengatur sektor ekonomi tertentu."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Batang Tubuh merupakan penjabaran pasal-pasal UUD 1945."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Pembahasan UUD 1945 bukan dokumen norma konstitusional."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1857",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pasal 22 C ayat 3 UUD 1945",
+    "gambar_url": null,
+    "opsi_a": "Bertanya kepada pemerintah amandemen berbunyi ...",
+    "opsi_b": "Ikut menetapkan APBN",
+    "opsi_c": "DPR bersidang sedikitnya dua kali",
+    "opsi_d": "Peradilan militer",
+    "opsi_e": "Peradilan adat",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Sesuai dengan pasal 22 ayat 3 UUD 1945 amandemen, DPR bersidang pembantu presiden dalam pembangunan sedikitnya sekali dalam setahun. (A) pendidikan BPPN dibentuk oleh presiden.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan bunyi Pasal 22C ayat (3) UUD 1945 (DPD bersidang sedikitnya sekali setahun) terpasang dengan opsi hak DPR dan peradilan.",
+    "kata_kunci": [
+      {
+        "frasa": "Pasal 22 C ayat 3 UUD 1945",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, meskipun isinya tercampur hak bertanya DPR dan penggalan pertanyaan Pasal 22C ayat 3."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Ikut menetapkan APBN adalah wewenang DPR dan DPD dalam pembahasan tertentu."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "DPD bersidang sedikitnya sekali dalam setahun, bukan DPR dua kali."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Peradilan militer berasal dari soal lingkungan peradilan di kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Peradilan adat berasal dari soal kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1859",
+    "subtes": "TWK",
+    "topik_2026": "Nasionalisme & Bela Negara",
+    "pertanyaan": "Teks Sumpah Pemuda dibuat oleh ...",
+    "gambar_url": null,
+    "opsi_a": "Peradilan umum",
+    "opsi_b": "Peradilan agama",
+    "opsi_c": "Peradilan tata usaha negara",
+    "opsi_d": "Bung Hatta",
+    "opsi_e": "Amir Syarifudin",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Teks Sumpah Pemuda ditulis oleh Moh. transmigran juga akan kesulitan bekerja. Yamin sebagai sekretaris dalam Kongres Pemuda II. (A) 1 3. Belanda mengingkari perundingan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan penyusun teks Sumpah Pemuda (Moh. Yamin) terpasang dengan opsi lingkungan peradilan dan kunci 'Peradilan umum'.",
+    "kata_kunci": [
+      {
+        "frasa": "Teks Sumpah Pemuda",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban sumber, meskipun isinya berasal dari soal lingkungan peradilan akibat OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Peradilan agama berasal dari soal kekuasaan kehakiman kolom sebelah."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Peradilan tata usaha negara berasal dari soal kekuasaan kehakiman kolom sebelah."
+      },
+      "D": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Bung Hatta bukan perumus teks Sumpah Pemuda 1928."
+      },
+      "E": {
+        "tipe_pengecoh": "role_mismatch",
+        "alasan": "Amir Syarifudin adalah bendahara Kongres Pemuda II, bukan penyusun konsep teks Sumpah Pemuda (Moh. Yamin)."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1862",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Demokrasi Pancasila sebagai demikrasi",
+    "gambar_url": null,
+    "opsi_a": "Pancasila pemerintah",
+    "opsi_b": "Undang-undang",
+    "opsi_c": "Ditetapkan oleh MPR Ikonstitusional, prinsip pokoknya tertuang",
+    "opsi_d": "Tidak dibatasi undang-undang dalam ...",
+    "opsi_e": "Terlepas dari pengaruh kekuasaan",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Prinsip pokok demokrasi Pancasila bertanya kepada pemerintah. (A) wilayah adalah mengenai manajemen",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan prinsip pokok Demokrasi Pancasila tercampur penggalan kalimat soal lain pada opsi.",
+    "kata_kunci": [
+      {
+        "frasa": "Demokrasi Pancasila",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun teks opsi tercampur kata 'pemerintah' akibat kebocoran OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Undang-undang adalah peraturan pelaksana di bawah UUD 1945."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan teks pertanyaan Demokrasi Pancasila akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kalimat terpotong dan tercampur penggalan kalimat pertanyaan."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Opsi berasal dari soal lain di kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1864",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Dua fungsi kepala daerah adalah sebagai dalam setahun kepala daerah otonom dan kepala daerah",
+    "gambar_url": null,
+    "opsi_a": "Identitas pekerjaan",
+    "opsi_b": "LSumber urusan yang menjadi",
+    "opsi_c": "Kerja rodi",
+    "opsi_d": "DPR bersidang sedikitnya sekali wilayah. Yang membedakan daerah dalam lima tahun otonomA dengan wilayah adalah terdapat",
+    "opsi_e": "DPR bersidang sedikitnya tiga kali pada ... dalam setahun",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Yang membedakan daerah otonom dan pelaksanaanya.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan perbedaan daerah otonom dan wilayah administratif tercampur soal frekuensi sidang DPR.",
+    "kata_kunci": [
+      {
+        "frasa": "kepala daerah",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Identitas pekerjaan tidak relevan dengan pembedaan daerah otonom dan wilayah."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kalimat terpotong dan diawali huruf acak akibat OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kerja rodi berasal dari soal sejarah kolonialisme."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun isinya adalah penggalan soal sidang DPR yang tercampur teks pertanyaan kepala daerah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal frekuensi sidang DPR akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1866",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Berdasarkan isi masalah yang diaturnya,",
+    "gambar_url": null,
+    "opsi_a": "Linggarjati",
+    "opsi_b": "Renville",
+    "opsi_c": "Hukum publik",
+    "opsi_d": "Giyanti hukum terdiri atas ...",
+    "opsi_e": "Meja Bundar",
+    "kunci_jawaban": "C",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Hukum publik adalah hukum yang dengan negara yang menyangkut kepentingan umum. (C) pemerintah. Pemerintah tidak berhak",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penggolongan hukum menurut isinya (hukum publik dan hukum privat), namun soal rusak karena tercampur nama perjanjian sejarah akibat OCR dua kolom.",
+    "kata_kunci": [
+      {
+        "frasa": "isi masalah yang diaturnya",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Linggarjati berasal dari soal perjanjian sejarah perjuangan."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Renville berasal dari soal perjanjian sejarah perjuangan."
+      },
+      "C": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Hukum publik merupakan salah satu pembagian hukum menurut isinya (sesuai kunci sumber meski pasangan 'hukum privat' hilang)."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Giyanti tercampur penggalan kalimat pertanyaan akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Meja Bundar berasal dari soal perjanjian sejarah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1867",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Keadilan sosial menurut Pancasila seperti",
+    "gambar_url": null,
+    "opsi_a": "Perekonomian disusun atas dasar kekeluargaan",
+    "opsi_b": "Dekrit Presiden",
+    "opsi_c": "Alenia pertama preambule UUD 1945 termaksud dalam pasal 33 UUD 1945",
+    "opsi_d": "Alenia kedua preambule UUD 1945 adalah ...",
+    "opsi_e": "Semua jawaban salah",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Dengan berlandaskan pada sila kelima  Indonesia wajib menyelenggarakan yaitu keadilan sosial bagi seluruh rakyat Indonesia, berarti diharapkan perekonomian yang dijalankan oleh masyarakat/WNI berlandaskan pada tertuang dalam Pembukaan UUD 1945. keadilan sosial dan menerapkan asas (C) kekeluargaan.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Keadilan sosial dalam Pasal 33 UUD 1945 (perekonomian disusun sebagai usaha bersama atas asas kekeluargaan), namun beberapa opsi tercampur teks pertanyaan akibat OCR.",
+    "kata_kunci": [
+      {
+        "frasa": "Keadilan sosial menurut Pancasila",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Sesuai Pasal 33 ayat (1) UUD 1945 mengenai asas kekeluargaan dalam perekonomian nasional."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Dekrit Presiden berasal dari soal sejarah ketatanegaraan kolom sebelah."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat pertanyaan Pasal 33 UUD 1945 akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat pertanyaan akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pernyataan umum yang tidak tepat."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1868",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Kekuasaan kehakiman adalah kekuasaan",
+    "gambar_url": null,
+    "opsi_a": "Tidak bertanggung jawab kepada",
+    "opsi_b": "Ditetapkan oleh DPR",
+    "opsi_c": "Persetujuan New York yang merdeka, artinya ... DH. Pepera",
+    "opsi_d": "Penegakan hukum secaa konsisten C. Kuota. pengendalian devisa, dan",
+    "opsi_e": "Roem Royen presiden",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Yang dimaksud kekuasaan yang merdeka Pembukaan UUD 1945. (A) adalah terlepas dari pengaruh kekuasaan",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Kemerdekaan kekuasaan kehakiman dari pengaruh kekuasaan lain (perlu review manual karena opsi tercampur soal perjanjian dan kebijakan perdagangan akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Kekuasaan kehakiman",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun kalimat opsi terpotong ('Tidak bertanggung jawab kepada...') akibat OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Ditetapkan oleh DPR tidak tepat menggambarkan kemerdekaan hakim."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal Persetujuan New York dan Pepera akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal kebijakan perdagangan internasional akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal Perjanjian Roem-Royen dan kata 'presiden' akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1869",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Beberapa jenis kebijaksanaan",
+    "gambar_url": null,
+    "opsi_a": "Pengedalian devisa, tarif, dan subsidi",
+    "opsi_b": "Pengebangan proyek-proyek yang kebijaksanaan impor adalah ... strategis",
+    "opsi_c": "Pungutan pajak yang proporsional B. Kuota, subsidi, tarif",
+    "opsi_d": "GBHN perdagangan internasional antara lain",
+    "opsi_e": "TAP MPR tarif, subsidi, pengendalian devisa, kuota, dan dumping. yang termasuk",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Yang termasuk dalam kebijakan impor tarif. (D) bebas.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan kebijakan impor perdagangan internasional tercampur soal pembangunan dan kunci menunjuk opsi pembangunan strategis.",
+    "kata_kunci": [
+      {
+        "frasa": "kebijaksanaan",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal perdagangan internasional dan salah ketik OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun isinya berasal dari soal kebijakan pembangunan strategis akibat OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal pajak dan opsi asli kuota, subsidi, tarif akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "GBHN berasal dari soal ketatanegaraan kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan pertanyaan perdagangan internasional akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1870",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Perbedaan antara wilayah teritorial suatu adanya ... negara dengan wilayah ekstrateritorial",
+    "gambar_url": null,
+    "opsi_a": "Pemisahan kekuasaan secara tegas adalah ...",
+    "opsi_b": "Pengawasan yang ketat",
+    "opsi_c": "Secara nyata berada di wilayah",
+    "opsi_d": "Berada di dalam maupun di luar",
+    "opsi_e": "LDominasi partai politik negara lain",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Wilayah teritorial adalah wilayah amandemen yaitu setiap warga negara kekuasaan/bagian dari suatiu negara. berhak memperoleYh kesempatan yang Sedangkan ekstrateritorial adalah wilayah sama dalam pemerintahan.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Perbedaan wilayah teritorial dan ekstrateritorial negara (perlu review manual karena pertanyaan dan opsi terpotong/bocor akibat OCR dua kolom).",
+    "kata_kunci": [
+      {
+        "frasa": "wilayah teritorial",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal trias politika dan penggalan akhir pertanyaan akibat OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pengawasan ketat berasal dari soal kolom sebelah."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Kalimat terpotong dan merujuk pada wilayah teritorial."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Wilayah ekstrateritorial berada di luar batas geografis negara (sesuai kunci sumber meski kalimat terpotong OCR)."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur soal dominasi partai politik akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1871",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Presiden membentuk dan mengangkat",
+    "gambar_url": null,
+    "opsi_a": "Kesehatan",
+    "opsi_b": "Pangan",
+    "opsi_c": "San Marino Badan Pertimbangkan Pendidikan Nasional (BPPN) sebagai bentuk atau",
+    "opsi_d": "Pendidikan pengadilan mutu pendidikan",
+    "opsi_e": "Pengungsi",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "BPPN dibentuk sebagai lembaga (C) lapangan kerja tidak ada, para",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Pembentukan BPPN sebagai bentuk pengawasan mutu pendidikan oleh Presiden (perlu review manual karena pertanyaan dan opsi tercampur teks soal lain akibat OCR).",
+    "kata_kunci": [
+      {
+        "frasa": "Presiden membentuk dan mengangkat",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kesehatan bukan bidang BPPN."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pangan bukan bidang BPPN."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat pertanyaan BPPN dan nama negara San Marino akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Pendidikan (pengawasan mutu pendidikan) sesuai konteks BPPN meski tercampur fragmen OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pengungsi bukan bidang BPPN."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1872",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Program tansmigrasi akan lebih efektif mendirikan negara sendiri apabila dijalankan dengan ...",
+    "gambar_url": null,
+    "opsi_a": "Peningkatan sarana sosial merupakan bagian dari negara",
+    "opsi_b": "Penyiapan lapangan transportasi Yugoslavia",
+    "opsi_c": "Perumahan yang memadai DH. Penyediaan lapangan kerja",
+    "opsi_d": "24 hari B. 18 hari E. 26 hari",
+    "opsi_e": "Terlepasnya negara-negara yang",
+    "kunci_jawaban": "B",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Program transmigrasi tidak akan berjalan dijual (kopi, teh, dan tebu) dan yang efektif tanpa diimbangi dengan banyak mendapat keuntungan adalah penyediaan lapangan kerja. Karena jika B H elanda.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan efektivitas program transmigrasi tercampur soal Yugoslavia, angka hari, dan opsi penyediaan lapangan kerja.",
+    "kata_kunci": [
+      {
+        "frasa": "Program tansmigrasi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan soal sejarah negara Yugoslavia akibat OCR."
+      },
+      "B": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun teks opsi tercampur kata 'Yugoslavia' akibat kebocoran OCR."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur opsi lain tentang penyediaan lapangan kerja akibat OCR."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berisi angka jumlah hari dari soal kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kalimat terpotong dari soal sejarah Yugoslavia."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1873",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Apabila diperhatikan dengan seksama,",
+    "gambar_url": null,
+    "opsi_a": "Amerika Serikat, Inggris, RRC,",
+    "opsi_b": "210 km",
+    "opsi_c": "23 Oktober 1945 Ikunci utama bagi keberhasilan berbagai",
+    "opsi_d": "24 Oktober 1945 upaya dan kebijakan pemerintah dalam",
+    "opsi_e": "26 Oktober 1945 mengatasi masalah ekonomi yang dihadapi bangsa Indonesia pada saat ini",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Penegakan hukum secara konsisten. (D) satu tangan saja. (A) adalah negara dengan luas terkecil di dunia. (A) Negara 1945 piagam sebagai",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan ekonomi bercampur soal anggota tetap Dewan Keamanan PBB, jarak kilometer, dan tanggal berdirinya PBB.",
+    "kata_kunci": [
+      {
+        "frasa": "Apabila diperhatikan dengan seksama",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, namun isinya adalah daftar anggota tetap DK PBB yang tidak nyambung dengan pertanyaan."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal jarak wilayah/zona maritim."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur tanggal dan penggalan pertanyaan kebijakan ekonomi."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tanggal 24 Oktober 1945 adalah hari berdirinya PBB dari soal kolom sebelah."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat pertanyaan masalah ekonomi akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1874",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Sasaran perbaikan struktur politik yang",
+    "gambar_url": null,
+    "opsi_a": "Merupakan wilayah tambahan",
+    "opsi_b": "Merupakan wilayah bebas",
+    "opsi_c": "Kebebasan pers",
+    "opsi_d": "Kemauan pimpinan nasional",
+    "opsi_e": "Pengendalian devisa, kuota, dan demokratis pada intinya ialaha adanya dumping keseimbangan, Iadanya peningkatan kinerja lembaga-lembaga negara, serta",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pemisahan kekuasaan dimaksudkan agar Linggarjati, terbuktipada tanggal 21 Juli tidak terjadi pemegang kekuasaan dalam N1947, melancarkan Agresi Militer I.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan sasaran perbaikan struktur politik demokratis terpasang dengan opsi wilayah maritim dan kebijakan impor.",
+    "kata_kunci": [
+      {
+        "frasa": "perbaikan struktur politik",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber, meskipun isinya ('Merupakan wilayah tambahan') berasal dari soal zona maritim."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Berasal dari soal zona laut bebas kolom sebelah."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kebebasan pers berkaitan dengan demokrasi, namun bukan kunci sumber."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Kemauan pimpinan nasional bukan kunci jawaban sumber."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur kebijakan perdagangan dan penggalan kalimat pertanyaan akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1879",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "PBB terbentuk pada tanggal ...",
+    "gambar_url": null,
+    "opsi_a": "21 Oktober 1945",
+    "opsi_b": "22 Oktober 1945",
+    "opsi_c": "270 km",
+    "opsi_d": "300 km",
+    "opsi_e": "Pemerataan lapangan kerja",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pada tanggal 24 Oktober Kayu jika diolah bisa menjadi kursi tamu. PBB disahkan dan dinyatakan (B) lahirnya PBB.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Tanggal berdirinya PBB adalah 24 Oktober 1945 (perlu review manual karena opsi tercampur angka jarak kilometer dan kunci sumber menunjuk '300 km').",
+    "kata_kunci": [
+      {
+        "frasa": "PBB terbentuk",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "21 Oktober 1945 bukan tanggal berdirinya PBB."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "22 Oktober 1945 bukan tanggal berdirinya PBB."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "270 km berasal dari soal jarak kolom sebelah."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci sumber ('300 km'), padahal PBB resmi berdiri pada 24 Oktober 1945."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pemerataan lapangan kerja berasal dari soal ekonomi kolom sebelah."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1881",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Norma mampu mengendalikan perilaku manusia dalam masyarakat. Bentuk kalimat pasif dari kalimat tersebut adalah ...",
+    "gambar_url": null,
+    "opsi_a": "Perilaku manusia mampu dikendalikan oleh norma dalam masyarakat.",
+    "opsi_b": "Perilaku masyarakat tidak dapat dikendalikan oleh norma dalam masyarakat.",
+    "opsi_c": "Dalam norma masyarakat mampu mengendalikan perilaku manusia.",
+    "opsi_d": "Manusia mampu dikendalikan oleh norma dalam perilaku masyarakat.",
+    "opsi_e": "Norma masyarakat dalam perilaku manusia mampu dikendalikan.",
+    "kunci_jawaban": "D",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Mengubah bentuk kalimat aktif menjadi digunakan oleh petinju. (B) bentuk fasif perlu memperhatikan a 17600 +6(18000) beberapa hal berikut:  Subjek pada kalimat aktif menjadi HaLrga I naik 15% = 17.600 objek di kalimat pasif. Harga II turun 10% = 16.200  Objek pada kalimat a 17600 +6(16200) subjek di kalimat pasif.  Kata kerja/predikat pada kalimat aktif menjadi kata kerja pasif dalam kalimat a(16.000) – 6(18.000) = a(17.600) + b(16.200) pasif.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Transformasi kalimat aktif ke pasif: objek kalimat aktif ('perilaku manusia') seharusnya menjadi subjek kalimat pasif (perlu review manual karena kunci sumber salah menunjuk opsi bersubjek 'Manusia').",
+    "kata_kunci": [
+      {
+        "frasa": "Bentuk kalimat pasif",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Secara kaidah tata bahasa Indonesia, 'Perilaku manusia mampu dikendalikan oleh norma dalam masyarakat' adalah bentuk pasif yang tepat, namun tidak dipilih sebagai kunci sumber."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Menambahkan kata ingkar 'tidak dapat' yang mengubah makna kalimat asal."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Struktur tidak jelas karena masih mempertahankan verba aktif 'mengendalikan'."
+      },
+      "D": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban sumber, meskipun memindahkan 'perilaku' ke keterangan tempat sehingga mengubah makna kalimat asal."
+      },
+      "E": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Susunan subjek dan predikat tidak logis."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1883",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Kemediknas sudah mengirim surat edaran pada dinas pendidikan di daerha untuk mnecermati kembali titik rawan terjadinya pnyimpangan pelaksanaan UN SMP. Belajar dari pengalaman UN SMA, persiapan UN SMP dilaporkan lebih ketat di titik-titik rawan kebocoran. Titik-titik rawan itu, kata Mendiknas, antara lain distribusi soal ujian dan pengumpulan lembar jawab soal. “Intinya titik perjalanan materi soal,” cetusnya. IBerdasarkan teks di atas, topik yang diangkut adalah tentang ...",
+    "gambar_url": null,
+    "opsi_a": "Penyimpangan pelaksanaan UN SMP",
+    "opsi_b": "Persiapan UN SMP sangat ketat",
+    "opsi_c": "Kemendiknas mengirimkan surat edaran",
+    "opsi_d": "Titik-titik rawan kebocoran UN SMP",
+    "opsi_e": "310 km",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Topik yang diangkat dalam teks Stersebut a = 75.000 – (30% × 75.000) adalah penyimpangan pelaksanaan SMP, karena teks tersebut mengungkap beberapa hal tentang kasus soal UN lewat distribusi 39,082−37 lembar jawab soal. (A) 37",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Penentuan topik utama berita pelaksanaan UN SMP (perlu review manual karena banyak salah ketik OCR dan salah satu opsi berisi teks '310 km').",
+    "kata_kunci": [
+      {
+        "frasa": "topik yang diangkut",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Merujuk pada pokok bahasan surat edaran pencermatan titik rawan penyimpangan UN SMP."
+      },
+      "B": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Persiapan UN SMP yang ketat hanya merupakan kalimat penjelas pembanding dengan UN SMA."
+      },
+      "C": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Pengiriman surat edaran adalah tindakan awal, bukan topik keseluruhan bacaan."
+      },
+      "D": {
+        "tipe_pengecoh": "semantic_trap",
+        "alasan": "Titik rawan kebocoran adalah rincian contoh dari topik penyimpangan pelaksanaan UN SMP."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Isi opsi ('310 km') berasal dari soal lain akibat kebocoran OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  },
+  {
+    "id_soal": "TWK-1885",
+    "subtes": "TWK",
+    "topik_2026": "Pilar Negara",
+    "pertanyaan": "Pancasila dikatakan sebagai ideologi",
+    "gambar_url": null,
+    "opsi_a": "27 A ayat 1",
+    "opsi_b": "22 C ayat 1",
+    "opsi_c": "22 D ayat 1",
+    "opsi_d": "Pasal 34 ayat 1 terbuka karena nilai-nilai yang dianggap",
+    "opsi_e": "Pasal 35 ayat 1 baik, benar oleh masyarakat Indonesi. IHal ini berarti Pancasila memiliki",
+    "kunci_jawaban": "A",
+    "bobot_tkp_json": null,
+    "pembahasan_dasar": "Pancasila memiliki dimensi idelaitas, pemerintahannya. (E) karena Pancasila memiliki nilai-nilai yang dianggap baik, benae oleh masyarakat t ahun 1970, Peradilan adat tidak Indonesia.",
+    "status_kurasi": "perlu_review",
+    "perlu_review_manual": true,
+    "pola_prediksi": "Soal rusak akibat kebocoran OCR dua kolom: pertanyaan ciri Pancasila sebagai ideologi terbuka dipasangkan dengan opsi nomor pasal UUD 1945.",
+    "kata_kunci": [
+      {
+        "frasa": "Pancasila dikatakan sebagai ideologi",
+        "peran": "konteks_inti"
+      }
+    ],
+    "analisis_opsi": {
+      "A": {
+        "tipe_pengecoh": "kunci_terbaik",
+        "alasan": "Mengikuti kunci jawaban sumber ('27 A ayat 1'), meskipun tidak berkaitan dengan pertanyaan ideologi terbuka."
+      },
+      "B": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pasal 22C ayat (1) berasal dari soal keanggotaan DPD."
+      },
+      "C": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Pasal 22D ayat (1) berasal dari soal wewenang DPD."
+      },
+      "D": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat pertanyaan ideologi terbuka akibat OCR."
+      },
+      "E": {
+        "tipe_pengecoh": "true_but_irrelevant",
+        "alasan": "Tercampur penggalan kalimat pertanyaan Pancasila akibat OCR."
+      }
+    },
+    "jalur_kilat_tiu": null,
+    "kalibrasi_tkp": null
+  }
+]
